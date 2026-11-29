@@ -27,7 +27,8 @@
           "type": "book",
           "label": "The Caliph’s House by Tahir Shah"
         }
-      ]
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -45,7 +46,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Travel With Rick Steves"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
@@ -63,7 +66,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Travel With Rick Steves"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Organic Maps (Offline Navigation)",
@@ -79,7 +86,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Travel With Rick Steves"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     }
   ]
 }

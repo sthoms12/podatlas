@@ -32,7 +32,8 @@
           "type": "place",
           "label": "Carmo Convent Ruins"
         }
-      ]
+      ],
+      "source": "podcast"
     },
     {
       "id": "li-2",
@@ -54,7 +55,8 @@
           "type": "gear",
           "label": "Grip-Sole Walking Shoes"
         }
-      ]
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -72,7 +74,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Rest Is History"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
       "title": "The Year of the Death of Ricardo Reis",
@@ -88,7 +92,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Amateur Traveler"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
@@ -107,7 +113,11 @@
       "mentionedByShows": [
         "The Rest Is History",
         "Amateur Traveler"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Baixa Pombalina",
@@ -123,7 +133,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Rest Is History"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Grip-Sole Walking Shoes",
@@ -139,7 +153,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Amateur Traveler"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Ponto Final",
@@ -155,7 +173,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Amateur Traveler"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     }
   ]
 }

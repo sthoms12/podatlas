@@ -27,7 +27,8 @@
           "type": "gear",
           "label": "Darn Tough Merino Wool Socks"
         }
-      ]
+      ],
+      "source": "podcast"
     },
     {
       "id": "re-2",
@@ -44,7 +45,8 @@
           "type": "book",
           "label": "The Sagas of Icelanders"
         }
-      ]
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -62,7 +64,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Women Who Travel"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
       "title": "The Sagas of Icelanders",
@@ -78,7 +82,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Saga Thing"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
@@ -96,7 +102,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Women Who Travel"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Vesturbæjarlaug",
@@ -112,7 +122,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Women Who Travel"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     }
   ]
 }

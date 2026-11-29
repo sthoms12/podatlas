@@ -27,7 +27,8 @@
           "type": "place",
           "label": "Sacsayhuamán Fortress"
         }
-      ]
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -45,7 +46,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Fall of Civilizations"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
       "title": "Turn Right at Machu Picchu",
@@ -61,7 +64,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Fall of Civilizations"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
@@ -79,7 +84,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Fall of Civilizations"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Sacsayhuamán",
@@ -95,7 +104,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Fall of Civilizations"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     }
   ]
 }

@@ -27,7 +27,8 @@
           "type": "book",
           "label": "Nine Lives by Dan Baum"
         }
-      ]
+      ],
+      "source": "podcast"
     },
     {
       "id": "no-2",
@@ -44,7 +45,8 @@
           "type": "place",
           "label": "Dooky Chase’s Restaurant"
         }
-      ]
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -62,7 +64,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Gravy"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
       "title": "Nine Lives: Mystery, Magic, Death & Life in New Orleans",
@@ -78,7 +82,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "500 Songs"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
@@ -96,7 +102,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Gravy (Southern Foodways)"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Preservation Hall",
@@ -112,7 +122,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "A History of Rock Music in 500 Songs"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     }
   ]
 }

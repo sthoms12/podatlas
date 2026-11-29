@@ -27,7 +27,8 @@
           "type": "place",
           "label": "Basilica Cistern"
         }
-      ]
+      ],
+      "source": "podcast"
     },
     {
       "id": "is-2",
@@ -44,7 +45,8 @@
           "type": "place",
           "label": "Çiya Sofrası (Kadıköy)"
         }
-      ]
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -62,7 +64,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "History of Byzantium"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
       "title": "Istanbul: Memories and the City",
@@ -78,7 +82,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Culinary Backstreets"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
@@ -96,7 +102,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "History of Byzantium"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Çiya Sofrası",
@@ -112,7 +122,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Culinary Backstreets Audio"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     }
   ]
 }

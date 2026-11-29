@@ -32,7 +32,8 @@
           "type": "place",
           "label": "Nishiki Market"
         }
-      ]
+      ],
+      "source": "podcast"
     },
     {
       "id": "ky-2",
@@ -54,7 +55,8 @@
           "type": "gear",
           "label": "Peak Design Travel Backpack 30L"
         }
-      ]
+      ],
+      "source": "podcast"
     },
     {
       "id": "ky-3",
@@ -76,7 +78,8 @@
           "type": "place",
           "label": "Ippodo Tea Main Store"
         }
-      ]
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -95,7 +98,9 @@
       "mentionedByShows": [
         "History of Japan Podcast",
         "Zero to Travel"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
       "title": "The Book of Tea",
@@ -111,7 +116,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Sporkful"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
       "title": "Old Kyoto: A Short Social History",
@@ -127,7 +134,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Zero to Travel"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
@@ -146,7 +155,11 @@
       "mentionedByShows": [
         "Zero to Travel",
         "History of Japan Podcast"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Gion Hanamikoji Street",
@@ -162,7 +175,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "History of Japan Podcast"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Ippodo Tea Main Store",
@@ -178,7 +195,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Sporkful"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Nishiki Market",
@@ -194,7 +215,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "History of Japan Podcast"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Peak Design Travel Backpack 30L",
@@ -210,7 +235,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Zero to Travel"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     }
   ]
 }

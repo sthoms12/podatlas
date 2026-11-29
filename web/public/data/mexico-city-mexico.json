@@ -27,7 +27,8 @@
           "type": "book",
           "label": "Planet Taco by Jeffrey Pilcher"
         }
-      ]
+      ],
+      "source": "podcast"
     },
     {
       "id": "mx-2",
@@ -49,7 +50,8 @@
           "type": "book",
           "label": "Fifth Sun by Camilla Townsend"
         }
-      ]
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -67,7 +69,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "99% Invisible"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
       "title": "Planet Taco: A Global History of Mexican Food",
@@ -83,7 +87,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Proof"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
@@ -101,7 +107,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Proof (America’s Test Kitchen)"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Templo Mayor",
@@ -117,7 +127,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "99% Invisible"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     }
   ]
 }

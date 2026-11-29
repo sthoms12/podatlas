@@ -22,7 +22,8 @@
           "type": "book",
           "label": "How the Scots Invented the Modern World"
         }
-      ]
+      ],
+      "source": "podcast"
     },
     {
       "id": "ed-2",
@@ -39,7 +40,8 @@
           "type": "place",
           "label": "Dean Village & Water of Leith"
         }
-      ]
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -57,7 +59,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "In Our Time"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
       "title": "The Prime of Miss Jean Brodie",
@@ -73,7 +77,9 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Rick Steves Audio"
-      ]
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
@@ -91,7 +97,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Rick Steves Audio Europe"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     },
     {
       "name": "Waterproof Packable Shell",
@@ -107,7 +117,11 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Rick Steves Audio Europe"
-      ]
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
     }
   ]
 }
