@@ -9,7 +9,7 @@ on:
       max_episodes:
         description: "Max new episodes to transcribe & extract this run"
         required: false
-        default: "5"
+        default: "15"
         type: string
       llm_model:
         description: "Gemini model ID (OpenAI-compatible endpoint)"
@@ -127,7 +127,7 @@ jobs:
       - name: Run Pass 1 (transcribe) & Pass 2 (extract with Gemini)
         working-directory: pipeline
         env:
-          MAX_EPISODES: ${{ inputs.max_episodes || '5' }}
+          MAX_EPISODES: ${{ inputs.max_episodes || '15' }}
           FILL_COLD_START: ${{ inputs.fill_cold_start_books || false }}
           PODATLAS_LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/
           PODATLAS_LLM_API_KEY: ${{ secrets.GEMINI_API_KEY }}
