@@ -247,81 +247,103 @@ def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
         "feedErrors": 0,
     }
     newly_cached = 0
+    fetched_episodes: dict[str, list] = {}
+    cursors: dict[str, int] = {}
+    exhausted: set[str] = set()
 
-    for show in shows:
-        try:
-            raw_episodes = fetch_rss_episodes(show)
-        except Exception as exc:
-            print(f"[warn] Feed failed for {show.slug}: {exc}")
-            stats["feedErrors"] += 1
-            continue
-
-        for raw_ep in raw_episodes:
-            if max_episodes is not None and newly_cached >= max_episodes:
-                break
-
-            if raw_ep.guid in processed or transcript_cache_path(settings.cache_dir, raw_ep.id).exists():
-                stats["skippedAlreadyCached"] += 1
-                continue
-
-            skip, _reason = is_skippable_episode(raw_ep, min_duration_sec=settings.min_duration_sec)
-            if skip:
-                stats["skippedFiltered"] += 1
-                processed.add(raw_ep.guid)
-                continue
-
-            segments = fetch_transcript_if_available(raw_ep.transcript_url)
-            source: str = "rss_tag"
-            if segments:
-                stats["cachedFromRss"] += 1
-            else:
-                segments = parse_content_encoded_to_segments(
-                    raw_ep.content_encoded,
-                    duration_sec=raw_ep.duration_sec,
-                )
-                if segments:
-                    source = "content_encoded"
-                    stats["cachedFromContentEncoded"] += 1
-                elif raw_ep.audio_url:
-                    if transcriber is None:
-                        stats["skippedAudioNoTranscriber"] += 1
-                        continue
-                    try:
-                        segments = transcriber.transcribe_audio_url(raw_ep.audio_url)
-                    except Exception as exc:
-                        print(f"[warn] Audio transcription failed for {raw_ep.show_slug} | {raw_ep.title[:60]}: {exc}")
-                        stats["transcribeErrors"] += 1
-                        continue
-                    if not segments:
-                        stats["transcribeErrors"] += 1
-                        continue
-                    source = audio_source
-                    stats["transcribedWithWhisper"] += 1
-                else:
-                    continue
-
-            save_cached_transcript(
-                settings.cache_dir,
-                CachedEpisodeTranscript(
-                    id=raw_ep.id,
-                    guid=raw_ep.guid,
-                    showSlug=raw_ep.show_slug,
-                    showTitle=raw_ep.show_title,
-                    category=raw_ep.category,
-                    title=raw_ep.title,
-                    audioUrl=raw_ep.audio_url,
-                    durationSec=raw_ep.duration_sec,
-                    publishedAt=raw_ep.published_at,
-                    description=raw_ep.description,
-                    subjectLocation=raw_ep.subject_location,
-                    transcriptSource=source,  # type: ignore[arg-type]
-                    segments=segments,
-                ),
-            )
-            newly_cached += 1
-
+    while len(exhausted) < len(shows):
         if max_episodes is not None and newly_cached >= max_episodes:
             break
+
+        for show in shows:
+            if max_episodes is not None and newly_cached >= max_episodes:
+                break
+            if show.slug in exhausted:
+                continue
+
+            if show.slug not in fetched_episodes:
+                try:
+                    fetched_episodes[show.slug] = fetch_rss_episodes(show)
+                except Exception as exc:
+                    print(f"[warn] Feed failed for {show.slug}: {exc}")
+                    stats["feedErrors"] += 1
+                    exhausted.add(show.slug)
+                    continue
+                cursors[show.slug] = 0
+
+            raw_episodes = fetched_episodes[show.slug]
+            idx = cursors[show.slug]
+            cached_for_show = False
+
+            while idx < len(raw_episodes):
+                raw_ep = raw_episodes[idx]
+                idx += 1
+
+                if raw_ep.guid in processed or transcript_cache_path(settings.cache_dir, raw_ep.id).exists():
+                    stats["skippedAlreadyCached"] += 1
+                    continue
+
+                skip, _reason = is_skippable_episode(raw_ep, min_duration_sec=settings.min_duration_sec)
+                if skip:
+                    stats["skippedFiltered"] += 1
+                    processed.add(raw_ep.guid)
+                    continue
+
+                segments = fetch_transcript_if_available(raw_ep.transcript_url)
+                source: str = "rss_tag"
+                if segments:
+                    stats["cachedFromRss"] += 1
+                else:
+                    segments = parse_content_encoded_to_segments(
+                        raw_ep.content_encoded,
+                        duration_sec=raw_ep.duration_sec,
+                    )
+                    if segments:
+                        source = "content_encoded"
+                        stats["cachedFromContentEncoded"] += 1
+                    elif raw_ep.audio_url:
+                        if transcriber is None:
+                            stats["skippedAudioNoTranscriber"] += 1
+                            continue
+                        try:
+                            segments = transcriber.transcribe_audio_url(raw_ep.audio_url)
+                        except Exception as exc:
+                            print(f"[warn] Audio transcription failed for {raw_ep.show_slug} | {raw_ep.title[:60]}: {exc}")
+                            stats["transcribeErrors"] += 1
+                            continue
+                        if not segments:
+                            stats["transcribeErrors"] += 1
+                            continue
+                        source = audio_source
+                        stats["transcribedWithWhisper"] += 1
+                    else:
+                        continue
+
+                save_cached_transcript(
+                    settings.cache_dir,
+                    CachedEpisodeTranscript(
+                        id=raw_ep.id,
+                        guid=raw_ep.guid,
+                        showSlug=raw_ep.show_slug,
+                        showTitle=raw_ep.show_title,
+                        category=raw_ep.category,
+                        title=raw_ep.title,
+                        audioUrl=raw_ep.audio_url,
+                        durationSec=raw_ep.duration_sec,
+                        publishedAt=raw_ep.published_at,
+                        description=raw_ep.description,
+                        subjectLocation=raw_ep.subject_location,
+                        transcriptSource=source,  # type: ignore[arg-type]
+                        segments=segments,
+                    ),
+                )
+                newly_cached += 1
+                cached_for_show = True
+                break
+
+            cursors[show.slug] = idx
+            if idx >= len(raw_episodes) or not cached_for_show:
+                exhausted.add(show.slug)
 
     _save_checkpoint(checkpoint_path, processed)
     return stats

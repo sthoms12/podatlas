@@ -131,3 +131,56 @@ def test_llm_extractor_retries_on_429_and_succeeds():
     assert calls["count"] == 2
     assert result.isDestinationFocused is True
     assert result.primaryCities[0].city == "Kyoto"
+
+
+def test_run_transcribe_pass_round_robin_across_shows(tmp_path: Path, monkeypatch):
+    from podatlas_pipeline import cli
+    from podatlas_pipeline.podcast_index import RawEpisode
+
+    shows_csv = tmp_path / "shows.csv"
+    shows_csv.write_text(
+        "slug,title,category,rss_url,podcast_index_id,max_episodes\n"
+        "show-a,Show A,Travel,https://example.com/a.rss,,10\n"
+        "show-b,Show B,Food,https://example.com/b.rss,,10\n"
+        "show-c,Show C,Culture,https://example.com/c.rss,,10\n",
+        encoding="utf-8",
+    )
+    cache_dir = tmp_path / "cache"
+    monkeypatch.setenv("PODATLAS_SHOWS_CSV", str(shows_csv))
+    monkeypatch.setenv("PODATLAS_CACHE_DIR", str(cache_dir))
+    monkeypatch.setenv("PODATLAS_TRANSCRIBE_BACKEND", "skip_audio")
+
+    def _fake_fetch(show):
+        return [
+            RawEpisode(
+                id=f"{show.slug}-ep{i}",
+                guid=f"guid-{show.slug}-{i}",
+                show_slug=show.slug,
+                show_title=show.title,
+                category=show.category,
+                title=f"{show.title} Ep {i}",
+                audio_url=f"https://example.com/{show.slug}-{i}.mp3",
+                duration_sec=1800,
+                published_at="2026-10-01",
+                description="",
+                transcript_url=f"https://example.com/{show.slug}-{i}.vtt",
+                content_encoded="",
+            )
+            for i in range(1, 4)
+        ]
+
+    monkeypatch.setattr(cli, "fetch_rss_episodes", _fake_fetch)
+    monkeypatch.setattr(
+        cli,
+        "fetch_transcript_if_available",
+        lambda url: [TranscriptSegment(start=0.0, end=5.0, text="Sample transcript.")],
+    )
+
+    stats = cli.run_transcribe_pass(max_episodes=4)
+    assert stats["cachedFromRss"] == 4
+    cached = cli.load_cached_transcripts(cache_dir)
+    slugs = [ep.showSlug for ep in cached]
+    # Round 1 takes 1 each from show-a, show-b, show-c; Round 2 takes 1 more from show-a
+    assert slugs.count("show-a") == 2
+    assert slugs.count("show-b") == 1
+    assert slugs.count("show-c") == 1
