@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Athens, Greece</name>
+    <description>Birthplace of authentic rebetiko tavernas and vibrant neighborhood nightlife</description>
+    <Placemark>
+      <name>Exarchia</name>
+      <description>[Landmark] Athens neighborhood suggested for finding authentic rebetiko and younger bouzouki players. (Unpacked by AFAR @ 16:09)</description>
+      <Point>
+        <coordinates>23.73487,37.9867,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Klimataria</name>
+      <description>[Food] Older, larger taverna recommended as an essential stop featuring many groups, including younger players performing rebetiko classics. (Unpacked by AFAR @ 14:34)</description>
+      <Point>
+        <coordinates>23.72453,37.98058,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Patissia</name>
+      <description>[Landmark] Athens neighborhood suggested as a place to look for rebetiko venues. (Unpacked by AFAR @ 16:09)</description>
+      <Point>
+        <coordinates>23.73602,38.02384,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Psiri</name>
+      <description>[Landmark] Central Athens neighborhood recommended for finding rebetiko music. (Unpacked by AFAR @ 15:52)</description>
+      <Point>
+        <coordinates>23.72494,37.97842,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Stoa ton Athanaton</name>
+      <description>[Food] Essential rebetiko venue recommended by Maria Paravantes for playing original rebetiko, including an afternoon show. (Unpacked by AFAR @ 13:58)</description>
+      <Point>
+        <coordinates>23.72777,37.98079,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Varvakios Market</name>
+      <description>[Landmark] Central Athens market area recommended as a good place to look for authentic rebetiko. (Unpacked by AFAR @ 15:52)</description>
+      <Point>
+        <coordinates>23.72762,37.98037,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Acropolis</name>
+      <description>[Landmark] [UNESCO World Heritage] Mentioned briefly as the landmark most people first associate with Athens. (Unpacked by AFAR @ 00:00)</description>
+      <Point>
+        <coordinates>23.72618,37.97087,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Piraeus</name>
+      <description>[Landmark] Port city adjacent to Athens whose neighborhoods are noted for rebetiko history and venues. (Unpacked by AFAR @ 16:16)</description>
+      <Point>
+        <coordinates>23.73,37.97973,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Plaka</name>
+      <description>[Landmark] Mentioned with a warning to beware of tourist versions of rebetiko mixed with popular songs and too many instruments. (Unpacked by AFAR @ 16:36)</description>
+      <Point>
+        <coordinates>23.73006,37.97285,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

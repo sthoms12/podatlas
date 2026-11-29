@@ -191,6 +191,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          23.7278,
+          37.9838
+        ]
+      },
+      "properties": {
+        "id": "athens-greece",
+        "name": "Athens",
+        "country": "Greece",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.9675,
           -13.5319
         ]
@@ -206,6 +228,28 @@
         "episodeCount": 1,
         "bookCount": 2,
         "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.3131,
+          34.1347
+        ]
+      },
+      "properties": {
+        "id": "joshua-tree-usa",
+        "name": "Joshua Tree",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 3
       }
     },
     {

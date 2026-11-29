@@ -625,5 +625,152 @@
     "tab": "places",
     "episodeId": "ro-2",
     "timestampSec": 1440
+  },
+  {
+    "kind": "City",
+    "title": "Joshua Tree, USA",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "joshua-tree-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Art Museum in the Middle of the Desert",
+    "subtitle": "The Atlas Obscura Podcast · Joshua Tree",
+    "cityId": "joshua-tree-usa",
+    "tab": "episodes",
+    "episodeId": "atlas--14c15eb565"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Noah Purifoy’s Outdoor Museum",
+    "subtitle": "Joshua Tree · A 10-acre outdoor desert art museum in Joshua Tree featuring off",
+    "cityId": "joshua-tree-usa",
+    "tab": "places",
+    "episodeId": "atlas--14c15eb565",
+    "timestampSec": 177
+  },
+  {
+    "kind": "Landmark",
+    "title": "Leimert Park",
+    "subtitle": "Joshua Tree · Mentioned as the subject of a related podcast episode.",
+    "cityId": "joshua-tree-usa",
+    "tab": "places",
+    "episodeId": "atlas--14c15eb565",
+    "timestampSec": 365
+  },
+  {
+    "kind": "Landmark",
+    "title": "Watts Towers Art Center",
+    "subtitle": "Joshua Tree · Mentioned as the subject of a related podcast episode.",
+    "cityId": "joshua-tree-usa",
+    "tab": "places",
+    "episodeId": "atlas--14c15eb565",
+    "timestampSec": 507
+  },
+  {
+    "kind": "City",
+    "title": "Athens, Greece",
+    "subtitle": "1 episodes · 0 books · 10 places",
+    "cityId": "athens-greece",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "From Exile to Pulp Fiction: The Story of Rebetiko, the Greek Blues",
+    "subtitle": "Unpacked by AFAR · Athens",
+    "cityId": "athens-greece",
+    "tab": "episodes",
+    "episodeId": "unpack-61d18c8849"
+  },
+  {
+    "kind": "Food",
+    "title": "Aggelos (Exarchia)",
+    "subtitle": "Athens · Essential stop where younger musicians gather to play the bouzou",
+    "cityId": "athens-greece",
+    "tab": "places",
+    "episodeId": "unpack-61d18c8849",
+    "timestampSec": 915
+  },
+  {
+    "kind": "Landmark",
+    "title": "Exarchia",
+    "subtitle": "Athens · Athens neighborhood suggested for finding authentic rebetiko and",
+    "cityId": "athens-greece",
+    "tab": "places",
+    "episodeId": "unpack-61d18c8849",
+    "timestampSec": 969
+  },
+  {
+    "kind": "Food",
+    "title": "Klimataria",
+    "subtitle": "Athens · Older, larger taverna recommended as an essential stop featuring",
+    "cityId": "athens-greece",
+    "tab": "places",
+    "episodeId": "unpack-61d18c8849",
+    "timestampSec": 874
+  },
+  {
+    "kind": "Landmark",
+    "title": "Patissia",
+    "subtitle": "Athens · Athens neighborhood suggested as a place to look for rebetiko ve",
+    "cityId": "athens-greece",
+    "tab": "places",
+    "episodeId": "unpack-61d18c8849",
+    "timestampSec": 969
+  },
+  {
+    "kind": "Landmark",
+    "title": "Psiri",
+    "subtitle": "Athens · Central Athens neighborhood recommended for finding rebetiko mus",
+    "cityId": "athens-greece",
+    "tab": "places",
+    "episodeId": "unpack-61d18c8849",
+    "timestampSec": 952
+  },
+  {
+    "kind": "Food",
+    "title": "Stoa ton Athanaton",
+    "subtitle": "Athens · Essential rebetiko venue recommended by Maria Paravantes for pla",
+    "cityId": "athens-greece",
+    "tab": "places",
+    "episodeId": "unpack-61d18c8849",
+    "timestampSec": 838
+  },
+  {
+    "kind": "Landmark",
+    "title": "Varvakios Market",
+    "subtitle": "Athens · Central Athens market area recommended as a good place to look f",
+    "cityId": "athens-greece",
+    "tab": "places",
+    "episodeId": "unpack-61d18c8849",
+    "timestampSec": 952
+  },
+  {
+    "kind": "Landmark",
+    "title": "Acropolis",
+    "subtitle": "Athens · Mentioned briefly as the landmark most people first associate wi",
+    "cityId": "athens-greece",
+    "tab": "places",
+    "episodeId": "unpack-61d18c8849",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Piraeus",
+    "subtitle": "Athens · Port city adjacent to Athens whose neighborhoods are noted for r",
+    "cityId": "athens-greece",
+    "tab": "places",
+    "episodeId": "unpack-61d18c8849",
+    "timestampSec": 976
+  },
+  {
+    "kind": "Landmark",
+    "title": "Plaka",
+    "subtitle": "Athens · Mentioned with a warning to beware of tourist versions of rebeti",
+    "cityId": "athens-greece",
+    "tab": "places",
+    "episodeId": "unpack-61d18c8849",
+    "timestampSec": 996
   }
 ]

@@ -1,0 +1,277 @@
+{
+  "id": "athens-greece",
+  "name": "Athens",
+  "country": "Greece",
+  "lat": 37.9838,
+  "lon": 23.7278,
+  "primaryCategory": "Travel",
+  "tagline": "Birthplace of authentic rebetiko tavernas and vibrant neighborhood nightlife",
+  "episodes": [
+    {
+      "id": "unpack-61d18c8849",
+      "show": "Unpacked by AFAR",
+      "title": "From Exile to Pulp Fiction: The Story of Rebetiko, the Greek Blues",
+      "category": "Travel",
+      "audioUrl": "https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML5875700877.mp3",
+      "durationSec": 1197,
+      "publishedAt": "2026-11-24",
+      "summary": "Discover the history of rebetiko, the 'Greek blues' brought to Athens by 1920s refugees from Asia Minor, from its censored underground era to UNESCO Intangible Cultural Heritage status. Travelers also learn which intimate tavernas and neighborhoods to visit for authentic live bouzouki music while avoiding tourist traps.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Acropolis"
+        },
+        {
+          "sec": 838,
+          "type": "place",
+          "label": "Stoa ton Athanaton"
+        },
+        {
+          "sec": 874,
+          "type": "place",
+          "label": "Klimataria"
+        },
+        {
+          "sec": 915,
+          "type": "place",
+          "label": "Aggelos (Exarchia)"
+        },
+        {
+          "sec": 952,
+          "type": "place",
+          "label": "Varvakios Market"
+        },
+        {
+          "sec": 952,
+          "type": "place",
+          "label": "Psiri"
+        },
+        {
+          "sec": 969,
+          "type": "place",
+          "label": "Patissia"
+        },
+        {
+          "sec": 969,
+          "type": "place",
+          "label": "Exarchia"
+        },
+        {
+          "sec": 976,
+          "type": "place",
+          "label": "Piraeus"
+        },
+        {
+          "sec": 996,
+          "type": "place",
+          "label": "Plaka"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Aggelos (Exarchia)",
+      "type": "Food",
+      "note": "Essential stop where younger musicians gather to play the bouzouki.",
+      "episodeId": "unpack-61d18c8849",
+      "timestampSec": 915,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Exarchia",
+      "type": "Landmark",
+      "note": "Athens neighborhood suggested for finding authentic rebetiko and younger bouzouki players.",
+      "episodeId": "unpack-61d18c8849",
+      "timestampSec": 969,
+      "show": "Unpacked by AFAR",
+      "lat": 37.9867,
+      "lon": 23.73487,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Klimataria",
+      "type": "Food",
+      "note": "Older, larger taverna recommended as an essential stop featuring many groups, including younger players performing rebetiko classics.",
+      "episodeId": "unpack-61d18c8849",
+      "timestampSec": 874,
+      "show": "Unpacked by AFAR",
+      "lat": 37.98058,
+      "lon": 23.72453,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Patissia",
+      "type": "Landmark",
+      "note": "Athens neighborhood suggested as a place to look for rebetiko venues.",
+      "episodeId": "unpack-61d18c8849",
+      "timestampSec": 969,
+      "show": "Unpacked by AFAR",
+      "lat": 38.02384,
+      "lon": 23.73602,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Psiri",
+      "type": "Landmark",
+      "note": "Central Athens neighborhood recommended for finding rebetiko music.",
+      "episodeId": "unpack-61d18c8849",
+      "timestampSec": 952,
+      "show": "Unpacked by AFAR",
+      "lat": 37.97842,
+      "lon": 23.72494,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Stoa ton Athanaton",
+      "type": "Food",
+      "note": "Essential rebetiko venue recommended by Maria Paravantes for playing original rebetiko, including an afternoon show.",
+      "episodeId": "unpack-61d18c8849",
+      "timestampSec": 838,
+      "show": "Unpacked by AFAR",
+      "lat": 37.98079,
+      "lon": 23.72777,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Varvakios Market",
+      "type": "Landmark",
+      "note": "Central Athens market area recommended as a good place to look for authentic rebetiko.",
+      "episodeId": "unpack-61d18c8849",
+      "timestampSec": 952,
+      "show": "Unpacked by AFAR",
+      "lat": 37.98037,
+      "lon": 23.72762,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Acropolis",
+      "type": "Landmark",
+      "note": "Mentioned briefly as the landmark most people first associate with Athens.",
+      "episodeId": "unpack-61d18c8849",
+      "timestampSec": 0,
+      "show": "Unpacked by AFAR",
+      "lat": 37.97087,
+      "lon": 23.72618,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": true,
+      "unescoId": "404",
+      "unescoName": "Acropolis, Athens",
+      "source": "podcast"
+    },
+    {
+      "name": "Piraeus",
+      "type": "Landmark",
+      "note": "Port city adjacent to Athens whose neighborhoods are noted for rebetiko history and venues.",
+      "episodeId": "unpack-61d18c8849",
+      "timestampSec": 976,
+      "show": "Unpacked by AFAR",
+      "lat": 37.97973,
+      "lon": 23.73,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Plaka",
+      "type": "Landmark",
+      "note": "Mentioned with a warning to beware of tourist versions of rebetiko mixed with popular songs and too many instruments.",
+      "episodeId": "unpack-61d18c8849",
+      "timestampSec": 996,
+      "show": "Unpacked by AFAR",
+      "lat": 37.97285,
+      "lon": 23.73006,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

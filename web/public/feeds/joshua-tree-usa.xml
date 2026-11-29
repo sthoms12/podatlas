@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Joshua Tree, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/joshua-tree-usa</link>
+    <atom:link href="https://podatlas.app/feeds/joshua-tree-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Desert home to Noah Purifoy's outdoor art museum</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Desert home to Noah Purifoy's outdoor art museum</itunes:summary>
+    <item>
+      <title>The Atlas Obscura Podcast — The Art Museum in the Middle of the Desert</title>
+      <guid isPermaLink="false">podatlas:joshua-tree-usa:atlas--14c15eb565</guid>
+      <link>https://podatlas.app/city/joshua-tree-usa</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The Atlas Obscura Podcast: This episode explores how Los Angeles artist Noah Purifoy transformed a 10-acre plot of desert land in Joshua Tree, California into an expansive, off-kilter outdoor art museum.
+
+Mentioned:
+• [02:57] Noah Purifoy’s Outdoor Museum (place)
+• [06:05] Leimert Park (place)
+• [08:27] Watts Towers Art Center (place)</description>
+      <itunes:author>The Atlas Obscura Podcast</itunes:author>
+      <itunes:duration>1061</itunes:duration>
+      <itunes:summary>This episode explores how Los Angeles artist Noah Purifoy transformed a 10-acre plot of desert land in Joshua Tree, California into an expansive, off-kilter outdoor art museum.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/5c294edc-c147-416a-a4ea-dce7b040acbf/episodes/be09616d-50e6-4e3f-8a0d-6b5bdd9c4260/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=5c294edc-c147-416a-a4ea-dce7b040acbf&amp;awEpisodeId=be09616d-50e6-4e3f-8a0d-6b5bdd9c4260&amp;feed=xKJ93w_w" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

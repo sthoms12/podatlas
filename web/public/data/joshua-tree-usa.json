@@ -1,0 +1,102 @@
+{
+  "id": "joshua-tree-usa",
+  "name": "Joshua Tree",
+  "country": "USA",
+  "lat": 34.1347,
+  "lon": -116.3131,
+  "primaryCategory": "Travel",
+  "tagline": "Desert home to Noah Purifoy's outdoor art museum",
+  "episodes": [
+    {
+      "id": "atlas--14c15eb565",
+      "show": "The Atlas Obscura Podcast",
+      "title": "The Art Museum in the Middle of the Desert",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/5c294edc-c147-416a-a4ea-dce7b040acbf/episodes/be09616d-50e6-4e3f-8a0d-6b5bdd9c4260/audio/128/default.mp3?aid=rss_feed&awCollectionId=5c294edc-c147-416a-a4ea-dce7b040acbf&awEpisodeId=be09616d-50e6-4e3f-8a0d-6b5bdd9c4260&feed=xKJ93w_w",
+      "durationSec": 1061,
+      "publishedAt": "2026-11-26",
+      "summary": "This episode explores how Los Angeles artist Noah Purifoy transformed a 10-acre plot of desert land in Joshua Tree, California into an expansive, off-kilter outdoor art museum.",
+      "mentions": [
+        {
+          "sec": 177,
+          "type": "place",
+          "label": "Noah Purifoy’s Outdoor Museum"
+        },
+        {
+          "sec": 365,
+          "type": "place",
+          "label": "Leimert Park"
+        },
+        {
+          "sec": 507,
+          "type": "place",
+          "label": "Watts Towers Art Center"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Noah Purifoy’s Outdoor Museum",
+      "type": "Landmark",
+      "note": "A 10-acre outdoor desert art museum in Joshua Tree featuring off-kilter works by artist Noah Purifoy.",
+      "episodeId": "atlas--14c15eb565",
+      "timestampSec": 177,
+      "show": "The Atlas Obscura Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Atlas Obscura Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Leimert Park",
+      "type": "Landmark",
+      "note": "Mentioned as the subject of a related podcast episode.",
+      "episodeId": "atlas--14c15eb565",
+      "timestampSec": 365,
+      "show": "The Atlas Obscura Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Atlas Obscura Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Watts Towers Art Center",
+      "type": "Landmark",
+      "note": "Mentioned as the subject of a related podcast episode.",
+      "episodeId": "atlas--14c15eb565",
+      "timestampSec": 507,
+      "show": "The Atlas Obscura Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Atlas Obscura Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}
