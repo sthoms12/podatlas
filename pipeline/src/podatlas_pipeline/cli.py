@@ -39,7 +39,7 @@ from .podcast_index import (
     load_shows_csv,
     parse_content_encoded_to_segments,
 )
-from .transcribe import WhisperTranscriber
+from .transcribe import WhisperTranscriber, build_transcriber
 from .unesco import UnescoIndex
 from .verify_books import OpenLibraryVerifier
 from .wikidata_books import (
@@ -227,17 +227,14 @@ def merge_extraction_into_cities(
 
 
 def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
-    """Pass 1: Fetch RSS feeds, skip trailers, check <podcast:transcript>, or run faster-whisper."""
+    """Pass 1: Fetch RSS feeds, skip trailers, check <podcast:transcript>, or run configured transcriber."""
     settings = PipelineSettings()
     shows = load_shows_csv(settings.shows_csv)
     checkpoint_path = settings.cache_dir / "last_processed.json"
     processed = _load_checkpoint(checkpoint_path)
 
-    transcriber = WhisperTranscriber(
-        model_size=settings.whisper_model,
-        device=settings.whisper_device,
-        compute_type=settings.whisper_compute_type,
-    )
+    transcriber, audio_source = build_transcriber(settings, local_cls=WhisperTranscriber)
+    print(f"[transcribe] Audio transcription backend: {audio_source}")
 
     stats = {
         "cachedFromRss": 0,
@@ -245,6 +242,8 @@ def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
         "transcribedWithWhisper": 0,
         "skippedAlreadyCached": 0,
         "skippedFiltered": 0,
+        "skippedAudioNoTranscriber": 0,
+        "transcribeErrors": 0,
         "feedErrors": 0,
     }
     newly_cached = 0
@@ -284,8 +283,19 @@ def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
                     source = "content_encoded"
                     stats["cachedFromContentEncoded"] += 1
                 elif raw_ep.audio_url:
-                    segments = transcriber.transcribe_audio_url(raw_ep.audio_url)
-                    source = "faster_whisper"
+                    if transcriber is None:
+                        stats["skippedAudioNoTranscriber"] += 1
+                        continue
+                    try:
+                        segments = transcriber.transcribe_audio_url(raw_ep.audio_url)
+                    except Exception as exc:
+                        print(f"[warn] Audio transcription failed for {raw_ep.show_slug} | {raw_ep.title[:60]}: {exc}")
+                        stats["transcribeErrors"] += 1
+                        continue
+                    if not segments:
+                        stats["transcribeErrors"] += 1
+                        continue
+                    source = audio_source
                     stats["transcribedWithWhisper"] += 1
                 else:
                     continue
@@ -343,6 +353,8 @@ def run_extract_pass(
         base_url=settings.llm_base_url,
         api_key=settings.llm_api_key,
         model=settings.llm_model,
+        max_chars=settings.llm_max_chars,
+        max_retries=settings.llm_max_retries,
     )
     book_verifier = (
         OpenLibraryVerifier(
@@ -361,18 +373,25 @@ def run_extract_pass(
     cached_items = load_cached_transcripts(settings.cache_dir)
 
     extracted_count = 0
+    extract_errors = 0
     for cached_ep in cached_items:
         if not reprocess and cached_ep.guid in processed:
             continue
         if max_episodes is not None and extracted_count >= max_episodes:
             break
 
-        extraction = extractor.extract_episode(
-            cached_ep.showTitle,
-            cached_ep.title,
-            cached_ep.segments,
-            subject_location=cached_ep.subjectLocation,
-        )
+        try:
+            extraction = extractor.extract_episode(
+                cached_ep.showTitle,
+                cached_ep.title,
+                cached_ep.segments,
+                subject_location=cached_ep.subjectLocation,
+            )
+        except Exception as exc:
+            print(f"[warn] Extraction failed for {cached_ep.showTitle} | {cached_ep.title[:60]}: {exc}")
+            extract_errors += 1
+            continue
+
         added_cities = merge_extraction_into_cities(
             cities_by_id=cities_by_id,
             cached_ep=cached_ep,
@@ -390,7 +409,7 @@ def run_extract_pass(
         )
         processed.add(cached_ep.guid)
         extracted_count += 1
-        # Save checkpoint incrementally so Colab disconnects never lose progress
+        # Save checkpoint incrementally so disconnects never lose progress
         _save_checkpoint(checkpoint_path, processed)
 
     cold_start_added = 0
@@ -408,6 +427,7 @@ def run_extract_pass(
         site_base_url=settings.site_base_url,
     )
     stats["episodesExtractedThisRun"] = extracted_count
+    stats["extractErrors"] = extract_errors
     stats["coldStartBooksAdded"] = cold_start_added
     return stats
 

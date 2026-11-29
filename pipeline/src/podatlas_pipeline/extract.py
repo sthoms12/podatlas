@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import time
 from typing import Iterable
 
 import httpx
@@ -64,7 +65,7 @@ def parse_llm_json(raw_text: str) -> EpisodeExtraction:
 
 
 class LLMExtractor:
-    """OpenAI-compatible client targeting a local vLLM server (Colab) or hosted endpoint."""
+    """OpenAI-compatible client targeting a local vLLM server (Colab) or hosted endpoint (e.g. Gemini)."""
 
     def __init__(
         self,
@@ -72,11 +73,15 @@ class LLMExtractor:
         api_key: str = "EMPTY",
         model: str = "Qwen/Qwen2.5-7B-Instruct",
         timeout: float = 90.0,
+        max_chars: int = 36000,
+        max_retries: int = 4,
     ) -> None:
         self.base_url = base_url.rstrip("/")
         self.api_key = api_key
         self.model = model
         self.timeout = timeout
+        self.max_chars = max_chars
+        self.max_retries = max(1, max_retries)
 
     def extract_episode(
         self,
@@ -85,7 +90,7 @@ class LLMExtractor:
         segments: list[TranscriptSegment],
         subject_location: str | None = None,
     ) -> EpisodeExtraction:
-        transcript_text = format_transcript_for_llm(segments)
+        transcript_text = format_transcript_for_llm(segments, max_chars=self.max_chars)
         location_line = (
             f"RSS Subject Location Hint (<podcast:location>): {subject_location}\n"
             if subject_location
@@ -98,22 +103,43 @@ class LLMExtractor:
             f"Transcript:\n{transcript_text}"
         )
 
-        with httpx.Client(timeout=self.timeout) as client:
-            resp = client.post(
-                f"{self.base_url}/chat/completions",
-                headers={"Authorization": f"Bearer {self.api_key}"},
-                json={
-                    "model": self.model,
-                    "temperature": 0.1,
-                    "response_format": {"type": "json_object"},
-                    "messages": [
-                        {"role": "system", "content": SYSTEM_PROMPT},
-                        {"role": "user", "content": user_prompt},
-                    ],
-                },
-            )
-            resp.raise_for_status()
-            data = resp.json()
+        payload = {
+            "model": self.model,
+            "temperature": 0.1,
+            "response_format": {"type": "json_object"},
+            "messages": [
+                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "user", "content": user_prompt},
+            ],
+        }
+
+        last_exc: Exception | None = None
+        data: dict = {}
+        for attempt in range(self.max_retries):
+            try:
+                with httpx.Client(timeout=self.timeout) as client:
+                    resp = client.post(
+                        f"{self.base_url}/chat/completions",
+                        headers={"Authorization": f"Bearer {self.api_key}"},
+                        json=payload,
+                    )
+                if resp.status_code in {429, 500, 502, 503, 504} and attempt < self.max_retries - 1:
+                    retry_after = resp.headers.get("Retry-After")
+                    delay = float(retry_after) if retry_after and retry_after.isdigit() else 2.0 ** (attempt + 1)
+                    time.sleep(min(delay, 60.0))
+                    continue
+                resp.raise_for_status()
+                data = resp.json()
+                break
+            except (httpx.TimeoutException, httpx.ConnectError) as exc:
+                last_exc = exc
+                if attempt < self.max_retries - 1:
+                    time.sleep(2.0 ** (attempt + 1))
+                    continue
+                raise
+        else:
+            if last_exc is not None:
+                raise last_exc
 
         content = data["choices"][0]["message"]["content"]
         return parse_llm_json(content)

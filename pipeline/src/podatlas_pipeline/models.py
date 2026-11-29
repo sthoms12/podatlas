@@ -168,5 +168,11 @@ class CachedEpisodeTranscript(BaseModel):
     publishedAt: str
     description: str = ""
     subjectLocation: str | None = None
-    transcriptSource: Literal["rss_tag", "content_encoded", "faster_whisper"]
+    transcriptSource: Literal[
+        "rss_tag",
+        "content_encoded",
+        "faster_whisper",
+        "groq_whisper",
+        "cloudflare_whisper",
+    ]
     segments: list[TranscriptSegment] = Field(default_factory=list)

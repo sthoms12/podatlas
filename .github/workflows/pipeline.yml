@@ -1,0 +1,141 @@
+name: PodAtlas Daily Pipeline (Gemini)
+
+on:
+  schedule:
+    # Run daily at 06:00 UTC
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      max_episodes:
+        description: "Max new episodes to transcribe & extract this run"
+        required: false
+        default: "5"
+        type: string
+      llm_model:
+        description: "Gemini model ID (OpenAI-compatible endpoint)"
+        required: false
+        default: "gemini-4-hydrogen"
+        type: string
+      transcribe_backend:
+        description: "Audio transcription backend for episodes without RSS transcripts"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - skip_audio
+          - groq
+          - cloudflare
+      fill_cold_start_books:
+        description: "Backfill cold-start cities with Wikidata P840 books"
+        required: false
+        default: false
+        type: boolean
+      dry_run:
+        description: "Run pipeline & validate without committing web/public/ to main"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: podatlas-pipeline
+  cancel-in-progress: false
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Check required GEMINI_API_KEY secret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::GEMINI_API_KEY secret is not set. Add it under Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "pipeline/pyproject.toml"
+
+      - name: Install pipeline package
+        working-directory: pipeline
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+
+      - name: Ensure ffmpeg is available for optional audio transcription
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+
+      - name: Restore PodAtlas pipeline cache
+        uses: actions/cache@v4
+        with:
+          path: pipeline/cache
+          key: podatlas-cache-${{ github.run_id }}
+          restore-keys: |
+            podatlas-cache-
+
+      - name: Run Pass 1 (transcribe) & Pass 2 (extract with Gemini)
+        working-directory: pipeline
+        env:
+          MAX_EPISODES: ${{ inputs.max_episodes || '5' }}
+          FILL_COLD_START: ${{ inputs.fill_cold_start_books || false }}
+          PODATLAS_LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/
+          PODATLAS_LLM_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PODATLAS_LLM_MODEL: ${{ inputs.llm_model || vars.PODATLAS_LLM_MODEL || 'gemini-4-hydrogen' }}
+          PODATLAS_LLM_MAX_CHARS: "120000"
+          PODATLAS_LLM_MAX_RETRIES: "4"
+          PODATLAS_TRANSCRIBE_BACKEND: ${{ inputs.transcribe_backend || 'auto' }}
+          PODATLAS_GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          PODATLAS_CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PODATLAS_CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          PODATLAS_PODCAST_INDEX_KEY: ${{ secrets.PODCAST_INDEX_KEY }}
+          PODATLAS_PODCAST_INDEX_SECRET: ${{ secrets.PODCAST_INDEX_SECRET }}
+          PODATLAS_NPS_API_KEY: ${{ secrets.NPS_API_KEY }}
+        run: |
+          set -euo pipefail
+          echo "=== Pass 1: Transcribe (max_episodes=$MAX_EPISODES, backend=$PODATLAS_TRANSCRIBE_BACKEND) ==="
+          podatlas-pipeline transcribe --max-episodes "$MAX_EPISODES"
+
+          echo "=== Pass 2: Extract (model=$PODATLAS_LLM_MODEL, max_episodes=$MAX_EPISODES) ==="
+          EXTRACT_ARGS=(--max-episodes "$MAX_EPISODES")
+          if [ "$FILL_COLD_START" = "true" ]; then
+            EXTRACT_ARGS+=(--fill-cold-start-books)
+          fi
+          podatlas-pipeline extract "${EXTRACT_ARGS[@]}"
+
+          echo "=== Validate static output ==="
+          podatlas-pipeline validate --output-dir ../web/public
+
+      - name: Commit and push updated static data
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add web/public/
+          if git diff --cached --quiet; then
+            echo "No changes to web/public/ — skipping commit."
+            exit 0
+          fi
+
+          git commit -m "chore(data): automated PodAtlas refresh via GitHub Actions"
+          git pull --rebase origin main
+          git push origin main
