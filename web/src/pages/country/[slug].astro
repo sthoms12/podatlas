@@ -7,6 +7,7 @@ import {
   buildViatorUrl,
 } from '../../config/monetization';
 import { CATEGORY_COLORS, formatTime } from '../../lib/format';
+import { buildCountryFaqs, buildFaqJsonLd } from '../../lib/faq';
 import { loadAllCountriesSync, slugify, type CountrySummary } from '../../lib/staticData';
 
 export function getStaticPaths() {
@@ -28,6 +29,8 @@ const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
 
 const title = `Best Podcasts & Books About ${country.name} — Audio Map & Travel Guide | PodAtlas`;
 const description = `Explore ${country.episodes.length} curated podcasts about ${country.name}, ${country.books.length} books to read before visiting ${country.name}, and ${country.placesAndGear.length} landmarks & gear across ${country.cities.map((c) => c.name).join(', ')}.`;
+
+const countryFaqs = buildCountryFaqs(country);
 
 const jsonLd: Record<string, unknown>[] = [
   {
@@ -75,6 +78,7 @@ const jsonLd: Record<string, unknown>[] = [
         },
       ]
     : []),
+  buildFaqJsonLd(countryFaqs),
 ];
 ---
 
@@ -311,6 +315,28 @@ const jsonLd: Record<string, unknown>[] = [
           </section>
         )
       }
+
+      <!-- Programmatic FAQ Section (matches FAQPage JSON-LD) -->
+      <section class="space-y-4">
+        <h2 class="font-serif text-2xl font-semibold text-stone-900">
+          Frequently Asked Questions About {country.name} Podcasts &amp; Books
+        </h2>
+        <div class="space-y-2.5">
+          {
+            countryFaqs.map((faq) => (
+              <details class="group rounded-2xl bg-white border border-stone-200/90 px-5 py-4">
+                <summary class="flex items-center justify-between gap-3 text-sm font-semibold text-stone-900 cursor-pointer list-none">
+                  <span>{faq.question}</span>
+                  <span class="text-stone-400 group-open:rotate-180 transition-transform shrink-0" aria-hidden="true">
+                    ▾
+                  </span>
+                </summary>
+                <p class="text-sm text-stone-600 mt-2.5 leading-relaxed">{faq.answer}</p>
+              </details>
+            ))
+          }
+        </div>
+      </section>
     </main>
   </div>
 </Layout>

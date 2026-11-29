@@ -6,6 +6,7 @@ import CityDrawer from './CityDrawer.astro';
 import WelcomeDrawer from './WelcomeDrawer.astro';
 import AudioPlayer from './AudioPlayer.astro';
 import TripPackModal from './TripPackModal.astro';
+import { buildCityFaqs, buildFaqJsonLd } from '../lib/faq';
 import type { CitiesGeoJSON, CityData } from '../types/podatlas';
 
 interface Props {
@@ -136,6 +137,7 @@ const jsonLd: Record<string, unknown>[] = isWelcome
             },
           ]
         : []),
+      buildFaqJsonLd(buildCityFaqs(city)),
     ];
 ---
 
