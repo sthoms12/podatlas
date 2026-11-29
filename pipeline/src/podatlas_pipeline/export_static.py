@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import re
+import unicodedata
 from collections import Counter
 from datetime import datetime, timezone
 from email.utils import format_datetime
@@ -431,13 +433,36 @@ def build_city_kml(city: CityData) -> str:
     )
 
 
+def _slugify(value: str) -> str:
+    normalized = unicodedata.normalize("NFKD", value.lower())
+    ascii_only = "".join(ch for ch in normalized if not unicodedata.combining(ch))
+    ascii_only = ascii_only.replace("&", " and ")
+    return re.sub(r"[^a-z0-9]+", "-", ascii_only).strip("-")
+
+
 def build_sitemap_xml(cities: list[CityData], base_url: str) -> str:
     clean_base = base_url.rstrip("/")
     urls = [f"  <url><loc>{escape(clean_base)}/</loc><priority>1.0</priority></url>"]
+
+    country_slugs = sorted({slug for c in cities if (slug := _slugify(c.country))})
+    for slug in country_slugs:
+        urls.append(
+            f"  <url><loc>{escape(clean_base)}/country/{escape(slug)}</loc><priority>0.9</priority></url>"
+        )
+
     for city in sorted(cities, key=lambda c: c.id):
         urls.append(
             f"  <url><loc>{escape(clean_base)}/city/{escape(city.id)}</loc><priority>0.8</priority></url>"
         )
+
+    show_slugs = sorted(
+        {slug for c in cities for ep in c.episodes if (slug := _slugify(ep.show))}
+    )
+    for slug in show_slugs:
+        urls.append(
+            f"  <url><loc>{escape(clean_base)}/show/{escape(slug)}</loc><priority>0.7</priority></url>"
+        )
+
     return "\n".join(
         [
             '<?xml version="1.0" encoding="UTF-8"?>',
