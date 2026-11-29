@@ -1,0 +1,3266 @@
+{
+  "job": "03-competitor-keyword-gap",
+  "executed_at_utc": "2026-11-29",
+  "provider_note": "seranking.google.domain.ranked_keywords returned 503 provider_capacity_unavailable ($0 charged; call_ids 56bdc18cd74d47909df1730d9690b24b, 31d27f75efb74344ab71d32f5132e522, c64114a72b8f48c1b4314723cdf8285e). Executed via treg-recommended alternative dataforseo.google.domain.ranked_keywords (limit=150, US/EN, sorted by ETV desc).",
+  "total_charged_micro": 72000,
+  "total_charged_usd": 0.072,
+  "competitors": [
+    {
+      "domain": "strongsenseofplace.com",
+      "provider": "dataforseo.google.domain.ranked_keywords",
+      "fallback_reason": "seranking.google.domain.ranked_keywords returned 503 provider_capacity_unavailable (unbilled)",
+      "_treg": {
+        "call_id": "1da9000d93884e278d4673bcdeed957b",
+        "http_status": 200,
+        "charged_micro": 30000,
+        "returncode": 0
+      },
+      "task_status_code": 20000,
+      "total_ranked_keywords_in_index": 1670,
+      "returned_keywords_count": 150,
+      "organic_metrics": {
+        "pos_1": 16,
+        "pos_2_3": 38,
+        "pos_4_10": 184,
+        "pos_11_20": 348,
+        "pos_21_30": 326,
+        "pos_31_40": 331,
+        "pos_41_50": 214,
+        "pos_51_60": 130,
+        "pos_61_70": 48,
+        "pos_71_80": 23,
+        "pos_81_90": 8,
+        "pos_91_100": 4,
+        "etv": 2430.6046190321795,
+        "count": 1670,
+        "estimated_paid_traffic_cost": 3042.4254636824444,
+        "is_new": 761,
+        "is_up": 401,
+        "is_down": 440,
+        "is_lost": 0,
+        "clickstream_etv": null,
+        "clickstream_gender_distribution": null,
+        "clickstream_age_distribution": null
+      },
+      "top_keywords": [
+        {
+          "keyword": "new york and new york city",
+          "position": 23,
+          "rank_absolute": 34,
+          "volume": 450000,
+          "etv": 1447.2,
+          "difficulty": 22,
+          "cpc": 1.6800000667572021,
+          "url": "https://strongsenseofplace.com/destinations/new_york/",
+          "title": "New York, USA",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "images",
+            "people_also_ask",
+            "organic",
+            "perspectives",
+            "short_videos",
+            "video",
+            "related_searches",
+            "knowledge_graph"
+          ]
+        },
+        {
+          "keyword": "allan poe the raven",
+          "position": 35,
+          "rank_absolute": 46,
+          "volume": 110000,
+          "etv": 150.11,
+          "difficulty": 18,
+          "cpc": 0.3700000047683716,
+          "url": "https://strongsenseofplace.com/2020/01/29/edgar-allan-poe-the-raven/",
+          "title": "Edgar Allan Poe's 'The Raven': The Poem, Its History, and ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "video",
+            "perspectives",
+            "product_considerations",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "devil's bible codex gigas",
+          "position": 9,
+          "rank_absolute": 15,
+          "volume": 18100,
+          "etv": 59.93,
+          "difficulty": 14,
+          "cpc": 1.2899999618530273,
+          "url": "https://strongsenseofplace.com/2020/04/22/visiting-the-codex-gigas-devils-bible-at-national-library-of-sweden/",
+          "title": "Visiting the Codex Gigas (Devil's Bible) at the National ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "images",
+            "people_also_ask",
+            "video",
+            "organic",
+            "popular_products",
+            "product_considerations"
+          ]
+        },
+        {
+          "keyword": "the shortest day poem",
+          "position": 1,
+          "rank_absolute": 2,
+          "volume": 140,
+          "etv": 55.01,
+          "difficulty": 4,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2019/12/21/the-shortest-day-by-susan-cooper/",
+          "title": "Welcome Yule with 'The Shortest Day' by Susan Cooper",
+          "intent": "informational",
+          "serp_item_types": [
+            "images",
+            "organic",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "strong sense of place podcast",
+          "position": 1,
+          "rank_absolute": 1,
+          "volume": 70,
+          "etv": 36.09,
+          "difficulty": 33,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/podcasts/",
+          "title": "Strong Sense of Place: podcasts",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "royal portuguese reading room",
+          "position": 2,
+          "rank_absolute": 3,
+          "volume": 320,
+          "etv": 34.24,
+          "difficulty": 9,
+          "cpc": 1.7799999713897705,
+          "url": "https://strongsenseofplace.com/2021/01/05/everything-you-need-to-know-about-royal-portuguese-cabinet-of-reading/",
+          "title": "Everything You Need to Know About the Royal Portuguese ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews"
+          ]
+        },
+        {
+          "keyword": "the raven poem",
+          "position": 34,
+          "rank_absolute": 42,
+          "volume": 110000,
+          "etv": 21.67,
+          "difficulty": 0,
+          "cpc": 0.8600000143051147,
+          "url": "https://strongsenseofplace.com/2020/01/29/edgar-allan-poe-the-raven/",
+          "title": "Edgar Allan Poe's 'The Raven': The Poem, Its History, and ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "video",
+            "organic",
+            "people_also_ask",
+            "ai_overview",
+            "related_searches",
+            "knowledge_graph",
+            "images"
+          ]
+        },
+        {
+          "keyword": "where new york",
+          "position": 18,
+          "rank_absolute": 25,
+          "volume": 8100,
+          "etv": 21.39,
+          "difficulty": 69,
+          "cpc": 0.27000001072883606,
+          "url": "https://strongsenseofplace.com/destinations/new_york/",
+          "title": "New York, USA",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "map",
+            "organic",
+            "people_also_ask",
+            "video",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "the shortest day by susan cooper",
+          "position": 3,
+          "rank_absolute": 4,
+          "volume": 390,
+          "etv": 19.26,
+          "difficulty": 0,
+          "cpc": 0.5600000023841858,
+          "url": "https://strongsenseofplace.com/2019/12/21/the-shortest-day-by-susan-cooper/",
+          "title": "Welcome Yule with 'The Shortest Day' by Susan Cooper",
+          "intent": "informational",
+          "serp_item_types": [
+            "video",
+            "organic",
+            "ai_overview",
+            "knowledge_graph"
+          ]
+        },
+        {
+          "keyword": "the last dragoners of bowbazar",
+          "position": 1,
+          "rank_absolute": 3,
+          "volume": 30,
+          "etv": 17.59,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/books/the_last_dragoners_of_bowbazar_das/",
+          "title": "The Last Dragoners of Bowbazar",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "discussions_and_forums"
+          ]
+        },
+        {
+          "keyword": "the english bookshop stockholm",
+          "position": 2,
+          "rank_absolute": 2,
+          "volume": 170,
+          "etv": 16.85,
+          "difficulty": 1,
+          "cpc": 0.8700000047683716,
+          "url": "https://strongsenseofplace.com/2020/07/13/two-english-language-bookshops-we-love-to-visit-in-stockholm-sweden/",
+          "title": "Two English-Language Bookshops We Love to Visit in ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews",
+            "third_party_reviews"
+          ]
+        },
+        {
+          "keyword": "brattle book shop west street boston ma",
+          "position": 18,
+          "rank_absolute": 22,
+          "volume": 1900,
+          "etv": 15.67,
+          "difficulty": 0,
+          "cpc": 0.6000000238418579,
+          "url": "https://strongsenseofplace.com/2019/11/19/our-favorite-bookshops-brattle-books-in-boston/",
+          "title": "This is the Best Used Bookstore in Boston: The Brattle ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "short_videos",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews",
+            "third_party_reviews"
+          ]
+        },
+        {
+          "keyword": "convenience store woman",
+          "position": 39,
+          "rank_absolute": 43,
+          "volume": 9900,
+          "etv": 10.78,
+          "difficulty": 4,
+          "cpc": 0.41999998688697815,
+          "url": "https://strongsenseofplace.com/books/convenience_store_woman_murata/",
+          "title": "Convenience Store Woman",
+          "intent": "navigational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "strong sense of place",
+          "position": 1,
+          "rank_absolute": 1,
+          "volume": 140,
+          "etv": 9.76,
+          "difficulty": 33,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/",
+          "title": "Strong Sense of Place",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "ai_overview",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "prague municipal library",
+          "position": 6,
+          "rank_absolute": 9,
+          "volume": 720,
+          "etv": 9.64,
+          "difficulty": 5,
+          "cpc": 0.20000000298023224,
+          "url": "https://strongsenseofplace.com/2019/10/09/the-infinite-spire-of-books-at-the-prague-city-library/",
+          "title": "Why You Should Visit the Infinite Spire of Books at ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "video",
+            "images",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews",
+            "third_party_reviews"
+          ]
+        },
+        {
+          "keyword": "shortest day of the year poem",
+          "position": 1,
+          "rank_absolute": 2,
+          "volume": 140,
+          "etv": 9.52,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2019/12/21/the-shortest-day-by-susan-cooper/",
+          "title": "Welcome Yule with 'The Shortest Day' by Susan Cooper",
+          "intent": "informational",
+          "serp_item_types": [
+            "images",
+            "organic",
+            "people_also_ask",
+            "ai_overview",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "secret passage",
+          "position": 6,
+          "rank_absolute": 10,
+          "volume": 1600,
+          "etv": 7.74,
+          "difficulty": 0,
+          "cpc": 2.7200000286102295,
+          "url": "https://strongsenseofplace.com/destinations/secret_passages/",
+          "title": "Secret Passages",
+          "intent": "informational",
+          "serp_item_types": [
+            "images",
+            "organic",
+            "people_also_ask",
+            "ai_overview",
+            "video",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "we die alone book",
+          "position": 3,
+          "rank_absolute": 6,
+          "volume": 590,
+          "etv": 7.38,
+          "difficulty": 0,
+          "cpc": 0.25999999046325684,
+          "url": "https://strongsenseofplace.com/books/we_die_alone_howarth/",
+          "title": "We Die Alone",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask"
+          ]
+        },
+        {
+          "keyword": "swedish fika",
+          "position": 19,
+          "rank_absolute": 25,
+          "volume": 4400,
+          "etv": 7.38,
+          "difficulty": 16,
+          "cpc": 0.20999999344348907,
+          "url": "https://strongsenseofplace.com/2020/04/23/delightful-delicious-swedish-coffee-break-called-fika/",
+          "title": "The Delightful (and Delicious) Swedish Coffee Break ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "images",
+            "people_also_ask",
+            "product_considerations",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "susan cooper the shortest day",
+          "position": 3,
+          "rank_absolute": 6,
+          "volume": 390,
+          "etv": 6.47,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2019/12/21/the-shortest-day-by-susan-cooper/",
+          "title": "Welcome Yule with 'The Shortest Day' by Susan Cooper",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "video",
+            "people_also_ask",
+            "images"
+          ]
+        },
+        {
+          "keyword": "the shortest day susan cooper",
+          "position": 3,
+          "rank_absolute": 4,
+          "volume": 390,
+          "etv": 6.47,
+          "difficulty": 1,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2019/12/21/the-shortest-day-by-susan-cooper/",
+          "title": "Welcome Yule with 'The Shortest Day' by Susan Cooper",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "video",
+            "people_also_ask",
+            "ai_overview",
+            "knowledge_graph"
+          ]
+        },
+        {
+          "keyword": "royal portuguese cabinet of reading",
+          "position": 3,
+          "rank_absolute": 4,
+          "volume": 110,
+          "etv": 6.06,
+          "difficulty": 1,
+          "cpc": 0.9800000190734863,
+          "url": "https://strongsenseofplace.com/2021/01/05/everything-you-need-to-know-about-royal-portuguese-cabinet-of-reading/",
+          "title": "Everything You Need to Know About the Royal Portuguese ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "organic",
+            "images",
+            "people_also_ask",
+            "short_videos",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews"
+          ]
+        },
+        {
+          "keyword": "marsh ngaio",
+          "position": 30,
+          "rank_absolute": 39,
+          "volume": 2900,
+          "etv": 6.02,
+          "difficulty": 0,
+          "cpc": 0.6800000071525574,
+          "url": "https://strongsenseofplace.com/2020/10/13/11-cool-facts-you-need-to-know-about-the-kiwi-queen-of-crime-ngaio-marsh/",
+          "title": "11 Cool Facts You Need to Know about Ngaio Marsh ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "video",
+            "organic",
+            "people_also_ask",
+            "carousel",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "raven poem",
+          "position": 20,
+          "rank_absolute": 28,
+          "volume": 3600,
+          "etv": 5.35,
+          "difficulty": 11,
+          "cpc": 0.6200000047683716,
+          "url": "https://strongsenseofplace.com/2020/01/29/edgar-allan-poe-the-raven/",
+          "title": "Edgar Allan Poe's 'The Raven': The Poem, Its History, and ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "video",
+            "people_also_ask",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "municipal library of prague",
+          "position": 9,
+          "rank_absolute": 12,
+          "volume": 720,
+          "etv": 5.29,
+          "difficulty": 5,
+          "cpc": 0.6200000047683716,
+          "url": "https://strongsenseofplace.com/2019/10/09/the-infinite-spire-of-books-at-the-prague-city-library/",
+          "title": "Why You Should Visit the Infinite Spire of Books at ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews"
+          ]
+        },
+        {
+          "keyword": "mason hereford",
+          "position": 11,
+          "rank_absolute": 16,
+          "volume": 590,
+          "etv": 5.08,
+          "difficulty": 1,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/books/turkey_and_the_wolf_hereford/",
+          "title": "Turkey and the Wolf: Flavor Trippin in New Orleans",
+          "intent": "navigational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "organic",
+            "people_also_ask",
+            "perspectives",
+            "short_videos",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "the invention of hugo cabret",
+          "position": 43,
+          "rank_absolute": 56,
+          "volume": 8100,
+          "etv": 5.05,
+          "difficulty": 9,
+          "cpc": 0.6000000238418579,
+          "url": "https://strongsenseofplace.com/books/the_invention_of_hugo_cabret_selznick/",
+          "title": "The Invention of Hugo Cabret: A Novel in Words and Pictures",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "video",
+            "short_videos",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "birches robert frost poem",
+          "position": 22,
+          "rank_absolute": 28,
+          "volume": 2400,
+          "etv": 4.82,
+          "difficulty": 0,
+          "cpc": 0.9599999785423279,
+          "url": "https://strongsenseofplace.com/2021/12/07/the-sweet-poignancy-and-optimism-of-robert-frost-poem-birches/",
+          "title": "The Sweet Poignancy and Optimism of Robert Frost's ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "images",
+            "video",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "royal portuguese reading room rio de janeiro",
+          "position": 2,
+          "rank_absolute": 3,
+          "volume": 40,
+          "etv": 4.74,
+          "difficulty": 10,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2021/01/05/everything-you-need-to-know-about-royal-portuguese-cabinet-of-reading/",
+          "title": "Everything You Need to Know About the Royal Portuguese ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews",
+            "third_party_reviews"
+          ]
+        },
+        {
+          "keyword": "asian family no 1",
+          "position": 25,
+          "rank_absolute": 26,
+          "volume": 1600,
+          "etv": 4.62,
+          "difficulty": 0,
+          "cpc": 1.4900000095367432,
+          "url": "https://strongsenseofplace.com/weekend_getaway/2021/02/11/take-a-big-bite-of-delicious-family-drama-with-number-one-chinese-restaurant/",
+          "title": "Take a Big Bite of Delicious Family Drama with 'Number ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "knowledge_graph",
+            "google_reviews"
+          ]
+        },
+        {
+          "keyword": "moroccan henna designs",
+          "position": 4,
+          "rank_absolute": 6,
+          "volume": 140,
+          "etv": 4.4,
+          "difficulty": 0,
+          "cpc": 0.05999999865889549,
+          "url": "https://strongsenseofplace.com/2020/03/03/intricate-design-moroccan-tradition-henna-tattoos/",
+          "title": "The Intricate Design and Moroccan Tradition of Henna ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "images",
+            "organic",
+            "people_also_ask",
+            "video",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "nights at the circus audiobook",
+          "position": 4,
+          "rank_absolute": 7,
+          "volume": 140,
+          "etv": 4.2,
+          "difficulty": 0,
+          "cpc": 2.799999952316284,
+          "url": "https://strongsenseofplace.com/books/nights_at_the_circus_audiobook_carter/",
+          "title": "Nights At The Circus",
+          "intent": "transactional",
+          "serp_item_types": [
+            "organic",
+            "video",
+            "ai_overview",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "we die alone",
+          "position": 4,
+          "rank_absolute": 7,
+          "volume": 590,
+          "etv": 4.2,
+          "difficulty": 0,
+          "cpc": 0.25999999046325684,
+          "url": "https://strongsenseofplace.com/books/we_die_alone_howarth/",
+          "title": "We Die Alone",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask"
+          ]
+        },
+        {
+          "keyword": "royal portuguese reading room rio de janeiro brazil",
+          "position": 2,
+          "rank_absolute": 3,
+          "volume": 40,
+          "etv": 4.19,
+          "difficulty": 12,
+          "cpc": 4.369999885559082,
+          "url": "https://strongsenseofplace.com/2021/01/05/everything-you-need-to-know-about-royal-portuguese-cabinet-of-reading/",
+          "title": "Everything You Need to Know About the Royal Portuguese ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews"
+          ]
+        },
+        {
+          "keyword": "leather from morocco",
+          "position": 20,
+          "rank_absolute": 24,
+          "volume": 1600,
+          "etv": 3.91,
+          "difficulty": 0,
+          "cpc": 1.0199999809265137,
+          "url": "https://strongsenseofplace.com/2019/11/11/everything-you-need-to-know-about-morocco-leather-and-the-tanneries-in-fez/",
+          "title": "Everything You Need to Know About Morocco Leather and ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "video",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "famous hotel by central park",
+          "position": 1,
+          "rank_absolute": 4,
+          "volume": 50,
+          "etv": 3.56,
+          "difficulty": 0,
+          "cpc": 3.4200000762939453,
+          "url": "https://strongsenseofplace.com/books/the_plaza_satow/",
+          "title": "The Plaza: The Secret Life of America's Most Famous Hotel",
+          "intent": "navigational",
+          "serp_item_types": [
+            "ai_overview",
+            "hotels_pack",
+            "people_also_ask",
+            "organic",
+            "images",
+            "related_searches",
+            "commercial_units"
+          ]
+        },
+        {
+          "keyword": "shortest day poem",
+          "position": 1,
+          "rank_absolute": 1,
+          "volume": 30,
+          "etv": 3.52,
+          "difficulty": 2,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2019/12/21/the-shortest-day-by-susan-cooper/",
+          "title": "Welcome Yule with 'The Shortest Day' by Susan Cooper",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "images",
+            "people_also_ask",
+            "video",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "hidden passages",
+          "position": 12,
+          "rank_absolute": 16,
+          "volume": 1300,
+          "etv": 3.5,
+          "difficulty": 0,
+          "cpc": 2.2100000381469727,
+          "url": "https://strongsenseofplace.com/destinations/secret_passages/",
+          "title": "Secret Passages",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "video",
+            "images",
+            "people_also_ask"
+          ]
+        },
+        {
+          "keyword": "international poems",
+          "position": 3,
+          "rank_absolute": 4,
+          "volume": 70,
+          "etv": 3.42,
+          "difficulty": 50,
+          "cpc": 8.5600004196167,
+          "url": "https://strongsenseofplace.com/2024/03/21/22-poems-from-around-the-world-to-celebrate-world-poetry-day/",
+          "title": "22 Poems From Around the World to Celebrate ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "images",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "old fashion insults",
+          "position": 1,
+          "rank_absolute": 2,
+          "volume": 50,
+          "etv": 3.4,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/endnotes/2021/10/29/halloween-treats-old-english-insults-hans-holbein-and-more-endnotes-29october/",
+          "title": "Halloween Treats, Old English Insults, Hans ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "dame ngaio marsh",
+          "position": 41,
+          "rank_absolute": 45,
+          "volume": 2900,
+          "etv": 3.27,
+          "difficulty": 11,
+          "cpc": 0.6800000071525574,
+          "url": "https://strongsenseofplace.com/2020/10/13/11-cool-facts-you-need-to-know-about-the-kiwi-queen-of-crime-ngaio-marsh/",
+          "title": "11 Cool Facts You Need to Know about Ngaio Marsh ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "organic",
+            "people_also_ask",
+            "carousel",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "portuguese library rio",
+          "position": 2,
+          "rank_absolute": 3,
+          "volume": 30,
+          "etv": 3.21,
+          "difficulty": 9,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2021/01/05/everything-you-need-to-know-about-royal-portuguese-cabinet-of-reading/",
+          "title": "Everything You Need to Know About the Royal Portuguese ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews"
+          ]
+        },
+        {
+          "keyword": "mongolia place",
+          "position": 4,
+          "rank_absolute": 9,
+          "volume": 260,
+          "etv": 3.09,
+          "difficulty": 10,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/destinations/mongolia/",
+          "title": "Mongolia",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "video",
+            "images",
+            "perspectives",
+            "product_considerations",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "morocco leather",
+          "position": 17,
+          "rank_absolute": 22,
+          "volume": 1900,
+          "etv": 3.02,
+          "difficulty": 0,
+          "cpc": 0.800000011920929,
+          "url": "https://strongsenseofplace.com/2019/11/11/everything-you-need-to-know-about-morocco-leather-and-the-tanneries-in-fez/",
+          "title": "Everything You Need to Know About Morocco Leather and ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches",
+            "popular_products"
+          ]
+        },
+        {
+          "keyword": "who wrote the legend of sleepy hollow",
+          "position": 17,
+          "rank_absolute": 21,
+          "volume": 1000,
+          "etv": 2.75,
+          "difficulty": 37,
+          "cpc": 0.029999999329447746,
+          "url": "https://strongsenseofplace.com/books/the_legend_of_sleepy_hollow_irving/",
+          "title": "The Legend of Sleepy Hollow",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "journalist kim barker",
+          "position": 6,
+          "rank_absolute": 10,
+          "volume": 720,
+          "etv": 2.7,
+          "difficulty": 5,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/books/the_taliban_shuffle_barker/",
+          "title": "The Taliban Shuffle: Strange Days in Afghanistan and ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "organic",
+            "people_also_ask",
+            "carousel",
+            "perspectives",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "book about news",
+          "position": 22,
+          "rank_absolute": 26,
+          "volume": 1300,
+          "etv": 2.64,
+          "difficulty": 12,
+          "cpc": 2.819999933242798,
+          "url": "https://strongsenseofplace.com/2021/09/12/7-great-books-set-in-the-newsroom-that-we-love/",
+          "title": "7 Great Books Set in the Newsroom That We Love",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "christmas holiday poem",
+          "position": 59,
+          "rank_absolute": 63,
+          "volume": 12100,
+          "etv": 2.62,
+          "difficulty": 0,
+          "cpc": 0.6000000238418579,
+          "url": "https://strongsenseofplace.com/2020/12/24/two-beautiful-christmas-poems-to-make-your-day-merry-and-bright/",
+          "title": "Two Beautiful Christmas Poems to Make Your Day Merry ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "images",
+            "organic",
+            "ai_overview",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "brattle book shop 9 west st boston ma 02111",
+          "position": 16,
+          "rank_absolute": 18,
+          "volume": 260,
+          "etv": 2.6,
+          "difficulty": 4,
+          "cpc": 0.5799999833106995,
+          "url": "https://strongsenseofplace.com/2019/11/19/our-favorite-bookshops-brattle-books-in-boston/",
+          "title": "This is the Best Used Bookstore in Boston: The Brattle ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews",
+            "third_party_reviews"
+          ]
+        },
+        {
+          "keyword": "russian tea cookies betty crocker",
+          "position": 21,
+          "rank_absolute": 25,
+          "volume": 590,
+          "etv": 2.57,
+          "difficulty": 2,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/food_and_fiction/2019/12/18/russian-teacakes-from-betty-crockers-cooky-book/",
+          "title": "Russian Teacakes from 'Betty Crocker's Cooky Book'",
+          "intent": "informational",
+          "serp_item_types": [
+            "recipes",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "dinner and a book",
+          "position": 1,
+          "rank_absolute": 4,
+          "volume": 40,
+          "etv": 2.54,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/lolts/lolt-2022-04-08/",
+          "title": "Dali Dinner Party & New Books \u2014 08 April 2022",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "video",
+            "people_also_ask",
+            "organic",
+            "knowledge_graph",
+            "images"
+          ]
+        },
+        {
+          "keyword": "fried bologna sandwich turkey and the wolf",
+          "position": 3,
+          "rank_absolute": 6,
+          "volume": 40,
+          "etv": 2.5,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/food_and_fiction/2023/02/27/over-the-top-taste-of-new-orleans-the-bologna-sandwich-from-turkey-and-the-wolf/",
+          "title": "Over-the-Top Taste of New Orleans: The Bologna ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "recipes",
+            "video",
+            "people_also_ask",
+            "perspectives",
+            "local_pack",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "the best we could do",
+          "position": 47,
+          "rank_absolute": 61,
+          "volume": 3600,
+          "etv": 2.48,
+          "difficulty": 8,
+          "cpc": 1.25,
+          "url": "https://strongsenseofplace.com/books/the_best_we_could_do_bui/",
+          "title": "The Best We Could Do: An Illustrated Memoir",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "product_considerations",
+            "people_also_ask",
+            "discussions_and_forums",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "morocco henna design",
+          "position": 4,
+          "rank_absolute": 6,
+          "volume": 140,
+          "etv": 2.48,
+          "difficulty": 0,
+          "cpc": 0.05999999865889549,
+          "url": "https://strongsenseofplace.com/2020/03/03/intricate-design-moroccan-tradition-henna-tattoos/",
+          "title": "The Intricate Design and Moroccan Tradition of Henna ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "images",
+            "organic",
+            "people_also_ask",
+            "video",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews"
+          ]
+        },
+        {
+          "keyword": "foodie books",
+          "position": 35,
+          "rank_absolute": 39,
+          "volume": 880,
+          "etv": 2.44,
+          "difficulty": 0,
+          "cpc": 2.4000000953674316,
+          "url": "https://strongsenseofplace.com/2022/01/18/8-foodie-memoirs-and-novels-for-readers-who-love-food-as-much-as-books/",
+          "title": "8 Books About Food and Place: Memoirs and Novels That ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "popular_products",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "story of the legend of sleepy hollow",
+          "position": 26,
+          "rank_absolute": 31,
+          "volume": 1600,
+          "etv": 2.44,
+          "difficulty": 20,
+          "cpc": 0.5600000023841858,
+          "url": "https://strongsenseofplace.com/books/the_legend_of_sleepy_hollow_irving/",
+          "title": "The Legend of Sleepy Hollow",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "video",
+            "related_searches",
+            "knowledge_graph",
+            "images"
+          ]
+        },
+        {
+          "keyword": "graphic novel jimmy corrigan",
+          "position": 24,
+          "rank_absolute": 27,
+          "volume": 1300,
+          "etv": 2.43,
+          "difficulty": 1,
+          "cpc": 0.5099999904632568,
+          "url": "https://strongsenseofplace.com/books/jimmy_corrigan_ware/",
+          "title": "Jimmy Corrigan: The Smartest Kid on Earth",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images"
+          ]
+        },
+        {
+          "keyword": "ode to my socks by pablo neruda",
+          "position": 14,
+          "rank_absolute": 17,
+          "volume": 390,
+          "etv": 2.43,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2023/01/09/celebrate-everyday-joys-with-ode-to-my-socks-by-pablo-neruda/",
+          "title": "Celebrate Everyday Joys with Pablo Neruda's Charming ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "ode to my socks pablo neruda",
+          "position": 15,
+          "rank_absolute": 20,
+          "volume": 390,
+          "etv": 2.42,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2023/01/09/celebrate-everyday-joys-with-ode-to-my-socks-by-pablo-neruda/",
+          "title": "Celebrate Everyday Joys with Pablo Neruda's Charming ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "images",
+            "video",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "gothic thriller books",
+          "position": 21,
+          "rank_absolute": 25,
+          "volume": 1300,
+          "etv": 2.41,
+          "difficulty": 0,
+          "cpc": 0.3799999952316284,
+          "url": "https://strongsenseofplace.com/2023/10/16/spooky-and-sublime-43-gothic-novels-with-a-strong-sense-of-place/",
+          "title": "Spooky & Sublime: 43 Gothic Novels with a Strong ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "popular_products",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "moroccan henna design",
+          "position": 5,
+          "rank_absolute": 7,
+          "volume": 110,
+          "etv": 2.4,
+          "difficulty": 0,
+          "cpc": 0.029999999329447746,
+          "url": "https://strongsenseofplace.com/2020/03/03/intricate-design-moroccan-tradition-henna-tattoos/",
+          "title": "The Intricate Design and Moroccan Tradition of Henna ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "images",
+            "organic",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "kim barker",
+          "position": 10,
+          "rank_absolute": 14,
+          "volume": 720,
+          "etv": 2.38,
+          "difficulty": 5,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/books/the_taliban_shuffle_barker/",
+          "title": "The Taliban Shuffle: Strange Days in Afghanistan and ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "video",
+            "organic",
+            "people_also_ask",
+            "carousel"
+          ]
+        },
+        {
+          "keyword": "turkey and the wolf bologna sandwich",
+          "position": 5,
+          "rank_absolute": 11,
+          "volume": 110,
+          "etv": 2.36,
+          "difficulty": 0,
+          "cpc": 2.4700000286102295,
+          "url": "https://strongsenseofplace.com/food_and_fiction/2023/02/27/over-the-top-taste-of-new-orleans-the-bologna-sandwich-from-turkey-and-the-wolf/",
+          "title": "Over-the-Top Taste of New Orleans: The Bologna ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "ai_overview",
+            "recipes",
+            "people_also_ask",
+            "local_pack",
+            "video",
+            "perspectives",
+            "related_searches",
+            "google_reviews",
+            "images"
+          ]
+        },
+        {
+          "keyword": "waterstones bradford",
+          "position": 4,
+          "rank_absolute": 5,
+          "volume": 90,
+          "etv": 2.28,
+          "difficulty": 13,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2019/12/16/our-favorite-bookshops-waterstones-bradford/",
+          "title": "Waterstones in Bradford, UK is a Cathedral of Books",
+          "intent": "navigational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "perspectives",
+            "short_videos",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews"
+          ]
+        },
+        {
+          "keyword": "machu picchu mountain range crossword clue",
+          "position": 3,
+          "rank_absolute": 4,
+          "volume": 30,
+          "etv": 2.27,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/podcasts/2020-11-30-peru/",
+          "title": "SSoP Podcast Ep. 20 \u2014 Peru: Andes Adventures, Fusion ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "images"
+          ]
+        },
+        {
+          "keyword": "new york city culture",
+          "position": 36,
+          "rank_absolute": 46,
+          "volume": 2900,
+          "etv": 2.24,
+          "difficulty": 14,
+          "cpc": 0.05000000074505806,
+          "url": "https://strongsenseofplace.com/destinations/new_york/",
+          "title": "New York, USA",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "moroccan henna",
+          "position": 22,
+          "rank_absolute": 33,
+          "volume": 720,
+          "etv": 2.24,
+          "difficulty": 0,
+          "cpc": 0.9599999785423279,
+          "url": "https://strongsenseofplace.com/2020/03/03/intricate-design-moroccan-tradition-henna-tattoos/",
+          "title": "The Intricate Design and Moroccan Tradition of Henna ...",
+          "intent": "transactional",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "images",
+            "people_also_ask",
+            "popular_products",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "booked to die",
+          "position": 3,
+          "rank_absolute": 5,
+          "volume": 90,
+          "etv": 2.24,
+          "difficulty": 0,
+          "cpc": 1.649999976158142,
+          "url": "https://strongsenseofplace.com/books/booked_to_die_dunning/",
+          "title": "Booked to Die",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "knowledge_graph"
+          ]
+        },
+        {
+          "keyword": "kiwi crime writer marsh",
+          "position": 16,
+          "rank_absolute": 18,
+          "volume": 320,
+          "etv": 2.2,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2020/10/13/11-cool-facts-you-need-to-know-about-the-kiwi-queen-of-crime-ngaio-marsh/",
+          "title": "11 Cool Facts You Need to Know about Ngaio Marsh ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "kim barker journalist",
+          "position": 7,
+          "rank_absolute": 10,
+          "volume": 720,
+          "etv": 2.19,
+          "difficulty": 1,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/books/the_taliban_shuffle_barker/",
+          "title": "The Taliban Shuffle: Strange Days in Afghanistan and ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "people_also_ask",
+            "organic",
+            "carousel",
+            "perspectives"
+          ]
+        },
+        {
+          "keyword": "gothic fiction novel",
+          "position": 59,
+          "rank_absolute": 66,
+          "volume": 9900,
+          "etv": 2.14,
+          "difficulty": 7,
+          "cpc": 0.3199999928474426,
+          "url": "https://strongsenseofplace.com/2023/10/16/spooky-and-sublime-43-gothic-novels-with-a-strong-sense-of-place/",
+          "title": "Spooky & Sublime: 43 Gothic Novels with a Strong ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "turkey and the wolf new orleans",
+          "position": 46,
+          "rank_absolute": 54,
+          "volume": 40500,
+          "etv": 2.13,
+          "difficulty": 20,
+          "cpc": 0.949999988079071,
+          "url": "https://strongsenseofplace.com/food_and_fiction/2023/02/27/over-the-top-taste-of-new-orleans-the-bologna-sandwich-from-turkey-and-the-wolf/",
+          "title": "Over-the-Top Taste of New Orleans: The Bologna ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "short_videos",
+            "video",
+            "perspectives",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "sailors singing",
+          "position": 14,
+          "rank_absolute": 17,
+          "volume": 720,
+          "etv": 2.0,
+          "difficulty": 7,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2020/02/20/sing-a-song-of-the-sailor-everything-you-need-to-know-about-sea-shanties/",
+          "title": "Sing a Song of the Sailor: Everything You Need to Know ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "a great deliverance by elizabeth george",
+          "position": 29,
+          "rank_absolute": 33,
+          "volume": 1600,
+          "etv": 2.0,
+          "difficulty": 0,
+          "cpc": 0.36000001430511475,
+          "url": "https://strongsenseofplace.com/books/a_great_deliverance_george/",
+          "title": "A Great Deliverance",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "popular_products"
+          ]
+        },
+        {
+          "keyword": "what is the poem the raven about",
+          "position": 33,
+          "rank_absolute": 39,
+          "volume": 1900,
+          "etv": 1.89,
+          "difficulty": 14,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/2020/01/29/edgar-allan-poe-the-raven/",
+          "title": "Edgar Allan Poe's 'The Raven': The Poem, Its History, and ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "video",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "betty crocker russian tea cakes",
+          "position": 12,
+          "rank_absolute": 17,
+          "volume": 590,
+          "etv": 1.89,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/food_and_fiction/2019/12/18/russian-teacakes-from-betty-crockers-cooky-book/",
+          "title": "Russian Teacakes from 'Betty Crocker's Cooky Book'",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "recipes",
+            "images",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "strahov monastery library",
+          "position": 21,
+          "rank_absolute": 24,
+          "volume": 390,
+          "etv": 1.89,
+          "difficulty": 9,
+          "cpc": 1.7899999618530273,
+          "url": "https://strongsenseofplace.com/2020/01/20/prague-strahov-monastery-library-and-cabinet-of-curiosities/",
+          "title": "Prague's Stunning Strahov Monastery Library and Cabinet ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews",
+            "images"
+          ]
+        },
+        {
+          "keyword": "birches robert frost",
+          "position": 31,
+          "rank_absolute": 40,
+          "volume": 2400,
+          "etv": 1.86,
+          "difficulty": 0,
+          "cpc": 0.9599999785423279,
+          "url": "https://strongsenseofplace.com/2021/12/07/the-sweet-poignancy-and-optimism-of-robert-frost-poem-birches/",
+          "title": "The Sweet Poignancy and Optimism of Robert Frost's ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "ai_overview",
+            "video",
+            "related_searches",
+            "knowledge_graph",
+            "images"
+          ]
+        },
+        {
+          "keyword": "russian tea cakes recipe betty crocker",
+          "position": 19,
+          "rank_absolute": 22,
+          "volume": 320,
+          "etv": 1.85,
+          "difficulty": 0,
+          "cpc": null,
+          "url": "https://strongsenseofplace.com/food_and_fiction/2019/12/18/russian-teacakes-from-betty-crockers-cooky-book/",
+          "title": "Russian Teacakes from 'Betty Crocker's Cooky Book'",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "recipes",
+            "people_also_ask",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "the codex gigas book",
+          "position": 14,
+          "rank_absolute": 19,
+          "volume": 720,
+          "etv": 1.83,
+          "difficulty": 13,
+          "cpc": 0.8199999928474426,
+          "url": "https://strongsenseofplace.com/2020/04/22/visiting-the-codex-gigas-devils-bible-at-national-library-of-sweden/",
+          "title": "Visiting the Codex Gigas (Devil's Bible) at the National ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "popular_products",
+            "images",
+            "video"
+          ]
+        }
+      ]
+    },
+    {
+      "domain": "amateurtraveler.com",
+      "provider": "dataforseo.google.domain.ranked_keywords",
+      "fallback_reason": "seranking.google.domain.ranked_keywords returned 503 provider_capacity_unavailable (unbilled)",
+      "_treg": {
+        "call_id": "a59f4aa92732420884d3cf783251d9fd",
+        "http_status": 200,
+        "charged_micro": 30000,
+        "returncode": 0
+      },
+      "task_status_code": 20000,
+      "total_ranked_keywords_in_index": 19723,
+      "returned_keywords_count": 150,
+      "organic_metrics": {
+        "pos_1": 337,
+        "pos_2_3": 695,
+        "pos_4_10": 2986,
+        "pos_11_20": 4013,
+        "pos_21_30": 3801,
+        "pos_31_40": 2903,
+        "pos_41_50": 2140,
+        "pos_51_60": 1395,
+        "pos_61_70": 804,
+        "pos_71_80": 375,
+        "pos_81_90": 191,
+        "pos_91_100": 83,
+        "etv": 94471.12687929973,
+        "count": 19723,
+        "estimated_paid_traffic_cost": 92154.56607383848,
+        "is_new": 8294,
+        "is_up": 6789,
+        "is_down": 3784,
+        "is_lost": 0,
+        "clickstream_etv": null,
+        "clickstream_gender_distribution": null,
+        "clickstream_age_distribution": null
+      },
+      "top_keywords": [
+        {
+          "keyword": "places to eat near me",
+          "position": 9,
+          "rank_absolute": 13,
+          "volume": 4090000,
+          "etv": 19777.91,
+          "difficulty": 14,
+          "cpc": 0.6899999976158142,
+          "url": "https://amateurtraveler.com/8-great-places-eat-gulf-shores-alabama/",
+          "title": "8 Great Places to Eat in Gulf Shores, Alabama",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "mysterious homes",
+          "position": 2,
+          "rank_absolute": 6,
+          "volume": 165000,
+          "etv": 5666.77,
+          "difficulty": 14,
+          "cpc": 0.25,
+          "url": "https://california.amateurtraveler.com/winchester-mystery-house/",
+          "title": "The Winchester Mystery House: California's Original Haunted ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "video",
+            "people_also_ask",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "best restaurants albuquerque",
+          "position": 1,
+          "rank_absolute": 4,
+          "volume": 14800,
+          "etv": 3121.64,
+          "difficulty": 0,
+          "cpc": 0.6000000238418579,
+          "url": "https://amateurtraveler.com/7-great-places-eat-albuquerque/",
+          "title": "7 Great Places to Eat in Albuquerque",
+          "intent": "informational",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "restaurant montgomery alabama",
+          "position": 2,
+          "rank_absolute": 6,
+          "volume": 27100,
+          "etv": 2472.57,
+          "difficulty": 22,
+          "cpc": 0.6299999952316284,
+          "url": "https://amateurtraveler.com/16-great-places-to-eat-or-drink-in-montgomery-alabama/",
+          "title": "16 Great Places to Eat or Drink in Montgomery Alabama",
+          "intent": "navigational",
+          "serp_item_types": [
+            "local_pack",
+            "ai_overview",
+            "organic"
+          ]
+        },
+        {
+          "keyword": "dining in gulf shores",
+          "position": 3,
+          "rank_absolute": 5,
+          "volume": 33100,
+          "etv": 1515.27,
+          "difficulty": 5,
+          "cpc": 0.33000001311302185,
+          "url": "https://amateurtraveler.com/8-great-places-eat-gulf-shores-alabama/",
+          "title": "8 Great Places to Eat in Gulf Shores, Alabama",
+          "intent": "commercial",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "knowledge_graph",
+            "google_reviews"
+          ]
+        },
+        {
+          "keyword": "where is troy",
+          "position": 2,
+          "rank_absolute": 5,
+          "volume": 40500,
+          "etv": 1410.57,
+          "difficulty": 18,
+          "cpc": null,
+          "url": "https://amateurtraveler.com/exploring-troy/",
+          "title": "Ancient City of Troy: Where It Is and How to Visit It",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "lunch near me",
+          "position": 88,
+          "rank_absolute": 103,
+          "volume": 3350000,
+          "etv": 1376.49,
+          "difficulty": 17,
+          "cpc": 0.7799999713897705,
+          "url": "https://amateurtraveler.com/16-great-places-to-eat-or-drink-in-montgomery-alabama/",
+          "title": "16 Great Places to Eat or Drink in Montgomery Alabama",
+          "intent": "transactional",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "canada quebec montreal",
+          "position": 7,
+          "rank_absolute": 11,
+          "volume": 246000,
+          "etv": 1358.55,
+          "difficulty": 32,
+          "cpc": 1.440000057220459,
+          "url": "https://amateurtraveler.com/montreal-vs-quebec-city/",
+          "title": "Montreal vs Quebec City: A Tale Of Two Cities",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "product_considerations",
+            "perspectives"
+          ]
+        },
+        {
+          "keyword": "gulf shores restaurants",
+          "position": 1,
+          "rank_absolute": 5,
+          "volume": 40500,
+          "etv": 1053.04,
+          "difficulty": 13,
+          "cpc": 0.47999998927116394,
+          "url": "https://amateurtraveler.com/8-great-places-eat-gulf-shores-alabama/",
+          "title": "8 Great Places to Eat in Gulf Shores, Alabama",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "people_also_ask",
+            "organic",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "monterey bay aquarium",
+          "position": 13,
+          "rank_absolute": 16,
+          "volume": 301000,
+          "etv": 964.95,
+          "difficulty": 34,
+          "cpc": 1.5199999809265137,
+          "url": "https://california.amateurtraveler.com/monterey-bay-aquarium/",
+          "title": "Monterey Bay Aquarium: A Deep Dive into Wonder, Wildlife ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "winchester house of mystery",
+          "position": 17,
+          "rank_absolute": 24,
+          "volume": 165000,
+          "etv": 954.92,
+          "difficulty": 32,
+          "cpc": 0.18000000715255737,
+          "url": "https://california.amateurtraveler.com/winchester-mystery-house/",
+          "title": "The Winchester Mystery House - California Travel",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "people_also_ask",
+            "short_videos",
+            "images",
+            "perspectives",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "new york city downtown",
+          "position": 4,
+          "rank_absolute": 8,
+          "volume": 60500,
+          "etv": 941.25,
+          "difficulty": 15,
+          "cpc": 1.75,
+          "url": "https://amateurtraveler.com/14-things-to-do-in-lower-manhattan/",
+          "title": "23 Things to Do in Lower Manhattan (Below 14th Street)",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "images",
+            "people_also_ask",
+            "video",
+            "organic",
+            "perspectives",
+            "product_considerations",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "winchester mystery house california",
+          "position": 20,
+          "rank_absolute": 27,
+          "volume": 165000,
+          "etv": 924.82,
+          "difficulty": 23,
+          "cpc": 0.25,
+          "url": "https://california.amateurtraveler.com/winchester-mystery-house/",
+          "title": "The Winchester Mystery House - California Travel",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "images",
+            "people_also_ask",
+            "organic",
+            "short_videos",
+            "perspectives",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "winchester house ca",
+          "position": 17,
+          "rank_absolute": 22,
+          "volume": 165000,
+          "etv": 900.36,
+          "difficulty": 20,
+          "cpc": 0.25,
+          "url": "https://california.amateurtraveler.com/winchester-mystery-house/",
+          "title": "The Winchester Mystery House - California Travel",
+          "intent": "navigational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "people_also_ask",
+            "images",
+            "short_videos",
+            "product_considerations"
+          ]
+        },
+        {
+          "keyword": "best places to eat in gulf shores",
+          "position": 1,
+          "rank_absolute": 4,
+          "volume": 2900,
+          "etv": 895.86,
+          "difficulty": 1,
+          "cpc": 0.23999999463558197,
+          "url": "https://amateurtraveler.com/8-great-places-eat-gulf-shores-alabama/",
+          "title": "8 Great Places to Eat in Gulf Shores, Alabama",
+          "intent": "informational",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "people_also_ask",
+            "video",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "places to eat",
+          "position": 36,
+          "rank_absolute": 41,
+          "volume": 450000,
+          "etv": 872.67,
+          "difficulty": 0,
+          "cpc": 0.9800000190734863,
+          "url": "https://amateurtraveler.com/8-great-places-eat-gulf-shores-alabama/",
+          "title": "8 Great Places to Eat in Gulf Shores, Alabama",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "local_pack",
+            "organic",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "zaragoza",
+          "position": 3,
+          "rank_absolute": 6,
+          "volume": 27100,
+          "etv": 841.62,
+          "difficulty": 14,
+          "cpc": 3.4000000953674316,
+          "url": "https://amateurtraveler.com/zaragoza-spain/",
+          "title": "Zaragoza, Spain: Roman Ruins, Mud\u00e9jar Architecture ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "video",
+            "perspectives",
+            "short_videos",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "milan",
+          "position": 27,
+          "rank_absolute": 32,
+          "volume": 246000,
+          "etv": 794.26,
+          "difficulty": 48,
+          "cpc": 1.940000057220459,
+          "url": "https://amateurtraveler.com/is-milan-worth-visiting/",
+          "title": "Is Milan Worth Visiting?",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "perspectives",
+            "related_searches",
+            "knowledge_graph",
+            "images"
+          ]
+        },
+        {
+          "keyword": "yard house long beach california",
+          "position": 2,
+          "rank_absolute": 4,
+          "volume": 8100,
+          "etv": 726.78,
+          "difficulty": 0,
+          "cpc": 0.49000000953674316,
+          "url": "https://california.amateurtraveler.com/yard-house-restaraunt-long-beach-california/",
+          "title": "Yard House Restaurant - Long Beach, California",
+          "intent": "commercial",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "people_also_ask",
+            "perspectives",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "turkey and istanbul",
+          "position": 19,
+          "rank_absolute": 24,
+          "volume": 201000,
+          "etv": 708.3,
+          "difficulty": 30,
+          "cpc": 1.7100000381469727,
+          "url": "https://amateurtraveler.com/four-days-in-istanbul/",
+          "title": "Four Days In Istanbul: Searching For The Glory Of The ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "product_considerations",
+            "organic",
+            "people_also_ask",
+            "perspectives",
+            "related_searches",
+            "knowledge_graph"
+          ]
+        },
+        {
+          "keyword": "mn state parks camping",
+          "position": 2,
+          "rank_absolute": 5,
+          "volume": 5400,
+          "etv": 677.3,
+          "difficulty": 0,
+          "cpc": 1.2699999809265137,
+          "url": "https://amateurtraveler.com/best-minnesota-state-parks-for-camping/",
+          "title": "10 Best Minnesota State Parks for Camping",
+          "intent": "informational",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "dining in montgomery al",
+          "position": 2,
+          "rank_absolute": 6,
+          "volume": 27100,
+          "etv": 666.78,
+          "difficulty": 4,
+          "cpc": 0.5600000023841858,
+          "url": "https://amateurtraveler.com/16-great-places-to-eat-or-drink-in-montgomery-alabama/",
+          "title": "16 Great Places to Eat or Drink in Montgomery Alabama",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "ai_overview",
+            "organic",
+            "people_also_ask"
+          ]
+        },
+        {
+          "keyword": "restaurant in montgomery alabama",
+          "position": 2,
+          "rank_absolute": 6,
+          "volume": 27100,
+          "etv": 666.78,
+          "difficulty": 16,
+          "cpc": 0.6299999952316284,
+          "url": "https://amateurtraveler.com/16-great-places-to-eat-or-drink-in-montgomery-alabama/",
+          "title": "16 Great Places to Eat or Drink in Montgomery Alabama",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "qc montreal",
+          "position": 20,
+          "rank_absolute": 23,
+          "volume": 301000,
+          "etv": 657.57,
+          "difficulty": 32,
+          "cpc": 2.009999990463257,
+          "url": "https://amateurtraveler.com/montreal-vs-quebec-city/",
+          "title": "Montreal vs Quebec City: A Tale Of Two Cities",
+          "intent": "navigational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "perspectives"
+          ]
+        },
+        {
+          "keyword": "food in montgomery alabama",
+          "position": 1,
+          "rank_absolute": 4,
+          "volume": 8100,
+          "etv": 656.38,
+          "difficulty": 7,
+          "cpc": 1.0499999523162842,
+          "url": "https://amateurtraveler.com/16-great-places-to-eat-or-drink-in-montgomery-alabama/",
+          "title": "16 Great Places to Eat or Drink in Montgomery Alabama",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "best places to eat in kona hawaii",
+          "position": 1,
+          "rank_absolute": 4,
+          "volume": 1900,
+          "etv": 617.16,
+          "difficulty": 0,
+          "cpc": 0.6700000166893005,
+          "url": "https://amateurtraveler.com/real-food-finds-kailua-kona-hawaii/",
+          "title": "Big Island Local Food Favorites - Kailua-Kona, Hawaii",
+          "intent": "informational",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "where is the city of troy",
+          "position": 4,
+          "rank_absolute": 7,
+          "volume": 40500,
+          "etv": 589.0,
+          "difficulty": 28,
+          "cpc": null,
+          "url": "https://amateurtraveler.com/exploring-troy/",
+          "title": "Ancient City of Troy: Where It Is and How to Visit It",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "images",
+            "people_also_ask",
+            "organic",
+            "short_videos"
+          ]
+        },
+        {
+          "keyword": "lunch montgomery al",
+          "position": 1,
+          "rank_absolute": 4,
+          "volume": 880,
+          "etv": 577.72,
+          "difficulty": 1,
+          "cpc": 0.8399999737739563,
+          "url": "https://amateurtraveler.com/16-great-places-to-eat-or-drink-in-montgomery-alabama/",
+          "title": "16 Great Places to Eat or Drink in Montgomery Alabama",
+          "intent": "informational",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "best restaurants in gulf shores alabama",
+          "position": 1,
+          "rank_absolute": 4,
+          "volume": 6600,
+          "etv": 534.83,
+          "difficulty": 1,
+          "cpc": 0.3100000023841858,
+          "url": "https://amateurtraveler.com/8-great-places-eat-gulf-shores-alabama/",
+          "title": "8 Great Places to Eat in Gulf Shores, Alabama",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "winchester haunted house",
+          "position": 21,
+          "rank_absolute": 26,
+          "volume": 165000,
+          "etv": 515.42,
+          "difficulty": 26,
+          "cpc": 0.25,
+          "url": "https://california.amateurtraveler.com/winchester-mystery-house/",
+          "title": "The Winchester Mystery House - California Travel",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "people_also_ask",
+            "short_videos",
+            "images",
+            "product_considerations"
+          ]
+        },
+        {
+          "keyword": "happy hollow park zoo san jose",
+          "position": 18,
+          "rank_absolute": 23,
+          "volume": 60500,
+          "etv": 498.94,
+          "difficulty": 9,
+          "cpc": 0.20000000298023224,
+          "url": "https://california.amateurtraveler.com/san-jose-happy-hollow/",
+          "title": "Discovering San Jose's Happy Hollow Park & Zoo",
+          "intent": "navigational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "video",
+            "images",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews"
+          ]
+        },
+        {
+          "keyword": "scranton pa",
+          "position": 14,
+          "rank_absolute": 21,
+          "volume": 74000,
+          "etv": 487.38,
+          "difficulty": 18,
+          "cpc": 2.6600000858306885,
+          "url": "https://amateurtraveler.com/things-to-do-scranton/",
+          "title": "Things to do in Scranton, Pennsylvania",
+          "intent": "navigational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "short_videos",
+            "organic",
+            "people_also_ask",
+            "video",
+            "perspectives",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "eating in gulf shores",
+          "position": 2,
+          "rank_absolute": 6,
+          "volume": 9900,
+          "etv": 465.81,
+          "difficulty": 7,
+          "cpc": 0.4399999976158142,
+          "url": "https://amateurtraveler.com/8-great-places-eat-gulf-shores-alabama/",
+          "title": "8 Great Places to Eat in Gulf Shores, Alabama",
+          "intent": "informational",
+          "serp_item_types": [
+            "local_pack",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "where was troy",
+          "position": 4,
+          "rank_absolute": 7,
+          "volume": 40500,
+          "etv": 441.51,
+          "difficulty": 14,
+          "cpc": null,
+          "url": "https://amateurtraveler.com/exploring-troy/",
+          "title": "Ancient City of Troy: Where It Is and How to Visit It",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "images",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "strasburg railroad",
+          "position": 15,
+          "rank_absolute": 20,
+          "volume": 49500,
+          "etv": 433.24,
+          "difficulty": 48,
+          "cpc": 0.15000000596046448,
+          "url": "https://amateurtraveler.com/strasburg-rail-road-lancaster-county-pennsylvania/",
+          "title": "A Journey on the Historic Strasburg Rail Road",
+          "intent": "navigational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "short_videos",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "restaurants in gulf shores",
+          "position": 1,
+          "rank_absolute": 4,
+          "volume": 5400,
+          "etv": 425.19,
+          "difficulty": 13,
+          "cpc": 0.25999999046325684,
+          "url": "https://amateurtraveler.com/8-great-places-eat-gulf-shores-alabama/",
+          "title": "8 Great Places to Eat in Gulf Shores, Alabama",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "best food albuquerque nm",
+          "position": 2,
+          "rank_absolute": 5,
+          "volume": 5400,
+          "etv": 421.1,
+          "difficulty": 0,
+          "cpc": 0.46000000834465027,
+          "url": "https://amateurtraveler.com/7-great-places-eat-albuquerque/",
+          "title": "7 Great Places to Eat in Albuquerque",
+          "intent": "informational",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "places near me",
+          "position": 42,
+          "rank_absolute": 44,
+          "volume": 165000,
+          "etv": 413.6,
+          "difficulty": 48,
+          "cpc": 1.2300000190734863,
+          "url": "https://amateurtraveler.com/14-things-to-do-in-lower-manhattan/",
+          "title": "23 Things to Do in Lower Manhattan (Below 14th Street)",
+          "intent": "navigational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "where is troy turkey",
+          "position": 3,
+          "rank_absolute": 7,
+          "volume": 40500,
+          "etv": 400.06,
+          "difficulty": 18,
+          "cpc": null,
+          "url": "https://amateurtraveler.com/exploring-troy/",
+          "title": "Ancient City of Troy: Where It Is and How to Visit It",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "images",
+            "people_also_ask",
+            "organic",
+            "video"
+          ]
+        },
+        {
+          "keyword": "california beaches",
+          "position": 3,
+          "rank_absolute": 10,
+          "volume": 40500,
+          "etv": 354.13,
+          "difficulty": 9,
+          "cpc": 1.5499999523162842,
+          "url": "https://california.amateurtraveler.com/californias-most-family-friendly-beaches/",
+          "title": "Exploring California's Most Family-Friendly Beaches for ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "local_pack",
+            "organic",
+            "people_also_ask",
+            "perspectives",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "travel pants men",
+          "position": 2,
+          "rank_absolute": 3,
+          "volume": 5400,
+          "etv": 352.82,
+          "difficulty": 0,
+          "cpc": 2.4100000858306885,
+          "url": "https://amateurtraveler.com/best-travel-pants-for-men/",
+          "title": "Best Travel Pants for Men",
+          "intent": "transactional",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "anime in japan",
+          "position": 3,
+          "rank_absolute": 5,
+          "volume": 18100,
+          "etv": 352.07,
+          "difficulty": 14,
+          "cpc": 3.240000009536743,
+          "url": "https://amateurtraveler.com/japan-anime-tour/",
+          "title": "Japan Anime Tour: 7 Must-Visit Destinations for Every Otaku",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "places to eat in albuquerque",
+          "position": 1,
+          "rank_absolute": 5,
+          "volume": 9900,
+          "etv": 349.76,
+          "difficulty": 0,
+          "cpc": 0.7799999713897705,
+          "url": "https://amateurtraveler.com/7-great-places-eat-albuquerque/",
+          "title": "7 Great Places to Eat in Albuquerque",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "ai_overview",
+            "organic",
+            "people_also_ask"
+          ]
+        },
+        {
+          "keyword": "hamburg germany",
+          "position": 5,
+          "rank_absolute": 10,
+          "volume": 40500,
+          "etv": 334.49,
+          "difficulty": 39,
+          "cpc": 1.7899999618530273,
+          "url": "https://amateurtraveler.com/a-weekend-in-hamburg/",
+          "title": "A Weekend in Hamburg: Why Germany's Underrated Port ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "video",
+            "product_considerations",
+            "top_sights",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "badlands national park",
+          "position": 28,
+          "rank_absolute": 40,
+          "volume": 135000,
+          "etv": 327.79,
+          "difficulty": 25,
+          "cpc": 0.800000011920929,
+          "url": "https://amateurtraveler.com/things-to-do-in-badlands-national-park/",
+          "title": "Top 15 Things to Do in Badlands National Park in South ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "people_also_ask",
+            "images",
+            "perspectives",
+            "short_videos",
+            "product_considerations",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "winchester mystery house",
+          "position": 27,
+          "rank_absolute": 32,
+          "volume": 165000,
+          "etv": 312.19,
+          "difficulty": 24,
+          "cpc": 0.18000000715255737,
+          "url": "https://california.amateurtraveler.com/winchester-mystery-house/",
+          "title": "The Winchester Mystery House - California Travel",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "people_also_ask",
+            "short_videos",
+            "images"
+          ]
+        },
+        {
+          "keyword": "cr48",
+          "position": 14,
+          "rank_absolute": 18,
+          "volume": 60500,
+          "etv": 300.07,
+          "difficulty": 0,
+          "cpc": 0.47999998927116394,
+          "url": "https://amateurtraveler.com/google-cr-48-first-look-at-the-google-chrome-box/",
+          "title": "Google Cr-48 - First Look at the Google Chrome Box",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "images",
+            "organic",
+            "video",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "best places to eat near me",
+          "position": 10,
+          "rank_absolute": 15,
+          "volume": 110000,
+          "etv": 280.02,
+          "difficulty": 6,
+          "cpc": 0.6899999976158142,
+          "url": "https://amateurtraveler.com/8-great-places-eat-gulf-shores-alabama/",
+          "title": "8 Great Places to Eat in Gulf Shores, Alabama",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "where is troy in turkey",
+          "position": 2,
+          "rank_absolute": 4,
+          "volume": 40500,
+          "etv": 270.32,
+          "difficulty": 17,
+          "cpc": null,
+          "url": "https://amateurtraveler.com/exploring-troy/",
+          "title": "Ancient City of Troy: Where It Is and How to Visit It",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "perspectives"
+          ]
+        },
+        {
+          "keyword": "best places to eat in gulf shores al",
+          "position": 1,
+          "rank_absolute": 4,
+          "volume": 2900,
+          "etv": 260.29,
+          "difficulty": 6,
+          "cpc": 0.2800000011920929,
+          "url": "https://amateurtraveler.com/8-great-places-eat-gulf-shores-alabama/",
+          "title": "8 Great Places to Eat in Gulf Shores, Alabama",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "people_also_ask",
+            "perspectives",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "del mar peninsula",
+          "position": 2,
+          "rank_absolute": 5,
+          "volume": 5400,
+          "etv": 258.06,
+          "difficulty": 0,
+          "cpc": 0.009999999776482582,
+          "url": "https://amateurtraveler.com/where-the-heck-is-delmarva-and-the-top-11-things-to-do-there/",
+          "title": "11 Great Things To Do on the Delmarva Peninsula",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "perspectives",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "bodega bay california usa",
+          "position": 29,
+          "rank_absolute": 34,
+          "volume": 90500,
+          "etv": 257.04,
+          "difficulty": 26,
+          "cpc": 1.2799999713897705,
+          "url": "https://california.amateurtraveler.com/things-to-do-in-bodega-bay-and-on-the-sonoma-coast/",
+          "title": "Things to do in Bodega Bay and on the Sonoma Coast",
+          "intent": "navigational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "product_considerations",
+            "people_also_ask",
+            "organic",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "best eats kona",
+          "position": 2,
+          "rank_absolute": 5,
+          "volume": 1900,
+          "etv": 238.31,
+          "difficulty": 0,
+          "cpc": 0.6700000166893005,
+          "url": "https://amateurtraveler.com/real-food-finds-kailua-kona-hawaii/",
+          "title": "Big Island Local Food Favorites - Kailua-Kona, Hawaii",
+          "intent": "informational",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "desert hot springs in california",
+          "position": 8,
+          "rank_absolute": 10,
+          "volume": 33100,
+          "etv": 230.41,
+          "difficulty": 10,
+          "cpc": 2.2200000286102295,
+          "url": "https://california.amateurtraveler.com/southern-california-hot-springs/",
+          "title": "3 days Exploring Southern California's Hot Springs",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "discussions_and_forums",
+            "top_sights",
+            "related_searches",
+            "knowledge_graph"
+          ]
+        },
+        {
+          "keyword": "carlsbad flower fields",
+          "position": 18,
+          "rank_absolute": 25,
+          "volume": 60500,
+          "etv": 227.96,
+          "difficulty": 7,
+          "cpc": 1.0399999618530273,
+          "url": "https://california.amateurtraveler.com/visit-flower-fields-carlsbad-california/",
+          "title": "Visit the Flower Fields in Carlsbad, California",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "people_also_ask",
+            "images",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "map of san francisco bay area neighborhoods",
+          "position": 2,
+          "rank_absolute": 4,
+          "volume": 6600,
+          "etv": 226.67,
+          "difficulty": 0,
+          "cpc": 0.07999999821186066,
+          "url": "https://california.amateurtraveler.com/san-francisco-neighborhood-guide/",
+          "title": "Map of San Francisco by Neighborhood (16 You Should See)",
+          "intent": "informational",
+          "serp_item_types": [
+            "images",
+            "organic",
+            "ai_overview",
+            "people_also_ask"
+          ]
+        },
+        {
+          "keyword": "dardanelles strait",
+          "position": 3,
+          "rank_absolute": 8,
+          "volume": 18100,
+          "etv": 224.89,
+          "difficulty": 4,
+          "cpc": null,
+          "url": "https://amateurtraveler.com/visiting-the-dardanelles/",
+          "title": "Visiting Troy, Gallipoli, and the Dardanelles in Turkey",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "images",
+            "people_also_ask",
+            "organic",
+            "short_videos",
+            "product_considerations",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "bodega bay ca usa",
+          "position": 27,
+          "rank_absolute": 32,
+          "volume": 74000,
+          "etv": 212.1,
+          "difficulty": 26,
+          "cpc": 1.690000057220459,
+          "url": "https://california.amateurtraveler.com/things-to-do-in-bodega-bay-and-on-the-sonoma-coast/",
+          "title": "Things to do in Bodega Bay and on the Sonoma Coast",
+          "intent": "navigational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "product_considerations",
+            "organic",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "palm spring aerial tramway",
+          "position": 29,
+          "rank_absolute": 36,
+          "volume": 110000,
+          "etv": 210.66,
+          "difficulty": 19,
+          "cpc": 1.0199999809265137,
+          "url": "https://california.amateurtraveler.com/palm-springs-aerial-tramway/",
+          "title": "The Palm Springs Aerial Tramway: 10 Minutes to an Alpine ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "local_pack",
+            "people_also_ask",
+            "perspectives",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "victoria bc",
+          "position": 8,
+          "rank_absolute": 10,
+          "volume": 49500,
+          "etv": 206.41,
+          "difficulty": 25,
+          "cpc": 1.9300000667572021,
+          "url": "https://amateurtraveler.com/best-things-to-do-in-victoria-bc/",
+          "title": "Best Things to Do in Victoria, BC: A Personal and Practical ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "short_videos",
+            "related_searches",
+            "knowledge_graph"
+          ]
+        },
+        {
+          "keyword": "downtown manhattan",
+          "position": 4,
+          "rank_absolute": 9,
+          "volume": 60500,
+          "etv": 204.95,
+          "difficulty": 4,
+          "cpc": 1.4600000381469727,
+          "url": "https://amateurtraveler.com/14-things-to-do-in-lower-manhattan/",
+          "title": "23 Things to Do in Lower Manhattan (Below 14th Street)",
+          "intent": "navigational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "people_also_search",
+            "images",
+            "product_considerations",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "dining in vicksburg ms",
+          "position": 5,
+          "rank_absolute": 9,
+          "volume": 12100,
+          "etv": 202.25,
+          "difficulty": 0,
+          "cpc": 1.4300000667572021,
+          "url": "https://amateurtraveler.com/eat-vicksburg-mississippi/",
+          "title": "Where to Eat in Vicksburg, Mississippi",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "people_also_ask",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "filoli",
+          "position": 26,
+          "rank_absolute": 36,
+          "volume": 60500,
+          "etv": 200.38,
+          "difficulty": 16,
+          "cpc": 0.36000001430511475,
+          "url": "https://california.amateurtraveler.com/filoli-mansion-and-gardens/",
+          "title": "Filoli Mansion and Gardens - Woodside - California Travel",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "people_also_ask",
+            "images",
+            "short_videos",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "westlake village inn",
+          "position": 8,
+          "rank_absolute": 12,
+          "volume": 18100,
+          "etv": 189.01,
+          "difficulty": 0,
+          "cpc": 2.2300000190734863,
+          "url": "https://california.amateurtraveler.com/westlake-village-inn-hotel-review-westlake-california/",
+          "title": "Westlake Village Inn - Hotel Review - California Travel",
+          "intent": "navigational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "short_videos",
+            "images",
+            "related_searches",
+            "google_reviews",
+            "google_hotels"
+          ]
+        },
+        {
+          "keyword": "best beach of california",
+          "position": 4,
+          "rank_absolute": 9,
+          "volume": 12100,
+          "etv": 187.79,
+          "difficulty": 0,
+          "cpc": 1.4500000476837158,
+          "url": "https://california.amateurtraveler.com/californias-most-family-friendly-beaches/",
+          "title": "Exploring California's Most Family-Friendly Beaches for ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "local_pack",
+            "people_also_ask",
+            "organic",
+            "images"
+          ]
+        },
+        {
+          "keyword": "winchester house",
+          "position": 28,
+          "rank_absolute": 39,
+          "volume": 165000,
+          "etv": 186.82,
+          "difficulty": 23,
+          "cpc": 0.20000000298023224,
+          "url": "https://california.amateurtraveler.com/winchester-mystery-house/",
+          "title": "The Winchester Mystery House: California's Original Haunted ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "people_also_ask",
+            "images",
+            "perspectives",
+            "short_videos",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "carlsbad flower fields carlsbad",
+          "position": 29,
+          "rank_absolute": 35,
+          "volume": 60500,
+          "etv": 183.65,
+          "difficulty": 16,
+          "cpc": 0.75,
+          "url": "https://california.amateurtraveler.com/visit-flower-fields-carlsbad-california/",
+          "title": "Visit the Flower Fields in Carlsbad, California",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "people_also_ask",
+            "short_videos",
+            "images",
+            "perspectives"
+          ]
+        },
+        {
+          "keyword": "where was ancient troy",
+          "position": 7,
+          "rank_absolute": 10,
+          "volume": 33100,
+          "etv": 182.83,
+          "difficulty": 17,
+          "cpc": 0.4300000071525574,
+          "url": "https://amateurtraveler.com/exploring-troy/",
+          "title": "Ancient City of Troy: Where It Is and How to Visit It",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "images",
+            "people_also_ask",
+            "organic",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "best ca beaches",
+          "position": 5,
+          "rank_absolute": 7,
+          "volume": 12100,
+          "etv": 181.51,
+          "difficulty": 0,
+          "cpc": 1.4500000476837158,
+          "url": "https://california.amateurtraveler.com/californias-most-family-friendly-beaches/",
+          "title": "Exploring California's Most Family-Friendly Beaches for ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask"
+          ]
+        },
+        {
+          "keyword": "california nice beaches",
+          "position": 5,
+          "rank_absolute": 7,
+          "volume": 12100,
+          "etv": 181.51,
+          "difficulty": 15,
+          "cpc": 1.4500000476837158,
+          "url": "https://california.amateurtraveler.com/californias-most-family-friendly-beaches/",
+          "title": "Exploring California's Most Family-Friendly Beaches for Sun ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "food places montgomery al",
+          "position": 1,
+          "rank_absolute": 4,
+          "volume": 880,
+          "etv": 175.33,
+          "difficulty": 15,
+          "cpc": 0.6000000238418579,
+          "url": "https://amateurtraveler.com/16-great-places-to-eat-or-drink-in-montgomery-alabama/",
+          "title": "16 Great Places to Eat or Drink in Montgomery Alabama",
+          "intent": "commercial",
+          "serp_item_types": [
+            "local_pack",
+            "organic",
+            "related_searches",
+            "images"
+          ]
+        },
+        {
+          "keyword": "california best beach",
+          "position": 4,
+          "rank_absolute": 9,
+          "volume": 12100,
+          "etv": 173.96,
+          "difficulty": 10,
+          "cpc": 1.4500000476837158,
+          "url": "https://california.amateurtraveler.com/californias-most-family-friendly-beaches/",
+          "title": "Exploring California's Most Family-Friendly Beaches for ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "local_pack",
+            "people_also_ask",
+            "organic",
+            "images"
+          ]
+        },
+        {
+          "keyword": "filoli historic house & world-class garden",
+          "position": 30,
+          "rank_absolute": 36,
+          "volume": 60500,
+          "etv": 172.27,
+          "difficulty": 15,
+          "cpc": 0.75,
+          "url": "https://california.amateurtraveler.com/filoli-mansion-and-gardens/",
+          "title": "Filoli Mansion and Gardens - Woodside - California Travel",
+          "intent": "informational",
+          "serp_item_types": [
+            "organic",
+            "people_also_ask",
+            "perspectives",
+            "short_videos",
+            "related_searches",
+            "knowledge_graph",
+            "google_reviews"
+          ]
+        },
+        {
+          "keyword": "dardanelles",
+          "position": 4,
+          "rank_absolute": 9,
+          "volume": 18100,
+          "etv": 168.41,
+          "difficulty": 8,
+          "cpc": null,
+          "url": "https://amateurtraveler.com/visiting-the-dardanelles/",
+          "title": "Visiting Troy, Gallipoli, and the Dardanelles in Turkey",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images",
+            "video",
+            "short_videos",
+            "product_considerations"
+          ]
+        },
+        {
+          "keyword": "bodega bay ca",
+          "position": 30,
+          "rank_absolute": 35,
+          "volume": 90500,
+          "etv": 165.57,
+          "difficulty": 17,
+          "cpc": 1.2799999713897705,
+          "url": "https://california.amateurtraveler.com/things-to-do-in-bodega-bay-and-on-the-sonoma-coast/",
+          "title": "Things to do in Bodega Bay and on the Sonoma Coast",
+          "intent": "navigational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "short_videos",
+            "people_also_ask",
+            "organic",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "bodega bay ca county",
+          "position": 31,
+          "rank_absolute": 34,
+          "volume": 74000,
+          "etv": 164.5,
+          "difficulty": 26,
+          "cpc": 1.690000057220459,
+          "url": "https://california.amateurtraveler.com/things-to-do-in-bodega-bay-and-on-the-sonoma-coast/",
+          "title": "Things to do in Bodega Bay and on the Sonoma Coast",
+          "intent": "navigational",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "people_also_ask",
+            "images"
+          ]
+        },
+        {
+          "keyword": "best beaches in california",
+          "position": 5,
+          "rank_absolute": 12,
+          "volume": 12100,
+          "etv": 160.77,
+          "difficulty": 0,
+          "cpc": 1.4500000476837158,
+          "url": "https://california.amateurtraveler.com/californias-most-family-friendly-beaches/",
+          "title": "Exploring California's Most Family-Friendly Beaches for ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "ai_overview",
+            "paid",
+            "local_pack",
+            "people_also_ask",
+            "organic",
+            "images"
+          ]
+        },
+        {
+          "keyword": "victoria b c",
+          "position": 8,
+          "rank_absolute": 12,
+          "volume": 49500,
+          "etv": 160.39,
+          "difficulty": 25,
+          "cpc": 1.4500000476837158,
+          "url": "https://amateurtraveler.com/best-things-to-do-in-victoria-bc/",
+          "title": "Best Things to Do in Victoria, BC: A Personal and Practical ...",
+          "intent": "informational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "ai_overview",
+            "short_videos",
+            "people_also_ask",
+            "organic",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "men's traveling pants",
+          "position": 4,
+          "rank_absolute": 5,
+          "volume": 5400,
+          "etv": 159.15,
+          "difficulty": 0,
+          "cpc": 2.440000057220459,
+          "url": "https://amateurtraveler.com/best-travel-pants-for-men/",
+          "title": "Best Travel Pants for Men",
+          "intent": "transactional",
+          "serp_item_types": [
+            "ai_overview",
+            "organic",
+            "images",
+            "people_also_ask",
+            "related_searches"
+          ]
+        },
+        {
+          "keyword": "palm springs tram",
+          "position": 23,
+          "rank_absolute": 32,
+          "volume": 40500,
+          "etv": 158.06,
+          "difficulty": 0,
+          "cpc": 1.0299999713897705,
+          "url": "https://california.amateurtraveler.com/palm-springs-aerial-tramway/",
+          "title": "The Palm Springs Aerial Tramway: 10 Minutes to an Alpine ...",
+          "intent": "navigational",
+          "serp_item_types": [
+            "knowledge_graph",
+            "google_reviews",
+            "organic",
+            "people_also_ask",
+            "short_videos",
+            "images",
+            "related_searches"
+          ]
+        }
+      ]
+    },
+    {
+      "domain": "booksinpods.com",
+      "provider": "dataforseo.google.domain.ranked_keywords",
+      "fallback_reason": "seranking.google.domain.ranked_keywords returned 503 provider_capacity_unavailable (unbilled)",
+      "_treg": {
+        "call_id": "3e0601890613465c86af0a7b33a565a8",
+        "http_status": 200,
+        "charged_micro": 12000,
+        "returncode": 0
+      },
+      "task_status_code": 20000,
+      "total_ranked_keywords_in_index": null,
+      "returned_keywords_count": 0,
+      "organic_metrics": {},
+      "top_keywords": []
+    }
+  ]
+}

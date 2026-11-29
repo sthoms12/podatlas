@@ -1,0 +1,430 @@
+{
+  "job": "05-gsc-indexing-analytics",
+  "executed_at_utc": "2026-11-29",
+  "property": "sc-domain:podatlas.app",
+  "total_charged_micro": 0,
+  "total_charged_usd": 0.0,
+  "sites": {
+    "_treg": {
+      "call_id": "408f9f3a65084bd38c19cb573b0159e7",
+      "http_status": 200,
+      "charged_micro": 0,
+      "returncode": 0,
+      "stderr": null
+    },
+    "result": {
+      "siteEntry": [
+        {
+          "siteUrl": "https://thomstech.zo.space/",
+          "permissionLevel": "siteUnverifiedUser"
+        },
+        {
+          "siteUrl": "sc-domain:solvestack-ai.app",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:workaicompare.com",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:b4wemeet.app",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:seatleak.app",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:internetcasefiles.com",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:podatlas.app",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:hobbyspark.app",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:napmovies.app",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:redactvault.io",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:closingcheck.app",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:myrenewaldesk.app",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:stainlookup.com",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:formuladeck.app",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:thomstech.zo.space",
+          "permissionLevel": "siteUnverifiedUser"
+        },
+        {
+          "siteUrl": "sc-domain:omniunit.app",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:rootcausecasebook.com",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:thedriftmonthly.com",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:m365-barometer.com",
+          "permissionLevel": "siteOwner"
+        },
+        {
+          "siteUrl": "sc-domain:checkmycarcode.com",
+          "permissionLevel": "siteOwner"
+        }
+      ]
+    }
+  },
+  "sitemaps": {
+    "_treg": {
+      "call_id": "f8ba6313194b43c3bd10a97e2e11cc76",
+      "http_status": 200,
+      "charged_micro": 0,
+      "returncode": 0,
+      "stderr": null
+    },
+    "result": {
+      "sitemap": [
+        {
+          "path": "https://podatlas.app/sitemap.xml",
+          "lastSubmitted": "2026-11-29T03:58:42.010Z",
+          "isPending": false,
+          "isSitemapsIndex": false,
+          "type": "sitemap",
+          "lastDownloaded": "2026-11-29T03:58:43.343Z",
+          "warnings": "0",
+          "errors": "0",
+          "contents": [
+            {
+              "type": "web",
+              "submitted": "39",
+              "indexed": "0"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "url_inspections": [
+    {
+      "inspection_url": "https://podatlas.app/",
+      "_treg": {
+        "call_id": "03a4d04fea4b47d084991290453e509b",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "verdict": "NEUTRAL",
+      "coverage_state": "URL is unknown to Google",
+      "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+      "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl_time": null,
+      "crawled_as": null,
+      "user_canonical": null,
+      "google_canonical": null,
+      "sitemap": null,
+      "referring_urls": null,
+      "mobile_usability_verdict": "VERDICT_UNSPECIFIED",
+      "rich_results_verdict": null,
+      "rich_results_detected": []
+    },
+    {
+      "inspection_url": "https://podatlas.app/city/kyoto-japan",
+      "_treg": {
+        "call_id": "4afea1d6956b41f9b160f78c6ed3dbc9",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "verdict": "NEUTRAL",
+      "coverage_state": "URL is unknown to Google",
+      "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+      "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl_time": null,
+      "crawled_as": null,
+      "user_canonical": null,
+      "google_canonical": null,
+      "sitemap": null,
+      "referring_urls": null,
+      "mobile_usability_verdict": "VERDICT_UNSPECIFIED",
+      "rich_results_verdict": null,
+      "rich_results_detected": []
+    },
+    {
+      "inspection_url": "https://podatlas.app/city/kyoto-japan/",
+      "_treg": {
+        "call_id": "1ffe358d27f54641b334dbca049ea926",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "verdict": "NEUTRAL",
+      "coverage_state": "URL is unknown to Google",
+      "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+      "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl_time": null,
+      "crawled_as": null,
+      "user_canonical": null,
+      "google_canonical": null,
+      "sitemap": null,
+      "referring_urls": null,
+      "mobile_usability_verdict": "VERDICT_UNSPECIFIED",
+      "rich_results_verdict": null,
+      "rich_results_detected": []
+    },
+    {
+      "inspection_url": "https://podatlas.app/city/rome-italy",
+      "_treg": {
+        "call_id": "792a934156af419691b8501d69a85a1f",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "verdict": "NEUTRAL",
+      "coverage_state": "Discovered - currently not indexed",
+      "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+      "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl_time": null,
+      "crawled_as": "CRAWLING_USER_AGENT_UNSPECIFIED",
+      "user_canonical": null,
+      "google_canonical": null,
+      "sitemap": [
+        "https://podatlas.app/sitemap.xml"
+      ],
+      "referring_urls": null,
+      "mobile_usability_verdict": "VERDICT_UNSPECIFIED",
+      "rich_results_verdict": null,
+      "rich_results_detected": []
+    },
+    {
+      "inspection_url": "https://podatlas.app/country/japan",
+      "_treg": {
+        "call_id": "5668d4f0b4bf4c52a36c915436e73273",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "verdict": "NEUTRAL",
+      "coverage_state": "Discovered - currently not indexed",
+      "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+      "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl_time": null,
+      "crawled_as": "CRAWLING_USER_AGENT_UNSPECIFIED",
+      "user_canonical": null,
+      "google_canonical": null,
+      "sitemap": [
+        "https://podatlas.app/sitemap.xml"
+      ],
+      "referring_urls": null,
+      "mobile_usability_verdict": "VERDICT_UNSPECIFIED",
+      "rich_results_verdict": null,
+      "rich_results_detected": []
+    },
+    {
+      "inspection_url": "https://podatlas.app/country/japan/",
+      "_treg": {
+        "call_id": "3423f9dc690540d99bd1e11588ea5a1b",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "verdict": "NEUTRAL",
+      "coverage_state": "URL is unknown to Google",
+      "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+      "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl_time": null,
+      "crawled_as": null,
+      "user_canonical": null,
+      "google_canonical": null,
+      "sitemap": null,
+      "referring_urls": null,
+      "mobile_usability_verdict": "VERDICT_UNSPECIFIED",
+      "rich_results_verdict": null,
+      "rich_results_detected": []
+    },
+    {
+      "inspection_url": "https://podatlas.app/country/italy",
+      "_treg": {
+        "call_id": "20a6609022444f1c9130cff5897c26f8",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "verdict": "NEUTRAL",
+      "coverage_state": "Discovered - currently not indexed",
+      "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+      "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl_time": null,
+      "crawled_as": "CRAWLING_USER_AGENT_UNSPECIFIED",
+      "user_canonical": null,
+      "google_canonical": null,
+      "sitemap": [
+        "https://podatlas.app/sitemap.xml"
+      ],
+      "referring_urls": null,
+      "mobile_usability_verdict": "VERDICT_UNSPECIFIED",
+      "rich_results_verdict": null,
+      "rich_results_detected": []
+    },
+    {
+      "inspection_url": "https://podatlas.app/show/amateur-traveler",
+      "_treg": {
+        "call_id": "4cb5958341e847299f45ead81ec269a8",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "verdict": "NEUTRAL",
+      "coverage_state": "URL is unknown to Google",
+      "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+      "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl_time": null,
+      "crawled_as": null,
+      "user_canonical": null,
+      "google_canonical": null,
+      "sitemap": null,
+      "referring_urls": null,
+      "mobile_usability_verdict": "VERDICT_UNSPECIFIED",
+      "rich_results_verdict": null,
+      "rich_results_detected": []
+    },
+    {
+      "inspection_url": "https://podatlas.app/show/amateur-traveler/",
+      "_treg": {
+        "call_id": "a4d40a49cf3b40f6887a07caa5df4914",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "verdict": "NEUTRAL",
+      "coverage_state": "URL is unknown to Google",
+      "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+      "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl_time": null,
+      "crawled_as": null,
+      "user_canonical": null,
+      "google_canonical": null,
+      "sitemap": null,
+      "referring_urls": null,
+      "mobile_usability_verdict": "VERDICT_UNSPECIFIED",
+      "rich_results_verdict": null,
+      "rich_results_detected": []
+    },
+    {
+      "inspection_url": "https://podatlas.app/show/the-rest-is-history",
+      "_treg": {
+        "call_id": "67281eb6c66a4621aff414b126627d2f",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "verdict": "NEUTRAL",
+      "coverage_state": "Discovered - currently not indexed",
+      "robots_txt_state": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing_state": "INDEXING_STATE_UNSPECIFIED",
+      "page_fetch_state": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "last_crawl_time": null,
+      "crawled_as": "CRAWLING_USER_AGENT_UNSPECIFIED",
+      "user_canonical": null,
+      "google_canonical": null,
+      "sitemap": [
+        "https://podatlas.app/sitemap.xml"
+      ],
+      "referring_urls": null,
+      "mobile_usability_verdict": "VERDICT_UNSPECIFIED",
+      "rich_results_verdict": null,
+      "rich_results_detected": []
+    }
+  ],
+  "search_analytics": {
+    "site_total": {
+      "_treg": {
+        "call_id": "9f93890382df4053a26a1079abd4320d",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "result": {
+        "responseAggregationType": "byProperty"
+      }
+    },
+    "by_query": {
+      "_treg": {
+        "call_id": "6d67c1db9ffe4ce58f242d8e5f98790a",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "result": {
+        "responseAggregationType": "byProperty"
+      }
+    },
+    "by_page": {
+      "_treg": {
+        "call_id": "4fb7621489894109bac9160fdc08b417",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "result": {
+        "responseAggregationType": "byPage"
+      }
+    },
+    "by_query_page": {
+      "_treg": {
+        "call_id": "8943639c82834cc89db50f363d0e4a1d",
+        "http_status": 200,
+        "charged_micro": 0,
+        "returncode": 0,
+        "stderr": null
+      },
+      "result": {
+        "responseAggregationType": "byPage"
+      }
+    }
+  }
+}

@@ -1,0 +1,1450 @@
+{
+  "job": "01-lighthouse-technical-audit",
+  "executed_at_utc": "2026-11-29",
+  "total_charged_micro": 15600,
+  "total_charged_usd": 0.0156,
+  "lighthouse": [
+    {
+      "requested_url": "https://podatlas.app/",
+      "final_url": null,
+      "device": "mobile",
+      "lighthouse_version": null,
+      "task_status_code": 50000,
+      "task_status_message": "Internal Error.",
+      "retry_note": null,
+      "extra_charged_micro": 0,
+      "_treg": {
+        "call_id": "8e51e963a61340d880aacd280ff752d2",
+        "http_status": 500,
+        "charged_micro": 0,
+        "returncode": 1,
+        "stderr": null
+      },
+      "scores": {},
+      "metrics": {
+        "first_contentful_paint": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "largest_contentful_paint": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "total_blocking_time": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "cumulative_layout_shift": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "speed_index": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "interactive": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "max_potential_fid": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "server_response_time": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "total_byte_weight": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "bootup_time": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "mainthread_work_breakdown": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "dom_size": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "unused_javascript": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "unused_css_rules": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "render_blocking_resources": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "redirects": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        }
+      },
+      "top_bootup_scripts": [],
+      "top_unused_js": [],
+      "top_unused_css": [],
+      "render_blocking_items": [],
+      "largest_assets": [],
+      "seo_audits": []
+    },
+    {
+      "requested_url": "https://podatlas.app/city/kyoto-japan",
+      "final_url": "https://podatlas.app/city/kyoto-japan/",
+      "device": "mobile",
+      "lighthouse_version": "13.4.0",
+      "task_status_code": 20000,
+      "task_status_message": "Ok.",
+      "retry_note": "Initial non-trailing-slash call (dca7b90cea874394a9a10c754c5108b9, status=50000, msg=Internal Error.) returned no Lighthouse result; retried trailing-slash 200 URL https://podatlas.app/city/kyoto-japan/",
+      "extra_charged_micro": 0,
+      "_treg": {
+        "call_id": "9639933d1f834b02b64ed30131f1b1b5",
+        "http_status": 200,
+        "charged_micro": 5000,
+        "returncode": 0,
+        "stderr": "treg: this answer is 549 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)"
+      },
+      "scores": {
+        "performance": 43,
+        "accessibility": 93,
+        "best-practices": 96,
+        "seo": 100,
+        "agentic-browsing": 67
+      },
+      "metrics": {
+        "first_contentful_paint": {
+          "score": 0.18,
+          "numericValue": 4306.216,
+          "displayValue": "4.3\u00a0s"
+        },
+        "largest_contentful_paint": {
+          "score": 0.35,
+          "numericValue": 4586.216,
+          "displayValue": "4.6\u00a0s"
+        },
+        "total_blocking_time": {
+          "score": 0,
+          "numericValue": 37192.284499999994,
+          "displayValue": "37,190\u00a0ms"
+        },
+        "cumulative_layout_shift": {
+          "score": 1,
+          "numericValue": 0.002934807304998573,
+          "displayValue": "0.003"
+        },
+        "speed_index": {
+          "score": 0.76,
+          "numericValue": 4306.216,
+          "displayValue": "4.3\u00a0s"
+        },
+        "interactive": {
+          "score": 0,
+          "numericValue": 48712.5505,
+          "displayValue": "48.7\u00a0s"
+        },
+        "max_potential_fid": {
+          "score": 0,
+          "numericValue": 4729,
+          "displayValue": "4,730\u00a0ms"
+        },
+        "server_response_time": {
+          "score": 1,
+          "numericValue": 100,
+          "displayValue": "Root document took 100\u00a0ms"
+        },
+        "total_byte_weight": {
+          "score": 0.5,
+          "numericValue": 3649755,
+          "displayValue": "Total size was 3,564\u00a0KiB"
+        },
+        "bootup_time": {
+          "score": 0,
+          "numericValue": 48806.67600000005,
+          "displayValue": "48.8\u00a0s"
+        },
+        "mainthread_work_breakdown": {
+          "score": 0,
+          "numericValue": 54683.624000000236,
+          "displayValue": "54.7\u00a0s"
+        },
+        "dom_size": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "unused_javascript": {
+          "score": 0,
+          "numericValue": 920,
+          "displayValue": "Est savings of 166\u00a0KiB"
+        },
+        "unused_css_rules": {
+          "score": 1,
+          "numericValue": 0,
+          "displayValue": ""
+        },
+        "render_blocking_resources": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "redirects": {
+          "score": 1,
+          "numericValue": 0,
+          "displayValue": ""
+        }
+      },
+      "top_bootup_scripts": [
+        {
+          "url": "https://podatlas.app/_astro/PodAtlasWorkspace.astro_astro_type_script_index_0_lang.DlP3y7VI.js",
+          "total": 44053.224000000046,
+          "scripting": 42779.42800000004,
+          "scriptParseCompile": 4.028
+        },
+        {
+          "url": "Unattributable",
+          "total": 8009.207999999991,
+          "scripting": 5239.764000000005,
+          "scriptParseCompile": 0
+        },
+        {
+          "url": "https://podatlas.app/city/kyoto-japan/",
+          "total": 1639.8040000000017,
+          "scripting": 4.132000000000001,
+          "scriptParseCompile": 0.396
+        },
+        {
+          "url": "https://podatlas.app/_astro/router.2W7FzLmj.js",
+          "total": 797.8399999999993,
+          "scripting": 778.6599999999994,
+          "scriptParseCompile": 0.268
+        }
+      ],
+      "top_unused_js": [
+        {
+          "url": "https://podatlas.app/_astro/PodAtlasWorkspace.astro_astro_type_script_index_0_lang.DlP3y7VI.js",
+          "totalBytes": 310973,
+          "wastedBytes": 170412,
+          "wastedPercent": 54.79957777550776
+        }
+      ],
+      "top_unused_css": [],
+      "render_blocking_items": [],
+      "largest_assets": [
+        {
+          "url": "https://tiles.openfreemap.org/backup_planet/20261122_124456_pt/3/6/3.pbf",
+          "totalBytes": 371227
+        },
+        {
+          "url": "https://tiles.openfreemap.org/backup_planet/20261122_124456_pt/3/6/2.pbf",
+          "totalBytes": 316049
+        },
+        {
+          "url": "https://podatlas.app/_astro/PodAtlasWorkspace.astro_astro_type_script_index_0_lang.DlP3y7VI.js",
+          "totalBytes": 311351
+        },
+        {
+          "url": "https://tiles.openfreemap.org/backup_planet/20261122_124456_pt/3/7/3.pbf",
+          "totalBytes": 205964
+        },
+        {
+          "url": "https://tiles.openfreemap.org/backup_planet/20261122_124456_pt/3/7/2.pbf",
+          "totalBytes": 163027
+        },
+        {
+          "url": "https://tiles.openfreemap.org/backup_planet/20261122_124456_pt/1/1/0.pbf",
+          "totalBytes": 128737
+        },
+        {
+          "url": "https://tiles.openfreemap.org/sprites/ofm_f384/ofm@2x.png",
+          "totalBytes": 119348
+        },
+        {
+          "url": "https://tiles.openfreemap.org/backup_planet/20261122_124456_pt/1/0/0.pbf",
+          "totalBytes": 111635
+        }
+      ],
+      "seo_audits": [
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements have `[alt]` attributes",
+          "score": null,
+          "displayValue": null
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are crawlable",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "is-crawlable",
+          "title": "Page isn\u2019t blocked from indexing",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "structured-data",
+          "title": "Structured data is valid",
+          "score": null,
+          "displayValue": null
+        }
+      ]
+    },
+    {
+      "requested_url": "https://podatlas.app/country/japan",
+      "final_url": "https://podatlas.app/country/japan/",
+      "device": "mobile",
+      "lighthouse_version": "13.4.0",
+      "task_status_code": 20000,
+      "task_status_message": "Ok.",
+      "retry_note": null,
+      "extra_charged_micro": 0,
+      "_treg": {
+        "call_id": "f1c17a5884d64310a703a9bb069bd186",
+        "http_status": 200,
+        "charged_micro": 5000,
+        "returncode": 0,
+        "stderr": "treg: this answer is 488 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)"
+      },
+      "scores": {
+        "performance": 88,
+        "accessibility": 91,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 67
+      },
+      "metrics": {
+        "first_contentful_paint": {
+          "score": 0.48,
+          "numericValue": 3041.3527999999997,
+          "displayValue": "3.0\u00a0s"
+        },
+        "largest_contentful_paint": {
+          "score": 0.77,
+          "numericValue": 3041.3527999999997,
+          "displayValue": "3.0\u00a0s"
+        },
+        "total_blocking_time": {
+          "score": 1,
+          "numericValue": 0,
+          "displayValue": "0\u00a0ms"
+        },
+        "cumulative_layout_shift": {
+          "score": 1,
+          "numericValue": 0.0004662136663390568,
+          "displayValue": "0"
+        },
+        "speed_index": {
+          "score": 0.93,
+          "numericValue": 3041.3527999999997,
+          "displayValue": "3.0\u00a0s"
+        },
+        "interactive": {
+          "score": 0.95,
+          "numericValue": 3041.3527999999997,
+          "displayValue": "3.0\u00a0s"
+        },
+        "max_potential_fid": {
+          "score": 1,
+          "numericValue": 16,
+          "displayValue": "20\u00a0ms"
+        },
+        "server_response_time": {
+          "score": 1,
+          "numericValue": 95,
+          "displayValue": "Root document took 100\u00a0ms"
+        },
+        "total_byte_weight": {
+          "score": 1,
+          "numericValue": 166307,
+          "displayValue": "Total size was 162\u00a0KiB"
+        },
+        "bootup_time": {
+          "score": 1,
+          "numericValue": 100.99199999999999,
+          "displayValue": "0.1\u00a0s"
+        },
+        "mainthread_work_breakdown": {
+          "score": 1,
+          "numericValue": 1410.008,
+          "displayValue": "1.4\u00a0s"
+        },
+        "dom_size": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "unused_javascript": {
+          "score": 1,
+          "numericValue": 0,
+          "displayValue": ""
+        },
+        "unused_css_rules": {
+          "score": 1,
+          "numericValue": 0,
+          "displayValue": ""
+        },
+        "render_blocking_resources": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "redirects": {
+          "score": 0,
+          "numericValue": 865.3011999999999,
+          "displayValue": "Est savings of 870\u00a0ms"
+        }
+      },
+      "top_bootup_scripts": [
+        {
+          "url": "https://podatlas.app/country/japan/",
+          "total": 863.4360000000003,
+          "scripting": 6.131999999999998,
+          "scriptParseCompile": 1.724
+        },
+        {
+          "url": "https://podatlas.app/_astro/router.2W7FzLmj.js",
+          "total": 391.192,
+          "scripting": 84.988,
+          "scriptParseCompile": 0.196
+        },
+        {
+          "url": "Unattributable",
+          "total": 125.21200000000003,
+          "scripting": 7.952,
+          "scriptParseCompile": 0
+        }
+      ],
+      "top_unused_js": [],
+      "top_unused_css": [],
+      "render_blocking_items": [],
+      "largest_assets": [
+        {
+          "url": "https://fonts.gstatic.com/s/fraunces/v38/6NU78FyLNQOQZAnv9bYEvDiIdE9Ea92uemAk_WBq8U_9v0c2Wa0KxC9TeP2Xz5c.woff2",
+          "totalBytes": 67957
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+          "totalBytes": 31467
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2",
+          "totalBytes": 27399
+        },
+        {
+          "url": "https://podatlas.app/_astro/_slug_.C7LMf0ll.css",
+          "totalBytes": 17802
+        },
+        {
+          "url": "https://podatlas.app/favicon.ico",
+          "totalBytes": 8944
+        },
+        {
+          "url": "https://podatlas.app/_astro/router.2W7FzLmj.js",
+          "totalBytes": 4456
+        },
+        {
+          "url": "https://podatlas.app/country/japan/",
+          "totalBytes": 4332
+        },
+        {
+          "url": "https://podatlas.app/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CbpIL6Cv.js",
+          "totalBytes": 2013
+        }
+      ],
+      "seo_audits": [
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements have `[alt]` attributes",
+          "score": null,
+          "displayValue": null
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are crawlable",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "is-crawlable",
+          "title": "Page isn\u2019t blocked from indexing",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "structured-data",
+          "title": "Structured data is valid",
+          "score": null,
+          "displayValue": null
+        }
+      ]
+    },
+    {
+      "requested_url": "https://podatlas.app/show/amateur-traveler",
+      "final_url": "https://podatlas.app/show/amateur-traveler/",
+      "device": "mobile",
+      "lighthouse_version": "13.4.0",
+      "task_status_code": 20000,
+      "task_status_message": "Ok.",
+      "retry_note": null,
+      "extra_charged_micro": 0,
+      "_treg": {
+        "call_id": "e7b662d0d51246aa8afe940ad8e0fb8b",
+        "http_status": 200,
+        "charged_micro": 5000,
+        "returncode": 0,
+        "stderr": "treg: this answer is 447 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)"
+      },
+      "scores": {
+        "performance": 87,
+        "accessibility": 91,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 67
+      },
+      "metrics": {
+        "first_contentful_paint": {
+          "score": 0.45,
+          "numericValue": 3125.3199,
+          "displayValue": "3.1\u00a0s"
+        },
+        "largest_contentful_paint": {
+          "score": 0.74,
+          "numericValue": 3125.3199,
+          "displayValue": "3.1\u00a0s"
+        },
+        "total_blocking_time": {
+          "score": 1,
+          "numericValue": 0,
+          "displayValue": "0\u00a0ms"
+        },
+        "cumulative_layout_shift": {
+          "score": 1,
+          "numericValue": 0.0309621853092803,
+          "displayValue": "0.031"
+        },
+        "speed_index": {
+          "score": 0.93,
+          "numericValue": 3125.3199,
+          "displayValue": "3.1\u00a0s"
+        },
+        "interactive": {
+          "score": 0.95,
+          "numericValue": 3125.3199000000004,
+          "displayValue": "3.1\u00a0s"
+        },
+        "max_potential_fid": {
+          "score": 1,
+          "numericValue": 16,
+          "displayValue": "20\u00a0ms"
+        },
+        "server_response_time": {
+          "score": 1,
+          "numericValue": 103,
+          "displayValue": "Root document took 100\u00a0ms"
+        },
+        "total_byte_weight": {
+          "score": 1,
+          "numericValue": 165283,
+          "displayValue": "Total size was 161\u00a0KiB"
+        },
+        "bootup_time": {
+          "score": 1,
+          "numericValue": 222.61999999999995,
+          "displayValue": "0.2\u00a0s"
+        },
+        "mainthread_work_breakdown": {
+          "score": 1,
+          "numericValue": 1261.668,
+          "displayValue": "1.3\u00a0s"
+        },
+        "dom_size": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "unused_javascript": {
+          "score": 1,
+          "numericValue": 0,
+          "displayValue": ""
+        },
+        "unused_css_rules": {
+          "score": 1,
+          "numericValue": 0,
+          "displayValue": ""
+        },
+        "render_blocking_resources": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "redirects": {
+          "score": 0,
+          "numericValue": 856.5930999999998,
+          "displayValue": "Est savings of 860\u00a0ms"
+        }
+      },
+      "top_bootup_scripts": [
+        {
+          "url": "https://podatlas.app/show/amateur-traveler/",
+          "total": 600.5879999999999,
+          "scripting": 4.98,
+          "scriptParseCompile": 0.8480000000000001
+        },
+        {
+          "url": "Unattributable",
+          "total": 589.6679999999999,
+          "scripting": 215.30799999999994,
+          "scriptParseCompile": 0
+        },
+        {
+          "url": "https://podatlas.app/_astro/router.2W7FzLmj.js",
+          "total": 56.252,
+          "scripting": 1.2440000000000002,
+          "scriptParseCompile": 0.24
+        }
+      ],
+      "top_unused_js": [],
+      "top_unused_css": [],
+      "render_blocking_items": [],
+      "largest_assets": [
+        {
+          "url": "https://fonts.gstatic.com/s/fraunces/v38/6NU78FyLNQOQZAnv9bYEvDiIdE9Ea92uemAk_WBq8U_9v0c2Wa0KxC9TeP2Xz5c.woff2",
+          "totalBytes": 67957
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+          "totalBytes": 31466
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2",
+          "totalBytes": 27399
+        },
+        {
+          "url": "https://podatlas.app/_astro/_slug_.C7LMf0ll.css",
+          "totalBytes": 17802
+        },
+        {
+          "url": "https://podatlas.app/favicon.ico",
+          "totalBytes": 8941
+        },
+        {
+          "url": "https://podatlas.app/_astro/router.2W7FzLmj.js",
+          "totalBytes": 4456
+        },
+        {
+          "url": "https://podatlas.app/show/amateur-traveler/",
+          "totalBytes": 3300
+        },
+        {
+          "url": "https://podatlas.app/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CbpIL6Cv.js",
+          "totalBytes": 2013
+        }
+      ],
+      "seo_audits": [
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements have `[alt]` attributes",
+          "score": null,
+          "displayValue": null
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are crawlable",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "is-crawlable",
+          "title": "Page isn\u2019t blocked from indexing",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "displayValue": null
+        },
+        {
+          "id": "structured-data",
+          "title": "Structured data is valid",
+          "score": null,
+          "displayValue": null
+        }
+      ]
+    },
+    {
+      "requested_url": "https://podatlas.app/",
+      "final_url": null,
+      "device": "desktop",
+      "lighthouse_version": null,
+      "task_status_code": 50000,
+      "task_status_message": "Internal Error.",
+      "retry_note": null,
+      "extra_charged_micro": 0,
+      "_treg": {
+        "call_id": "897fbcd60b60426fa4839aa4312f7edd",
+        "http_status": 500,
+        "charged_micro": 0,
+        "returncode": 1,
+        "stderr": null
+      },
+      "scores": {},
+      "metrics": {
+        "first_contentful_paint": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "largest_contentful_paint": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "total_blocking_time": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "cumulative_layout_shift": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "speed_index": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "interactive": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "max_potential_fid": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "server_response_time": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "total_byte_weight": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "bootup_time": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "mainthread_work_breakdown": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "dom_size": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "unused_javascript": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "unused_css_rules": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "render_blocking_resources": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        },
+        "redirects": {
+          "score": null,
+          "numericValue": null,
+          "displayValue": null
+        }
+      },
+      "top_bootup_scripts": [],
+      "top_unused_js": [],
+      "top_unused_css": [],
+      "render_blocking_items": [],
+      "largest_assets": [],
+      "seo_audits": []
+    }
+  ],
+  "onpage_audit": [
+    {
+      "requested_url": "https://podatlas.app/",
+      "final_url": "https://podatlas.app/",
+      "status_code": 200,
+      "task_status_code": 20000,
+      "_treg": {
+        "call_id": "8563b901a534456cb3e4640648dd426c",
+        "http_status": 200,
+        "charged_micro": 150,
+        "returncode": 0,
+        "stderr": null
+      },
+      "onpage_score": 97.07,
+      "size": 42618,
+      "encoded_size": 0,
+      "total_transfer_size": 0,
+      "broken_links": false,
+      "broken_resources": false,
+      "page_timing": {
+        "time_to_interactive": 20,
+        "dom_complete": 20,
+        "largest_contentful_paint": 0,
+        "first_input_delay": 0,
+        "connection_time": 7,
+        "time_to_secure_connection": 13,
+        "request_sent_time": 0,
+        "waiting_time": 0,
+        "download_time": 0,
+        "duration_time": 20,
+        "fetch_start": 0,
+        "fetch_end": 20
+      },
+      "meta": {
+        "title": "PodAtlas \u2014 Interactive Podcast World Map, Travel & History Podcasts",
+        "title_length": 67,
+        "description": "Interactive 3D Podcast World Map: pick any city to stream curated travel, history, food & culture podcasts with every book, restaurant, and landmark linked to its exact timestamp.",
+        "description_length": 179,
+        "canonical": "https://podatlas.app/",
+        "htags": {
+          "h1": [
+            "Spin the globe.\nHear the city."
+          ],
+          "h2": [
+            "Start Exploring (10 Cities)",
+            "Browse by Country (10)",
+            "Indexed Shows (18)"
+          ]
+        },
+        "internal_links_count": 34,
+        "external_links_count": 0,
+        "images_count": 0,
+        "scripts_count": 2,
+        "stylesheets_count": 0,
+        "content_plain_text_word_count": 148,
+        "social_media_tags": {
+          "og:site_name": "PodAtlas",
+          "og:title": "PodAtlas \u2014 Interactive Podcast World Map, Travel & History Podcasts",
+          "og:description": "Interactive 3D Podcast World Map: pick any city to stream curated travel, history, food & culture podcasts with every book, restaurant, and landmark linked to its exact timestamp.",
+          "og:type": "website",
+          "og:url": "https://podatlas.app/",
+          "og:image": "https://podatlas.app/og-image.jpg",
+          "og:image:width": "1200",
+          "og:image:height": "630",
+          "og:image:alt": "PodAtlas \u2014 Interactive 3D Podcast World Map",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "PodAtlas \u2014 Interactive Podcast World Map, Travel & History Podcasts",
+          "twitter:description": "Interactive 3D Podcast World Map: pick any city to stream curated travel, history, food & culture podcasts with every book, restaurant, and landmark linked to its exact timestamp.",
+          "twitter:image": "https://podatlas.app/og-image.jpg"
+        }
+      },
+      "checks": {
+        "no_content_encoding": false,
+        "high_loading_time": false,
+        "from_sitemap": false,
+        "is_redirect": false,
+        "is_4xx_code": false,
+        "is_5xx_code": false,
+        "is_broken": false,
+        "is_www": false,
+        "is_https": true,
+        "is_http": false,
+        "high_waiting_time": false,
+        "has_micromarkup": false,
+        "has_micromarkup_errors": false,
+        "no_doctype": false,
+        "has_html_doctype": true,
+        "canonical": true,
+        "no_encoding_meta_tag": false,
+        "no_h1_tag": false,
+        "https_to_http_links": false,
+        "size_greater_than_3mb": false,
+        "meta_charset_consistency": false,
+        "has_meta_refresh_redirect": false,
+        "has_render_blocking_resources": true,
+        "low_content_rate": true,
+        "high_content_rate": false,
+        "low_character_count": true,
+        "high_character_count": false,
+        "small_page_size": false,
+        "large_page_size": false,
+        "low_readability_rate": false,
+        "irrelevant_description": false,
+        "irrelevant_title": false,
+        "irrelevant_meta_keywords": false,
+        "title_too_long": true,
+        "has_meta_title": false,
+        "title_too_short": false,
+        "deprecated_html_tags": false,
+        "duplicate_meta_tags": false,
+        "duplicate_title_tag": false,
+        "no_image_alt": false,
+        "no_image_title": false,
+        "no_description": false,
+        "no_title": false,
+        "no_favicon": true,
+        "seo_friendly_url": true,
+        "flash": false,
+        "frame": false,
+        "lorem_ipsum": false,
+        "seo_friendly_url_characters_check": true,
+        "seo_friendly_url_dynamic_check": true,
+        "seo_friendly_url_keywords_check": true,
+        "seo_friendly_url_relative_length_check": true
+      }
+    },
+    {
+      "requested_url": "https://podatlas.app/city/kyoto-japan",
+      "final_url": "https://podatlas.app/city/kyoto-japan/",
+      "status_code": 200,
+      "task_status_code": 20000,
+      "_treg": {
+        "call_id": "e1d6f81464094eb8aa8a67a4cf629e2a",
+        "http_status": 200,
+        "charged_micro": 150,
+        "returncode": 0,
+        "stderr": null
+      },
+      "onpage_score": 97.44,
+      "size": 58135,
+      "encoded_size": 0,
+      "total_transfer_size": 0,
+      "broken_links": false,
+      "broken_resources": false,
+      "page_timing": {
+        "time_to_interactive": 20,
+        "dom_complete": 20,
+        "largest_contentful_paint": 0,
+        "first_input_delay": 0,
+        "connection_time": 7,
+        "time_to_secure_connection": 13,
+        "request_sent_time": 0,
+        "waiting_time": 0,
+        "download_time": 0,
+        "duration_time": 20,
+        "fetch_start": 0,
+        "fetch_end": 20
+      },
+      "meta": {
+        "title": "Best Podcasts & Books About Kyoto, Japan \u2014 Audio Map & Guide | PodAtlas",
+        "title_length": 71,
+        "description": "Listen to 3 curated podcasts about Kyoto, Japan, plus 3 mentioned books, 5 landmarks & gear, an interactive Story Map, and free RSS/KML trip exports. Former imperial capital packed with Zen gardens, Edo-era lore, and century-old ramen & matcha shops.",
+        "description_length": 250,
+        "canonical": "https://podatlas.app/city/kyoto-japan",
+        "htags": {
+          "h1": [
+            "Kyoto"
+          ],
+          "h2": [
+            "Walking the Tokaido: Kyoto at the Dawn of the Edo Era",
+            "Kyoto Beyond the Crowds: Backstreet Temples & Dawn Walks",
+            "Inside Kyoto\u2019s 400-Year-Old Tofu & Matcha Craft",
+            "Kyoto: A Cultural History",
+            "The Book of Tea",
+            "Old Kyoto: A Short Social History",
+            "Honen-in Temple",
+            "Gion Hanamikoji Street",
+            "Ippodo Tea Main Store",
+            "Nishiki Market",
+            "Peak Design Travel Backpack 30L"
+          ],
+          "h3": [
+            "Kyoto Trip Pack"
+          ]
+        },
+        "internal_links_count": 4,
+        "external_links_count": 15,
+        "images_count": 3,
+        "scripts_count": 2,
+        "stylesheets_count": 0,
+        "content_plain_text_word_count": 509,
+        "social_media_tags": {
+          "og:site_name": "PodAtlas",
+          "og:title": "Best Podcasts & Books About Kyoto, Japan \u2014 Audio Map & Guide | PodAtlas",
+          "og:description": "Listen to 3 curated podcasts about Kyoto, Japan, plus 3 mentioned books, 5 landmarks & gear, an interactive Story Map, and free RSS/KML trip exports. Former imperial capital packed with Zen gardens, Edo-era lore, and century-old ramen & matcha shops.",
+          "og:type": "website",
+          "og:url": "https://podatlas.app/city/kyoto-japan",
+          "og:image": "https://podatlas.app/og-image.jpg",
+          "og:image:width": "1200",
+          "og:image:height": "630",
+          "og:image:alt": "PodAtlas \u2014 Interactive 3D Podcast World Map",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Best Podcasts & Books About Kyoto, Japan \u2014 Audio Map & Guide | PodAtlas",
+          "twitter:description": "Listen to 3 curated podcasts about Kyoto, Japan, plus 3 mentioned books, 5 landmarks & gear, an interactive Story Map, and free RSS/KML trip exports. Former imperial capital packed with Zen gardens, Edo-era lore, and century-old ramen & matcha shops.",
+          "twitter:image": "https://podatlas.app/og-image.jpg"
+        }
+      },
+      "checks": {
+        "no_content_encoding": false,
+        "high_loading_time": false,
+        "from_sitemap": false,
+        "is_redirect": false,
+        "is_4xx_code": false,
+        "is_5xx_code": false,
+        "is_broken": false,
+        "is_www": false,
+        "is_https": true,
+        "is_http": false,
+        "high_waiting_time": false,
+        "has_micromarkup": false,
+        "has_micromarkup_errors": false,
+        "no_doctype": false,
+        "has_html_doctype": true,
+        "canonical": false,
+        "no_encoding_meta_tag": false,
+        "no_h1_tag": false,
+        "https_to_http_links": false,
+        "size_greater_than_3mb": false,
+        "meta_charset_consistency": false,
+        "has_meta_refresh_redirect": false,
+        "has_render_blocking_resources": false,
+        "low_content_rate": false,
+        "high_content_rate": false,
+        "low_character_count": false,
+        "high_character_count": false,
+        "small_page_size": false,
+        "large_page_size": false,
+        "low_readability_rate": false,
+        "irrelevant_description": false,
+        "irrelevant_title": false,
+        "irrelevant_meta_keywords": false,
+        "title_too_long": false,
+        "has_meta_title": false,
+        "title_too_short": false,
+        "deprecated_html_tags": false,
+        "duplicate_meta_tags": false,
+        "duplicate_title_tag": false,
+        "no_image_alt": false,
+        "no_image_title": false,
+        "no_description": false,
+        "no_title": false,
+        "no_favicon": false,
+        "seo_friendly_url": false,
+        "flash": false,
+        "frame": false,
+        "lorem_ipsum": false
+      }
+    },
+    {
+      "requested_url": "https://podatlas.app/country/japan",
+      "final_url": "https://podatlas.app/country/japan/",
+      "status_code": 200,
+      "task_status_code": 20000,
+      "_treg": {
+        "call_id": "0d6ed9ca2a954737845c236a9a8647e6",
+        "http_status": 200,
+        "charged_micro": 150,
+        "returncode": 0,
+        "stderr": null
+      },
+      "onpage_score": 97.44,
+      "size": 19316,
+      "encoded_size": 0,
+      "total_transfer_size": 0,
+      "broken_links": false,
+      "broken_resources": false,
+      "page_timing": {
+        "time_to_interactive": 23,
+        "dom_complete": 23,
+        "largest_contentful_paint": 0,
+        "first_input_delay": 0,
+        "connection_time": 7,
+        "time_to_secure_connection": 14,
+        "request_sent_time": 0,
+        "waiting_time": 0,
+        "download_time": 2,
+        "duration_time": 23,
+        "fetch_start": 0,
+        "fetch_end": 23
+      },
+      "meta": {
+        "title": "Best Podcasts & Books About Japan \u2014 Audio Map & Travel Guide | PodAtlas",
+        "title_length": 71,
+        "description": "Explore 3 curated podcasts about Japan, 3 books to read before visiting Japan, and 5 landmarks & gear across Kyoto.",
+        "description_length": 115,
+        "canonical": "https://podatlas.app/country/japan",
+        "htags": {
+          "h1": [
+            "Best Podcasts & Books About Japan"
+          ],
+          "h2": [
+            "Interactive City Maps in Japan",
+            "Curated Podcasts About Japan",
+            "Books to Read Before Visiting Japan",
+            "Landmarks, Restaurants & Gear Mentioned in Japan"
+          ],
+          "h3": [
+            "Kyoto",
+            "Walking the Tokaido: Kyoto at the Dawn of the Edo Era",
+            "Kyoto Beyond the Crowds: Backstreet Temples & Dawn Walks",
+            "Inside Kyoto\u2019s 400-Year-Old Tofu & Matcha Craft",
+            "Kyoto: A Cultural History",
+            "The Book of Tea",
+            "Old Kyoto: A Short Social History",
+            "Honen-in Temple",
+            "Gion Hanamikoji Street",
+            "Ippodo Tea Main Store",
+            "Nishiki Market",
+            "Peak Design Travel Backpack 30L"
+          ]
+        },
+        "internal_links_count": 6,
+        "external_links_count": 15,
+        "images_count": 0,
+        "scripts_count": 1,
+        "stylesheets_count": 0,
+        "content_plain_text_word_count": 302,
+        "social_media_tags": {
+          "og:site_name": "PodAtlas",
+          "og:title": "Best Podcasts & Books About Japan \u2014 Audio Map & Travel Guide | PodAtlas",
+          "og:description": "Explore 3 curated podcasts about Japan, 3 books to read before visiting Japan, and 5 landmarks & gear across Kyoto.",
+          "og:type": "website",
+          "og:url": "https://podatlas.app/country/japan",
+          "og:image": "https://podatlas.app/og-image.jpg",
+          "og:image:width": "1200",
+          "og:image:height": "630",
+          "og:image:alt": "PodAtlas \u2014 Interactive 3D Podcast World Map",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Best Podcasts & Books About Japan \u2014 Audio Map & Travel Guide | PodAtlas",
+          "twitter:description": "Explore 3 curated podcasts about Japan, 3 books to read before visiting Japan, and 5 landmarks & gear across Kyoto.",
+          "twitter:image": "https://podatlas.app/og-image.jpg"
+        }
+      },
+      "checks": {
+        "no_content_encoding": false,
+        "high_loading_time": false,
+        "from_sitemap": false,
+        "is_redirect": false,
+        "is_4xx_code": false,
+        "is_5xx_code": false,
+        "is_broken": false,
+        "is_www": false,
+        "is_https": true,
+        "is_http": false,
+        "high_waiting_time": false,
+        "has_micromarkup": false,
+        "has_micromarkup_errors": false,
+        "no_doctype": false,
+        "has_html_doctype": true,
+        "canonical": false,
+        "no_encoding_meta_tag": false,
+        "no_h1_tag": false,
+        "https_to_http_links": false,
+        "size_greater_than_3mb": false,
+        "meta_charset_consistency": false,
+        "has_meta_refresh_redirect": false,
+        "has_render_blocking_resources": false,
+        "low_content_rate": false,
+        "high_content_rate": false,
+        "low_character_count": false,
+        "high_character_count": false,
+        "small_page_size": false,
+        "large_page_size": false,
+        "low_readability_rate": false,
+        "irrelevant_description": false,
+        "irrelevant_title": false,
+        "irrelevant_meta_keywords": false,
+        "title_too_long": false,
+        "has_meta_title": false,
+        "title_too_short": false,
+        "deprecated_html_tags": false,
+        "duplicate_meta_tags": false,
+        "duplicate_title_tag": false,
+        "no_image_alt": false,
+        "no_image_title": false,
+        "no_description": false,
+        "no_title": false,
+        "no_favicon": false,
+        "seo_friendly_url": false,
+        "flash": false,
+        "frame": false,
+        "lorem_ipsum": false
+      }
+    },
+    {
+      "requested_url": "https://podatlas.app/show/amateur-traveler",
+      "final_url": "https://podatlas.app/show/amateur-traveler/",
+      "status_code": 200,
+      "task_status_code": 20000,
+      "_treg": {
+        "call_id": "779e42a9a0dd4078b8857ffe48afb3fc",
+        "http_status": 200,
+        "charged_micro": 150,
+        "returncode": 0,
+        "stderr": null
+      },
+      "onpage_score": 97.44,
+      "size": 10798,
+      "encoded_size": 0,
+      "total_transfer_size": 0,
+      "broken_links": false,
+      "broken_resources": false,
+      "page_timing": {
+        "time_to_interactive": 20,
+        "dom_complete": 20,
+        "largest_contentful_paint": 0,
+        "first_input_delay": 0,
+        "connection_time": 7,
+        "time_to_secure_connection": 13,
+        "request_sent_time": 0,
+        "waiting_time": 0,
+        "download_time": 0,
+        "duration_time": 20,
+        "fetch_start": 0,
+        "fetch_end": 20
+      },
+      "meta": {
+        "title": "Amateur Traveler \u2014 Every City, Book & Place Mentioned | PodAtlas",
+        "title_length": 64,
+        "description": "Interactive index of Amateur Traveler on PodAtlas: 1 mapped episodes across Lisbon, plus 1 books and 3 landmarks & gear with timestamps.",
+        "description_length": 136,
+        "canonical": "https://podatlas.app/show/amateur-traveler",
+        "htags": {
+          "h1": [
+            "Amateur Traveler"
+          ],
+          "h2": [
+            "Cities Covered by Amateur Traveler",
+            "Mapped Episodes (1)",
+            "Books Mentioned on Amateur Traveler",
+            "Places & Gear Mentioned on Amateur Traveler"
+          ],
+          "h3": [
+            "4 Perfect Days in Lisbon & Sintra Without Tourist Traps",
+            "The Year of the Death of Ricardo Reis",
+            "Carmo Convent Ruins",
+            "Grip-Sole Walking Shoes",
+            "Ponto Final"
+          ]
+        },
+        "internal_links_count": 4,
+        "external_links_count": 5,
+        "images_count": 0,
+        "scripts_count": 1,
+        "stylesheets_count": 0,
+        "content_plain_text_word_count": 156,
+        "social_media_tags": {
+          "og:site_name": "PodAtlas",
+          "og:title": "Amateur Traveler \u2014 Every City, Book & Place Mentioned | PodAtlas",
+          "og:description": "Interactive index of Amateur Traveler on PodAtlas: 1 mapped episodes across Lisbon, plus 1 books and 3 landmarks & gear with timestamps.",
+          "og:type": "website",
+          "og:url": "https://podatlas.app/show/amateur-traveler",
+          "og:image": "https://podatlas.app/og-image.jpg",
+          "og:image:width": "1200",
+          "og:image:height": "630",
+          "og:image:alt": "PodAtlas \u2014 Interactive 3D Podcast World Map",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Amateur Traveler \u2014 Every City, Book & Place Mentioned | PodAtlas",
+          "twitter:description": "Interactive index of Amateur Traveler on PodAtlas: 1 mapped episodes across Lisbon, plus 1 books and 3 landmarks & gear with timestamps.",
+          "twitter:image": "https://podatlas.app/og-image.jpg"
+        }
+      },
+      "checks": {
+        "no_content_encoding": false,
+        "high_loading_time": false,
+        "from_sitemap": false,
+        "is_redirect": false,
+        "is_4xx_code": false,
+        "is_5xx_code": false,
+        "is_broken": false,
+        "is_www": false,
+        "is_https": true,
+        "is_http": false,
+        "high_waiting_time": false,
+        "has_micromarkup": false,
+        "has_micromarkup_errors": false,
+        "no_doctype": false,
+        "has_html_doctype": true,
+        "canonical": false,
+        "no_encoding_meta_tag": false,
+        "no_h1_tag": false,
+        "https_to_http_links": false,
+        "size_greater_than_3mb": false,
+        "meta_charset_consistency": false,
+        "has_meta_refresh_redirect": false,
+        "has_render_blocking_resources": false,
+        "low_content_rate": false,
+        "high_content_rate": false,
+        "low_character_count": false,
+        "high_character_count": false,
+        "small_page_size": false,
+        "large_page_size": false,
+        "low_readability_rate": false,
+        "irrelevant_description": false,
+        "irrelevant_title": false,
+        "irrelevant_meta_keywords": false,
+        "title_too_long": false,
+        "has_meta_title": false,
+        "title_too_short": false,
+        "deprecated_html_tags": false,
+        "duplicate_meta_tags": false,
+        "duplicate_title_tag": false,
+        "no_image_alt": false,
+        "no_image_title": false,
+        "no_description": false,
+        "no_title": false,
+        "no_favicon": false,
+        "seo_friendly_url": false,
+        "flash": false,
+        "frame": false,
+        "lorem_ipsum": false
+      }
+    }
+  ]
+}

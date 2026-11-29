@@ -1,0 +1,1864 @@
+{
+  "job": "02-paa-ai-overview-mining",
+  "executed_at_utc": "2026-11-29",
+  "total_charged_micro": 12900,
+  "total_charged_usd": 0.0129,
+  "queries": [
+    {
+      "query": "podcasts about rome",
+      "cloro_treg": {
+        "call_id": "275b139af2f3418a98f253882560a093",
+        "http_status": 200,
+        "charged_micro": 2000,
+        "returncode": 0,
+        "stderr": null
+      },
+      "litescrape_treg": {
+        "call_id": "75ecf717d4804677a440b2330a182468",
+        "http_status": 200,
+        "charged_micro": 150,
+        "returncode": 0,
+        "stderr": null
+      },
+      "fallback_treg": null,
+      "organic_top_10": [
+        {
+          "position": 1,
+          "title": "The History of Rome - Podcast",
+          "link": "https://podcasts.apple.com/us/podcast/the-history-of-rome/id261654474",
+          "displayedLink": "https://podcasts.apple.com > podcast > the-history-of-ro...",
+          "snippet": "A weekly podcast tracing the history of the Roman Empire, beginning with Aeneas's arrival in Italy and ending with the exile of Romulus Augustulus,"
+        },
+        {
+          "position": 2,
+          "title": "What is the best podcast for the History of the Roman ...",
+          "link": "https://www.reddit.com/r/podcasts/comments/15gxevp/what_is_the_best_podcast_for_the_history_of_the/",
+          "displayedLink": "www.reddit.com",
+          "snippet": "The History of Rome by Mike Duncan is GOAT. covers the entirety of Roman history, from Romus and Remus to Romulus Augustus, by Nick Holmes. The ..."
+        },
+        {
+          "position": 3,
+          "title": "The History of Rome | Listen to the Podcast on Spotify",
+          "link": "https://open.spotify.com/show/6wiEd40oPbQ9UK1rSpIy8I",
+          "displayedLink": "https://open.spotify.com > show",
+          "snippet": "A weekly podcast tracing the rise, decline and fall of the Roman Empire. Today we will hear the mythical origin story of Rome and compare it with modern ..."
+        },
+        {
+          "position": 4,
+          "title": "Listen up! 5 Fascinating Podcasts on Ancient Rome",
+          "link": "https://www.walksofitaly.com/blog/art-culture/podcasts-ancient-rome",
+          "displayedLink": "https://www.walksofitaly.com > blog > art-culture > podc...",
+          "snippet": "Listen up! 5 Fascinating Podcasts on Ancient Rome \u00b7 The History of Rome Podcast \u00b7 The Fall of Rome Podcast \u00b7 The Partial Historians Podcast ..."
+        },
+        {
+          "position": 5,
+          "title": "The History of Rome (podcast)",
+          "link": "https://en.wikipedia.org/wiki/The_History_of_Rome_(podcast)",
+          "displayedLink": "https://en.wikipedia.org > wiki > The_History_of_Rome...",
+          "snippet": "The History of Rome, often abbreviated THoR, was a podcast created by Mike Duncan which aired between 2007 and 2012. THoR covers the time period from the ..."
+        },
+        {
+          "position": 6,
+          "title": "22 Best Roman History Podcasts to Listen to in 2026",
+          "link": "https://podcast.feedspot.com/roman_history_podcasts/",
+          "displayedLink": "https://podcast.feedspot.com > roman_history_podcasts",
+          "snippet": "1. The History of Byzantium \u00b7 2. Emperors of Rome \u00b7 3. Life Of Caesar \u00b7 4. Roman Emperors: Totalus Rankium \u00b7 5. When in Rome \u00b7 6. Cost of Glory \u00b7 7. Ancient Lives ..."
+        },
+        {
+          "position": 7,
+          "title": "An Audio Guide to Ancient Rome - Companion site to the ...",
+          "link": "http://rome-podcast.com/",
+          "displayedLink": "http://rome-podcast.com",
+          "snippet": "Each episode in this series gives you the history and a short tour of a site in the eternal city in the hope that you can make the most of your visit."
+        }
+      ],
+      "people_also_ask": [
+        {
+          "question": "What is the best podcast about ancient Rome?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "At what age did Roman girls usually marry?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What did Romans call blacks?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "Is there a podcast about the fall of Rome?",
+          "type": "AIOVERVIEW"
+        }
+      ],
+      "related_searches": [
+        {
+          "query": "Mike Duncan",
+          "link": "https://www.google.com/search?sca_esv=d836f8b3046f79ed&gl=us&hl=en&sxsrf=AKL5yDhW0_z8PPW5LBBK3Aa2hcXNRgw0fA:1795925762690&q=Mike+Duncan&sa=X&ved=2ahUKEwiH5YLpqKyYAxV9Nd4AHe4bJ2oQ1QJ6BAhFEAE"
+        },
+        {
+          "query": "History of Rome podcast",
+          "link": "https://www.google.com/search?sca_esv=d836f8b3046f79ed&gl=us&hl=en&sxsrf=AKL5yDhW0_z8PPW5LBBK3Aa2hcXNRgw0fA:1795925762690&q=History+of+Rome+podcast&sa=X&ved=2ahUKEwiH5YLpqKyYAxV9Nd4AHe4bJ2oQ1QJ6BAhWEAE"
+        },
+        {
+          "query": "Best Roman history podcast",
+          "link": "https://www.google.com/search?sca_esv=d836f8b3046f79ed&gl=us&hl=en&sxsrf=AKL5yDhW0_z8PPW5LBBK3Aa2hcXNRgw0fA:1795925762690&q=Best+Roman+history+podcast&sa=X&ved=2ahUKEwiH5YLpqKyYAxV9Nd4AHe4bJ2oQ1QJ6BAhTEAE"
+        },
+        {
+          "query": "History of Rome podcast Mike Duncan",
+          "link": "https://www.google.com/search?sca_esv=d836f8b3046f79ed&gl=us&hl=en&sxsrf=AKL5yDhW0_z8PPW5LBBK3Aa2hcXNRgw0fA:1795925762690&q=History+of+Rome+podcast+Mike+Duncan&sa=X&ved=2ahUKEwiH5YLpqKyYAxV9Nd4AHe4bJ2oQ1QJ6BAhSEAE"
+        },
+        {
+          "query": "History of Rome podcast maps",
+          "link": "https://www.google.com/search?sca_esv=d836f8b3046f79ed&gl=us&hl=en&sxsrf=AKL5yDhW0_z8PPW5LBBK3Aa2hcXNRgw0fA:1795925762690&q=History+of+Rome+podcast+maps&sa=X&ved=2ahUKEwiH5YLpqKyYAxV9Nd4AHe4bJ2oQ1QJ6BAhQEAE"
+        },
+        {
+          "query": "History of Rome podcast spotify",
+          "link": "https://www.google.com/search?sca_esv=d836f8b3046f79ed&gl=us&hl=en&sxsrf=AKL5yDhW0_z8PPW5LBBK3Aa2hcXNRgw0fA:1795925762690&q=History+of+Rome+podcast+spotify&sa=X&ved=2ahUKEwiH5YLpqKyYAxV9Nd4AHe4bJ2oQ1QJ6BAhNEAE"
+        },
+        {
+          "query": "The history of Rome podcast website",
+          "link": "https://www.google.com/search?sca_esv=d836f8b3046f79ed&gl=us&hl=en&sxsrf=AKL5yDhW0_z8PPW5LBBK3Aa2hcXNRgw0fA:1795925762690&q=The+history+of+Rome+podcast+website&sa=X&ved=2ahUKEwiH5YLpqKyYAxV9Nd4AHe4bJ2oQ1QJ6BAhKEAE"
+        },
+        {
+          "query": "History of Rome podcast transcripts",
+          "link": "https://www.google.com/search?sca_esv=d836f8b3046f79ed&gl=us&hl=en&sxsrf=AKL5yDhW0_z8PPW5LBBK3Aa2hcXNRgw0fA:1795925762690&q=History+of+Rome+podcast+transcripts&sa=X&ved=2ahUKEwiH5YLpqKyYAxV9Nd4AHe4bJ2oQ1QJ6BAhHEAE"
+        }
+      ],
+      "ai_overview_source": "litescrape",
+      "ai_overview_state": "served",
+      "ai_overview": {
+        "text_blocks": [
+          {
+            "type": "paragraph",
+            "snippet": "The most popular podcast on the subject is [Highlight start] The History of Rome by Mike Duncan [Highlight end] , which traces Rome from its mythological origins to the fall of the Western Roman Empire across nearly 200 episodes.",
+            "snippet_highlighted_words": [
+              "[Highlight start] The History of Rome by Mike Duncan [Highlight end]"
+            ],
+            "reference_indexes": [
+              4,
+              5
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "Top Rome Podcasts"
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "title": "The History of Rome",
+                "link": "https://podcasts.apple.com/us/podcast/the-history-of-rome/id261654474",
+                "snippet": "(Mike Duncan): A completed series of roughly 180\u2013193 episodes covering the Roman Kingdom, Republic, and Western Empire. It is available on Apple Podcasts and Spotify. There is a consensus on Reddit that it offers accessible, in-depth coverage of Roman history.",
+                "reference_indexes": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "title": "The Fall of Rome Podcast",
+                "link": "https://podcasts.apple.com/us/podcast/the-fall-of-rome-podcast/id1141563910",
+                "snippet": "(Patrick Wyman): A 35-episode series on Apple Podcasts that examines the empire's collapse using history, climate science, genetics, and network models.",
+                "reference_indexes": [
+                  1
+                ]
+              },
+              {
+                "title": "In Our Time \u2013 Ancient Rome",
+                "link": "https://www.bbc.co.uk/programmes/p01hb0h8",
+                "snippet": "(BBC Radio 4): An archive of discussion episodes covering emperors, conflicts, and Roman literature.",
+                "reference_indexes": [
+                  2
+                ]
+              },
+              {
+                "title": "An Audio Guide to Ancient Rome",
+                "link": "http://rome-podcast.com/",
+                "snippet": "Short site-focused episodes designed for exploring monuments in Rome.",
+                "reference_indexes": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "snippet": "Watch this episode to start from the beginning of Mike Duncan's series on Rome's early kings:"
+          },
+          {
+            "type": "paragraph",
+            "snippet": "Are you looking for a chronological full-history series , a deep dive into the empire's collapse , or site guides for a trip to Rome ?"
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "link": "https://podcasts.apple.com/us/podcast/the-history-of-rome/id261654474",
+                "snippet": "Apple Podcasts The History of Rome - Podcast - Apple Podcasts Podcast: The History of Rome by Mike Duncan (4.8 rating, 12K reviews, 193 episodes, clean rating). Overview: Completed weekly seri..."
+              },
+              {
+                "link": "https://www.reddit.com/r/podcasts/comments/15gxevp/what_is_the_best_podcast_for_the_history_of_the/",
+                "snippet": "Reddit \u00b7 r/podcasts What is the best podcast for the History of the Roman Empire? Recommended Podcast: Mike Duncan's 'The History of Rome' podcast is highly recommended for its in-depth and accessible coverage of..."
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "title": "The Fall of Rome Podcast - Podcast - Apple Podcasts",
+            "link": "https://podcasts.apple.com/us/podcast/the-fall-of-rome-podcast/id1141563910",
+            "index": 1,
+            "snippet": "Podcast: The Fall of Rome Podcast by Patrick Wyman / Wondery (4.8 rating, 35 episodes, History series). Topics: Barbarians, politi...",
+            "source": "Apple Podcasts"
+          },
+          {
+            "title": "BBC Radio 4 - In Our Time, Ancient Rome",
+            "link": "https://www.bbc.co.uk/programmes/p01hb0h8",
+            "index": 2,
+            "snippet": "BBC Radio 4 In Our Time Ancient Rome Archive Episodes: Emperors and Rulers: Julian the Apostate, Tiberius, Marcus Aurelius, Nero, ...",
+            "source": "BBC"
+          },
+          {
+            "title": "An Audio Guide to Ancient Rome",
+            "link": "http://rome-podcast.com/",
+            "index": 3,
+            "snippet": "# An Audio Guide to Ancient Rome * Episode 27: The Circus Maximus Posted on August 27, 2020 April 4, 2021 by romapodcast Transcrip...",
+            "source": "An Audio Guide to Ancient Rome"
+          },
+          {
+            "title": "The History of Rome - Podcast - Apple Podcasts",
+            "link": "https://podcasts.apple.com/us/podcast/the-history-of-rome/id261654474",
+            "index": 4,
+            "snippet": "Podcast: The History of Rome by Mike Duncan (4.8 rating, 12K reviews, 193 episodes, clean rating). Overview: Completed weekly seri...",
+            "source": "Apple Podcasts"
+          },
+          {
+            "title": "The History of Rome (podcast) - Wikipedia",
+            "link": "https://en.wikipedia.org/wiki/The_History_of_Rome_(podcast)",
+            "index": 5,
+            "snippet": "# The History of Rome (podcast) Not to be confused with History of Rome. The History of Rome, often abbreviated THoR, was a podcas...",
+            "source": "Wikipedia"
+          },
+          {
+            "title": "What is the best podcast for the History of the Roman Empire?",
+            "link": "https://www.reddit.com/r/podcasts/comments/15gxevp/what_is_the_best_podcast_for_the_history_of_the/",
+            "index": 6,
+            "snippet": "Recommended Podcast: Mike Duncan's 'The History of Rome' podcast is highly recommended for its in-depth and accessible coverage of...",
+            "source": "Reddit"
+          },
+          {
+            "title": "The History of Rome | Podcast on Spotify",
+            "link": "https://open.spotify.com/show/6wiEd40oPbQ9UK1rSpIy8I",
+            "index": 7,
+            "snippet": "Podcast: The History of Rome by Mike Duncan tracing empire rise and fall. Mythology & Kingdom: Covers Romulus and Remus, founding ...",
+            "source": "Spotify"
+          }
+        ]
+      }
+    },
+    {
+      "query": "podcasts about japan",
+      "cloro_treg": {
+        "call_id": "755fa81c41094c89a6e0a072dbcd5338",
+        "http_status": 200,
+        "charged_micro": 2000,
+        "returncode": 0,
+        "stderr": null
+      },
+      "litescrape_treg": {
+        "call_id": "35f0c39e538c44db8c0648c44aef8f9f",
+        "http_status": 200,
+        "charged_micro": 150,
+        "returncode": 0,
+        "stderr": null
+      },
+      "fallback_treg": null,
+      "organic_top_10": [
+        {
+          "position": 1,
+          "title": "The Very Best Podcasts about Japan in 2026",
+          "link": "https://www.disruptingjapan.com/the-best-podcasts-about-japan/",
+          "displayedLink": "https://www.disruptingjapan.com > Articles",
+          "snippet": "Podcasting has taken off in Japan. Quality varies, of course, so I put together a list of the very best podcasts being made about Japan today."
+        },
+        {
+          "position": 2,
+          "title": "History of Japan - Podcast",
+          "link": "https://podcasts.apple.com/us/podcast/history-of-japan/id635736811",
+          "displayedLink": "https://podcasts.apple.com > podcast > history-of-japan",
+          "snippet": "This podcast, assembled by a former PhD student in History at the University of Washington, covers the entire span of Japanese history."
+        },
+        {
+          "position": 3,
+          "title": "podcasts about japan and japanese culture?",
+          "link": "https://www.reddit.com/r/podcasts/comments/1c4irrg/podcasts_about_japan_and_japanese_culture/",
+          "displayedLink": "www.reddit.com",
+          "snippet": "when i say \u201cculture\u201d i mean anything from old mythology/folkrore to pop culture (films, anime, music, literature etc), food and japanese society in ..."
+        },
+        {
+          "position": 4,
+          "title": "History of Japan | Listen to the Podcast on Spotify",
+          "link": "https://open.spotify.com/show/2LBtupamjjiWOib3UtlNLA",
+          "displayedLink": "https://open.spotify.com > show",
+          "snippet": "This podcast, assembled by a former PhD student in History at the University of Washington, covers the entire span of Japanese history."
+        },
+        {
+          "position": 5,
+          "title": "Sightseeing Japan Podcast",
+          "link": "https://www.sightseeingjapanpodcast.com/",
+          "displayedLink": "https://www.sightseeingjapanpodcast.com",
+          "snippet": "Welcome to Sightseeing Japan! Join hosts Jason Nieling and Paul Bresin as they explore the land of the rising sun. New podcast episodes are released every ..."
+        },
+        {
+          "position": 6,
+          "title": "Uncanny Japan Podcast",
+          "link": "https://uncannyjapan.com/",
+          "displayedLink": "https://uncannyjapan.com",
+          "snippet": "Exploring all that is weird from Japan\u2014strange superstitions, folktales, cultural oddities, and interesting language quirks."
+        },
+        {
+          "position": 7,
+          "title": "87 Best Japan Podcasts to Listen to in 2026",
+          "link": "https://podcast.feedspot.com/japan_podcasts/",
+          "displayedLink": "https://podcast.feedspot.com > japan_podcasts",
+          "snippet": "Japan Podcasts \u00b7 1. Abroad in Japan \u00b7 2. History of Japan \u00b7 3. 8-4 Play \u00b7 4. Kowabana: 'True' Japanese scary stories from around the internet \u00b7 5. Uncanny Japan."
+        },
+        {
+          "position": 8,
+          "title": "A History of Japan - Podcast",
+          "link": "https://ahistoryofjapan.com/",
+          "displayedLink": "https://ahistoryofjapan.com > Season 16",
+          "snippet": "This final regular episode of the podcast features the politics, economics, and cultural developments of 1980s Japan as the Sh\u014dwa Period came to a close in 1989 ..."
+        },
+        {
+          "position": 9,
+          "title": "25 Things Nobody Tells You Before Visiting Japan ...",
+          "link": "https://www.youtube.com/watch?v=S0ManehN0dc",
+          "displayedLink": "www.youtube.com",
+          "snippet": "Is Japan Getting Better or Worse? \u00b7 I Woke Up at 5am for Japan's Biggest Morning Market \u00b7 The Stressful Side of Japan Travel Nobody Warns You ..."
+        }
+      ],
+      "people_also_ask": [
+        {
+          "question": "What are the most popular podcasts in Japan?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What was Japan called before Japan?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What podcasts can I listen to to learn Japanese?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What are the best documentaries about Japan?",
+          "type": "AIOVERVIEW"
+        }
+      ],
+      "related_searches": [
+        {
+          "query": "Podcasts about japan reddit",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDh1QZg-mZ3tETwPnYGLU1KTdK-iSw:1795925770355&q=Podcasts+about+japan+reddit&sa=X&ved=2ahUKEwiVyNbsqKyYAxWcUUEAHVdUNYQQ1QJ6BAhCEAE"
+        },
+        {
+          "query": "Spotify podcasts about japan",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDh1QZg-mZ3tETwPnYGLU1KTdK-iSw:1795925770355&q=Spotify+podcasts+about+japan&sa=X&ved=2ahUKEwiVyNbsqKyYAxWcUUEAHVdUNYQQ1QJ6BAhDEAE"
+        },
+        {
+          "query": "Best podcasts about japan",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDh1QZg-mZ3tETwPnYGLU1KTdK-iSw:1795925770355&q=Best+podcasts+about+japan&sa=X&ved=2ahUKEwiVyNbsqKyYAxWcUUEAHVdUNYQQ1QJ6BAhGEAE"
+        },
+        {
+          "query": "Podcasts about Japan Travel",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDh1QZg-mZ3tETwPnYGLU1KTdK-iSw:1795925770355&q=Podcasts+about+Japan+Travel&sa=X&ved=2ahUKEwiVyNbsqKyYAxWcUUEAHVdUNYQQ1QJ6BAhHEAE"
+        },
+        {
+          "query": "Podcasts about Japanese history",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDh1QZg-mZ3tETwPnYGLU1KTdK-iSw:1795925770355&q=Podcasts+about+Japanese+history&sa=X&ved=2ahUKEwiVyNbsqKyYAxWcUUEAHVdUNYQQ1QJ6BAhIEAE"
+        },
+        {
+          "query": "Native Japanese podcasts",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDh1QZg-mZ3tETwPnYGLU1KTdK-iSw:1795925770355&q=Native+Japanese+podcasts&sa=X&ved=2ahUKEwiVyNbsqKyYAxWcUUEAHVdUNYQQ1QJ6BAhJEAE"
+        },
+        {
+          "query": "Abroad in Japan podcast",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDh1QZg-mZ3tETwPnYGLU1KTdK-iSw:1795925770355&q=Abroad+in+Japan+podcast&sa=X&ved=2ahUKEwiVyNbsqKyYAxWcUUEAHVdUNYQQ1QJ6BAhKEAE"
+        },
+        {
+          "query": "Uncanny Japan podcast",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDh1QZg-mZ3tETwPnYGLU1KTdK-iSw:1795925770355&q=Uncanny+Japan+podcast&sa=X&ved=2ahUKEwiVyNbsqKyYAxWcUUEAHVdUNYQQ1QJ6BAhBEAE"
+        }
+      ],
+      "ai_overview_source": "litescrape",
+      "ai_overview_state": "served",
+      "ai_overview": {
+        "text_blocks": [
+          {
+            "type": "paragraph",
+            "snippet": "Great podcasts about Japan span history, culture, folklore, language learning, and life in the country . Below are standout options by topic.",
+            "reference_indexes": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "History & Society"
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "title": "History of Japan :",
+                "link": "https://podcasts.apple.com/us/podcast/history-of-japan/id635736811",
+                "snippet": "Covers Japanese history from prehistoric times to the modern day in weekly episodes."
+              },
+              {
+                "title": "Samurai Archives Japanese History Podcast:",
+                "snippet": "Examines historical events, analysis, and societal influence."
+              },
+              {
+                "title": "The Ikigai Podcast:",
+                "link": "https://podcasts.apple.com/us/podcast/history-of-japan/id635736811",
+                "snippet": "Explores ikigai , wellbeing, leadership, and Japanese concepts through interviews.",
+                "reference_indexes": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "Culture, Folklore & Daily Life"
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "title": "Sightseeing Japan Podcast:",
+                "snippet": "Dives into culture, food, history, and traditions, including Ainu culture and Shinto ."
+              },
+              {
+                "title": "Uncanny Japan:",
+                "snippet": "Focuses on creepy folklore, myths, superstitions, and language."
+              },
+              {
+                "title": "Japan Eats:",
+                "snippet": "Explores Japanese food culture."
+              },
+              {
+                "title": "Tokyo Podcast:",
+                "snippet": "Covers living, working, and traveling in Japan."
+              },
+              {
+                "title": "Abroad in Japan:",
+                "link": "https://uncannyjapan.com/",
+                "snippet": "Shares humor and everyday observations about living in Japan.",
+                "reference_indexes": [
+                  2,
+                  3,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "snippet": "On r/podcasts , there is a consensus recommending shows like Uncanny Japan and Deep in Japan for exploring Japanese culture, though opinions on specific hosts vary. For broader directories, Disrupting Japan also lists shows covering startups, language learning, and lifestyle.",
+            "reference_indexes": [
+              1,
+              7
+            ]
+          },
+          {
+            "type": "paragraph",
+            "snippet": "Watch these episodes for travel insights, historical context, and perspectives on living in Japan:"
+          },
+          {
+            "type": "paragraph",
+            "snippet": "If you tell me what you're most interested in\u2014such as history , folklore , food , travel , or learning Japanese \u2014I can narrow down the best picks for you."
+          }
+        ],
+        "references": [
+          {
+            "title": "The Very Best Podcasts about Japan in 2026",
+            "link": "https://www.disruptingjapan.com/the-best-podcasts-about-japan/",
+            "index": 1,
+            "snippet": "Japan Innovation & Startup: Disrupting Japan (startups, venture capital, innovation); Coral Capital (VCs, founders, Japanese/Weste...",
+            "source": "Disrupting Japan"
+          },
+          {
+            "title": "Uncanny Japan Podcast",
+            "link": "https://uncannyjapan.com/",
+            "index": 2,
+            "snippet": "Uncanny Japan Podcast episodes covering Japanese myths, folktales, folklore, and language: Ep. 202: The Disturbing and Terrifying ...",
+            "source": "Uncanny Japan Podcast"
+          },
+          {
+            "title": "A Podcast About Living And Working In Japan - Tokyo Podcast",
+            "link": "https://tokyo-podcast.com/",
+            "index": 3,
+            "snippet": "Tokyo Podcast: Living and working in Japan, hosted by Anthony Joh. Episode Focus: Can You Live, Work Or Travel In Japan Without Sp...",
+            "source": "Tokyo Podcast"
+          },
+          {
+            "title": "History of Japan - Podcast - Apple Podcasts",
+            "link": "https://podcasts.apple.com/us/podcast/history-of-japan/id635736811",
+            "index": 4,
+            "snippet": "# History of Japan This podcast, assembled by a former PhD student in History at the University of Washington, covers the entire s...",
+            "source": "Apple Podcasts"
+          },
+          {
+            "title": "The Ikigai Podcast - Exploring What Ikigai Means To Japanese",
+            "link": "https://ikigaitribe.com/podcasts/",
+            "index": 5,
+            "snippet": "The Ikigai Podcast: Explores what ikigai means to the Japanese through interviews. Kokorozashi: Personal mission unifying passions...",
+            "source": "Ikigai Tribe"
+          },
+          {
+            "title": "Sightseeing Japan Podcast",
+            "link": "https://www.sightseeingjapanpodcast.com/",
+            "index": 6,
+            "snippet": "# Sightseeing Japan Podcast 171. The Ainu October 05, 2026 by Jason Nieling in Culture Ainu necklaces at the Hakodate City Museum ...",
+            "source": "Sightseeing Japan Podcast"
+          },
+          {
+            "title": "podcasts about japan and japanese culture? - Reddit",
+            "link": "https://www.reddit.com/r/podcasts/comments/1c4irrg/podcasts_about_japan_and_japanese_culture/",
+            "index": 7,
+            "snippet": "Recommended Podcasts: Several podcasts are recommended for learning about Japan and Japanese culture, including The History of Jap...",
+            "source": "Reddit"
+          },
+          {
+            "title": "Why Not to Live in Japan's Countryside | @AbroadinJapan #251",
+            "link": "https://www.youtube.com/watch?v=rZXhbAI1kr4",
+            "index": 8,
+            "snippet": "it'll be quite heartwarming. and and good. but it could also be a disaster. so could be fun either way wow hello and welcome to th...",
+            "source": "www.youtube.com"
+          }
+        ]
+      }
+    },
+    {
+      "query": "podcasts about india",
+      "cloro_treg": {
+        "call_id": "468b76fa2b064182b27659c4042e972a",
+        "http_status": 200,
+        "charged_micro": 2000,
+        "returncode": 0,
+        "stderr": null
+      },
+      "litescrape_treg": {
+        "call_id": "89c737e821204cb29a1aee92a7e122d4",
+        "http_status": 200,
+        "charged_micro": 150,
+        "returncode": 0,
+        "stderr": null
+      },
+      "fallback_treg": null,
+      "organic_top_10": [
+        {
+          "position": 1,
+          "title": "The History of India Podcast",
+          "link": "https://open.spotify.com/show/4hCiisdImoP3csky5i13zE",
+          "displayedLink": "https://open.spotify.com > show",
+          "snippet": "Listen to The History of India Podcast on Spotify. A light weekly podcast covering the history of India, from 6th century B.C. onwards. 16 great houses of ..."
+        },
+        {
+          "position": 2,
+          "title": "Best Indian history podcast for English speakers?",
+          "link": "https://www.reddit.com/r/IndianHistory/comments/1c822om/best_indian_history_podcast_for_english_speakers/",
+          "displayedLink": "www.reddit.com",
+          "snippet": "I am going to visit northern India in half a year, and I would like to know more about the history of the country. I love podcasts, but find it hard ..."
+        },
+        {
+          "position": 3,
+          "title": "The History of India Podcast",
+          "link": "https://podcasts.apple.com/za/podcast/the-history-of-india-podcast/id1041684187",
+          "displayedLink": "https://podcasts.apple.com > podcast > the-history-of-in...",
+          "snippet": "A light weekly podcast covering the history of India, from 6th century B.C. People are stranded all across India. we meet some of the bogeymen of ancient India;"
+        },
+        {
+          "position": 4,
+          "title": "India: 5000 Years of History on the Subcontinent",
+          "link": "https://press.princeton.edu/ideas/ideas-podcast-india-5000-years-of-history-on-the-subcontinent?srsltid=AY6E962OVA9KWlNvh6oneccTAn72mZQREDcnLYahr6cpkv1FTnrSJOH2",
+          "displayedLink": "https://press.princeton.edu > ideas > ideas-podcast-india...",
+          "snippet": "In this magisterial history, Audrey Truschke tells the fascinating story of the region historically known as India\u2014which includes today's India, ..."
+        },
+        {
+          "position": 5,
+          "title": "The History of India Podcast",
+          "link": "https://historyofindiapodcast.libsyn.com/",
+          "displayedLink": "https://historyofindiapodcast.libsyn.com",
+          "snippet": "A light weekly podcast covering the history of India, from 6th century B.C. onwards. People are stranded all across India."
+        },
+        {
+          "position": 6,
+          "title": "Echoes Of India: A History Podcast",
+          "link": "https://open.spotify.com/show/3gyenNhpv2JIvu5nTccaFr",
+          "displayedLink": "https://open.spotify.com > show",
+          "snippet": "Echoes is a history podcast like no other. It's by Indians, about Indians, for Indians: A 700-year journey from the invasion of Alexander to the Gupta Empire,"
+        },
+        {
+          "position": 7,
+          "title": "62 Best Indian History Podcasts to Listen to in 2026",
+          "link": "https://podcast.feedspot.com/indian_history_podcasts/",
+          "displayedLink": "https://podcast.feedspot.com > indian_history_podcasts",
+          "snippet": "1. New Books in the Indian Ocean World \u00b7 2. Sikh History Sakhi \u00b7 3. Make Calcutta Relevant Again \u00b7 4. Gubbaare \u00b7 5. Namaskar India - Tales from Indian History and ..."
+        },
+        {
+          "position": 8,
+          "title": "Best Indian Podcasts",
+          "link": "https://evergreenpodcasts.com/voices-of-india-podcasts",
+          "displayedLink": "https://evergreenpodcasts.com > voices-of-india-podcasts",
+          "snippet": "Stream the top Indian Podcasts including Indian Podcasts in English. Bollywood, F1, Anupama Chopra, Baatein Abhaash are all here!"
+        }
+      ],
+      "people_also_ask": [
+        {
+          "question": "What are the top 5 podcasts in India?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What is the best podcast about Indian history?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What are some good news podcasts about India?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "Who is the Indian No. 1 podcaster?",
+          "type": "AIOVERVIEW"
+        }
+      ],
+      "related_searches": [
+        {
+          "query": "Echoes of India podcast",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDhQmXpK-27xPdQosq9ZOSpWNZ3fWw:1795925790728&q=Echoes+of+India+podcast&sa=X&ved=2ahUKEwimibL2qKyYAxVWRvEDHU9XOb0Q1QJ6BAhKEAE"
+        },
+        {
+          "query": "History of India podcast",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDhQmXpK-27xPdQosq9ZOSpWNZ3fWw:1795925790728&q=History+of+India+podcast&sa=X&ved=2ahUKEwimibL2qKyYAxVWRvEDHU9XOb0Q1QJ6BAhOEAE"
+        },
+        {
+          "query": "History of India podcast by Kit Patrick",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDhQmXpK-27xPdQosq9ZOSpWNZ3fWw:1795925790728&q=History+of+India+podcast+by+Kit+Patrick&sa=X&ved=2ahUKEwimibL2qKyYAxVWRvEDHU9XOb0Q1QJ6BAhTEAE"
+        },
+        {
+          "query": "Best Indian podcasts on spotify",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDhQmXpK-27xPdQosq9ZOSpWNZ3fWw:1795925790728&q=Best+Indian+podcasts+on+spotify&sa=X&ved=2ahUKEwimibL2qKyYAxVWRvEDHU9XOb0Q1QJ6BAhUEAE"
+        },
+        {
+          "query": "History podcast on spotify",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDhQmXpK-27xPdQosq9ZOSpWNZ3fWw:1795925790728&q=History+podcast+on+spotify&sa=X&ved=2ahUKEwimibL2qKyYAxVWRvEDHU9XOb0Q1QJ6BAhNEAE"
+        },
+        {
+          "query": "Podcast India famous",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDhQmXpK-27xPdQosq9ZOSpWNZ3fWw:1795925790728&q=Podcast+India+famous&sa=X&ved=2ahUKEwimibL2qKyYAxVWRvEDHU9XOb0Q1QJ6BAhREAE"
+        },
+        {
+          "query": "Best Indian podcasts on youtube",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDhQmXpK-27xPdQosq9ZOSpWNZ3fWw:1795925790728&q=Best+Indian+podcasts+on+youtube&sa=X&ved=2ahUKEwimibL2qKyYAxVWRvEDHU9XOb0Q1QJ6BAhMEAE"
+        },
+        {
+          "query": "Best history podcasts spotify",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDhQmXpK-27xPdQosq9ZOSpWNZ3fWw:1795925790728&q=Best+history+podcasts+spotify&sa=X&ved=2ahUKEwimibL2qKyYAxVWRvEDHU9XOb0Q1QJ6BAhLEAE"
+        }
+      ],
+      "ai_overview_source": "litescrape",
+      "ai_overview_state": "served",
+      "ai_overview": {
+        "text_blocks": [
+          {
+            "type": "paragraph",
+            "snippet": "Top podcasts about India [Highlight start] span history, business, culture, and current affairs [Highlight end] .",
+            "snippet_highlighted_words": [
+              "[Highlight start] span history, business, culture, and current affairs [Highlight end]"
+            ],
+            "reference_indexes": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "History and Mythology"
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "title": "Empire",
+                "link": "https://podcasts.apple.com/za/podcast/1-the-east-india-company/id1639561921?i=1000576194086",
+                "snippet": "Hosted by William Dalrymple and Anita Anand, this show covers the East India Company, the British Raj, Partition, the Mughals, and earlier dynasties.",
+                "reference_indexes": [
+                  4,
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "title": "The History of India Podcast",
+                "link": "https://podcasts.apple.com/us/podcast/the-history-of-india-podcast/id1041684187",
+                "snippet": "Created by Kit Patrick, it traces Indian history chronologically from the 6th century B.C. through empires and social shifts.",
+                "reference_indexes": [
+                  5,
+                  9,
+                  10
+                ]
+              },
+              {
+                "title": "The Stories of Mahabharata",
+                "link": "https://podcasts.apple.com/in/charts",
+                "snippet": "Hosted by Sudipta Bhawmik, this series retells narratives from the Mahabharata epic.",
+                "reference_indexes": [
+                  1
+                ]
+              },
+              {
+                "title": "Indian History with Dr. Veenus",
+                "link": "https://podcast.feedspot.com/indian_culture_podcasts/",
+                "snippet": "Hosted by Veenus Jain, it covers Indian history, heritage, values, and science.",
+                "reference_indexes": [
+                  3,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "Business and Finance"
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "title": "Finshots Daily",
+                "snippet": "A short daily show explaining Indian finance and business news in plain language."
+              },
+              {
+                "title": "The Daily Brief",
+                "snippet": "Produced by Zerodha, it breaks down market trends, business developments, and policy in India."
+              },
+              {
+                "title": "Paisa Vaisa with Anupam Gupta",
+                "link": "https://www.imdb.com/list/ls594178006/",
+                "snippet": "Focuses on personal finance, money management, and investing in India.",
+                "reference_indexes": [
+                  1,
+                  12,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "Culture, Society, and Current Affairs"
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "title": "Figuring Out with Raj Shamani",
+                "snippet": "Features long-form interviews with entrepreneurs, creators, and thinkers on business, lifestyle, and society."
+              },
+              {
+                "title": "The Ranveer Show",
+                "snippet": "Offers long-form conversations covering philosophy, culture, national security, wellness, and technology."
+              },
+              {
+                "title": "Grand Tamasha",
+                "snippet": "Hosted by Milan Vaishnav via the Carnegie Endowment, it examines Indian politics, society, and public policy."
+              },
+              {
+                "title": "The Desi Crime Podcast",
+                "snippet": "Covers true crime cases and mysteries across South Asia."
+              },
+              {
+                "title": "3 Things",
+                "link": "https://en.wikipedia.org/wiki/Raj_Shamani",
+                "snippet": "A news podcast from Express Audio unpacking major stories happening in India.",
+                "reference_indexes": [
+                  1,
+                  11,
+                  13,
+                  15,
+                  16,
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "snippet": "To hear a sample of long-form discussion on India's history, economics, and strategic outlook, watch these related episodes:"
+          },
+          {
+            "type": "paragraph",
+            "snippet": "Tell me which topics (such as history , business , politics , or pop culture ) and languages (such as English or Hindi ) you prefer so I can narrow down specific episodes or shows."
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "link": "https://podcasts.apple.com/in/charts",
+                "snippet": "Apple Podcasts Top Charts - Apple Podcasts Top Shows * The Stories of Mahabharata. Sudipta Bhawmik. * Figuring Out with Raj Shamani. Raj Shamani. * Global News Podcast. BBC ..."
+              },
+              {
+                "link": "https://www.imdb.com/list/ls594178006/",
+                "snippet": "IMDb Top 100 Podcasts in India | Best Indian Podcast Shows to Listen Listen in every Monday to make smarter decisions with your money. StarsAnupam Gupta 7. Finshots Daily 2020\u2013 Podcast Series Rate Ma..."
+              },
+              {
+                "link": "https://en.wikipedia.org/wiki/Raj_Shamani",
+                "snippet": "Wikipedia Raj Shamani - Wikipedia Raj Shamani (born 29 July 1997) is an Indian entrepreneur and podcaster."
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "title": "Top Charts - Apple Podcasts",
+            "link": "https://podcasts.apple.com/in/charts",
+            "index": 1,
+            "snippet": "Top Shows * The Stories of Mahabharata. Sudipta Bhawmik. * Figuring Out with Raj Shamani. Raj Shamani. * Global News Podcast. BBC ...",
+            "source": "Apple Podcasts"
+          },
+          {
+            "title": "Best Indian Podcasts [2026] Top 6 Shows",
+            "link": "https://goodpods.com/leaderboard/top-100-shows-by-category/other/indian",
+            "index": 2,
+            "snippet": "The Best Indian Podcasts from millions of podcasts available on the Goodpods platform and ranked by listens, ratings, comments, su...",
+            "source": "Goodpods"
+          },
+          {
+            "title": "64 Best Indian Culture Podcasts to Listen to in 2026",
+            "link": "https://podcast.feedspot.com/indian_culture_podcasts/",
+            "index": 3,
+            "snippet": "Indian Culture Podcasts (64 Best in 2026): Anthropology & Society: India with Jessica (Jessica Kumar), Dilli Dali (S Gopalakrishna...",
+            "source": "FeedSpot for Podcasters"
+          },
+          {
+            "link": "https://podcasts.apple.com/za/podcast/1-the-east-india-company/id1639561921?i=1000576194086",
+            "index": 4,
+            "source": "Apple Podcasts"
+          },
+          {
+            "link": "https://podcasts.apple.com/us/podcast/the-history-of-india-podcast/id1041684187",
+            "index": 5,
+            "source": "Apple Podcasts"
+          },
+          {
+            "title": "1. The East India Company\u2013Empire",
+            "link": "https://podcasts.apple.com/za/podcast/1-the-east-india-company/id1639561921?i=1000576194086",
+            "index": 6,
+            "snippet": "# 1. The East India Company Empire: World History 1hr 3min Welcome to Empire, a brand new history podcast hosted by William Dalrym...",
+            "source": "Apple Podcasts"
+          },
+          {
+            "title": "Empire: World History | Listen to the Podcast on Spotify",
+            "link": "https://open.spotify.com/show/0sBh58hSTReUQiK4axYUVx",
+            "index": 7,
+            "snippet": "Empire: World History (Goalhanger podcast, hosts William Dalrymple, Anita Anand). Themes: Rise and fall of empires, revolutions, i...",
+            "source": "Spotify"
+          },
+          {
+            "title": "Empire Podcast India Episodes - Facebook",
+            "link": "https://www.facebook.com/fb-answers/empire-podcast-india-episodes/",
+            "index": 8,
+            "snippet": "Empire Podcast India Episodes. 48 people talking about this. The Empire podcast by William Dalrymple and Anita Anand has multiple ...",
+            "source": "Facebook"
+          },
+          {
+            "title": "The History of India Podcast - Podcast - Apple Podcasts",
+            "link": "https://podcasts.apple.com/us/podcast/the-history-of-india-podcast/id1041684187",
+            "index": 9,
+            "snippet": "The History of India Podcast: Light weekly history podcast covering the history of India from 6th century B.C.; created by Kit Pat...",
+            "source": "Apple Podcasts"
+          },
+          {
+            "title": "The History of India Podcast | Listen to the Podcast on Spotify",
+            "link": "https://open.spotify.com/show/4hCiisdImoP3csky5i13zE",
+            "index": 10,
+            "snippet": "The History of India Podcast by Kit Patrick covers Indian history from the 6th century B.C. onwards. Episodes: 1.0 Introduction; 1...",
+            "source": "Spotify"
+          },
+          {
+            "title": "Top 5 Podcasts in India Redefining Long-Form Conversations ...",
+            "link": "https://www.business-standard.com/content/press-releases-ani/top-5-podcasts-in-india-redefining-long-form-conversations-and-thought-leadership-126071100615_1.html",
+            "index": 11,
+            "snippet": "A defining characteristic of TRS is its willingness to discuss unconventional subjects rarely explored in mainstream media. Topics...",
+            "source": "Business Standard"
+          },
+          {
+            "link": "https://www.imdb.com/list/ls594178006/",
+            "index": 12,
+            "source": "IMDb"
+          },
+          {
+            "title": "Best Indian Podcast Shows to Listen | Trending Podcast Ranking List - IMDb",
+            "link": "https://www.imdb.com/list/ls594178006/",
+            "index": 13,
+            "snippet": "Top 100 Podcasts in India | Best Indian Podcast Shows to Listen | Trending Podcast Ranking List * The Ranveer Show - Hindi. 2020\u2013 ...",
+            "source": "IMDb"
+          },
+          {
+            "title": "Best 23 Business Podcasts in India",
+            "link": "https://www.millionpodcasts.com/business-podcasts-india/",
+            "index": 14,
+            "snippet": "Each listing includes host, booking agent, and producer contact information to facilitate collaborations. 1. The Core Report 2. Th...",
+            "source": "Million Podcasts"
+          },
+          {
+            "title": "Raj Shamani - Wikipedia",
+            "link": "https://en.wikipedia.org/wiki/Raj_Shamani",
+            "index": 15,
+            "snippet": "Raj Shamani (born 29 July 1997) is an Indian entrepreneur and podcaster.",
+            "source": "Wikipedia"
+          },
+          {
+            "title": "India Speaking:14 Podcasts Worth Checking Out On",
+            "link": "https://homegrown.co.in/homegrown-explore/14-podcasts-to-keep-you-abreast-with-what-s-happening-in-india",
+            "index": 16,
+            "snippet": "Podcasts on India: The Kashmir Podcast (Ifat Gazia); Graamcast (101Reporters); Stalemate in the Himalayas (Ankit Panda); Reporters...",
+            "source": "homegrown.co.in"
+          },
+          {
+            "title": "Top 100 Podcasts in India | Best Indian Podcast Shows to Listen",
+            "link": "https://www.imdb.com/list/ls594178006/",
+            "index": 17,
+            "snippet": "Listen in every Monday to make smarter decisions with your money. StarsAnupam Gupta 7. Finshots Daily 2020\u2013 Podcast Series Rate Ma...",
+            "source": "IMDb"
+          }
+        ]
+      }
+    },
+    {
+      "query": "best books about rome",
+      "cloro_treg": {
+        "call_id": "e212f44958da4586acf61984cd67f644",
+        "http_status": 200,
+        "charged_micro": 2000,
+        "returncode": 0,
+        "stderr": null
+      },
+      "litescrape_treg": {
+        "call_id": "d3b411b8a245410b81640cfd2e912efb",
+        "http_status": 200,
+        "charged_micro": 150,
+        "returncode": 0,
+        "stderr": null
+      },
+      "fallback_treg": null,
+      "organic_top_10": [
+        {
+          "position": 1,
+          "title": "What books would you recommend for a beginner to ...",
+          "link": "https://www.reddit.com/r/ancientrome/comments/1e3ylzg/what_books_would_you_recommend_for_a_beginner_to/",
+          "displayedLink": "www.reddit.com",
+          "snippet": "Hello friends. My girlfriend recently mentioned she wanted to read a book about Roman history, since I'm so interested in it. She knows some of the basics, ..."
+        },
+        {
+          "position": 2,
+          "title": "The Best Books on Ancient Rome - the Roman Empire",
+          "link": "https://fivebooks.com/books/ancient-rome/",
+          "displayedLink": "https://fivebooks.com > books > ancient-rome",
+          "snippet": "As a general history of Rome, Mary Beard's SPQR: A History of Ancient Rome is always popular, as is Tom Holland's trilogy: Rubicon about Julius ..."
+        },
+        {
+          "position": 3,
+          "title": "Books To Read Before Visiting Rome - Storied Traveling",
+          "link": "https://www.storiedtraveling.com/blog/books-to-read-before-visiting-rome",
+          "displayedLink": "https://www.storiedtraveling.com > blog > books-to-rea...",
+          "snippet": "Four Seasons in Rome* by Anthony Doerr. Claudius* by Robert Graves. Gabriel Allon series by Daniel Silva. The Heroes of Olympus* series by Rick ..."
+        },
+        {
+          "position": 4,
+          "title": "Best Books About Ancient Rome",
+          "link": "https://www.goodreads.com/list/show/1180.Best_Books_About_Ancient_Rome",
+          "displayedLink": "https://www.goodreads.com > list > show > 1180.Best_...",
+          "snippet": "Best Books About Ancient Rome \u00b7 1. I, Claudius (Claudius, #1). I, Claudius (Claudius, #1) \u00b7 2. The First Man in Rome (Masters of Rome, #1) \u00b7 3. Claudius the God ..."
+        },
+        {
+          "position": 5,
+          "title": "Rome: Recommended Books and Movies",
+          "link": "https://www.ricksteves.com/europe/italy/books-movies-rome",
+          "displayedLink": "https://www.ricksteves.com > europe > italy > books-mo...",
+          "snippet": "Books: Nonfiction \u00b7 Absolute Monarchs (John Julius Norwich, 2011). \u00b7 Ancient Rome: The Rise and Fall of an Empire (Simon Baker, 2007). \u00b7 City: A Story of Roman ..."
+        },
+        {
+          "position": 6,
+          "title": "Books for Your Roman Empire Obsession",
+          "link": "https://www.penguinrandomhouseretail.com/2023/09/28/books-for-your-roman-empire-obsession/",
+          "displayedLink": "https://www.penguinrandomhouseretail.com > books-fo...",
+          "snippet": "The Decline and Fall of the Roman Empire is a classic, if lengthy, read. DK's Ancient Rome: The Definitive Visual History is a beautifully ..."
+        },
+        {
+          "position": 7,
+          "title": "Veni, Vidi, Vici: Nine Books Exploring the History of Rome",
+          "link": "https://www.thamesandhudson.com/blogs/all-news-features/veni-vidi-vici-nine-books-exploring-the-history-of-rome?srsltid=AY6E963XcZLedazvkQAUbH_aC7lrsr45YWwerJADNGVXDxcv1M08I7P0",
+          "displayedLink": "https://www.thamesandhudson.com > all-news-features",
+          "snippet": "1. Rome Before Rome \u00b7 2. Ancient Rome in Fifty Monuments \u00b7 3. A History of Ancient Rome in 100 Lives \u00b7 4. Ancient Rome on Five Denarii a Day \u00b7 5."
+        },
+        {
+          "position": 8,
+          "title": "Books About Rome",
+          "link": "https://www.amazon.com/books-rome/s?k=books+about+rome",
+          "displayedLink": "https://www.amazon.com > books-rome > k=books+abou...",
+          "snippet": "Ancient Rome: The Definitive Visual History \u00b7 DK ; SPQR: A History of Ancient Rome \u00b7 Mary Beard ; Rome: The Biography of a City \u00b7 Christopher Hibbert ; Emperor of ..."
+        },
+        {
+          "position": 9,
+          "title": "Eight Books to Read If You're Still Thinking About the ...",
+          "link": "https://lithub.com/eight-books-to-read-if-youre-still-thinking-about-the-roman-empire/",
+          "displayedLink": "https://lithub.com > Features",
+          "snippet": "In the Aeneid, Virgil crafts the story of Rome's distant past in a way that \u201cpredicts\u201d the best possible version of the world he was actually ..."
+        }
+      ],
+      "people_also_ask": [
+        {
+          "question": "What are the best books to learn about the book of Romans?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What book should I read before going to Rome?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What are some good books about the city of Rome?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What is the best book to learn about the Roman Empire?",
+          "type": "AIOVERVIEW"
+        }
+      ],
+      "related_searches": [
+        {
+          "query": "Best books about rome reddit",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDjO_D90nA_hOsnbg9qTBI-80_8KvQ:1795925802778&q=Best+books+about+rome+reddit&sa=X&ved=2ahUKEwjXxpH8qKyYAxXBhP0HHaIqLF4Q1QJ6BAhQEAE"
+        },
+        {
+          "query": "Best books on Roman History Goodreads",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDjO_D90nA_hOsnbg9qTBI-80_8KvQ:1795925802778&q=Best+books+on+Roman+History+Goodreads&sa=X&ved=2ahUKEwjXxpH8qKyYAxXBhP0HHaIqLF4Q1QJ6BAhXEAE"
+        },
+        {
+          "query": "SPQR A history of ancient Rome",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDjO_D90nA_hOsnbg9qTBI-80_8KvQ:1795925802778&q=SPQR+A+history+of+ancient+Rome&sa=X&ved=2ahUKEwjXxpH8qKyYAxXBhP0HHaIqLF4Q1QJ6BAhWEAE"
+        },
+        {
+          "query": "Roman history books for beginners",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDjO_D90nA_hOsnbg9qTBI-80_8KvQ:1795925802778&q=Roman+history+books+for+beginners&sa=X&ved=2ahUKEwjXxpH8qKyYAxXBhP0HHaIqLF4Q1QJ6BAhVEAE"
+        },
+        {
+          "query": "History of Rome book pdf",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDjO_D90nA_hOsnbg9qTBI-80_8KvQ:1795925802778&q=History+of+Rome+book+pdf&sa=X&ved=2ahUKEwjXxpH8qKyYAxXBhP0HHaIqLF4Q1QJ6BAhUEAE"
+        },
+        {
+          "query": "SPQR a history of ancient Rome by Mary Beard",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDjO_D90nA_hOsnbg9qTBI-80_8KvQ:1795925802778&q=SPQR+a+history+of+ancient+Rome+by+Mary+Beard&sa=X&ved=2ahUKEwjXxpH8qKyYAxXBhP0HHaIqLF4Q1QJ6BAhSEAE"
+        },
+        {
+          "query": "Best books on Romans Bible",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDjO_D90nA_hOsnbg9qTBI-80_8KvQ:1795925802778&q=Best+books+on+Romans+Bible&sa=X&ved=2ahUKEwjXxpH8qKyYAxXBhP0HHaIqLF4Q1QJ6BAhREAE"
+        },
+        {
+          "query": "Best books on the Roman Republic",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDjO_D90nA_hOsnbg9qTBI-80_8KvQ:1795925802778&q=Best+books+on+the+Roman+Republic&sa=X&ved=2ahUKEwjXxpH8qKyYAxXBhP0HHaIqLF4Q1QJ6BAhTEAE"
+        }
+      ],
+      "ai_overview_source": "litescrape",
+      "ai_overview_state": "served",
+      "ai_overview": {
+        "text_blocks": [
+          {
+            "type": "paragraph",
+            "snippet": "Top books about Rome range from broad histories and specific eras to historical fiction and travel memoirs .",
+            "reference_indexes": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "Broad Histories & Overviews"
+          },
+          {
+            "type": "paragraph",
+            "snippet": "A popular, accessible overview of Roman history."
+          },
+          {
+            "type": "paragraph",
+            "snippet": "A concise introduction covering the story of Rome in around 250 pages."
+          },
+          {
+            "type": "paragraph",
+            "snippet": "A classic multi-volume chronicle of the empire's fall (also available in abridged editions).",
+            "reference_indexes": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "Republic, Empire & Decline"
+          },
+          {
+            "type": "paragraph",
+            "snippet": "Focuses on the mid-to-late Roman Republic and the early cracks in its system. Users on r/ancientrome have mixed opinions on it for beginners, noting its readable style alongside its narrow focus on a specific era."
+          },
+          {
+            "type": "paragraph",
+            "snippet": "Covers the final years of the Roman Republic and Julius Caesar's rise ."
+          },
+          {
+            "type": "paragraph",
+            "snippet": "Examines internal conflicts and external pressures behind the Western Roman Empire's collapse.",
+            "reference_indexes": [
+              3,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "Historical Fiction & Memoirs"
+          },
+          {
+            "type": "paragraph",
+            "snippet": "A classic novel centered on the early Roman imperial court."
+          },
+          {
+            "type": "paragraph",
+            "snippet": "A historical novel set in ancient Rome following Cicero."
+          },
+          {
+            "type": "paragraph",
+            "snippet": "A memoir of living in the city.",
+            "reference_indexes": [
+              2,
+              3,
+              11
+            ]
+          },
+          {
+            "type": "paragraph",
+            "snippet": "For more curations and listings, see Five Books , Goodreads , or browse options on Amazon .",
+            "reference_indexes": [
+              3,
+              12
+            ]
+          },
+          {
+            "type": "paragraph",
+            "snippet": "To help narrow this down, let me know:"
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "snippet": "Your preferred format (nonfiction history, historical fiction, or travel/memoir)"
+              },
+              {
+                "snippet": "The time period you care most about (Republic, Empire, fall of Rome, or modern Rome)"
+              },
+              {
+                "snippet": "Whether you want a beginner overview or a deep dive"
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "link": "https://www.reddit.com/r/ancientrome/comments/1e3ylzg/what_books_would_you_recommend_for_a_beginner_to/",
+                "snippet": "Reddit \u00b7 r/ancientrome What books would you recommend for a beginner to Roman history? Targeted Historical Period: Mike Duncan's 'Storm Before the Storm' is praised for its accessible writing style and insights into R..."
+              },
+              {
+                "link": "https://fivebooks.com/books/ancient-rome/",
+                "snippet": "Five Books The Best Books on Ancient Rome - the Roman Empire # recommended by Classicists and writers Last updated: September 04, 2026 Five Books offers a plethora of interviews on the best b..."
+              },
+              {
+                "link": "https://www.goodreads.com/list/show/1180.Best_Books_About_Ancient_Rome",
+                "snippet": "Goodreads Best Books About Ancient Rome (764 books) Best Books About Ancient Rome: 764-book Goodreads member-voted list of fact and fiction books about ancient Romans. Top 10 Books: ..."
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "title": "The Best Books on Ancient Rome - the Roman Empire",
+            "link": "https://fivebooks.com/books/ancient-rome/",
+            "index": 1,
+            "snippet": "# recommended by Classicists and writers Last updated: September 04, 2026 Five Books offers a plethora of interviews on the best b...",
+            "source": "Five Books"
+          },
+          {
+            "title": "Books To Read Before Visiting Rome \u2014 Storied Traveling",
+            "link": "https://www.storiedtraveling.com/blog/books-to-read-before-visiting-rome",
+            "index": 2,
+            "snippet": "Books Set in Rome: Lynn Pugh's Storied Traveling list spans memoirs, espionage thrillers, historical fiction, mythology, drama, bi...",
+            "source": "www.storiedtraveling.com"
+          },
+          {
+            "title": "Best Books About Ancient Rome (764 books)",
+            "link": "https://www.goodreads.com/list/show/1180.Best_Books_About_Ancient_Rome",
+            "index": 3,
+            "snippet": "Best Books About Ancient Rome: 764-book Goodreads member-voted list of fact and fiction books about ancient Romans. Top 10 Books: ...",
+            "source": "Goodreads"
+          },
+          {
+            "title": "Books for Your Roman Empire Obsession - Penguin Random House Retail",
+            "link": "https://www.penguinrandomhouseretail.com/2023/09/28/books-for-your-roman-empire-obsession/",
+            "index": 4,
+            "snippet": "# By Kat La Mantia | September 28 2023 | AdultsChildren'sGeneralAllBlog Share via email How often do you think about the Roman Emp...",
+            "source": "Penguin Random House Retail"
+          },
+          {
+            "title": "The Twelve Caesars by Suetonius The Early History of Rome/The War with ...",
+            "link": "https://www.instagram.com/reel/DFN3KWjx0zJ/?hl=en",
+            "index": 5,
+            "snippet": "The video identifies 16 favorite Roman history books. Key recommendations include \"The Twelve Caesars\" by Suetonius for its scanda...",
+            "source": "Instagram"
+          },
+          {
+            "title": "Top 10 books about the Roman empire | Classics | The Guardian",
+            "link": "https://www.theguardian.com/books/2021/dec/08/top-10-books-about-the-roman-empire-greg-woolf-rome-an-empire-s-story",
+            "index": 6,
+            "snippet": "Top 10 books about the Roman empire: 1. The History of the Decline and Fall of the Roman Empire by Edward Gibbon 2. The Corrupting...",
+            "source": "The Guardian"
+          },
+          {
+            "title": "What books would you recommend for a beginner to Roman history?",
+            "link": "https://www.reddit.com/r/ancientrome/comments/1e3ylzg/what_books_would_you_recommend_for_a_beginner_to/",
+            "index": 7,
+            "snippet": "Targeted Historical Period: Mike Duncan's 'Storm Before the Storm' is praised for its accessible writing style and insights into R...",
+            "source": "Reddit"
+          },
+          {
+            "title": "Book recommendations for learning about the history of the Roman ...",
+            "link": "https://www.instagram.com/reel/C-YGvfugxJo/?hl=en",
+            "index": 8,
+            "snippet": "To study the Roman Republic chronologically, start with \"The Rise of Rome\" by Anthony Everitt or Kathryn Lomas, or \"The Beginnings...",
+            "source": "Instagram"
+          },
+          {
+            "title": "4 Books That Trace the Rise and Fall of Ancient Rome | Gaius Octavius",
+            "link": "https://www.facebook.com/TheSonofRome/videos/heres-four-books-that-take-you-through-the-rise-and-fall-of-ancient-rome-from-it/948221437971999/",
+            "index": 9,
+            "snippet": "To understand Ancient Rome, read four books in a specific order: \"The Rise of Rome\" by Anthony Everett, \"Rubicon\" by Tom Holland, ...",
+            "source": "Facebook"
+          },
+          {
+            "title": "Four books that take you through the rise and fall of Ancient Rome, from its ...",
+            "link": "https://www.instagram.com/reel/DeryVoWRvXO/",
+            "index": 10,
+            "snippet": "To understand ancient Rome, read four recommended books in a specific order: \"The Rise of Rome\" by Anthony Everitt, \"Rubicon\" by T...",
+            "source": "Instagram"
+          },
+          {
+            "title": "5 Great Novels About Ancient Rome",
+            "link": "https://www.youtube.com/watch?v=CmjQ8Ygqqx0",
+            "index": 11,
+            "snippet": "The video recommends five historical fiction novels about ancient Rome, emphasizing that they offer compelling stories while provi...",
+            "source": "YouTube"
+          },
+          {
+            "title": "Books About Rome",
+            "link": "https://www.amazon.com/books-rome/s?k=books+about+rome",
+            "index": 12,
+            "snippet": "Check each product page for other buying options. * SPQR: A History of Ancient Rome by Mary Beard Paperback * Ancient Rome: The De...",
+            "source": "Amazon.com"
+          }
+        ]
+      }
+    },
+    {
+      "query": "self guided audio tour",
+      "cloro_treg": {
+        "call_id": "cdeb81e802e64477b959a4d2f209af83",
+        "http_status": 200,
+        "charged_micro": 2000,
+        "returncode": 0,
+        "stderr": null
+      },
+      "litescrape_treg": {
+        "call_id": "6f1a670d5f01458fbd1c70ebf594bfe9",
+        "http_status": 200,
+        "charged_micro": 150,
+        "returncode": 0,
+        "stderr": null
+      },
+      "fallback_treg": null,
+      "organic_top_10": [
+        {
+          "position": 1,
+          "title": "Self-guided GPS audio tours in over 600 destinations ...",
+          "link": "https://voicemap.me/",
+          "displayedLink": "https://voicemap.me",
+          "snippet": "Take a self-guided tour with VoiceMap's audio guide app. There are walking tours, driving tours and even boat rides in over 600 destinations around the ..."
+        },
+        {
+          "position": 2,
+          "title": "Self-Guided Audio Tours | National Parks & Scenic Road ...",
+          "link": "https://guidealong.com/tour-list/?srsltid=AY6E961A4Azb-QPPUPLhhOTPLlWPYuiQd5L04CKGoqLzCf4_okLxg5i-",
+          "displayedLink": "https://guidealong.com > tour-list",
+          "snippet": "Discover the freedom of self-guided audio tours with perfectly timed stories, tips, and directions. Works offline and plays on speakerphone or ..."
+        },
+        {
+          "position": 3,
+          "title": "Self-guided Audio Tour",
+          "link": "https://www.nps.gov/thingstodo/self-guided-audio-tour.htm",
+          "displayedLink": "https://www.nps.gov > thingstodo > self-guided-audio-tour",
+          "snippet": "Family friendly audio tours designed for children ages 6-10 are available in English, Spanish, French, Italian, German, Mandarin, Russian, ..."
+        },
+        {
+          "position": 4,
+          "title": "VoiceMap: Audio Tours & Guides - Apps on Google Play",
+          "link": "https://play.google.com/store/apps/details?id=me.voicemap.android&hl=en_US",
+          "displayedLink": "https://play.google.com > store > apps > details",
+          "snippet": "Experience the magic of GPS audio walks, cycles, drives and even boat rides with VoiceMap's self-guided tours in over 600 destinations worldwide."
+        },
+        {
+          "position": 5,
+          "title": "VoiceMap: Audio Tours & Guides - App Store - Apple",
+          "link": "https://apps.apple.com/us/app/voicemap-audio-tours-guides/id852027939",
+          "displayedLink": "https://apps.apple.com > app > voicemap-audio-tours-g...",
+          "snippet": "Experience the magic of GPS audio walks, cycles, drives and even boat rides with VoiceMap's self-guided tours in over 700 destinations worldwide."
+        },
+        {
+          "position": 6,
+          "title": "Self-Guided Driving and Walking Tours by Action Tour Guide",
+          "link": "https://actiontourguide.com/",
+          "displayedLink": "https://actiontourguide.com",
+          "snippet": "Explore 230+ GPS-enabled Self-Guided Driving and Walking Tours across the USA, Mexico, Europe, Iceland, and Asia at your own pace. An audio guide, map, and a ..."
+        },
+        {
+          "position": 7,
+          "title": "Best Self-Guided Tour Apps for Travelers (2026)",
+          "link": "https://tourinabox.com/blog/best-self-guided-tour-apps/",
+          "displayedLink": "https://tourinabox.com > Blog",
+          "snippet": "We reviewed the top self-guided tour apps, from audio guides to scavenger hunts to free walking routes. Here's how they compare on price, ..."
+        }
+      ],
+      "people_also_ask": [
+        {
+          "question": "What is a self-guided audio tour?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What is the best self-guided tour app?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "Are smart guide audio tours free?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "Can you do the Sound of Music tour yourself?",
+          "type": "AIOVERVIEW"
+        }
+      ],
+      "related_searches": [
+        {
+          "query": "Self guided audio tour free",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgI-DJXMGDUB_DHlOYcVMKgyYpbSw:1795925817860&q=Self+guided+audio+tour+free&sa=X&ved=2ahUKEwiWiqqDqayYAxVDnf0HHd67D08Q1QJ6BAheEAE"
+        },
+        {
+          "query": "Best self guided audio tour",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgI-DJXMGDUB_DHlOYcVMKgyYpbSw:1795925817860&q=Best+self+guided+audio+tour&sa=X&ved=2ahUKEwiWiqqDqayYAxVDnf0HHd67D08Q1QJ6BAhgEAE"
+        },
+        {
+          "query": "Free audio driving tour apps",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgI-DJXMGDUB_DHlOYcVMKgyYpbSw:1795925817860&q=Free+audio+driving+tour+apps&sa=X&ved=2ahUKEwiWiqqDqayYAxVDnf0HHd67D08Q1QJ6BAhfEAE"
+        },
+        {
+          "query": "Self-guided audio tours app",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgI-DJXMGDUB_DHlOYcVMKgyYpbSw:1795925817860&q=Self-guided+audio+tours+app&sa=X&ved=2ahUKEwiWiqqDqayYAxVDnf0HHd67D08Q1QJ6BAhbEAE"
+        },
+        {
+          "query": "Audio tour guide",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgI-DJXMGDUB_DHlOYcVMKgyYpbSw:1795925817860&q=Audio+tour+guide&sa=X&ved=2ahUKEwiWiqqDqayYAxVDnf0HHd67D08Q1QJ6BAhdEAE"
+        },
+        {
+          "query": "Best audio tour app",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgI-DJXMGDUB_DHlOYcVMKgyYpbSw:1795925817860&q=Best+audio+tour+app&sa=X&ved=2ahUKEwiWiqqDqayYAxVDnf0HHd67D08Q1QJ6BAhcEAE"
+        },
+        {
+          "query": "Sedona arizona self guided audio tour",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgI-DJXMGDUB_DHlOYcVMKgyYpbSw:1795925817860&q=Sedona+arizona+self+guided+audio+tour&sa=X&ved=2ahUKEwiWiqqDqayYAxVDnf0HHd67D08Q1QJ6BAhZEAE"
+        },
+        {
+          "query": "GPS Tour app",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgI-DJXMGDUB_DHlOYcVMKgyYpbSw:1795925817860&q=GPS+Tour+app&sa=X&ved=2ahUKEwiWiqqDqayYAxVDnf0HHd67D08Q1QJ6BAhaEAE"
+        }
+      ],
+      "ai_overview_source": "litescrape",
+      "ai_overview_state": "served",
+      "ai_overview": {
+        "text_blocks": [
+          {
+            "type": "paragraph",
+            "snippet": "A self-guided audio tour [Highlight start] uses pre-recorded narration\u2014often triggered by GPS on your phone\u2014to give you directions, history, and local stories while you walk or drive at your own pace [Highlight end] .",
+            "snippet_highlighted_words": [
+              "[Highlight start] uses pre-recorded narration\u2014often triggered by GPS on your phone\u2014to give you directions, history, and local stories while you walk or drive at your own pace [Highlight end]"
+            ],
+            "reference_indexes": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "Popular Apps & Options"
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "title": "VoiceMap:",
+                "snippet": "GPS-guided walking and driving tours across thousands of routes worldwide (typically around $5\u2013$15 per tour)."
+              },
+              {
+                "title": "Action Tour Guide / GuideAlong:",
+                "snippet": "Strong choices for scenic drives and national parks, with single-tour or annual pass options."
+              },
+              {
+                "title": "Rick Steves Audio Europe:",
+                "snippet": "Free audio walking tours and historical commentary focused on European destinations, with offline listening."
+              },
+              {
+                "title": "GPSmyCity:",
+                "link": "https://www.facebook.com/myvoicemap/videos/your-free-voicemap-tour-awaits-if-you-love-exploring-at-your-own-pace-this-gps-a/1443319339717114/",
+                "snippet": "Budget-friendly city walks (free to a few dollars per tour) with integrated maps.",
+                "reference_indexes": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "How to Get Started"
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "title": "Pick a destination and format:",
+                "snippet": "Decide whether you want a city walking route, a scenic drive, or a museum/landmark guide."
+              },
+              {
+                "title": "Download ahead of time:",
+                "snippet": "Install the app and download the tour over Wi-Fi so you don't rely on spotty cell service or drain your battery."
+              },
+              {
+                "title": "Pack headphones and power:",
+                "link": "https://www.youtube.com/shorts/OH-8mLyTPQo",
+                "snippet": "Bring comfortable earbuds or headphones and a portable charger for longer outings.",
+                "reference_indexes": [
+                  3,
+                  4,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "snippet": "Share your destination (or local area ) and whether you prefer walking , driving , or museums , and I can help you find specific audio tours and apps that fit."
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "link": "https://en.wikipedia.org/wiki/Self-guided_tour",
+                "snippet": "Wikipedia Self-guided tour - Wikipedia A self-guided tour is a tour in which the participant is not escorted by a guide. As with escorted tours, self-guided tours may be..."
+              },
+              {
+                "link": "https://tourinabox.com/blog/best-self-guided-tour-apps/",
+                "snippet": "Tour in a Box Best Self-Guided Tour Apps for Travelers (2026): An Honest ... Feb 10, 2026 \u2014 Table_title: Quick Comparison Table Table_content: | App | Price | Coverage | | --- | --- | --- | | Tour in a Box | $29.99/group |"
+              },
+              {
+                "link": "https://www.facebook.com/myvoicemap/videos/your-free-voicemap-tour-awaits-if-you-love-exploring-at-your-own-pace-this-gps-a/1443319339717114/",
+                "snippet": "Facebook \u00b7 VoiceMap Your free VoiceMap tour awaits! \ud83d\udd13\u2728 If you love exploring at ... Aug 19, 2024 \u2014 Your free VoiceMap tour awaits! \ud83d\udd13\u2728 If you love exploring at your own pace, this GPS audio tour app with self-guided walks and dr..."
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "title": "Self-guided tour - Wikipedia",
+            "link": "https://en.wikipedia.org/wiki/Self-guided_tour",
+            "index": 1,
+            "snippet": "A self-guided tour is a tour in which the participant is not escorted by a guide. As with escorted tours, self-guided tours may be...",
+            "source": "Wikipedia"
+          },
+          {
+            "title": "Affordable and Portable Private Tour Guides - TravelMuse",
+            "link": "https://www.travelmuse.com/articles/travel-tips/audio-tours-as-private-guides",
+            "index": 2,
+            "snippet": "Listen up! Audio tours offer a convenient, do-it-yourself alternative to crowded tour groups. Anyone who hates gimmicky walking to...",
+            "source": "TravelMuse"
+          },
+          {
+            "title": "What is a Self-Guided Audio Walking Tour? - Citywalks World",
+            "link": "https://www.citywalksworld.com/blogs/why-audio-guides/what-is-a-self-guided-audio-walking-tour?srsltid=AY6E961zQYsqXudCDJv9eXz1bCc6tyZwMEfCa50_9hMoEAWtsKM5RpG5",
+            "index": 3,
+            "snippet": "What is a Self-Guided Audio Walking Tour? by Product Administrator July 05, 2025. Imagine strolling through Rome, earbuds in, and ...",
+            "source": "Citywalks World"
+          },
+          {
+            "title": "Why We Love VoiceMap's Self-Guided Walking Tours",
+            "link": "https://www.youtube.com/shorts/OH-8mLyTPQo",
+            "index": 4,
+            "snippet": "Why We Love VoiceMap's Self-Guided Walking Tours that's why I love voice map i mean I can't like the guy's not paying us. but it's...",
+            "source": "YouTube"
+          },
+          {
+            "title": "Your free VoiceMap tour awaits! \ud83d\udd13\u2728 If you love exploring at ...",
+            "link": "https://www.facebook.com/myvoicemap/videos/your-free-voicemap-tour-awaits-if-you-love-exploring-at-your-own-pace-this-gps-a/1443319339717114/",
+            "index": 5,
+            "snippet": "Your free VoiceMap tour awaits! \ud83d\udd13\u2728\n\nIf you love exploring at your own pace, this GPS audio tour app with self-guided walks and dr...",
+            "source": "Facebook"
+          },
+          {
+            "title": "Best Self-Guided Tour Apps and a No-App Alternative",
+            "link": "https://voxiguide.com/blog/best-self-guided-tour-apps/",
+            "index": 6,
+            "snippet": "A self guided tour app is a good fit when visitors plan ahead, have a compatible smartphone, and are willing to install software. ...",
+            "source": "Voxiness"
+          },
+          {
+            "title": "Best Self-Guided Tour Apps for Travelers (2026): An Honest ...",
+            "link": "https://tourinabox.com/blog/best-self-guided-tour-apps/",
+            "index": 7,
+            "snippet": "Table_title: Quick Comparison Table Table_content: | App | Price | Coverage | | --- | --- | --- | | Tour in a Box | $29.99/group |",
+            "source": "Tour in a Box"
+          }
+        ]
+      }
+    },
+    {
+      "query": "best travel podcasts",
+      "cloro_treg": {
+        "call_id": "c62a9768fe4c4b01a525fd2b678372cf",
+        "http_status": 200,
+        "charged_micro": 2000,
+        "returncode": 0,
+        "stderr": null
+      },
+      "litescrape_treg": {
+        "call_id": "5115a866730d471188e240184e63755f",
+        "http_status": 200,
+        "charged_micro": 150,
+        "returncode": 0,
+        "stderr": null
+      },
+      "fallback_treg": null,
+      "organic_top_10": [
+        {
+          "position": 1,
+          "title": "Best Travel Podcast? : r/travel",
+          "link": "https://www.reddit.com/r/travel/comments/m741gp/best_travel_podcast/",
+          "displayedLink": "www.reddit.com",
+          "snippet": "I think I listen to more podcasts than ever now with the restrictions and all, especially ones that remind of the good old days of being on the road. There ..."
+        },
+        {
+          "position": 2,
+          "title": "Best Travel Podcasts to Inspire Your Next Adventure",
+          "link": "https://angieaway.com/2025/08/12/best-travel-podcasts/",
+          "displayedLink": "https://angieaway.com > Blog",
+          "snippet": "Discover the best travel podcasts to inspire your next trip. From expert tips and destination stories to budgeting hacks, top shows for ..."
+        },
+        {
+          "position": 3,
+          "title": "The Thoughtful Travel Podcast",
+          "link": "https://podcasts.apple.com/us/podcast/the-thoughtful-travel-podcast/id1269489189",
+          "displayedLink": "https://podcasts.apple.com > podcast > the-thoughtful-tr...",
+          "snippet": "Listen for curious stories about local cultures, slow travel, what happens when things go wrong, and much more. MORE ..."
+        },
+        {
+          "position": 4,
+          "title": "Best Travel Podcasts (2024)",
+          "link": "https://justgonewandering.com/best-travel-podcasts/",
+          "displayedLink": "https://justgonewandering.com > best-travel-podcasts",
+          "snippet": "Top 5 Travel Podcasts \u00b7 1. Curious Tourism: Responsible Travel Podcast \u00b7 2. Deviate \u00b7 3. The Thoughtful Travel Podcast \u00b7 4. Travel with Rick ..."
+        },
+        {
+          "position": 5,
+          "title": "6 Travel Podcasts to Inspire Your Next Trip",
+          "link": "https://www.nytimes.com/2026/06/27/arts/travel-podcasts-rick-steves.html",
+          "displayedLink": "https://www.nytimes.com > travel-podcasts-rick-steves",
+          "snippet": "'The Atlas Obscura Podcast' \u00b7 'Travel With Rick Steves' \u00b7 'Amateur Traveler' \u00b7 'Deviate With Rolf Potts' \u00b7 'The Travel Diaries' \u00b7 'Zero to Travel'."
+        },
+        {
+          "position": 6,
+          "title": "The 10 Best Travel Podcasts for Your Next Trip",
+          "link": "https://podcastreview.org/list/best-travel-podcasts/",
+          "displayedLink": "https://podcastreview.org > list > best-travel-podcasts",
+          "snippet": "These travel podcasts capture, in their own way, the thrill of an adventure, making them the perfect companions for planning an upcoming ..."
+        },
+        {
+          "position": 7,
+          "title": "14 nerdy travel podcasts you should be listening to in 2026",
+          "link": "https://www.travelwhilenerdy.com/blog/14-travel-podcasts-you-should-be-listening-to-in-2025",
+          "displayedLink": "https://www.travelwhilenerdy.com > blog > 14-travel-po...",
+          "snippet": "Looking for smart travel listening? These 14 nerdy travel podcasts for 2026 blend curiosity, culture, history, and thoughtful storytelling."
+        },
+        {
+          "position": 8,
+          "title": "Ian Wright - Best Places To Travel (Podcast)",
+          "link": "https://www.youtube.com/watch?v=Lb3WciKTI_k",
+          "displayedLink": "www.youtube.com",
+          "snippet": "history #documentary #historyfacts #pilotguides #ianwright #travel #place The ultimate travel TV show! We love exploring, adventure, ..."
+        },
+        {
+          "position": 9,
+          "title": "The Best Travel Podcasts I've Listened To",
+          "link": "https://www.nerdwallet.com/travel/learn/the-best-travel-podcasts-ive-listened-to-in-2025",
+          "displayedLink": "https://www.nerdwallet.com > Travel",
+          "snippet": "The Best Travel Podcasts I've Listened To \u00b7 Armchair Explorer \u00b7 The Lost Geographer \u00b7 Travel with Rick Steves \u00b7 All the Hacks with Chris ..."
+        }
+      ],
+      "people_also_ask": [
+        {
+          "question": "What is the #1 podcast in the world?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What are the best travel podcasts to listen to in 2026?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What is the best podcast to listen to on a road trip?",
+          "type": "AIOVERVIEW"
+        },
+        {
+          "question": "What are the top 10 most listened to podcasts?",
+          "type": "AIOVERVIEW"
+        }
+      ],
+      "related_searches": [
+        {
+          "query": "Best travel podcasts reddit",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgQfmD1Ws-hK-TVVM9SZaFQnXvcFQ:1795925831738&q=Best+travel+podcasts+reddit&sa=X&ved=2ahUKEwjWk_mJqayYAxVFnCYFHRinDfcQ1QJ6BAhFEAE"
+        },
+        {
+          "query": "Zero to travel Podcast",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgQfmD1Ws-hK-TVVM9SZaFQnXvcFQ:1795925831738&q=Zero+to+travel+Podcast&sa=X&ved=2ahUKEwjWk_mJqayYAxVFnCYFHRinDfcQ1QJ6BAhNEAE"
+        },
+        {
+          "query": "Bad Travel podcast",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgQfmD1Ws-hK-TVVM9SZaFQnXvcFQ:1795925831738&q=Bad+Travel+podcast&sa=X&ved=2ahUKEwjWk_mJqayYAxVFnCYFHRinDfcQ1QJ6BAhKEAE"
+        },
+        {
+          "query": "The Thoughtful Travel Podcast",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgQfmD1Ws-hK-TVVM9SZaFQnXvcFQ:1795925831738&q=The+Thoughtful+Travel+Podcast&sa=X&ved=2ahUKEwjWk_mJqayYAxVFnCYFHRinDfcQ1QJ6BAhHEAE"
+        },
+        {
+          "query": "Best travel podcasts for women",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgQfmD1Ws-hK-TVVM9SZaFQnXvcFQ:1795925831738&q=Best+travel+podcasts+for+women&sa=X&ved=2ahUKEwjWk_mJqayYAxVFnCYFHRinDfcQ1QJ6BAhIEAE"
+        },
+        {
+          "query": "Free travel podcasts",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgQfmD1Ws-hK-TVVM9SZaFQnXvcFQ:1795925831738&q=Free+travel+podcasts&sa=X&ved=2ahUKEwjWk_mJqayYAxVFnCYFHRinDfcQ1QJ6BAhLEAE"
+        },
+        {
+          "query": "The Big Travel Podcast",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgQfmD1Ws-hK-TVVM9SZaFQnXvcFQ:1795925831738&q=The+Big+Travel+Podcast&sa=X&ved=2ahUKEwjWk_mJqayYAxVFnCYFHRinDfcQ1QJ6BAhJEAE"
+        },
+        {
+          "query": "Travel with Rick Steves podcast",
+          "link": "https://www.google.com/search?sca_esv=b3e33f2df3c3433b&gl=us&hl=en&sxsrf=AKL5yDgQfmD1Ws-hK-TVVM9SZaFQnXvcFQ:1795925831738&q=Travel+with+Rick+Steves+podcast&sa=X&ved=2ahUKEwjWk_mJqayYAxVFnCYFHRinDfcQ1QJ6BAhMEAE"
+        }
+      ],
+      "ai_overview_source": "litescrape",
+      "ai_overview_state": "served",
+      "ai_overview": {
+        "text_blocks": [
+          {
+            "type": "paragraph",
+            "snippet": "Some of the best travel podcasts include The [Highlight start] Atlas Obscura Podcast , Amateur Traveler , Zero To Travel , Travel with Rick Steves , and The Thoughtful Travel Podcast [Highlight end] .",
+            "snippet_highlighted_words": [
+              "[Highlight start] Atlas Obscura Podcast , Amateur Traveler , Zero To Travel , Travel with Rick Steves , and The Thoughtful Travel Podcast [Highlight end]"
+            ],
+            "reference_indexes": [
+              1,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "Top Picks by Style"
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "title": "Offbeat & Curious Places:",
+                "link": "https://www.nytimes.com/2026/06/27/arts/travel-podcasts-rick-steves.html",
+                "snippet": "The Atlas Obscura Podcast delivers short (15\u201320 minute) stories about overlooked locations, oddities, and architectural wonders around the world.",
+                "reference_indexes": [
+                  1
+                ]
+              },
+              {
+                "title": "Destination Deep Dives:",
+                "link": "https://angieaway.com/2025/08/12/best-travel-podcasts/",
+                "snippet": "Amateur Traveler , hosted by Chris Christensen since 2005, interviews travelers who know specific destinations intimately to cover what to see, do, and eat.",
+                "reference_indexes": [
+                  2
+                ]
+              },
+              {
+                "title": "Long-Term & Mindful Travel:",
+                "link": "https://zerototravel.com/travel-podcast/",
+                "snippet": "Zero To Travel (hosted by Jason Moore) offers practical advice and inspiration for both newcomers and nomads, while Deviate With Rolf Potts focuses on long-term exploration and mindset.",
+                "reference_indexes": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "title": "Classic & Cultural Guides:",
+                "link": "https://open.spotify.com/show/3AwRGIPRytKa9Txnz1cGBK",
+                "snippet": "Travel with Rick Steves provides reliable European travel guidance, and The Thoughtful Travel Podcast shares personal stories and reflections on travel.",
+                "reference_indexes": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "snippet": "Community & Curated Recommendations"
+          },
+          {
+            "type": "paragraph",
+            "snippet": "A single user on Reddit r/travel suggested Travel in 10 for quick, 10-minute overviews of sights, activities, and dining spots. You can also browse broader roundups on Angie Away for additional shows like Women Who Travel and Frommer's Travel Show , or check Flash Pack for adventure-focused listens such as The Dirtbag Diaries .",
+            "reference_indexes": [
+              7,
+              8
+            ]
+          },
+          {
+            "type": "paragraph",
+            "snippet": "This overview highlights standout shows across different travel styles and explains how their formats have evolved:"
+          },
+          {
+            "type": "paragraph",
+            "snippet": "If you share your preferred travel style (such as budget trips , solo travel , or food-focused itineraries ) or upcoming destinations , I can narrow down the best shows to match."
+          },
+          {
+            "type": "list",
+            "list": [
+              {
+                "link": "https://www.reddit.com/r/travel/comments/m741gp/best_travel_podcast/",
+                "snippet": "Reddit \u00b7 r/travel Best Travel Podcast? : r/travel - Reddit Travel in 10 Podcast: Travel in 10, co-hosted by seasoned travelers David Brodie and Tim Johnson, is a long-running podcast provid..."
+              },
+              {
+                "link": "https://angieaway.com/2025/08/12/best-travel-podcasts/",
+                "snippet": "Angie Away Best Travel Podcasts to Inspire Your Next Adventure - Angie Away | Travel Expert 2025 Travel Podcasts: But Did You Die? (Angie, Rachel; 30 episodes, maternity hiatus); Traveling with AAA (weekly, Angie); The Ama..."
+              },
+              {
+                "link": "https://www.flashpack.com/solo/travel/travel-podcasts-every-adventurer/",
+                "snippet": "Flash Pack 5 essential travel podcasts to take on your next adventure | Flash Pack 5 essential travel podcasts to take on your next adventure. Home \u00b7 Solo \u00b7 Travel \u00b7 5 essential travel podcasts to take on \u00b7 are 5 ..."
+              },
+              {
+                "link": "https://www.youtube.com/watch?v=FV2SZp0ea08",
+                "snippet": "www.youtube.com 30 Best Travel Podcasts for 2024 so number one on the list is the active travel Adventures. podcast number two is advent you retired Cindy and Kurt offer travel in..."
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "title": "6 Travel Podcasts to Inspire Your Next Trip - The New York Times",
+            "link": "https://www.nytimes.com/2026/06/27/arts/travel-podcasts-rick-steves.html",
+            "index": 1,
+            "snippet": "6 Travel Podcasts to Inspire Your Next Trip - The New York Times Arts|6 Travel Podcasts to Inspire Your Next Trip https://www.nyti...",
+            "source": "The New York Times"
+          },
+          {
+            "title": "Best Travel Podcasts to Inspire Your Next Adventure - Angie Away | Travel Expert",
+            "link": "https://angieaway.com/2025/08/12/best-travel-podcasts/",
+            "index": 2,
+            "snippet": "2025 Travel Podcasts: But Did You Die? (Angie, Rachel; 30 episodes, maternity hiatus); Traveling with AAA (weekly, Angie); The Ama...",
+            "source": "Angie Away"
+          },
+          {
+            "title": "Podcasts - Zero to Travel",
+            "link": "https://zerototravel.com/travel-podcast/",
+            "index": 3,
+            "snippet": "Zero To Travel Podcast: Life-changing perspectives, inspiration, and practical advice for travel newbies to nomads; 800+ five star...",
+            "source": "Zero to Travel"
+          },
+          {
+            "title": "The Thoughtful Travel Podcast | Listen to the Podcast on Spotify",
+            "link": "https://open.spotify.com/show/3AwRGIPRytKa9Txnz1cGBK",
+            "index": 4,
+            "snippet": "The Thoughtful Travel Podcast: Host Amanda Kendle (since 2016; personal stories, travel; 4.9 rating). Episodes: Egypt & Nile trave...",
+            "source": "Spotify"
+          },
+          {
+            "title": "Places & Travel Podcasts - Apple Podcasts",
+            "link": "https://podcasts.apple.com/us/genre/1320",
+            "index": 5,
+            "snippet": "Places & Travel Podcasts (Apple Podcasts): Popular Shows include daily, weekly, biweekly, and semiweekly shows covering general tr...",
+            "source": "Apple Podcasts"
+          },
+          {
+            "title": "Best Travel Podcasts for 2023",
+            "link": "https://www.youtube.com/watch?v=80kA9MjyymU&t=7",
+            "index": 6,
+            "snippet": "The video identifies 30 top travel podcasts for 2023, noting that many podcasts ceased production during the pandemic due to time ...",
+            "source": "YouTube"
+          },
+          {
+            "title": "Best Travel Podcast? : r/travel - Reddit",
+            "link": "https://www.reddit.com/r/travel/comments/m741gp/best_travel_podcast/",
+            "index": 7,
+            "snippet": "Travel in 10 Podcast: Travel in 10, co-hosted by seasoned travelers David Brodie and Tim Johnson, is a long-running podcast provid...",
+            "source": "Reddit"
+          },
+          {
+            "title": "5 essential travel podcasts to take on your next adventure | Flash Pack",
+            "link": "https://www.flashpack.com/solo/travel/travel-podcasts-every-adventurer/",
+            "index": 8,
+            "snippet": "5 essential travel podcasts to take on your next adventure. Home \u00b7 Solo \u00b7 Travel \u00b7 5 essential travel podcasts to take on \u00b7 are 5 ...",
+            "source": "Flash Pack"
+          },
+          {
+            "title": "30 Best Travel Podcasts for 2024",
+            "link": "https://www.youtube.com/watch?v=FV2SZp0ea08",
+            "index": 9,
+            "snippet": "so number one on the list is the active travel Adventures. podcast number two is advent you retired Cindy and Kurt offer travel in...",
+            "source": "www.youtube.com"
+          }
+        ]
+      }
+    }
+  ]
+}

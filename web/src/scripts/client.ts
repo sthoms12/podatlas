@@ -1,6 +1,6 @@
 import { navigate } from 'astro:transitions/client';
 import Fuse from 'fuse.js';
-import maplibregl from 'maplibre-gl';
+import type maplibregl from 'maplibre-gl';
 import type {
   CategoryFilter,
   CitiesGeoJSON,
@@ -38,6 +38,8 @@ function escapeHtml(value: string): string {
 
 interface ClientRuntime {
   initializedPersisted: boolean;
+  maplibre: typeof maplibregl | null;
+  mapInitPromise: Promise<void> | null;
   map: maplibregl.Map | null;
   mapReady: boolean;
   isGlobe: boolean;
@@ -69,6 +71,8 @@ interface ClientRuntime {
 
 const runtime: ClientRuntime = {
   initializedPersisted: false,
+  maplibre: null,
+  mapInitPromise: null,
   map: null,
   mapReady: false,
   isGlobe: true,
@@ -278,43 +282,65 @@ function flyToRandomCity(): void {
   navigate(`/city/${encodeURIComponent(pick.properties.id)}`);
 }
 
+function isMapVisible(): boolean {
+  const mapPane = document.getElementById('podatlas-map-pane');
+  if (!mapPane) return false;
+  return window.matchMedia('(min-width: 768px)').matches || !mapPane.classList.contains('hidden');
+}
+
 async function initMapOnce(): Promise<void> {
   const container = document.getElementById('podatlas-map-canvas');
   if (!container || runtime.map) return;
+  if (runtime.mapInitPromise) return runtime.mapInitPromise;
 
-  try {
-    const res = await fetch('/cities.geojson');
-    if (res.ok) {
-      runtime.geoJson = (await res.json()) as CitiesGeoJSON;
-    }
-  } catch (err) {
-    console.error('Failed to load cities.geojson', err);
-  }
+  runtime.mapInitPromise = (async () => {
+    const [maplibreMod] = await Promise.all([
+      import('maplibre-gl'),
+      import('maplibre-gl/dist/maplibre-gl.css'),
+      (async () => {
+        if (runtime.geoJson) return;
+        try {
+          const res = await fetch('/cities.geojson');
+          if (res.ok) {
+            runtime.geoJson = (await res.json()) as CitiesGeoJSON;
+          }
+        } catch (err) {
+          console.error('Failed to load cities.geojson', err);
+        }
+      })(),
+    ]);
 
-  const map = new maplibregl.Map({
-    container,
-    style: OPENFREEMAP_STYLE,
-    center: [12, 22],
-    zoom: 1.25,
-    minZoom: 0.75,
-    maxZoom: 16,
-    attributionControl: { compact: true },
-  });
+    const maplibregl = maplibreMod.default;
+    runtime.maplibre = maplibregl;
 
-  const popup = new maplibregl.Popup({
-    closeButton: false,
-    closeOnClick: false,
-    offset: 14,
-  });
+    // Re-check container after async load (e.g. if user navigated away mid-load)
+    const liveContainer = document.getElementById('podatlas-map-canvas');
+    if (!liveContainer || runtime.map) return;
 
-  const storyPopup = new maplibregl.Popup({
-    closeButton: true,
-    closeOnClick: true,
-    offset: 16,
-    maxWidth: '280px',
-  });
+    const map = new maplibregl.Map({
+      container: liveContainer,
+      style: OPENFREEMAP_STYLE,
+      center: [12, 22],
+      zoom: 1.25,
+      minZoom: 0.75,
+      maxZoom: 16,
+      attributionControl: { compact: true },
+    });
 
-  runtime.map = map;
+    const popup = new maplibregl.Popup({
+      closeButton: false,
+      closeOnClick: false,
+      offset: 14,
+    });
+
+    const storyPopup = new maplibregl.Popup({
+      closeButton: true,
+      closeOnClick: true,
+      offset: 16,
+      maxWidth: '280px',
+    });
+
+    runtime.map = map;
 
   // Pause auto-spin immediately on any user map interaction
   map.on('mousedown', stopAutoSpin);
@@ -654,6 +680,11 @@ async function initMapOnce(): Promise<void> {
   document.getElementById('podatlas-exit-story-btn')?.addEventListener('click', () => {
     clearStoryMap(true);
   });
+  })().finally(() => {
+    runtime.mapInitPromise = null;
+  });
+
+  return runtime.mapInitPromise;
 }
 
 // --- In-Episode Story Map Mode ---
@@ -792,8 +823,8 @@ function activateStoryMap(
       duration: 1000,
       essential: true,
     });
-  } else {
-    const bounds = new maplibregl.LngLatBounds();
+  } else if (runtime.maplibre) {
+    const bounds = new runtime.maplibre.LngLatBounds();
     for (const p of stops) {
       bounds.extend([p.lon as number, p.lat as number]);
     }
@@ -1364,7 +1395,9 @@ function setMobileView(view: 'map' | 'drawer'): void {
   } else {
     mapPane?.classList.remove('hidden');
     drawer?.classList.add('hidden', 'md:flex');
-    window.requestAnimationFrame(() => runtime.map?.resize());
+    void initMapOnce().then(() => {
+      window.requestAnimationFrame(() => runtime.map?.resize());
+    });
   }
 
   toggleBar?.querySelectorAll<HTMLButtonElement>('[data-mobile-view]').forEach((btn) => {
@@ -1535,8 +1568,23 @@ function bindCurrentPageElements(): void {
   updatePlayerUI();
 }
 
+let desktopMediaListenerAttached = false;
+
 document.addEventListener('astro:page-load', () => {
   initPersistedControlsOnce();
-  void initMapOnce();
   bindCurrentPageElements();
+  if (isMapVisible()) {
+    void initMapOnce();
+  }
+  if (!desktopMediaListenerAttached) {
+    desktopMediaListenerAttached = true;
+    const desktopMq = window.matchMedia('(min-width: 768px)');
+    desktopMq.addEventListener('change', (e) => {
+      if (e.matches && isMapVisible()) {
+        void initMapOnce().then(() => {
+          window.requestAnimationFrame(() => runtime.map?.resize());
+        });
+      }
+    });
+  }
 });

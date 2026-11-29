@@ -1,0 +1,5925 @@
+{
+  "job": "04-ai-llm-visibility-baseline",
+  "executed_at_utc": "2026-11-29",
+  "query_params": {
+    "platform": "chat_gpt",
+    "location_code": 2840,
+    "language_code": "en",
+    "target_keyword": "travel podcasts",
+    "match_type": "partial_match",
+    "search_scope": [
+      "question",
+      "answer"
+    ],
+    "limit": 50
+  },
+  "total_charged_micro": 300000,
+  "total_charged_usd": 0.3,
+  "top_mentioned_domains": {
+    "_treg": {
+      "call_id": "de16a5b84d5d4e7f80582381e3a4f732",
+      "http_status": 200,
+      "charged_micro": 150000,
+      "returncode": 0,
+      "stderr": "treg: this answer is 65 KB; to keep it whole send it to a file (> a.json 2> a.err) and read the parts you need with jq (start with jq 'keys' a.json)"
+    },
+    "task_status_code": 20000,
+    "task_status_message": "Ok.",
+    "total_count": 121,
+    "items_count": 50,
+    "aggregated_metrics": {
+      "location": [
+        {
+          "key": 2840,
+          "mentions": 45,
+          "ai_search_volume": 1066
+        }
+      ],
+      "language": [
+        {
+          "key": "en",
+          "mentions": 45,
+          "ai_search_volume": 1066
+        }
+      ],
+      "platform": [
+        {
+          "key": "chat_gpt",
+          "mentions": 45,
+          "ai_search_volume": 1066
+        }
+      ],
+      "sources_domain": [
+        {
+          "key": "turismo.buenosaires.gob.ar",
+          "mentions": 8,
+          "ai_search_volume": 162
+        },
+        {
+          "key": "www.argentina.travel",
+          "mentions": 7,
+          "ai_search_volume": 154
+        },
+        {
+          "key": "www.lonelyplanet.com",
+          "mentions": 6,
+          "ai_search_volume": 184
+        },
+        {
+          "key": "podcasts.apple.com",
+          "mentions": 4,
+          "ai_search_volume": 109
+        },
+        {
+          "key": "buenosaires.gob.ar",
+          "mentions": 4,
+          "ai_search_volume": 77
+        }
+      ],
+      "search_results_domain": [
+        {
+          "key": "www.argentina.travel",
+          "mentions": 9,
+          "ai_search_volume": 201
+        },
+        {
+          "key": "www.lonelyplanet.com",
+          "mentions": 7,
+          "ai_search_volume": 206
+        },
+        {
+          "key": "turismo.buenosaires.gob.ar",
+          "mentions": 7,
+          "ai_search_volume": 124
+        },
+        {
+          "key": "latinlands.com",
+          "mentions": 6,
+          "ai_search_volume": 138
+        },
+        {
+          "key": "www.timeout.com",
+          "mentions": 5,
+          "ai_search_volume": 176
+        }
+      ],
+      "brand_entities_title": [
+        {
+          "key": "Argentina",
+          "mentions": 5,
+          "ai_search_volume": 99
+        },
+        {
+          "key": "Capital of Argentina",
+          "mentions": 4,
+          "ai_search_volume": 88
+        },
+        {
+          "key": "Iguaz\u00fa Falls",
+          "mentions": 4,
+          "ai_search_volume": 87
+        },
+        {
+          "key": "Perito Moreno Glacier",
+          "mentions": 3,
+          "ai_search_volume": 74
+        },
+        {
+          "key": "Waterfront neighborhood",
+          "mentions": 3,
+          "ai_search_volume": 63
+        }
+      ],
+      "brand_entities_category": [
+        {
+          "key": "city",
+          "mentions": 12,
+          "ai_search_volume": 267
+        },
+        {
+          "key": "place",
+          "mentions": 10,
+          "ai_search_volume": 281
+        },
+        {
+          "key": "point_of_interest",
+          "mentions": 10,
+          "ai_search_volume": 262
+        },
+        {
+          "key": "other",
+          "mentions": 5,
+          "ai_search_volume": 124
+        },
+        {
+          "key": "product",
+          "mentions": 5,
+          "ai_search_volume": 56
+        }
+      ],
+      "total": {
+        "mentions": 45,
+        "ai_search_volume": 1066
+      }
+    },
+    "items": [
+      {
+        "domain": "turismo.buenosaires.gob.ar",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 8,
+            "ai_search_volume": 162
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 8,
+            "ai_search_volume": 162
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 8,
+            "ai_search_volume": 162
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 8,
+            "ai_search_volume": 162
+          },
+          {
+            "key": "buenosaires.gob.ar",
+            "mentions": 4,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "ich.unesco.org",
+            "mentions": 3,
+            "ai_search_volume": 60
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 3,
+            "ai_search_volume": 46
+          },
+          {
+            "key": "artsandculture.google.com",
+            "mentions": 2,
+            "ai_search_volume": 47
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 7,
+            "ai_search_volume": 124
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 5,
+            "ai_search_volume": 93
+          },
+          {
+            "key": "buenosaires.gob.ar",
+            "mentions": 4,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "www.nationalgeographic.com",
+            "mentions": 3,
+            "ai_search_volume": 60
+          },
+          {
+            "key": "artsandculture.google.com",
+            "mentions": 3,
+            "ai_search_volume": 60
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Waterfront neighborhood",
+            "mentions": 3,
+            "ai_search_volume": 63
+          },
+          {
+            "key": "Teatro Col\u00f3n",
+            "mentions": 3,
+            "ai_search_volume": 63
+          },
+          {
+            "key": "Recoleta Cemetery",
+            "mentions": 3,
+            "ai_search_volume": 63
+          },
+          {
+            "key": "Historic neighborhood",
+            "mentions": 3,
+            "ai_search_volume": 63
+          },
+          {
+            "key": "El Ateneo Grand Splendid",
+            "mentions": 3,
+            "ai_search_volume": 63
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "place",
+            "mentions": 4,
+            "ai_search_volume": 85
+          },
+          {
+            "key": "point_of_interest",
+            "mentions": 4,
+            "ai_search_volume": 81
+          },
+          {
+            "key": "city",
+            "mentions": 4,
+            "ai_search_volume": 78
+          },
+          {
+            "key": "country",
+            "mentions": 1,
+            "ai_search_volume": 22
+          },
+          {
+            "key": "restaurant",
+            "mentions": 1,
+            "ai_search_volume": 20
+          }
+        ],
+        "total": {
+          "mentions": 8,
+          "ai_search_volume": 162
+        }
+      },
+      {
+        "domain": "www.argentina.travel",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 7,
+            "ai_search_volume": 154
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 7,
+            "ai_search_volume": 154
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 7,
+            "ai_search_volume": 154
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.argentina.travel",
+            "mentions": 7,
+            "ai_search_volume": 154
+          },
+          {
+            "key": "www.lonelyplanet.com",
+            "mentions": 4,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 3,
+            "ai_search_volume": 46
+          },
+          {
+            "key": "www.natgeokids.com",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "kids.nationalgeographic.com",
+            "mentions": 1,
+            "ai_search_volume": 34
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.argentina.travel",
+            "mentions": 7,
+            "ai_search_volume": 154
+          },
+          {
+            "key": "www.lonelyplanet.com",
+            "mentions": 4,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.civitatis.com",
+            "mentions": 3,
+            "ai_search_volume": 74
+          },
+          {
+            "key": "latinlands.com",
+            "mentions": 3,
+            "ai_search_volume": 61
+          },
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 3,
+            "ai_search_volume": 46
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Perito Moreno Glacier",
+            "mentions": 3,
+            "ai_search_volume": 74
+          },
+          {
+            "key": "Iguaz\u00fa Falls",
+            "mentions": 3,
+            "ai_search_volume": 74
+          },
+          {
+            "key": "Tierra del Fuego, Argentina",
+            "mentions": 2,
+            "ai_search_volume": 45
+          },
+          {
+            "key": "Pen\u00ednsula Vald\u00e9s",
+            "mentions": 2,
+            "ai_search_volume": 45
+          },
+          {
+            "key": "Patagonia lake district, Argentina",
+            "mentions": 2,
+            "ai_search_volume": 45
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "point_of_interest",
+            "mentions": 5,
+            "ai_search_volume": 99
+          },
+          {
+            "key": "place",
+            "mentions": 4,
+            "ai_search_volume": 70
+          },
+          {
+            "key": "city",
+            "mentions": 3,
+            "ai_search_volume": 74
+          },
+          {
+            "key": "restaurant",
+            "mentions": 1,
+            "ai_search_volume": 20
+          }
+        ],
+        "total": {
+          "mentions": 7,
+          "ai_search_volume": 154
+        }
+      },
+      {
+        "domain": "www.lonelyplanet.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 6,
+            "ai_search_volume": 184
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 6,
+            "ai_search_volume": 184
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 6,
+            "ai_search_volume": 184
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.lonelyplanet.com",
+            "mentions": 6,
+            "ai_search_volume": 184
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 4,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.cntraveller.com",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "www.architecturaldigest.com",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 1,
+            "ai_search_volume": 20
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.lonelyplanet.com",
+            "mentions": 6,
+            "ai_search_volume": 184
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 4,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "latinlands.com",
+            "mentions": 4,
+            "ai_search_volume": 74
+          },
+          {
+            "key": "www.civitatis.com",
+            "mentions": 3,
+            "ai_search_volume": 74
+          },
+          {
+            "key": "www.visitingsouthamerica.com",
+            "mentions": 3,
+            "ai_search_volume": 54
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Iguaz\u00fa Falls",
+            "mentions": 4,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "Perito Moreno Glacier",
+            "mentions": 3,
+            "ai_search_volume": 74
+          },
+          {
+            "key": "Salar de Uyuni",
+            "mentions": 2,
+            "ai_search_volume": 90
+          },
+          {
+            "key": "Machu Picchu",
+            "mentions": 2,
+            "ai_search_volume": 90
+          },
+          {
+            "key": "Argentina",
+            "mentions": 2,
+            "ai_search_volume": 46
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "point_of_interest",
+            "mentions": 6,
+            "ai_search_volume": 184
+          },
+          {
+            "key": "place",
+            "mentions": 5,
+            "ai_search_volume": 155
+          },
+          {
+            "key": "city",
+            "mentions": 4,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "ask_sidebar",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "restaurant",
+            "mentions": 1,
+            "ai_search_volume": 20
+          }
+        ],
+        "total": {
+          "mentions": 6,
+          "ai_search_volume": 184
+        }
+      },
+      {
+        "domain": "podcasts.apple.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 4,
+            "ai_search_volume": 109
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 4,
+            "ai_search_volume": 109
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 4,
+            "ai_search_volume": 109
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "podcasts.apple.com",
+            "mentions": 4,
+            "ai_search_volume": 109
+          },
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 2,
+            "ai_search_volume": 56
+          },
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "open.spotify.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "medialist.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "goodpods.com",
+            "mentions": 3,
+            "ai_search_volume": 108
+          },
+          {
+            "key": "podcasts.apple.com",
+            "mentions": 3,
+            "ai_search_volume": 54
+          },
+          {
+            "key": "www.mypodcastdata.com",
+            "mentions": 2,
+            "ai_search_volume": 107
+          },
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 2,
+            "ai_search_volume": 56
+          },
+          {
+            "key": "www.reddit.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Travel podcast hosted by Rick Steves",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Travel and unusual destinations podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Independent travel and nomadic lifestyle podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Destination travel podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Adventure travel storytelling podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "other",
+            "mentions": 2,
+            "ai_search_volume": 56
+          },
+          {
+            "key": "podcast",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "organization",
+            "mentions": 1,
+            "ai_search_volume": 1
+          },
+          {
+            "key": "company",
+            "mentions": 1,
+            "ai_search_volume": 1
+          }
+        ],
+        "total": {
+          "mentions": 4,
+          "ai_search_volume": 109
+        }
+      },
+      {
+        "domain": "buenosaires.gob.ar",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 4,
+            "ai_search_volume": 77
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 4,
+            "ai_search_volume": 77
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 4,
+            "ai_search_volume": 77
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 4,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "buenosaires.gob.ar",
+            "mentions": 4,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "ich.unesco.org",
+            "mentions": 2,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "artsandculture.google.com",
+            "mentions": 1,
+            "ai_search_volume": 25
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 1,
+            "ai_search_volume": 21
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 4,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "buenosaires.gob.ar",
+            "mentions": 4,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 2,
+            "ai_search_volume": 46
+          },
+          {
+            "key": "www.nationalgeographic.com",
+            "mentions": 2,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "artsandculture.google.com",
+            "mentions": 2,
+            "ai_search_volume": 38
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Argentina",
+            "mentions": 2,
+            "ai_search_volume": 31
+          },
+          {
+            "key": "Capital of Argentina",
+            "mentions": 1,
+            "ai_search_volume": 25
+          },
+          {
+            "key": "La Bombonera",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "Caminito",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "Argentine painter known for port scenes",
+            "mentions": 1,
+            "ai_search_volume": 18
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "city",
+            "mentions": 3,
+            "ai_search_volume": 56
+          },
+          {
+            "key": "sports_team",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "point_of_interest",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "people",
+            "mentions": 1,
+            "ai_search_volume": 18
+          }
+        ],
+        "total": {
+          "mentions": 4,
+          "ai_search_volume": 77
+        }
+      },
+      {
+        "domain": "destinationunlocked.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 3,
+            "ai_search_volume": 96
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 3,
+            "ai_search_volume": 96
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 3,
+            "ai_search_volume": 96
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "destinationunlocked.com",
+            "mentions": 3,
+            "ai_search_volume": 96
+          },
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 2,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "www.nerdwallet.com",
+            "mentions": 2,
+            "ai_search_volume": 41
+          },
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "podcasts.apple.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.millionpodcasts.com",
+            "mentions": 2,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 2,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "goodpods.com",
+            "mentions": 2,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "destinationunlocked.com",
+            "mentions": 2,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "www.reddit.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Travel podcast hosted by Rick Steves",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Travel and unusual destinations podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Independent travel and nomadic lifestyle podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Destination travel podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Adventure travel storytelling podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "other",
+            "mentions": 2,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "podcast",
+            "mentions": 1,
+            "ai_search_volume": 9
+          }
+        ],
+        "total": {
+          "mentions": 3,
+          "ai_search_volume": 96
+        }
+      },
+      {
+        "domain": "podcast.feedspot.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 3,
+            "ai_search_volume": 88
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 3,
+            "ai_search_volume": 88
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 3,
+            "ai_search_volume": 88
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 3,
+            "ai_search_volume": 88
+          },
+          {
+            "key": "destinationunlocked.com",
+            "mentions": 2,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "podcasts.apple.com",
+            "mentions": 2,
+            "ai_search_volume": 56
+          },
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "open.spotify.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 3,
+            "ai_search_volume": 88
+          },
+          {
+            "key": "goodpods.com",
+            "mentions": 3,
+            "ai_search_volume": 88
+          },
+          {
+            "key": "www.millionpodcasts.com",
+            "mentions": 2,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "destinationunlocked.com",
+            "mentions": 2,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "www.nerdwallet.com",
+            "mentions": 2,
+            "ai_search_volume": 33
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Travel podcast hosted by Rick Steves",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Travel and unusual destinations podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Independent travel and nomadic lifestyle podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Destination travel podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Adventure travel storytelling podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "other",
+            "mentions": 2,
+            "ai_search_volume": 87
+          }
+        ],
+        "total": {
+          "mentions": 3,
+          "ai_search_volume": 88
+        }
+      },
+      {
+        "domain": "www.roughguides.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 3,
+            "ai_search_volume": 87
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 3,
+            "ai_search_volume": 87
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 3,
+            "ai_search_volume": 87
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.roughguides.com",
+            "mentions": 3,
+            "ai_search_volume": 87
+          },
+          {
+            "key": "podfollow.com",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "podcasts.apple.com",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "www.tourradar.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.southamerica.travel",
+            "mentions": 1,
+            "ai_search_volume": 26
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.podscan.fm",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "www.podengine.ai",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "www.podcastrepublic.net",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "www.nomadicmatt.com",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "www.mypodcastdata.com",
+            "mentions": 1,
+            "ai_search_volume": 52
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "travel podcast hosted by Chris Christensen",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "Zero To Travel",
+            "mentions": 1,
+            "ai_search_volume": 9
+          },
+          {
+            "key": "Wild Ideas Worth Living",
+            "mentions": 1,
+            "ai_search_volume": 9
+          },
+          {
+            "key": "Travel with Rick Steves",
+            "mentions": 1,
+            "ai_search_volume": 9
+          },
+          {
+            "key": "The Travel Diaries",
+            "mentions": 1,
+            "ai_search_volume": 9
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "podcast",
+            "mentions": 2,
+            "ai_search_volume": 61
+          }
+        ],
+        "total": {
+          "mentions": 3,
+          "ai_search_volume": 87
+        }
+      },
+      {
+        "domain": "www.timeout.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 3,
+            "ai_search_volume": 81
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 3,
+            "ai_search_volume": 81
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 3,
+            "ai_search_volume": 81
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.timeout.com",
+            "mentions": 3,
+            "ai_search_volume": 81
+          },
+          {
+            "key": "www.topinisrael.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.masaisrael.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "en.wikivoyage.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.lonelyplanet.com",
+            "mentions": 1,
+            "ai_search_volume": 20
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.timeout.com",
+            "mentions": 3,
+            "ai_search_volume": 81
+          },
+          {
+            "key": "www.whereandwhen.net",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.topinisrael.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.masaisrael.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.localcityguide.net",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Northern Israel mountain city",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "Israel",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "Historic port district of Tel Aviv, Israel",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "Waterfront neighborhood",
+            "mentions": 1,
+            "ai_search_volume": 20
+          },
+          {
+            "key": "Teatro Col\u00f3n",
+            "mentions": 1,
+            "ai_search_volume": 20
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "place",
+            "mentions": 2,
+            "ai_search_volume": 64
+          },
+          {
+            "key": "city",
+            "mentions": 2,
+            "ai_search_volume": 61
+          },
+          {
+            "key": "restaurant",
+            "mentions": 1,
+            "ai_search_volume": 20
+          },
+          {
+            "key": "point_of_interest",
+            "mentions": 1,
+            "ai_search_volume": 20
+          }
+        ],
+        "total": {
+          "mentions": 3,
+          "ai_search_volume": 81
+        }
+      },
+      {
+        "domain": "ich.unesco.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 3,
+            "ai_search_volume": 60
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 3,
+            "ai_search_volume": 60
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 3,
+            "ai_search_volume": 60
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 3,
+            "ai_search_volume": 60
+          },
+          {
+            "key": "ich.unesco.org",
+            "mentions": 3,
+            "ai_search_volume": 60
+          },
+          {
+            "key": "artsandculture.google.com",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "buenosaires.gob.ar",
+            "mentions": 2,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "www.nationalgeographic.com",
+            "mentions": 1,
+            "ai_search_volume": 13
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.nationalgeographic.com",
+            "mentions": 3,
+            "ai_search_volume": 60
+          },
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 3,
+            "ai_search_volume": 60
+          },
+          {
+            "key": "artsandculture.google.com",
+            "mentions": 3,
+            "ai_search_volume": 60
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "buenosaires.gob.ar",
+            "mentions": 2,
+            "ai_search_volume": 38
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Capital of Argentina",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "Argentina",
+            "mentions": 2,
+            "ai_search_volume": 35
+          },
+          {
+            "key": "Neighborhood in Buenos Aires, Argentina",
+            "mentions": 1,
+            "ai_search_volume": 22
+          },
+          {
+            "key": "Historic neighborhood in Buenos Aires, Argentina",
+            "mentions": 1,
+            "ai_search_volume": 22
+          },
+          {
+            "key": "Uruguay",
+            "mentions": 1,
+            "ai_search_volume": 13
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "city",
+            "mentions": 3,
+            "ai_search_volume": 60
+          },
+          {
+            "key": "place",
+            "mentions": 1,
+            "ai_search_volume": 22
+          },
+          {
+            "key": "country",
+            "mentions": 1,
+            "ai_search_volume": 22
+          }
+        ],
+        "total": {
+          "mentions": 3,
+          "ai_search_volume": 60
+        }
+      },
+      {
+        "domain": "www.travelandleisure.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 3,
+            "ai_search_volume": 39
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 3,
+            "ai_search_volume": 39
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 3,
+            "ai_search_volume": 39
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.travelandleisure.com",
+            "mentions": 3,
+            "ai_search_volume": 39
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "www.euronews.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "www.cntraveller.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "www.cntraveler.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.travelandleisure.com",
+            "mentions": 2,
+            "ai_search_volume": 30
+          },
+          {
+            "key": "www.worldofwanderlust.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "www.wanderluststorytellers.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "www.greenmemag.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Sweden",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "Spain",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "Slovenia",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "Scotland, United Kingdom",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "Portugal",
+            "mentions": 1,
+            "ai_search_volume": 17
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "city",
+            "mentions": 2,
+            "ai_search_volume": 30
+          },
+          {
+            "key": "point_of_interest",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "place",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "podcast",
+            "mentions": 1,
+            "ai_search_volume": 9
+          }
+        ],
+        "total": {
+          "mentions": 3,
+          "ai_search_volume": 39
+        }
+      },
+      {
+        "domain": "www.architecturaldigest.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 94
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 94
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 94
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.cntraveller.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.architecturaldigest.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.lonelyplanet.com",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "www.travelandleisure.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.travelandleisure.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.cntraveller.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.cntraveler.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.architecturaldigest.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Waterfall on the Zambia Zimbabwe border",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "The Taj Mahal",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "The Great Barrier Reef",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "Salar de Uyuni",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "Machu Picchu",
+            "mentions": 1,
+            "ai_search_volume": 77
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "point_of_interest",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "place",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "ask_sidebar",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "city",
+            "mentions": 1,
+            "ai_search_volume": 17
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 94
+        }
+      },
+      {
+        "domain": "www.cntraveller.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 94
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 94
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 94
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.cntraveller.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.architecturaldigest.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.lonelyplanet.com",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "www.travelandleisure.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 1,
+            "ai_search_volume": 17
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.travelandleisure.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.cntraveller.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.cntraveler.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          },
+          {
+            "key": "www.architecturaldigest.com",
+            "mentions": 2,
+            "ai_search_volume": 94
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Waterfall on the Zambia Zimbabwe border",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "The Taj Mahal",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "The Great Barrier Reef",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "Salar de Uyuni",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "Machu Picchu",
+            "mentions": 1,
+            "ai_search_volume": 77
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "point_of_interest",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "place",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "ask_sidebar",
+            "mentions": 1,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "city",
+            "mentions": 1,
+            "ai_search_volume": 17
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 94
+        }
+      },
+      {
+        "domain": "www.nationalgeographic.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 92
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 92
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 92
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.nationalgeographic.com",
+            "mentions": 2,
+            "ai_search_volume": 92
+          },
+          {
+            "key": "d6822f07-b7a8-44fc-97e2-7d10ab5d6551.atarimworker.io",
+            "mentions": 1,
+            "ai_search_volume": 79
+          },
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "ich.unesco.org",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "buenosaires.gob.ar",
+            "mentions": 1,
+            "ai_search_volume": 13
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.nationalgeographic.com",
+            "mentions": 2,
+            "ai_search_volume": 92
+          },
+          {
+            "key": "www.aol.com",
+            "mentions": 1,
+            "ai_search_volume": 79
+          },
+          {
+            "key": "d6822f07-b7a8-44fc-97e2-7d10ab5d6551.atarimworker.io",
+            "mentions": 1,
+            "ai_search_volume": 79
+          },
+          {
+            "key": "www.unesco.org",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "uruguaynatural.com",
+            "mentions": 1,
+            "ai_search_volume": 13
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Uruguay",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "France",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "Argentina",
+            "mentions": 1,
+            "ai_search_volume": 13
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "city",
+            "mentions": 1,
+            "ai_search_volume": 13
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 92
+        }
+      },
+      {
+        "domain": "medialist.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 77
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 77
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 77
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "medialist.com",
+            "mentions": 2,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "podcasts.apple.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "open.spotify.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.mypodcastdata.com",
+            "mentions": 2,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "www.millionpodcasts.com",
+            "mentions": 2,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "medialist.com",
+            "mentions": 2,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "goodpods.com",
+            "mentions": 2,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "www.reddit.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Travel podcast hosted by Rick Steves",
+            "mentions": 2,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "Travel and unusual destinations podcast",
+            "mentions": 2,
+            "ai_search_volume": 77
+          },
+          {
+            "key": "Independent travel and nomadic lifestyle podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Destination travel podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Adventure travel storytelling podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "other",
+            "mentions": 2,
+            "ai_search_volume": 77
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 77
+        }
+      },
+      {
+        "domain": "www.myjewishlearning.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 59
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 59
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 59
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 2,
+            "ai_search_volume": 59
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.associationforjewishstudies.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.allmusic.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 2,
+            "ai_search_volume": 59
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 2,
+            "ai_search_volume": 59
+          },
+          {
+            "key": "reformjudaism.org",
+            "mentions": 2,
+            "ai_search_volume": 59
+          },
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.vbs.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Yerushalayim Shel Zahav",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "Tzena Tzena",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "Traditional Jewish Havdalah song",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "Traditional Hebrew Shabbat hymn",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "Mayim Mayim",
+            "mentions": 1,
+            "ai_search_volume": 26
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "song",
+            "mentions": 1,
+            "ai_search_volume": 26
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 59
+        }
+      },
+      {
+        "domain": "www.tripadvisor.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 52
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 52
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 52
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.tripadvisor.com",
+            "mentions": 2,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 1,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "buenosairesadventures.com",
+            "mentions": 1,
+            "ai_search_volume": 14
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.tripadvisor.com",
+            "mentions": 2,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "www.viator.com",
+            "mentions": 1,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "www.tenstops.com",
+            "mentions": 1,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "www.maploco.com",
+            "mentions": 1,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "www.expedia.com",
+            "mentions": 1,
+            "ai_search_volume": 38
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Waterfront neighborhood",
+            "mentions": 1,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "Teatro Col\u00f3n",
+            "mentions": 1,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "Recoleta Cemetery",
+            "mentions": 1,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "Plaza de Mayo",
+            "mentions": 1,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "Obelisco",
+            "mentions": 1,
+            "ai_search_volume": 38
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "point_of_interest",
+            "mentions": 1,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "place",
+            "mentions": 1,
+            "ai_search_volume": 38
+          },
+          {
+            "key": "other",
+            "mentions": 1,
+            "ai_search_volume": 14
+          },
+          {
+            "key": "local_business",
+            "mentions": 1,
+            "ai_search_volume": 14
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 52
+        }
+      },
+      {
+        "domain": "artsandculture.google.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 47
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 47
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 47
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "ich.unesco.org",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "artsandculture.google.com",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "buenosaires.gob.ar",
+            "mentions": 1,
+            "ai_search_volume": 25
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.nationalgeographic.com",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "turismo.buenosaires.gob.ar",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "artsandculture.google.com",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "www.buenosairestourism.org",
+            "mentions": 1,
+            "ai_search_volume": 25
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Capital of Argentina",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "Neighborhood in Buenos Aires, Argentina",
+            "mentions": 1,
+            "ai_search_volume": 22
+          },
+          {
+            "key": "Historic neighborhood in Buenos Aires, Argentina",
+            "mentions": 1,
+            "ai_search_volume": 22
+          },
+          {
+            "key": "Argentina",
+            "mentions": 1,
+            "ai_search_volume": 22
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "city",
+            "mentions": 2,
+            "ai_search_volume": 47
+          },
+          {
+            "key": "place",
+            "mentions": 1,
+            "ai_search_volume": 22
+          },
+          {
+            "key": "country",
+            "mentions": 1,
+            "ai_search_volume": 22
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 47
+        }
+      },
+      {
+        "domain": "www.rtings.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 44
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 44
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 44
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.whathifi.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.soundguys.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.rtings.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.techradar.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.target.com",
+            "mentions": 1,
+            "ai_search_volume": 18
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.whathifi.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.techradar.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.soundguys.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.rtings.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "djd1xqjx2kdnv.cloudfront.net",
+            "mentions": 1,
+            "ai_search_volume": 26
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "JBL Clip 5",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "open-ear and bone-conduction headphones",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "Shokz OpenRun Pro 2",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "Shokz OpenRun",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "Apple AirPods Pro 3",
+            "mentions": 1,
+            "ai_search_volume": 18
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "product",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "brand",
+            "mentions": 1,
+            "ai_search_volume": 18
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 44
+        }
+      },
+      {
+        "domain": "www.soundguys.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 44
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 44
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 44
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.whathifi.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.soundguys.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.rtings.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.techradar.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.target.com",
+            "mentions": 1,
+            "ai_search_volume": 18
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.whathifi.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.techradar.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.soundguys.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.rtings.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "djd1xqjx2kdnv.cloudfront.net",
+            "mentions": 1,
+            "ai_search_volume": 26
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "JBL Clip 5",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "open-ear and bone-conduction headphones",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "Shokz OpenRun Pro 2",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "Shokz OpenRun",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "Apple AirPods Pro 3",
+            "mentions": 1,
+            "ai_search_volume": 18
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "product",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "brand",
+            "mentions": 1,
+            "ai_search_volume": 18
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 44
+        }
+      },
+      {
+        "domain": "www.whathifi.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 44
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 44
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 44
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.whathifi.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.soundguys.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.rtings.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.techradar.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.target.com",
+            "mentions": 1,
+            "ai_search_volume": 18
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.whathifi.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.techradar.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.soundguys.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.rtings.com",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "djd1xqjx2kdnv.cloudfront.net",
+            "mentions": 1,
+            "ai_search_volume": 26
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "JBL Clip 5",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "open-ear and bone-conduction headphones",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "Shokz OpenRun Pro 2",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "Shokz OpenRun",
+            "mentions": 1,
+            "ai_search_volume": 18
+          },
+          {
+            "key": "Apple AirPods Pro 3",
+            "mentions": 1,
+            "ai_search_volume": 18
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "product",
+            "mentions": 2,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "brand",
+            "mentions": 1,
+            "ai_search_volume": 18
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 44
+        }
+      },
+      {
+        "domain": "www.nerdwallet.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 41
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 41
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 41
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.nerdwallet.com",
+            "mentions": 2,
+            "ai_search_volume": 41
+          },
+          {
+            "key": "destinationunlocked.com",
+            "mentions": 2,
+            "ai_search_volume": 41
+          },
+          {
+            "key": "www.afar.com",
+            "mentions": 1,
+            "ai_search_volume": 32
+          },
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 1,
+            "ai_search_volume": 32
+          },
+          {
+            "key": "www.travelandleisure.com",
+            "mentions": 1,
+            "ai_search_volume": 9
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.travelandleisure.com",
+            "mentions": 1,
+            "ai_search_volume": 32
+          },
+          {
+            "key": "www.nerdwallet.com",
+            "mentions": 1,
+            "ai_search_volume": 32
+          },
+          {
+            "key": "www.millionpodcasts.com",
+            "mentions": 1,
+            "ai_search_volume": 32
+          },
+          {
+            "key": "www.afar.com",
+            "mentions": 1,
+            "ai_search_volume": 32
+          },
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 1,
+            "ai_search_volume": 32
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Unusual places and travel stories podcast",
+            "mentions": 1,
+            "ai_search_volume": 32
+          },
+          {
+            "key": "Travel interview podcast hosted by Holly Rubenstein",
+            "mentions": 1,
+            "ai_search_volume": 32
+          },
+          {
+            "key": "Travel and cultural radio podcast",
+            "mentions": 1,
+            "ai_search_volume": 32
+          },
+          {
+            "key": "Travel adventure storytelling podcast",
+            "mentions": 1,
+            "ai_search_volume": 32
+          },
+          {
+            "key": "Independent travel podcast",
+            "mentions": 1,
+            "ai_search_volume": 32
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "other",
+            "mentions": 1,
+            "ai_search_volume": 32
+          },
+          {
+            "key": "podcast",
+            "mentions": 1,
+            "ai_search_volume": 9
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 41
+        }
+      },
+      {
+        "domain": "www.southamerica.travel",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 39
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 39
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 39
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.southamerica.travel",
+            "mentions": 2,
+            "ai_search_volume": 39
+          },
+          {
+            "key": "www.tourradar.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.roughguides.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.01argentina.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.travelandleisure.com",
+            "mentions": 1,
+            "ai_search_volume": 13
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.visitingsouthamerica.com",
+            "mentions": 2,
+            "ai_search_volume": 39
+          },
+          {
+            "key": "www.southamerica.travel",
+            "mentions": 2,
+            "ai_search_volume": 39
+          },
+          {
+            "key": "latinlands.com",
+            "mentions": 2,
+            "ai_search_volume": 39
+          },
+          {
+            "key": "www.tourradar.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.taketours.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Southern Argentina and Chile",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "South American tropical rainforest",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "Salar de Uyuni",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "Northern Chile",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "Machu Picchu",
+            "mentions": 1,
+            "ai_search_volume": 13
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "point_of_interest",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "place",
+            "mentions": 1,
+            "ai_search_volume": 13
+          },
+          {
+            "key": "city",
+            "mentions": 1,
+            "ai_search_volume": 13
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 39
+        }
+      },
+      {
+        "domain": "www.techradar.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 29
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 29
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 29
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.techradar.com",
+            "mentions": 2,
+            "ai_search_volume": 29
+          },
+          {
+            "key": "www.whathifi.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.soundguys.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.rtings.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.vra.net",
+            "mentions": 1,
+            "ai_search_volume": 3
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.whathifi.com",
+            "mentions": 2,
+            "ai_search_volume": 29
+          },
+          {
+            "key": "www.techradar.com",
+            "mentions": 2,
+            "ai_search_volume": 29
+          },
+          {
+            "key": "www.soundguys.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "www.rtings.com",
+            "mentions": 1,
+            "ai_search_volume": 26
+          },
+          {
+            "key": "djd1xqjx2kdnv.cloudfront.net",
+            "mentions": 1,
+            "ai_search_volume": 26
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "JBL Clip 5",
+            "mentions": 1,
+            "ai_search_volume": 26
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "product",
+            "mentions": 1,
+            "ai_search_volume": 26
+          }
+        ],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 29
+        }
+      },
+      {
+        "domain": "www.reddit.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 2,
+            "ai_search_volume": 4
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 2,
+            "ai_search_volume": 4
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 2,
+            "ai_search_volume": 4
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.reddit.com",
+            "mentions": 2,
+            "ai_search_volume": 4
+          },
+          {
+            "key": "www.vra.net",
+            "mentions": 1,
+            "ai_search_volume": 3
+          },
+          {
+            "key": "www.tomsguide.com",
+            "mentions": 1,
+            "ai_search_volume": 3
+          },
+          {
+            "key": "www.todaystechbytes.com",
+            "mentions": 1,
+            "ai_search_volume": 3
+          },
+          {
+            "key": "www.techradar.com",
+            "mentions": 1,
+            "ai_search_volume": 3
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.whathifi.com",
+            "mentions": 1,
+            "ai_search_volume": 3
+          },
+          {
+            "key": "www.trustedreviews.com",
+            "mentions": 1,
+            "ai_search_volume": 3
+          },
+          {
+            "key": "www.tomsguide.com",
+            "mentions": 1,
+            "ai_search_volume": 3
+          },
+          {
+            "key": "www.techradar.com",
+            "mentions": 1,
+            "ai_search_volume": 3
+          },
+          {
+            "key": "www.techgearlab.com",
+            "mentions": 1,
+            "ai_search_volume": 3
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 2,
+          "ai_search_volume": 4
+        }
+      },
+      {
+        "domain": "d6822f07-b7a8-44fc-97e2-7d10ab5d6551.atarimworker.io",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 79
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 79
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 79
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.nationalgeographic.com",
+            "mentions": 1,
+            "ai_search_volume": 79
+          },
+          {
+            "key": "d6822f07-b7a8-44fc-97e2-7d10ab5d6551.atarimworker.io",
+            "mentions": 1,
+            "ai_search_volume": 79
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.nationalgeographic.com",
+            "mentions": 1,
+            "ai_search_volume": 79
+          },
+          {
+            "key": "www.aol.com",
+            "mentions": 1,
+            "ai_search_volume": 79
+          },
+          {
+            "key": "d6822f07-b7a8-44fc-97e2-7d10ab5d6551.atarimworker.io",
+            "mentions": 1,
+            "ai_search_volume": 79
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 79
+        }
+      },
+      {
+        "domain": "open.spotify.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "podcasts.apple.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "open.spotify.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "medialist.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.reddit.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "www.mypodcastdata.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "www.millionpodcasts.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "medialist.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Travel podcast hosted by Rick Steves",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Travel and unusual destinations podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Independent travel and nomadic lifestyle podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Destination travel podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Adventure travel storytelling podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "other",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 55
+        }
+      },
+      {
+        "domain": "www.youtube.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "podcasts.apple.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "open.spotify.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "medialist.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.reddit.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "www.mypodcastdata.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "www.millionpodcasts.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "podcast.feedspot.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "medialist.com",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Travel podcast hosted by Rick Steves",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Travel and unusual destinations podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Independent travel and nomadic lifestyle podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Destination travel podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          },
+          {
+            "key": "Adventure travel storytelling podcast",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "other",
+            "mentions": 1,
+            "ai_search_volume": 55
+          }
+        ],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 55
+        }
+      },
+      {
+        "domain": "podfollow.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 52
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 52
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 52
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.roughguides.com",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "podfollow.com",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "podcasts.apple.com",
+            "mentions": 1,
+            "ai_search_volume": 52
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.podscan.fm",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "www.podengine.ai",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "www.podcastrepublic.net",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "www.nomadicmatt.com",
+            "mentions": 1,
+            "ai_search_volume": 52
+          },
+          {
+            "key": "www.mypodcastdata.com",
+            "mentions": 1,
+            "ai_search_volume": 52
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "travel podcast hosted by Chris Christensen",
+            "mentions": 1,
+            "ai_search_volume": 52
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "podcast",
+            "mentions": 1,
+            "ai_search_volume": 52
+          }
+        ],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 52
+        }
+      },
+      {
+        "domain": "en.wikivoyage.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.topinisrael.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.masaisrael.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "en.wikivoyage.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.whereandwhen.net",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.topinisrael.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.masaisrael.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.localcityguide.net",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Northern Israel mountain city",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "Israel",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "Historic port district of Tel Aviv, Israel",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "place",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "city",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 44
+        }
+      },
+      {
+        "domain": "www.masaisrael.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.topinisrael.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.masaisrael.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "en.wikivoyage.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.whereandwhen.net",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.topinisrael.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.masaisrael.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.localcityguide.net",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Northern Israel mountain city",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "Israel",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "Historic port district of Tel Aviv, Israel",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "place",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "city",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 44
+        }
+      },
+      {
+        "domain": "www.topinisrael.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.topinisrael.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.masaisrael.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "en.wikivoyage.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.whereandwhen.net",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.topinisrael.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.timeout.com",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.masaisrael.org",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "www.localcityguide.net",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Northern Israel mountain city",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "Israel",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "Historic port district of Tel Aviv, Israel",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "place",
+            "mentions": 1,
+            "ai_search_volume": 44
+          },
+          {
+            "key": "city",
+            "mentions": 1,
+            "ai_search_volume": 44
+          }
+        ],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 44
+        }
+      },
+      {
+        "domain": "bible.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "enduringword.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "content.cbtseminary.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.researchgate.net",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblehub.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "domain": "ccel.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "enduringword.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "content.cbtseminary.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.researchgate.net",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblehub.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "domain": "content.cbtseminary.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "enduringword.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "content.cbtseminary.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.researchgate.net",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblehub.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "domain": "embraceme.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.un.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.tearfund.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "embraceme.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.un.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.tearfund.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.securitycouncilreport.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.passagesisrael.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.ochaopt.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Tearfund",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "Embrace the Middle East",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "organization",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "domain": "enduringword.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "enduringword.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "content.cbtseminary.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.researchgate.net",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblehub.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "domain": "www.biblegateway.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "enduringword.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "content.cbtseminary.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.researchgate.net",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblehub.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "domain": "www.biblestudytools.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "enduringword.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "content.cbtseminary.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.researchgate.net",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblehub.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "domain": "www.gotquestions.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "enduringword.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "content.cbtseminary.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.researchgate.net",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.gotquestions.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblestudytools.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblehub.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.biblegateway.com",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "domain": "www.tearfund.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.un.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.tearfund.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "embraceme.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.un.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.tearfund.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.securitycouncilreport.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.passagesisrael.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.ochaopt.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Tearfund",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "Embrace the Middle East",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "organization",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "domain": "www.un.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.un.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.tearfund.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "embraceme.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.un.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.tearfund.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.securitycouncilreport.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.passagesisrael.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "www.ochaopt.org",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_title": [
+          {
+            "key": "Tearfund",
+            "mentions": 1,
+            "ai_search_volume": 40
+          },
+          {
+            "key": "Embrace the Middle East",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "brand_entities_category": [
+          {
+            "key": "organization",
+            "mentions": 1,
+            "ai_search_volume": 40
+          }
+        ],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "domain": "kids.nationalgeographic.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 34
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 34
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 34
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.natgeokids.com",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "kids.nationalgeographic.com",
+            "mentions": 1,
+            "ai_search_volume": 34
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.natgeokids.com",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "www.ign.gob.ar",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "www.enacom.gob.ar",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "www.cancilleria.gob.ar",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 1,
+            "ai_search_volume": 34
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 34
+        }
+      },
+      {
+        "domain": "www.natgeokids.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 34
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 34
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 34
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.natgeokids.com",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "kids.nationalgeographic.com",
+            "mentions": 1,
+            "ai_search_volume": 34
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.natgeokids.com",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "www.ign.gob.ar",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "www.enacom.gob.ar",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "www.cancilleria.gob.ar",
+            "mentions": 1,
+            "ai_search_volume": 34
+          },
+          {
+            "key": "www.argentina.travel",
+            "mentions": 1,
+            "ai_search_volume": 34
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 34
+        }
+      },
+      {
+        "domain": "exhibition.nli.org.il",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.associationforjewishstudies.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.allmusic.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.vbs.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 33
+        }
+      },
+      {
+        "domain": "shir-ly.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.associationforjewishstudies.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.allmusic.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.vbs.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 33
+        }
+      },
+      {
+        "domain": "www.allmusic.com",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.associationforjewishstudies.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.allmusic.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.vbs.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 33
+        }
+      },
+      {
+        "domain": "www.associationforjewishstudies.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.associationforjewishstudies.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.allmusic.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.vbs.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 33
+        }
+      },
+      {
+        "domain": "www.iemj.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.associationforjewishstudies.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.allmusic.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.vbs.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 33
+        }
+      },
+      {
+        "domain": "www.jta.org",
+        "location": [
+          {
+            "key": 2840,
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "language": [
+          {
+            "key": "en",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "platform": [
+          {
+            "key": "chat_gpt",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "sources_domain": [
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.associationforjewishstudies.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.allmusic.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "search_results_domain": [
+          {
+            "key": "www.youtube.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.vbs.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.myjewishlearning.com",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.jta.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          },
+          {
+            "key": "www.iemj.org",
+            "mentions": 1,
+            "ai_search_volume": 33
+          }
+        ],
+        "brand_entities_title": [],
+        "brand_entities_category": [],
+        "total": {
+          "mentions": 1,
+          "ai_search_volume": 33
+        }
+      }
+    ]
+  },
+  "top_mentioned_brands": {
+    "_treg": {
+      "call_id": "2294df2292a34ad7a7905a1c2a3aef52",
+      "http_status": 200,
+      "charged_micro": 150000,
+      "returncode": 0,
+      "stderr": null
+    },
+    "task_status_code": 20000,
+    "task_status_message": "Ok.",
+    "total_count": 169,
+    "items_count": 50,
+    "aggregated_metrics": null,
+    "items": [
+      {
+        "brand": "Argentina",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 5,
+          "ai_search_volume": 99
+        }
+      },
+      {
+        "brand": "Capital of Argentina",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 4,
+          "ai_search_volume": 88
+        }
+      },
+      {
+        "brand": "Iguaz\u00fa Falls",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 4,
+          "ai_search_volume": 87
+        }
+      },
+      {
+        "brand": "Perito Moreno Glacier",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 3,
+          "ai_search_volume": 74
+        }
+      },
+      {
+        "brand": "El Ateneo Grand Splendid",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 3,
+          "ai_search_volume": 63
+        }
+      },
+      {
+        "brand": "Historic neighborhood",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 3,
+          "ai_search_volume": 63
+        }
+      },
+      {
+        "brand": "Recoleta Cemetery",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 3,
+          "ai_search_volume": 63
+        }
+      },
+      {
+        "brand": "Teatro Col\u00f3n",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 3,
+          "ai_search_volume": 63
+        }
+      },
+      {
+        "brand": "Waterfront neighborhood",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 3,
+          "ai_search_volume": 63
+        }
+      },
+      {
+        "brand": "Machu Picchu",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 90
+        }
+      },
+      {
+        "brand": "Salar de Uyuni",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 90
+        }
+      },
+      {
+        "brand": "Travel and unusual destinations podcast",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 77
+        }
+      },
+      {
+        "brand": "Travel podcast hosted by Rick Steves",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 77
+        }
+      },
+      {
+        "brand": "Bosques de Palermo",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 58
+        }
+      },
+      {
+        "brand": "Caminito",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 56
+        }
+      },
+      {
+        "brand": "Tzena Tzena",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 54
+        }
+      },
+      {
+        "brand": "Yerushalayim Shel Zahav",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 54
+        }
+      },
+      {
+        "brand": "Patagonia hiking destination, Argentina",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 45
+        }
+      },
+      {
+        "brand": "Patagonia lake district, Argentina",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 45
+        }
+      },
+      {
+        "brand": "Pen\u00ednsula Vald\u00e9s",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 45
+        }
+      },
+      {
+        "brand": "Tierra del Fuego, Argentina",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 45
+        }
+      },
+      {
+        "brand": "Portugal",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 34
+        }
+      },
+      {
+        "brand": "France",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 2,
+          "ai_search_volume": 30
+        }
+      },
+      {
+        "brand": "Banff National Park",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 77
+        }
+      },
+      {
+        "brand": "Fiordland New Zealand",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 77
+        }
+      },
+      {
+        "brand": "French Polynesian island",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 77
+        }
+      },
+      {
+        "brand": "Greek island in the Aegean Sea",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 77
+        }
+      },
+      {
+        "brand": "The Great Barrier Reef",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 77
+        }
+      },
+      {
+        "brand": "The Taj Mahal",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 77
+        }
+      },
+      {
+        "brand": "Waterfall on the Zambia Zimbabwe border",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 77
+        }
+      },
+      {
+        "brand": "Adventure travel storytelling podcast",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 55
+        }
+      },
+      {
+        "brand": "Destination travel podcast",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 55
+        }
+      },
+      {
+        "brand": "Independent travel and nomadic lifestyle podcast",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 55
+        }
+      },
+      {
+        "brand": "travel podcast hosted by Chris Christensen",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 52
+        }
+      },
+      {
+        "brand": "Historic port district of Tel Aviv, Israel",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 44
+        }
+      },
+      {
+        "brand": "Israel",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 44
+        }
+      },
+      {
+        "brand": "Northern Israel mountain city",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 44
+        }
+      },
+      {
+        "brand": "Embrace the Middle East",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "brand": "Tearfund",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 40
+        }
+      },
+      {
+        "brand": "Casa Rosada",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 38
+        }
+      },
+      {
+        "brand": "MALBA",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 38
+        }
+      },
+      {
+        "brand": "Obelisco",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 38
+        }
+      },
+      {
+        "brand": "Plaza de Mayo",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 38
+        }
+      },
+      {
+        "brand": "Northwestern Argentina",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 33
+        }
+      },
+      {
+        "brand": "Wine region in western Argentina",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 33
+        }
+      },
+      {
+        "brand": "Cond\u00e9 Nast Traveler interview podcast",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 32
+        }
+      },
+      {
+        "brand": "Destination travel planning podcast",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 32
+        }
+      },
+      {
+        "brand": "Independent travel podcast",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 32
+        }
+      },
+      {
+        "brand": "Travel adventure storytelling podcast",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 32
+        }
+      },
+      {
+        "brand": "Travel and cultural radio podcast",
+        "location": 2840,
+        "language": "en",
+        "platform": "chat_gpt",
+        "metrics": {
+          "mentions": 1,
+          "ai_search_volume": 32
+        }
+      }
+    ]
+  }
+}

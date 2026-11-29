@@ -1,0 +1,72 @@
+import type { APIRoute } from 'astro';
+import {
+  loadAllCitiesSync,
+  loadAllCountriesSync,
+  loadAllShowsSync,
+} from '../lib/staticData';
+
+export const GET: APIRoute = ({ site }) => {
+  const baseUrl = (site?.toString() || 'https://podatlas.app').replace(/\/+$/, '');
+  const cities = loadAllCitiesSync();
+  const countries = loadAllCountriesSync();
+  const shows = loadAllShowsSync();
+
+  const totalEpisodes = cities.reduce((sum, c) => sum + c.episodes.length, 0);
+  const totalBooks = cities.reduce((sum, c) => sum + c.books.length, 0);
+  const totalPlaces = cities.reduce((sum, c) => sum + c.placesAndGear.length, 0);
+
+  const plural = (n: number, singular: string, pluralForm = `${singular}s`) =>
+    `${n} ${n === 1 ? singular : pluralForm}`;
+
+  const lines: string[] = [
+    '# PodAtlas',
+    '',
+    '> PodAtlas is an interactive 3D podcast world map and timestamped travel-media index connecting travel, history, food, and culture podcast episodes to the books, landmarks, restaurants, and gear mentioned on air, with free RSS podcast playlists and KML map exports.',
+    '',
+    `Current index: ${plural(cities.length, 'city', 'cities')} across ${plural(countries.length, 'country', 'countries')}, ${plural(shows.length, 'podcast show')}, ${plural(totalEpisodes, 'episode')}, ${plural(totalBooks, 'recommended book')}, and ${plural(totalPlaces, 'landmark, restaurant, and gear item')}.`,
+    '',
+    '## Core Pages',
+    '',
+    `- [PodAtlas Interactive World Map](${baseUrl}/): Explore travel, history, food, and culture podcasts pinned to destinations worldwide.`,
+    `- [XML Sitemap](${baseUrl}/sitemap.xml): Complete list of all indexed country, city, and podcast show pages.`,
+    `- [Cities GeoJSON](${baseUrl}/cities.geojson): Geographic coordinates and summary counts for all indexed cities.`,
+    `- [Search Index JSON](${baseUrl}/search-index.json): Client-side search index covering cities, episodes, books, and places.`,
+    '',
+    '## Country Audio & Reading Guides',
+    '',
+    ...countries.map((country) => {
+      const cityList = country.cities.map((c) => c.name).join(', ');
+      return `- [${country.name} Podcasts & Reading Guide](${baseUrl}/country/${encodeURIComponent(country.slug)}): ${plural(country.episodes.length, 'episode')}, ${plural(country.books.length, 'book')}, and ${plural(country.placesAndGear.length, 'place')} across ${plural(country.cities.length, 'city', 'cities')} (${cityList}).`;
+    }),
+    '',
+    '## City Podcast Maps & Guides',
+    '',
+    ...cities.map((city) => {
+      const id = encodeURIComponent(city.id);
+      return `- [${city.name}, ${city.country}](${baseUrl}/city/${id}): ${city.tagline} (${plural(city.episodes.length, 'episode')}, ${plural(city.books.length, 'book')}, ${plural(city.placesAndGear.length, 'place')}; [RSS](${baseUrl}/feeds/${id}.xml), [KML](${baseUrl}/maps/${id}.kml))`;
+    }),
+    '',
+    '## Indexed Podcast Shows',
+    '',
+    ...shows.map((show) => {
+      const cats = show.categories.join(', ');
+      const cityNames = show.cities.map((c) => c.name).join(', ');
+      return `- [${show.name}](${baseUrl}/show/${encodeURIComponent(show.slug)}): ${cats} — ${plural(show.episodes.length, 'episode')} and ${plural(show.books.length, 'book')} covering ${cityNames}.`;
+    }),
+    '',
+    '## Optional',
+    '',
+    ...cities.map((city) => {
+      const id = encodeURIComponent(city.id);
+      return `- [${city.name}, ${city.country} Structured Data (JSON)](${baseUrl}/data/${id}.json): Raw episodes, timestamped mentions, books, and geocoded places.`;
+    }),
+    '',
+  ];
+
+  return new Response(lines.join('\n'), {
+    status: 200,
+    headers: {
+      'Content-Type': 'text/plain; charset=utf-8',
+    },
+  });
+};
