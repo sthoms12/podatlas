@@ -7,6 +7,7 @@ import WelcomeDrawer from './WelcomeDrawer.astro';
 import AudioPlayer from './AudioPlayer.astro';
 import TripPackModal from './TripPackModal.astro';
 import { buildCityFaqs, buildFaqJsonLd } from '../lib/faq';
+import { fitMetaDescription, fitTitle } from '../lib/format';
 import type { CitiesGeoJSON, CityData } from '../types/podatlas';
 
 interface Props {
@@ -25,11 +26,17 @@ const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
 const title =
   pageTitle ??
   (isWelcome
-    ? 'PodAtlas — Interactive Podcast World Map, Travel & History Podcasts'
-    : `Best Podcasts & Books About ${city.name}, ${city.country} — Audio Map & Guide | PodAtlas`);
+    ? 'PodAtlas — Interactive 3D Podcast World Map'
+    : fitTitle(`${city.name} Podcasts & Books — Audio Map`, ' | PodAtlas', 60));
 const description = isWelcome
-  ? 'Interactive 3D Podcast World Map: pick any city to stream curated travel, history, food & culture podcasts with every book, restaurant, and landmark linked to its exact timestamp.'
-  : `Listen to ${city.episodes.length} curated podcasts about ${city.name}, ${city.country}, plus ${city.books.length} mentioned books, ${city.placesAndGear.length} landmarks & gear, an interactive Story Map, and free RSS/KML trip exports. ${city.tagline}`;
+  ? fitMetaDescription(
+      'Interactive 3D Podcast World Map: stream travel, history, food & culture podcasts with every book, restaurant, and landmark linked to its timestamp.',
+      155
+    )
+  : fitMetaDescription(
+      `Listen to ${city.episodes.length} curated podcasts about ${city.name}, ${city.country}, plus ${city.books.length} books, ${city.placesAndGear.length} landmarks & free RSS/KML maps.`,
+      155
+    );
 
 const jsonLd: Record<string, unknown>[] = isWelcome
   ? [

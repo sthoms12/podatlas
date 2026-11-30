@@ -6,7 +6,7 @@ import {
   buildGoogleMapsUrl,
   buildViatorUrl,
 } from '../../config/monetization';
-import { CATEGORY_COLORS, formatTime } from '../../lib/format';
+import { CATEGORY_COLORS, fitMetaDescription, fitTitle, formatTime } from '../../lib/format';
 import { buildCountryFaqs, buildFaqJsonLd } from '../../lib/faq';
 import { loadAllCountriesSync, slugify, type CountrySummary } from '../../lib/staticData';
 
@@ -27,8 +27,11 @@ const siteOrigin = Astro.site?.toString().replace(/\/+$/, '') || 'https://podatl
 const canonicalPath = `/country/${encodeURIComponent(country.slug)}`;
 const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
 
-const title = `Best Podcasts & Books About ${country.name} — Audio Map & Travel Guide | PodAtlas`;
-const description = `Explore ${country.episodes.length} curated podcasts about ${country.name}, ${country.books.length} books to read before visiting ${country.name}, and ${country.placesAndGear.length} landmarks & gear across ${country.cities.map((c) => c.name).join(', ')}.`;
+const title = fitTitle(`Best Podcasts & Books About ${country.name}`, ' | PodAtlas', 60);
+const description = fitMetaDescription(
+  `Explore ${country.episodes.length} curated podcasts about ${country.name}, ${country.books.length} books to read before visiting, and ${country.placesAndGear.length} landmarks across ${country.cities.map((c) => c.name).join(', ')}.`,
+  155
+);
 
 const countryFaqs = buildCountryFaqs(country);
 

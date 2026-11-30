@@ -5,7 +5,7 @@ import {
   buildBookshopUrl,
   buildGoogleMapsUrl,
 } from '../../config/monetization';
-import { formatTime } from '../../lib/format';
+import { fitMetaDescription, fitTitle, formatTime } from '../../lib/format';
 import { loadAllShowsSync, slugify, type ShowSummary } from '../../lib/staticData';
 
 export function getStaticPaths() {
@@ -25,8 +25,11 @@ const siteOrigin = Astro.site?.toString().replace(/\/+$/, '') || 'https://podatl
 const canonicalPath = `/show/${encodeURIComponent(show.slug)}`;
 const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
 
-const title = `${show.name} — Every City, Book & Place Mentioned | PodAtlas`;
-const description = `Interactive index of ${show.name} on PodAtlas: ${show.episodes.length} mapped episodes across ${show.cities.map((c) => c.name).join(', ')}, plus ${show.books.length} books and ${show.placesAndGear.length} landmarks & gear with timestamps.`;
+const title = fitTitle(`${show.name} — Cities & Books Map`, ' | PodAtlas', 60);
+const description = fitMetaDescription(
+  `Interactive index of ${show.name}: ${show.episodes.length} mapped episodes across ${show.cities.map((c) => c.name).join(', ')}, plus ${show.books.length} books and ${show.placesAndGear.length} landmarks.`,
+  155
+);
 
 const jsonLd: Record<string, unknown>[] = [
   {
