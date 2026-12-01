@@ -1,0 +1,234 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { buildAmazonUrl, buildBookshopUrl } from '../config/monetization';
+import {
+  buildGlobalBooksLeaderboard,
+  getBookCoverUrl,
+  loadAllCitiesSync,
+  loadAllCountriesSync,
+  loadAllShowsSync,
+  slugify,
+} from '../lib/staticData';
+
+const cities = loadAllCitiesSync();
+const books = buildGlobalBooksLeaderboard(cities);
+const countries = loadAllCountriesSync();
+const shows = loadAllShowsSync();
+const consensusCount = books.filter((b) => b.uniqueShowCount >= 2).length;
+
+const title = 'Top Travel & History Books on Podcasts | PodAtlas';
+const description = `Browse ${books.length} books recommended across ${shows.length} travel, history, food & culture podcasts in ${cities.length} cities, ranked by cross-show consensus.`;
+---
+
+<Layout title={title} description={description}>
+  <div class="min-h-dvh bg-[#faf9f6] text-stone-900">
+    <header class="sticky top-0 z-30 border-b border-stone-200/90 bg-white/95 backdrop-blur">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+        <a href="/" class="flex items-center gap-2 group">
+          <div
+            class="w-8 h-8 rounded-xl bg-stone-900 text-[#faf9f6] flex items-center justify-center shadow-xs group-hover:bg-sky-700 transition"
+          >
+            <svg
+              class="w-4 h-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              ></path>
+            </svg>
+          </div>
+          <span class="font-serif font-semibold text-base text-stone-900 tracking-tight">
+            PodAtlas
+          </span>
+        </a>
+        <nav class="flex items-center gap-2 text-xs font-semibold">
+          <a
+            href="/"
+            class="px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 hover:bg-stone-200 transition"
+          >
+            3D Globe
+          </a>
+          <span class="px-3 py-1.5 rounded-full bg-stone-900 text-white">Top Books</span>
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-10">
+      <section class="space-y-4">
+        <div
+          class="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-widest text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-full"
+        >
+          ★ Cross-Podcast Consensus Index
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-900 tracking-tight leading-tight">
+          Most-Recommended Travel &amp; History Books on Podcasts
+        </h1>
+        <p class="text-sm sm:text-base text-stone-600 max-w-2xl leading-relaxed">
+          Every book mentioned across <strong>{shows.length} podcasts</strong> and{' '}
+          <strong>{cities.length} destinations</strong>, verified against Open Library and ranked by
+          cross-show consensus and host endorsement.
+        </p>
+
+        <div class="flex flex-wrap gap-2 pt-1 text-xs">
+          <span class="px-3 py-1.5 rounded-xl bg-white border border-stone-200 text-stone-700 font-medium">
+            <strong>{books.length}</strong> verified books
+          </span>
+          <span class="px-3 py-1.5 rounded-xl bg-white border border-stone-200 text-stone-700 font-medium">
+            <strong>{consensusCount}</strong> multi-show consensus picks
+          </span>
+          <span class="px-3 py-1.5 rounded-xl bg-white border border-stone-200 text-stone-700 font-medium">
+            <strong>{countries.length}</strong> countries indexed
+          </span>
+        </div>
+      </section>
+
+      <section class="space-y-2.5">
+        <h2 class="text-xs font-semibold uppercase tracking-wider text-stone-400">
+          Browse by Country
+        </h2>
+        <div class="flex flex-wrap gap-1.5">
+          {
+            countries.map((country) => (
+              <a
+                href={`/country/${country.slug}`}
+                class="px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-stone-200 text-stone-700 hover:border-stone-900 hover:text-stone-900 transition"
+              >
+                {country.name}{' '}
+                <span class="text-stone-400 ml-0.5">{country.books.length}</span>
+              </a>
+            ))
+          }
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {
+          books.map((book, idx) => {
+            const coverUrl = getBookCoverUrl(book.isbn);
+            return (
+              <article class="p-5 rounded-2xl bg-white border border-stone-200/90 shadow-2xs flex flex-col justify-between gap-4">
+                <div class="space-y-3">
+                  <div class="flex items-start gap-3.5">
+                    {coverUrl && (
+                      <img
+                        src={coverUrl}
+                        alt={`Cover of ${book.title}`}
+                        loading="lazy"
+                        onerror="this.style.display='none'"
+                        class="w-14 h-[84px] rounded-lg object-cover bg-stone-100 border border-stone-200 shrink-0 shadow-2xs"
+                      />
+                    )}
+                    <div class="min-w-0 flex-1">
+                      <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                        <span class="text-[11px] font-mono font-semibold text-stone-400">
+                          #{idx + 1}
+                        </span>
+                        {book.uniqueShowCount >= 2 ? (
+                          <span class="inline-flex items-center gap-1 text-[10.5px] font-semibold px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">
+                            ★ {book.uniqueShowCount} shows agree
+                          </span>
+                        ) : book.endorsement === 'casual_mention' ? (
+                          <span class="inline-flex items-center text-[10.5px] font-medium px-2 py-0.5 rounded-full bg-stone-100 text-stone-500">
+                            Mentioned
+                          </span>
+                        ) : (
+                          <span class="inline-flex items-center text-[10.5px] font-medium px-2 py-0.5 rounded-full bg-sky-50 text-sky-700 border border-sky-200/70">
+                            Host pick
+                          </span>
+                        )}
+                      </div>
+                      <h2 class="text-base font-semibold text-stone-900 leading-snug">
+                        {book.title}
+                      </h2>
+                      <p class="text-[13px] text-stone-500 mt-0.5">by {book.author}</p>
+
+                      <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mt-2 text-xs text-stone-500">
+                        {book.cities.map((c) => (
+                          <a
+                            href={`/city/${c.id}`}
+                            class="inline-flex items-center gap-1 font-medium text-sky-700 hover:underline"
+                          >
+                            {c.name}
+                          </a>
+                        ))}
+                        {book.mentionedByShows.length > 0 && <span class="text-stone-300">·</span>}
+                        {book.mentionedByShows.map((show, sIdx) => (
+                          <>
+                            {sIdx > 0 && <span class="text-stone-300">,</span>}
+                            <a
+                              href={`/show/${slugify(show)}`}
+                              class="text-stone-600 hover:text-stone-900 hover:underline"
+                            >
+                              {show}
+                            </a>
+                          </>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+
+                  {book.quote && (
+                    <blockquote class="text-[13px] text-stone-600 italic leading-relaxed pl-3 border-l-2 border-stone-200">
+                      &ldquo;{book.quote}&rdquo;
+                    </blockquote>
+                  )}
+                </div>
+
+                <div class="flex items-center gap-2 pt-1">
+                  <a
+                    href={buildBookshopUrl(book)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex-1 text-center py-2 rounded-xl text-xs font-semibold bg-stone-900 text-white hover:bg-sky-700 transition"
+                  >
+                    Bookshop.org
+                  </a>
+                  <a
+                    href={buildAmazonUrl(`${book.title} ${book.author}`)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex-1 text-center py-2 rounded-xl text-xs font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition"
+                  >
+                    Amazon
+                  </a>
+                  <a
+                    href={`/city/${book.primaryCityId}`}
+                    class="px-3 py-2 rounded-xl text-xs font-semibold bg-sky-50 text-sky-700 hover:bg-sky-100 transition"
+                  >
+                    Hear clip →
+                  </a>
+                </div>
+              </article>
+            );
+          })
+        }
+      </section>
+
+      <section class="pt-4 border-t border-stone-200 space-y-3">
+        <h2 class="text-xs font-semibold uppercase tracking-wider text-stone-400">
+          Browse Reading Lists by Podcast Show
+        </h2>
+        <div class="flex flex-wrap gap-2">
+          {
+            shows.map((show) => (
+              <a
+                href={`/show/${show.slug}`}
+                class="px-3 py-1.5 rounded-xl text-xs font-medium bg-white border border-stone-200 text-stone-700 hover:border-stone-900 hover:text-stone-900 transition"
+              >
+                {show.name}{' '}
+                <span class="text-stone-400 ml-0.5">({show.episodes.length})</span>
+              </a>
+            ))
+          }
+        </div>
+      </section>
+    </main>
+  </div>
+</Layout>

@@ -442,7 +442,10 @@ def _slugify(value: str) -> str:
 
 def build_sitemap_xml(cities: list[CityData], base_url: str) -> str:
     clean_base = base_url.rstrip("/")
-    urls = [f"  <url><loc>{escape(clean_base)}/</loc><priority>1.0</priority></url>"]
+    urls = [
+        f"  <url><loc>{escape(clean_base)}/</loc><priority>1.0</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/books</loc><priority>0.9</priority></url>",
+    ]
 
     country_slugs = sorted({slug for c in cities if (slug := _slugify(c.country))})
     for slug in country_slugs:

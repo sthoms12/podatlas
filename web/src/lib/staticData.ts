@@ -204,3 +204,117 @@ export function loadAllShowsSync(): ShowSummary[] {
     }))
     .sort((a, b) => b.episodes.length - a.episodes.length || a.name.localeCompare(b.name));
 }
+
+export interface GlobalBookEntry {
+  key: string;
+  title: string;
+  author: string;
+  isbn?: string | null;
+  openLibraryKey?: string | null;
+  quote: string;
+  endorsement: 'strong_rec' | 'casual_mention';
+  mentionCount: number;
+  uniqueShowCount: number;
+  mentionedByShows: string[];
+  cities: Array<{ id: string; name: string; country: string }>;
+  primaryCityId: string;
+  primaryEpisodeId: string;
+  timestampSec: number;
+}
+
+export function getBookCoverUrl(isbn?: string | null): string | null {
+  if (!isbn) return null;
+  const cleaned = isbn.replace(/[^0-9Xx]/g, '');
+  return cleaned ? `https://covers.openlibrary.org/b/isbn/${cleaned}-M.jpg?default=false` : null;
+}
+
+export function buildGlobalBooksLeaderboard(cities: CityData[]): GlobalBookEntry[] {
+  const groups = new Map<
+    string,
+    {
+      lead: CityData['books'][number];
+      leadCity: CityData;
+      shows: Set<string>;
+      cities: Map<string, { id: string; name: string; country: string }>;
+      mentionCount: number;
+      endorsement: 'strong_rec' | 'casual_mention';
+      isbn?: string | null;
+      openLibraryKey?: string | null;
+    }
+  >();
+
+  for (const city of cities) {
+    const cityRef = { id: city.id, name: city.name, country: city.country };
+    for (const book of city.books) {
+      const key =
+        book.openLibraryKey?.trim().toLowerCase() ||
+        book.isbn?.replace(/[^0-9Xx]/g, '').toLowerCase() ||
+        `${slugify(book.title)}|${slugify(book.author)}`;
+      const bookShows =
+        book.mentionedByShows && book.mentionedByShows.length > 0
+          ? book.mentionedByShows
+          : book.show
+            ? [book.show]
+            : [];
+      const existing = groups.get(key);
+      if (!existing) {
+        groups.set(key, {
+          lead: book,
+          leadCity: city,
+          shows: new Set(bookShows),
+          cities: new Map([[city.id, cityRef]]),
+          mentionCount: Math.max(1, book.mentionCount ?? 1),
+          endorsement: book.endorsement ?? 'strong_rec',
+          isbn: book.isbn,
+          openLibraryKey: book.openLibraryKey,
+        });
+      } else {
+        for (const s of bookShows) existing.shows.add(s);
+        existing.cities.set(city.id, cityRef);
+        existing.mentionCount += Math.max(1, book.mentionCount ?? 1);
+        if ((book.endorsement ?? 'strong_rec') === 'strong_rec') {
+          existing.endorsement = 'strong_rec';
+        }
+        if (!existing.isbn && book.isbn) existing.isbn = book.isbn;
+        if (!existing.openLibraryKey && book.openLibraryKey) {
+          existing.openLibraryKey = book.openLibraryKey;
+        }
+        if (book.quote.length > existing.lead.quote.length) {
+          existing.lead = book;
+          existing.leadCity = city;
+        }
+      }
+    }
+  }
+
+  const entries: GlobalBookEntry[] = [];
+  for (const [key, g] of groups.entries()) {
+    const mentionedByShows = Array.from(g.shows);
+    const uniqueShowCount = Math.max(mentionedByShows.length, g.lead.uniqueShowCount ?? 1, 1);
+    entries.push({
+      key,
+      title: g.lead.title,
+      author: g.lead.author,
+      isbn: g.isbn ?? null,
+      openLibraryKey: g.openLibraryKey ?? null,
+      quote: g.lead.quote,
+      endorsement: g.endorsement,
+      mentionCount: g.mentionCount,
+      uniqueShowCount,
+      mentionedByShows,
+      cities: Array.from(g.cities.values()),
+      primaryCityId: g.leadCity.id,
+      primaryEpisodeId: g.lead.episodeId,
+      timestampSec: g.lead.timestampSec,
+    });
+  }
+
+  return entries.sort((a, b) => {
+    if (b.uniqueShowCount !== a.uniqueShowCount) return b.uniqueShowCount - a.uniqueShowCount;
+    const aStrong = a.endorsement === 'strong_rec' ? 0 : 1;
+    const bStrong = b.endorsement === 'strong_rec' ? 0 : 1;
+    if (aStrong !== bStrong) return aStrong - bStrong;
+    if (b.mentionCount !== a.mentionCount) return b.mentionCount - a.mentionCount;
+    return a.title.localeCompare(b.title);
+  });
+}
