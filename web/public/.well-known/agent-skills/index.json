@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "podatlas-discovery",
+      "type": "skill-md",
+      "description": "Query PodAtlas public JSON, GeoJSON, RSS, KML, and Markdown endpoints for travel, history, food, and culture podcasts mapped by city, with timestamped book, restaurant, landmark, and gear mentions.",
+      "url": "/.well-known/agent-skills/podatlas-discovery/SKILL.md",
+      "digest": "sha256:692140345f8cfb34dcfa1e1289aa939b7495a56d4895d74ea9890dce4812cb94"
+    }
+  ]
+}

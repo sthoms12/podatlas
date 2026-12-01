@@ -1,0 +1,41 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://podatlas.app/cities.geojson",
+      "service-doc": [
+        {
+          "href": "https://podatlas.app/llms.txt",
+          "type": "text/plain",
+          "title": "PodAtlas LLM & Agent Index"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://podatlas.app/.well-known/agent-skills/podatlas-discovery/SKILL.md",
+          "type": "text/markdown",
+          "title": "PodAtlas Data & Feed Discovery Skill"
+        }
+      ]
+    },
+    {
+      "anchor": "https://podatlas.app/search-index.json",
+      "service-doc": [
+        {
+          "href": "https://podatlas.app/llms.txt",
+          "type": "text/plain",
+          "title": "PodAtlas Search Index Documentation"
+        }
+      ]
+    },
+    {
+      "anchor": "https://podatlas.app/sitemap.xml",
+      "service-doc": [
+        {
+          "href": "https://podatlas.app/llms.txt",
+          "type": "text/plain",
+          "title": "PodAtlas Sitemap & Page Directory"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Page Not Found | PodAtlas"
+  description="The page you requested could not be found on PodAtlas. Explore the interactive 3D Podcast World Map instead."
+  canonicalPath="/404"
+>
+  <main class="min-h-dvh bg-[#faf9f6] text-stone-900 flex items-center justify-center px-4">
+    <div class="max-w-md w-full bg-white rounded-3xl border border-stone-200/90 p-8 text-center shadow-2xs space-y-4">
+      <div class="text-xs font-semibold uppercase tracking-widest text-sky-700">404</div>
+      <h1 class="font-serif text-3xl font-semibold text-stone-900 tracking-tight">
+        Destination Not Found
+      </h1>
+      <p class="text-sm text-stone-600 leading-relaxed">
+        We couldn't find that page on the map. Return to the 3D globe to explore curated city podcasts, books, and Story Maps.
+      </p>
+      <div class="pt-2">
+        <a
+          href="/"
+          class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-stone-900 text-white hover:bg-sky-700 text-xs font-semibold transition"
+        >
+          <span>Back to PodAtlas Globe</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </main>
+</Layout>
