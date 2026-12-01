@@ -1,0 +1,405 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { CATEGORY_COLORS, formatTime } from '../lib/format';
+import {
+  buildRoadTripQueue,
+  flattenCitiesToRoadTripEpisodes,
+  formatHoursMinutes,
+} from '../lib/roadTripQueue';
+import { loadAllCitiesSync, slugify } from '../lib/staticData';
+import type { Category } from '../types/podatlas';
+
+const cities = loadAllCitiesSync();
+const allEpisodes = flattenCitiesToRoadTripEpisodes(cities);
+const initialQueue = buildRoadTripQueue(allEpisodes, { targetMinutes: 240, category: 'All' });
+const categories: readonly ('All' | Category)[] = ['All', 'History', 'Travel', 'Food', 'Culture'];
+const durations = [
+  { minutes: 60, label: '1 hr' },
+  { minutes: 120, label: '2 hrs' },
+  { minutes: 240, label: '4 hrs' },
+  { minutes: 480, label: '8 hrs' },
+];
+
+const title = 'Best Road Trip Podcasts — Drive & Flight Queue | PodAtlas';
+const description =
+  'Build a custom 1, 2, 4, or 8-hour road trip or flight podcast playlist from curated history, travel, food & culture episodes with downloadable RSS feeds.';
+---
+
+<Layout title={title} description={description}>
+  <div class="min-h-dvh bg-[#faf9f6] text-stone-900">
+    <header class="sticky top-0 z-30 border-b border-stone-200/90 bg-white/95 backdrop-blur">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+        <a href="/" class="flex items-center gap-2 group">
+          <div
+            class="w-8 h-8 rounded-xl bg-stone-900 text-[#faf9f6] flex items-center justify-center shadow-xs group-hover:bg-sky-700 transition"
+          >
+            <svg
+              class="w-4 h-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              ></path>
+            </svg>
+          </div>
+          <span class="font-serif font-semibold text-base text-stone-900 tracking-tight">
+            PodAtlas
+          </span>
+        </a>
+        <nav class="flex items-center gap-2 text-xs font-semibold">
+          <a
+            href="/"
+            class="px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 hover:bg-stone-200 transition"
+          >
+            3D Globe
+          </a>
+          <a
+            href="/books"
+            class="px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 hover:bg-stone-200 transition"
+          >
+            Top Books
+          </a>
+          <span class="px-3 py-1.5 rounded-full bg-stone-900 text-white">Road Trips</span>
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
+      <!-- Hero -->
+      <section class="space-y-4">
+        <div
+          class="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-widest text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-full"
+        >
+          Drive &amp; Flight Queue Builder
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-900 tracking-tight leading-tight">
+          Best Road Trip &amp; Flight Podcasts by Drive Length
+        </h1>
+        <p class="text-sm sm:text-base text-stone-600 max-w-2xl leading-relaxed">
+          Pick how long you&apos;re driving or flying and PodAtlas packs a varied, round-robin
+          listening queue across <strong>{allEpisodes.length} curated episodes</strong> in{' '}
+          <strong>{cities.length} destinations</strong> — ready to export as an offline RSS
+          playlist.
+        </p>
+      </section>
+
+      <!-- Interactive Queue Controls -->
+      <section class="p-5 rounded-2xl bg-white border border-stone-200/90 shadow-2xs space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <!-- Duration Picker -->
+          <div class="space-y-1.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-stone-400">
+              Drive / Flight Length
+            </div>
+            <div id="rt-duration-bar" class="flex flex-wrap gap-1.5">
+              {
+                durations.map((d) => (
+                  <button
+                    type="button"
+                    data-rt-minutes={String(d.minutes)}
+                    class={`px-3.5 py-1.5 rounded-full text-xs font-semibold border transition cursor-pointer ${
+                      d.minutes === 240
+                        ? 'bg-stone-900 text-white border-stone-900'
+                        : 'bg-white text-stone-700 border-stone-200 hover:bg-stone-100'
+                    }`}
+                  >
+                    {d.label}
+                  </button>
+                ))
+              }
+            </div>
+          </div>
+
+          <!-- Category Filter -->
+          <div class="space-y-1.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-stone-400">
+              Vibe / Topic
+            </div>
+            <div id="rt-category-bar" class="flex flex-wrap gap-1.5">
+              {
+                categories.map((cat) => {
+                  const dot = cat === 'All' ? null : CATEGORY_COLORS[cat];
+                  return (
+                    <button
+                      type="button"
+                      data-rt-cat={cat}
+                      class={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition cursor-pointer ${
+                        cat === 'All'
+                          ? 'bg-stone-900 text-white border-stone-900'
+                          : 'bg-white text-stone-700 border-stone-200 hover:bg-stone-100'
+                      }`}
+                    >
+                      {dot && (
+                        <span
+                          class="w-2 h-2 rounded-full"
+                          style={`background-color: ${dot};`}
+                          aria-hidden="true"
+                        />
+                      )}
+                      <span>{cat}</span>
+                    </button>
+                  );
+                })
+              }
+            </div>
+          </div>
+        </div>
+
+        <!-- Queue Summary + Actions -->
+        <div
+          class="pt-3.5 border-t border-stone-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+        >
+          <div id="rt-summary" class="text-xs text-stone-600 font-medium">
+            <strong>{formatHoursMinutes(initialQueue.totalSec)}</strong> queued ·{' '}
+            {initialQueue.items.length} episodes across {initialQueue.uniqueShows} shows &amp;{' '}
+            {initialQueue.uniqueCities} cities
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              id="rt-shuffle-btn"
+              type="button"
+              class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-stone-100 text-stone-800 hover:bg-stone-200 transition cursor-pointer"
+            >
+              Shuffle mix
+            </button>
+            <button
+              id="rt-download-rss"
+              type="button"
+              class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-stone-900 text-white hover:bg-sky-700 transition cursor-pointer"
+            >
+              Download RSS (.xml)
+            </button>
+            <button
+              id="rt-download-txt"
+              type="button"
+              class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-stone-100 text-stone-800 hover:bg-stone-200 transition cursor-pointer"
+            >
+              Itinerary (.txt)
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pre-rendered Initial Queue List (hydrated on filter/duration change) -->
+      <section id="rt-queue-list" class="space-y-3">
+        {
+          initialQueue.items.map(({ episode, cityId, cityName, country }, idx) => {
+            const catColor = CATEGORY_COLORS[episode.category] ?? '#0284c7';
+            return (
+              <article class="p-4 rounded-2xl bg-white border border-stone-200/90 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="space-y-1.5 min-w-0">
+                  <div class="flex items-center gap-2 flex-wrap text-xs">
+                    <span class="font-mono font-semibold text-stone-400">#{idx + 1}</span>
+                    <a
+                      href={`/show/${slugify(episode.show)}`}
+                      class="font-semibold text-stone-800 hover:text-sky-700 hover:underline"
+                    >
+                      {episode.show}
+                    </a>
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stone-100 text-stone-600 text-[11px] font-medium">
+                      <span
+                        class="w-1.5 h-1.5 rounded-full"
+                        style={`background-color: ${catColor};`}
+                        aria-hidden="true"
+                      />
+                      {episode.category}
+                    </span>
+                    <a
+                      href={`/city/${cityId}`}
+                      class="font-medium text-sky-700 hover:underline"
+                    >
+                      {cityName}, {country}
+                    </a>
+                    <span class="font-mono text-stone-400">{formatTime(episode.durationSec)}</span>
+                  </div>
+                  <h2 class="text-[15px] font-semibold text-stone-900 leading-snug">
+                    {episode.title}
+                  </h2>
+                  <p class="text-[13px] text-stone-600 leading-relaxed">{episode.summary}</p>
+                </div>
+                <a
+                  href={`/city/${cityId}`}
+                  class="shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold bg-stone-100 text-stone-800 hover:bg-stone-900 hover:text-white transition text-center"
+                >
+                  Open Story Map →
+                </a>
+              </article>
+            );
+          })
+        }
+      </section>
+    </main>
+  </div>
+
+  <script
+    id="rt-episodes-payload"
+    type="application/json"
+    set:html={JSON.stringify(allEpisodes)}
+  />
+  <script>
+    import { triggerFileDownload } from '../lib/exportPack';
+    import { CATEGORY_COLORS, formatTime } from '../lib/format';
+    import {
+      buildRoadTripQueue,
+      buildRoadTripRssXml,
+      buildRoadTripText,
+      formatHoursMinutes,
+      type RoadTripEpisodeItem,
+    } from '../lib/roadTripQueue';
+    import type { CategoryFilter } from '../types/podatlas';
+
+    function slugifyClient(value: string): string {
+      return value
+        .toLowerCase()
+        .normalize('NFKD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/&/g, ' and ')
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+    }
+
+    const payloadEl = document.getElementById('rt-episodes-payload');
+    const allEpisodes: RoadTripEpisodeItem[] = payloadEl?.textContent
+      ? (JSON.parse(payloadEl.textContent) as RoadTripEpisodeItem[])
+      : [];
+
+    let targetMinutes = 240;
+    let activeCategory: CategoryFilter = 'All';
+    let shuffleOffset = 0;
+
+    const listEl = document.getElementById('rt-queue-list');
+    const summaryEl = document.getElementById('rt-summary');
+
+    function getLabel(): string {
+      const hrs = targetMinutes / 60;
+      const durText = hrs === 1 ? '1 hr' : `${hrs} hrs`;
+      return activeCategory === 'All' ? `${durText} mix` : `${durText} ${activeCategory}`;
+    }
+
+    function render(): void {
+      const queue = buildRoadTripQueue(allEpisodes, {
+        targetMinutes,
+        category: activeCategory,
+        offset: shuffleOffset,
+      });
+
+      if (summaryEl) {
+        summaryEl.innerHTML = `<strong>${formatHoursMinutes(queue.totalSec)}</strong> queued · ${queue.items.length} ${queue.items.length === 1 ? 'episode' : 'episodes'} across ${queue.uniqueShows} ${queue.uniqueShows === 1 ? 'show' : 'shows'} &amp; ${queue.uniqueCities} ${queue.uniqueCities === 1 ? 'city' : 'cities'}`;
+      }
+
+      if (!listEl) return;
+      listEl.innerHTML = '';
+
+      if (queue.items.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'p-6 rounded-2xl bg-white border border-stone-200 text-sm text-stone-500 text-center';
+        empty.textContent = `No ${activeCategory} episodes found yet — try "All" or another category.`;
+        listEl.appendChild(empty);
+        return;
+      }
+
+      queue.items.forEach(({ episode, cityId, cityName, country }, idx) => {
+        const catColor = CATEGORY_COLORS[episode.category] ?? '#0284c7';
+        const article = document.createElement('article');
+        article.className =
+          'p-4 rounded-2xl bg-white border border-stone-200/90 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-3';
+        article.innerHTML = `
+          <div class="space-y-1.5 min-w-0">
+            <div class="flex items-center gap-2 flex-wrap text-xs">
+              <span class="font-mono font-semibold text-stone-400">#${idx + 1}</span>
+              <a href="/show/${encodeURIComponent(slugifyClient(episode.show))}" class="rt-show font-semibold text-stone-800 hover:text-sky-700 hover:underline"></a>
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stone-100 text-stone-600 text-[11px] font-medium">
+                <span class="w-1.5 h-1.5 rounded-full" style="background-color:${catColor}" aria-hidden="true"></span>
+                <span class="rt-cat"></span>
+              </span>
+              <a href="/city/${encodeURIComponent(cityId)}" class="rt-city font-medium text-sky-700 hover:underline"></a>
+              <span class="font-mono text-stone-400">${formatTime(episode.durationSec)}</span>
+            </div>
+            <h2 class="rt-title text-[15px] font-semibold text-stone-900 leading-snug"></h2>
+            <p class="rt-summary-text text-[13px] text-stone-600 leading-relaxed"></p>
+          </div>
+          <a href="/city/${encodeURIComponent(cityId)}" class="shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold bg-stone-100 text-stone-800 hover:bg-stone-900 hover:text-white transition text-center">
+            Open Story Map →
+          </a>
+        `;
+        article.querySelector('.rt-show')!.textContent = episode.show;
+        article.querySelector('.rt-cat')!.textContent = episode.category;
+        article.querySelector('.rt-city')!.textContent = `${cityName}, ${country}`;
+        article.querySelector('.rt-title')!.textContent = episode.title;
+        article.querySelector('.rt-summary-text')!.textContent = episode.summary;
+        listEl.appendChild(article);
+      });
+    }
+
+    document.getElementById('rt-duration-bar')?.addEventListener('click', (e) => {
+      const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-rt-minutes]');
+      if (!btn) return;
+      targetMinutes = Number(btn.dataset.rtMinutes || 240);
+      document.querySelectorAll<HTMLButtonElement>('[data-rt-minutes]').forEach((b) => {
+        const active = Number(b.dataset.rtMinutes) === targetMinutes;
+        b.className = `px-3.5 py-1.5 rounded-full text-xs font-semibold border transition cursor-pointer ${
+          active
+            ? 'bg-stone-900 text-white border-stone-900'
+            : 'bg-white text-stone-700 border-stone-200 hover:bg-stone-100'
+        }`;
+      });
+      render();
+    });
+
+    document.getElementById('rt-category-bar')?.addEventListener('click', (e) => {
+      const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-rt-cat]');
+      if (!btn) return;
+      activeCategory = (btn.dataset.rtCat as CategoryFilter) || 'All';
+      shuffleOffset = 0;
+      document.querySelectorAll<HTMLButtonElement>('[data-rt-cat]').forEach((b) => {
+        const active = b.dataset.rtCat === activeCategory;
+        b.className = `inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition cursor-pointer ${
+          active
+            ? 'bg-stone-900 text-white border-stone-900'
+            : 'bg-white text-stone-700 border-stone-200 hover:bg-stone-100'
+        }`;
+      });
+      render();
+    });
+
+    document.getElementById('rt-shuffle-btn')?.addEventListener('click', () => {
+      shuffleOffset += 2;
+      render();
+    });
+
+    document.getElementById('rt-download-rss')?.addEventListener('click', () => {
+      const queue = buildRoadTripQueue(allEpisodes, {
+        targetMinutes,
+        category: activeCategory,
+        offset: shuffleOffset,
+      });
+      const rss = buildRoadTripRssXml(queue.items, getLabel(), window.location.origin);
+      triggerFileDownload(
+        `podatlas-road-trip-${targetMinutes}m.xml`,
+        rss,
+        'application/rss+xml;charset=utf-8'
+      );
+    });
+
+    document.getElementById('rt-download-txt')?.addEventListener('click', () => {
+      const queue = buildRoadTripQueue(allEpisodes, {
+        targetMinutes,
+        category: activeCategory,
+        offset: shuffleOffset,
+      });
+      const txt = buildRoadTripText(queue.items, getLabel());
+      triggerFileDownload(
+        `podatlas-road-trip-${targetMinutes}m.txt`,
+        txt,
+        'text/plain;charset=utf-8'
+      );
+    });
+  </script>
+</Layout>
