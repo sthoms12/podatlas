@@ -1,0 +1,25 @@
+{
+  "id": "trabzon-turkey",
+  "name": "Trabzon",
+  "country": "Turkey",
+  "lat": 41.005,
+  "lon": 39.7269,
+  "primaryCategory": "History",
+  "tagline": "Black Sea port and former capital of the medieval Empire of Trebizond.",
+  "episodes": [
+    {
+      "id": "histor-c50f180156",
+      "show": "The History of Byzantium",
+      "title": "Episode 348 - Trebizond! Part Two",
+      "category": "History",
+      "audioUrl": "https://sphinx.acast.com/p/acast/s/thehistoryofbyzantium/e/69d7ff2570ac05a05a8d9cad/media.mp3",
+      "durationSec": 2848,
+      "publishedAt": "2026-04-09",
+      "summary": "Explores the history of Trebizond (modern-day Trabzon) under the Grand Komnenoi dynasty from 1297 to 1453.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": []
+}

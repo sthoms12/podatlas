@@ -1,0 +1,176 @@
+{
+  "id": "marseille-france",
+  "name": "Marseille",
+  "country": "France",
+  "lat": 43.297,
+  "lon": 5.3811,
+  "primaryCategory": "Travel",
+  "tagline": "Sunny Mediterranean port and a historic capital of French hip hop",
+  "episodes": [
+    {
+      "id": "unpack-194c337fca",
+      "show": "Unpacked by AFAR",
+      "title": "Funny, Proud, and Not Paris: The Story of Marseille Rap",
+      "category": "Travel",
+      "audioUrl": "https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML4364591294.mp3",
+      "durationSec": 1172,
+      "publishedAt": "2026-11-18",
+      "summary": "This episode explores how Marseille became one of Europe's most influential hip hop cities—shaped by port-city connections, North African samples, humor, and local pride from pioneers IAM to modern star Jul—and highlights the neighborhoods, venues, and stadiums where travelers can experience the scene.",
+      "mentions": [
+        {
+          "sec": 425,
+          "type": "book",
+          "label": "Total Chaos"
+        },
+        {
+          "sec": 760,
+          "type": "place",
+          "label": "La Plaine"
+        },
+        {
+          "sec": 789,
+          "type": "place",
+          "label": "L'Affranchi"
+        },
+        {
+          "sec": 834,
+          "type": "place",
+          "label": "Le Panier"
+        },
+        {
+          "sec": 886,
+          "type": "place",
+          "label": "Stade Vélodrome"
+        },
+        {
+          "sec": 1002,
+          "type": "place",
+          "label": "Musée d'Histoire de Marseille"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Total Chaos",
+      "author": "Jean-Claude Izzo",
+      "isbn": null,
+      "openLibraryKey": "/works/OL8958593W",
+      "episodeId": "unpack-194c337fca",
+      "show": "Unpacked by AFAR",
+      "timestampSec": 425,
+      "quote": "A Marseille noir novel named after an IAM song, highlighting the link between the city's hip hop and crime literature.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "L'Affranchi",
+      "type": "Landmark",
+      "note": "Essential hip hop venue in the Saint-Marcel area (212 boulevard de Saint-Marcel) featuring a 380-capacity concert hall, studio, and rehearsal rooms.",
+      "episodeId": "unpack-194c337fca",
+      "timestampSec": 789,
+      "show": "Unpacked by AFAR",
+      "lat": 43.28648,
+      "lon": 5.46752,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "La Plaine",
+      "type": "Landmark",
+      "note": "Essential nightlife neighborhood full of bars and restaurants where visitors can hear plenty of local music.",
+      "episodeId": "unpack-194c337fca",
+      "timestampSec": 760,
+      "show": "Unpacked by AFAR",
+      "lat": 43.29509,
+      "lon": 5.38656,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Le Panier",
+      "type": "Landmark",
+      "note": "Historic neighborhood closely connected with the pioneering Marseille rap group Fonky Family.",
+      "episodeId": "unpack-194c337fca",
+      "timestampSec": 834,
+      "show": "Unpacked by AFAR",
+      "lat": 43.29906,
+      "lon": 5.36803,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Stade Vélodrome",
+      "type": "Landmark",
+      "note": "Home stadium of Olympique de Marseille where fans sing local rap anthems like 'Bande Organisée' during matches.",
+      "episodeId": "unpack-194c337fca",
+      "timestampSec": 886,
+      "show": "Unpacked by AFAR",
+      "lat": 43.26985,
+      "lon": 5.39591,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Musée d'Histoire de Marseille",
+      "type": "Landmark",
+      "note": "Museum planning a May 2028 exhibition celebrating 40 years of Marseille rap.",
+      "episodeId": "unpack-194c337fca",
+      "timestampSec": 1002,
+      "show": "Unpacked by AFAR",
+      "lat": 43.29756,
+      "lon": 5.37569,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

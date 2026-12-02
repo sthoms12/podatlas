@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Trabzon, Turkey Podcast Playlist</title>
+    <link>https://podatlas.app/city/trabzon-turkey</link>
+    <atom:link href="https://podatlas.app/feeds/trabzon-turkey.xml" rel="self" type="application/rss+xml" />
+    <description>Black Sea port and former capital of the medieval Empire of Trebizond.</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Black Sea port and former capital of the medieval Empire of Trebizond.</itunes:summary>
+    <item>
+      <title>The History of Byzantium — Episode 348 - Trebizond! Part Two</title>
+      <guid isPermaLink="false">podatlas:trabzon-turkey:histor-c50f180156</guid>
+      <link>https://podatlas.app/city/trabzon-turkey</link>
+      <pubDate>Thu, 09 Apr 2026 00:00:00 +0000</pubDate>
+      <description>The History of Byzantium: Explores the history of Trebizond (modern-day Trabzon) under the Grand Komnenoi dynasty from 1297 to 1453.</description>
+      <itunes:author>The History of Byzantium</itunes:author>
+      <itunes:duration>2848</itunes:duration>
+      <itunes:summary>Explores the history of Trebizond (modern-day Trabzon) under the Grand Komnenoi dynasty from 1297 to 1453.</itunes:summary>
+      <enclosure url="https://sphinx.acast.com/p/acast/s/thehistoryofbyzantium/e/69d7ff2570ac05a05a8d9cad/media.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

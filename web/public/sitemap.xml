@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://podatlas.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://podatlas.app/books</loc><priority>0.9</priority></url>
+  <url><loc>https://podatlas.app/road-trip-podcasts</loc><priority>0.9</priority></url>
+  <url><loc>https://podatlas.app/country/france</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/greece</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/iceland</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/italy</loc><priority>0.9</priority></url>
@@ -20,10 +23,12 @@
   <url><loc>https://podatlas.app/city/kyoto-japan</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/lisbon-portugal</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/marrakech-morocco</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/marseille-france</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/mexico-city-mexico</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/new-orleans-usa</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/reykjavik-iceland</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/rome-italy</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/trabzon-turkey</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/show/99-invisible</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/a-history-of-rock-music-in-500-songs</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/amateur-traveler</loc><priority>0.7</priority></url>
@@ -38,6 +43,7 @@
   <url><loc>https://podatlas.app/show/rick-steves-audio-europe</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/saga-thing</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/the-atlas-obscura-podcast</loc><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/the-history-of-byzantium</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/the-rest-is-history</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/the-sporkful</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/travel-with-rick-steves</loc><priority>0.7</priority></url>

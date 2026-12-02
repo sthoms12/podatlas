@@ -772,5 +772,89 @@
     "tab": "places",
     "episodeId": "ro-2",
     "timestampSec": 1440
+  },
+  {
+    "kind": "City",
+    "title": "Trabzon, Turkey",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "trabzon-turkey",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Episode 348 - Trebizond! Part Two",
+    "subtitle": "The History of Byzantium · Trabzon",
+    "cityId": "trabzon-turkey",
+    "tab": "episodes",
+    "episodeId": "histor-c50f180156"
+  },
+  {
+    "kind": "City",
+    "title": "Marseille, France",
+    "subtitle": "1 episodes · 1 books · 5 places",
+    "cityId": "marseille-france",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Funny, Proud, and Not Paris: The Story of Marseille Rap",
+    "subtitle": "Unpacked by AFAR · Marseille",
+    "cityId": "marseille-france",
+    "tab": "episodes",
+    "episodeId": "unpack-194c337fca"
+  },
+  {
+    "kind": "Book",
+    "title": "Total Chaos",
+    "subtitle": "Jean-Claude Izzo · Marseille",
+    "cityId": "marseille-france",
+    "tab": "books",
+    "episodeId": "unpack-194c337fca",
+    "timestampSec": 425
+  },
+  {
+    "kind": "Landmark",
+    "title": "L'Affranchi",
+    "subtitle": "Marseille · Essential hip hop venue in the Saint-Marcel area (212 boulevard ",
+    "cityId": "marseille-france",
+    "tab": "places",
+    "episodeId": "unpack-194c337fca",
+    "timestampSec": 789
+  },
+  {
+    "kind": "Landmark",
+    "title": "La Plaine",
+    "subtitle": "Marseille · Essential nightlife neighborhood full of bars and restaurants wh",
+    "cityId": "marseille-france",
+    "tab": "places",
+    "episodeId": "unpack-194c337fca",
+    "timestampSec": 760
+  },
+  {
+    "kind": "Landmark",
+    "title": "Le Panier",
+    "subtitle": "Marseille · Historic neighborhood closely connected with the pioneering Mars",
+    "cityId": "marseille-france",
+    "tab": "places",
+    "episodeId": "unpack-194c337fca",
+    "timestampSec": 834
+  },
+  {
+    "kind": "Landmark",
+    "title": "Stade Vélodrome",
+    "subtitle": "Marseille · Home stadium of Olympique de Marseille where fans sing local rap",
+    "cityId": "marseille-france",
+    "tab": "places",
+    "episodeId": "unpack-194c337fca",
+    "timestampSec": 886
+  },
+  {
+    "kind": "Landmark",
+    "title": "Musée d'Histoire de Marseille",
+    "subtitle": "Marseille · Museum planning a May 2028 exhibition celebrating 40 years of Ma",
+    "cityId": "marseille-france",
+    "tab": "places",
+    "episodeId": "unpack-194c337fca",
+    "timestampSec": 1002
   }
 ]

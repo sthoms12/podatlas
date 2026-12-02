@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Marseille, France</name>
+    <description>Sunny Mediterranean port and a historic capital of French hip hop</description>
+    <Placemark>
+      <name>L'Affranchi</name>
+      <description>[Landmark] Essential hip hop venue in the Saint-Marcel area (212 boulevard de Saint-Marcel) featuring a 380-capacity concert hall, studio, and rehearsal rooms. (Unpacked by AFAR @ 13:09)</description>
+      <Point>
+        <coordinates>5.46752,43.28648,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Plaine</name>
+      <description>[Landmark] Essential nightlife neighborhood full of bars and restaurants where visitors can hear plenty of local music. (Unpacked by AFAR @ 12:40)</description>
+      <Point>
+        <coordinates>5.38656,43.29509,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Le Panier</name>
+      <description>[Landmark] Historic neighborhood closely connected with the pioneering Marseille rap group Fonky Family. (Unpacked by AFAR @ 13:54)</description>
+      <Point>
+        <coordinates>5.36803,43.29906,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Stade Vélodrome</name>
+      <description>[Landmark] Home stadium of Olympique de Marseille where fans sing local rap anthems like 'Bande Organisée' during matches. (Unpacked by AFAR @ 14:46)</description>
+      <Point>
+        <coordinates>5.39591,43.26985,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Musée d'Histoire de Marseille</name>
+      <description>[Landmark] Museum planning a May 2028 exhibition celebrating 40 years of Marseille rap. (Unpacked by AFAR @ 16:42)</description>
+      <Point>
+        <coordinates>5.37569,43.29756,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

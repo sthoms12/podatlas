@@ -273,6 +273,50 @@
         "bookCount": 1,
         "placeCount": 2
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3811,
+          43.297
+        ]
+      },
+      "properties": {
+        "id": "marseille-france",
+        "name": "Marseille",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 1,
+        "placeCount": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7269,
+          41.005
+        ]
+      },
+      "properties": {
+        "id": "trabzon-turkey",
+        "name": "Trabzon",
+        "country": "Turkey",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 0
+      }
     }
   ]
 }

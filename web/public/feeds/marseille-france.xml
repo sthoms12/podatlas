@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Marseille, France Podcast Playlist</title>
+    <link>https://podatlas.app/city/marseille-france</link>
+    <atom:link href="https://podatlas.app/feeds/marseille-france.xml" rel="self" type="application/rss+xml" />
+    <description>Sunny Mediterranean port and a historic capital of French hip hop</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Sunny Mediterranean port and a historic capital of French hip hop</itunes:summary>
+    <item>
+      <title>Unpacked by AFAR — Funny, Proud, and Not Paris: The Story of Marseille Rap</title>
+      <guid isPermaLink="false">podatlas:marseille-france:unpack-194c337fca</guid>
+      <link>https://podatlas.app/city/marseille-france</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Unpacked by AFAR: This episode explores how Marseille became one of Europe's most influential hip hop cities—shaped by port-city connections, North African samples, humor, and local pride from pioneers IAM to modern star Jul—and highlights the neighborhoods, venues, and stadiums where travelers can experience the scene.
+
+Mentioned:
+• [07:05] Total Chaos (book)
+• [12:40] La Plaine (place)
+• [13:09] L'Affranchi (place)
+• [13:54] Le Panier (place)
+• [14:46] Stade Vélodrome (place)
+• [16:42] Musée d'Histoire de Marseille (place)</description>
+      <itunes:author>Unpacked by AFAR</itunes:author>
+      <itunes:duration>1172</itunes:duration>
+      <itunes:summary>This episode explores how Marseille became one of Europe's most influential hip hop cities—shaped by port-city connections, North African samples, humor, and local pride from pioneers IAM to modern star Jul—and highlights the neighborhoods, venues, and stadiums where travelers can experience the scene.</itunes:summary>
+      <enclosure url="https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML4364591294.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
