@@ -318,3 +318,27 @@ export function buildGlobalBooksLeaderboard(cities: CityData[]): GlobalBookEntry
     return a.title.localeCompare(b.title);
   });
 }
+
+export interface ChangelogLink {
+  label: string;
+  href: string;
+}
+
+export interface ChangelogEntry {
+  date: string;
+  kind: 'data' | 'feature';
+  title: string;
+  summary: string;
+  links?: ChangelogLink[];
+}
+
+export function loadChangelogSync(): ChangelogEntry[] {
+  const filePath = path.join(PUBLIC_DIR, 'changelog.json');
+  if (!fs.existsSync(filePath)) return [];
+  try {
+    const parsed = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+    return Array.isArray(parsed) ? (parsed as ChangelogEntry[]) : [];
+  } catch {
+    return [];
+  }
+}

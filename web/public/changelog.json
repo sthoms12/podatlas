@@ -1,0 +1,56 @@
+[
+  {
+    "date": "2026-12-01",
+    "kind": "feature",
+    "title": "Road Trip Queue Builder & Global Books Leaderboard",
+    "summary": "Launched the /road-trip-podcasts drive & flight duration playlist builder and the /books cross-podcast consensus leaderboard, plus lateral Explore Next links across all city pages.",
+    "links": [
+      { "label": "Road Trip Queue Builder", "href": "/road-trip-podcasts" },
+      { "label": "Global Books Leaderboard", "href": "/books" }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "kind": "feature",
+    "title": "AI Agent-Ready Discovery & Markdown Support",
+    "summary": "Added Accept: text/markdown content negotiation, RFC 9727 API catalog, Agent Skills index, /llms.txt directory, and Content-Signal declarations for AI assistants.",
+    "links": [
+      { "label": "llms.txt Directory", "href": "/llms.txt" },
+      { "label": "API Catalog", "href": "/.well-known/api-catalog" }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "kind": "data",
+    "title": "Added Athens, Greece & Joshua Tree, USA",
+    "summary": "Automated daily pipeline added 2 new destinations, unlocking the Greece country hub alongside new episodes, books, and geocoded landmarks.",
+    "links": [
+      { "label": "Athens, Greece", "href": "/city/athens-greece" },
+      { "label": "Greece Hub", "href": "/country/greece" },
+      { "label": "Joshua Tree, USA", "href": "/city/joshua-tree-usa" }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "kind": "feature",
+    "title": "PodAtlas.app Launch, Country & Show Hubs, and Daily Ingestion",
+    "summary": "Launched PodAtlas.app with programmatic /country and /show hub pages, FAQPage structured data, lazy-loaded 3D globe for mobile speed, and automated daily podcast transcript ingestion.",
+    "links": [
+      { "label": "Japan Hub", "href": "/country/japan" },
+      { "label": "Italy Hub", "href": "/country/italy" },
+      { "label": "The Rest Is History", "href": "/show/the-rest-is-history" }
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "kind": "data",
+    "title": "Initial 10-City Interactive Podcast World Map",
+    "summary": "Seeded the 3D Podcast World Map with 10 inaugural destinations featuring timestamped audio playback, ISBN-verified books, In-Episode Story Maps, and free RSS/KML exports.",
+    "links": [
+      { "label": "Kyoto, Japan", "href": "/city/kyoto-japan" },
+      { "label": "Rome, Italy", "href": "/city/rome-italy" },
+      { "label": "Istanbul, Turkey", "href": "/city/istanbul-turkey" },
+      { "label": "Lisbon, Portugal", "href": "/city/lisbon-portugal" }
+    ]
+  }
+]

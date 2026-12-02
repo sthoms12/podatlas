@@ -15,6 +15,7 @@ export const GET: APIRoute = ({ site }) => {
     { loc: `${baseUrl}/`, priority: '1.0' },
     { loc: `${baseUrl}/books`, priority: '0.9' },
     { loc: `${baseUrl}/road-trip-podcasts`, priority: '0.9' },
+    { loc: `${baseUrl}/changelog`, priority: '0.6' },
     ...countries.map((c) => ({
       loc: `${baseUrl}/country/${encodeURIComponent(c.slug)}`,
       priority: '0.9',

@@ -446,6 +446,7 @@ def build_sitemap_xml(cities: list[CityData], base_url: str) -> str:
         f"  <url><loc>{escape(clean_base)}/</loc><priority>1.0</priority></url>",
         f"  <url><loc>{escape(clean_base)}/books</loc><priority>0.9</priority></url>",
         f"  <url><loc>{escape(clean_base)}/road-trip-podcasts</loc><priority>0.9</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/changelog</loc><priority>0.6</priority></url>",
     ]
 
     country_slugs = sorted({slug for c in cities if (slug := _slugify(c.country))})
@@ -478,6 +479,71 @@ def build_sitemap_xml(cities: list[CityData], base_url: str) -> str:
     )
 
 
+def _update_changelog_if_changed(
+    output_dir: Path,
+    prev_geojson: dict | None,
+    normalized_cities: list[CityData],
+) -> None:
+    """Append a signal-only data entry to changelog.json when new cities or content are added."""
+    if not prev_geojson:
+        return
+    prev_features = prev_geojson.get("features") or []
+    prev_city_ids = {f.get("properties", {}).get("id") for f in prev_features}
+    prev_eps = sum(int(f.get("properties", {}).get("episodeCount") or 0) for f in prev_features)
+    prev_books = sum(int(f.get("properties", {}).get("bookCount") or 0) for f in prev_features)
+    prev_places = sum(int(f.get("properties", {}).get("placeCount") or 0) for f in prev_features)
+
+    new_cities = [c for c in normalized_cities if c.id not in prev_city_ids]
+    added_eps = sum(len(c.episodes) for c in normalized_cities) - prev_eps
+    added_books = sum(len(c.books) for c in normalized_cities) - prev_books
+    added_places = sum(len(c.placesAndGear) for c in normalized_cities) - prev_places
+
+    if not new_cities and added_eps <= 0 and added_books <= 0 and added_places <= 0:
+        return
+
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    if new_cities:
+        names = ", ".join(f"{c.name}, {c.country}" for c in new_cities[:3])
+        if len(new_cities) > 3:
+            names += f" +{len(new_cities) - 3} more"
+        title = f"Added {names}"
+    else:
+        title = "Daily Podcast & Mention Refresh"
+
+    parts: list[str] = []
+    if new_cities:
+        parts.append(f"{len(new_cities)} new {'city' if len(new_cities) == 1 else 'cities'}")
+    if added_eps > 0:
+        parts.append(f"{added_eps} new {'episode' if added_eps == 1 else 'episodes'}")
+    if added_books > 0:
+        parts.append(f"{added_books} {'book' if added_books == 1 else 'books'}")
+    if added_places > 0:
+        parts.append(f"{added_places} {'place/gear item' if added_places == 1 else 'places & gear'}")
+    summary = f"Automated pipeline refresh added {', '.join(parts)} to PodAtlas."
+
+    links = [{"label": f"{c.name}, {c.country}", "href": f"/city/{c.id}"} for c in new_cities[:6]]
+    entry = {
+        "date": today,
+        "kind": "data",
+        "title": title,
+        "summary": summary,
+        "links": links,
+    }
+
+    changelog_path = output_dir / "changelog.json"
+    existing: list[dict] = []
+    if changelog_path.exists():
+        try:
+            loaded = json.loads(changelog_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, list):
+                existing = loaded
+        except Exception:
+            existing = []
+
+    updated = [entry, *existing][:60]
+    changelog_path.write_text(json.dumps(updated, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def export_static_site_data(
     cities: list[CityData],
     output_dir: Path,
@@ -492,10 +558,18 @@ def export_static_site_data(
     feeds_dir.mkdir(parents=True, exist_ok=True)
     maps_dir.mkdir(parents=True, exist_ok=True)
 
+    prev_geojson: dict | None = None
+    geojson_path = output_dir / "cities.geojson"
+    if geojson_path.exists():
+        try:
+            prev_geojson = json.loads(geojson_path.read_text(encoding="utf-8"))
+        except Exception:
+            prev_geojson = None
+
     normalized_cities = [apply_city_consensus(city) for city in cities]
 
     geojson = build_cities_geojson(normalized_cities)
-    (output_dir / "cities.geojson").write_text(
+    geojson_path.write_text(
         json.dumps(geojson.model_dump(mode="json"), indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
@@ -526,6 +600,8 @@ def export_static_site_data(
 
     sitemap = build_sitemap_xml(normalized_cities, site_base_url)
     (output_dir / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+
+    _update_changelog_if_changed(output_dir, prev_geojson, normalized_cities)
 
     return {
         "cities": len(normalized_cities),

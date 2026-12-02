@@ -1,0 +1,154 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { fitMetaDescription } from '../lib/format';
+import {
+  loadAllCitiesSync,
+  loadAllCountriesSync,
+  loadAllShowsSync,
+  loadChangelogSync,
+} from '../lib/staticData';
+
+const entries = loadChangelogSync();
+const cities = loadAllCitiesSync();
+const countries = loadAllCountriesSync();
+const shows = loadAllShowsSync();
+
+const totalEpisodes = cities.reduce((sum, c) => sum + c.episodes.length, 0);
+const totalBooks = cities.reduce((sum, c) => sum + c.books.length, 0);
+const totalPlaces = cities.reduce((sum, c) => sum + c.placesAndGear.length, 0);
+
+const siteOrigin = Astro.site?.toString().replace(/\/+$/, '') || 'https://podatlas.app';
+const canonicalPath = '/changelog';
+const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
+
+const title = "Changelog — What's New | PodAtlas";
+const description = fitMetaDescription(
+  `Track every new city, podcast show, book, landmark, and feature added to PodAtlas (${cities.length} cities, ${totalEpisodes} episodes, ${totalBooks} books).`,
+  155
+);
+
+const jsonLd: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'PodAtlas World Map', item: siteOrigin },
+      { '@type': 'ListItem', position: 2, name: 'Changelog', item: pageUrl },
+    ],
+  },
+];
+---
+
+<Layout title={title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
+  <div class="min-h-dvh bg-[#faf9f6] text-stone-900">
+    <header class="border-b border-stone-200/80 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+        <a href="/" class="inline-flex items-center gap-2 font-serif text-lg font-semibold text-stone-900 hover:text-sky-700 transition">
+          <span>PodAtlas</span>
+        </a>
+        <div class="flex items-center gap-2">
+          <a
+            href="/books"
+            class="px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 hover:bg-stone-200 text-xs font-medium transition"
+          >
+            Books
+          </a>
+          <a
+            href="/road-trip-podcasts"
+            class="hidden sm:inline-flex px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 hover:bg-stone-200 text-xs font-medium transition"
+          >
+            Road Trips
+          </a>
+          <a
+            href="/"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-stone-900 text-white hover:bg-sky-700 text-xs font-semibold transition"
+          >
+            <span>Open 3D Globe</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
+      <section class="bg-white rounded-3xl border border-stone-200/90 p-6 sm:p-8 shadow-2xs">
+        <div class="text-xs font-semibold uppercase tracking-widest text-sky-700">
+          What&apos;s New
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-900 tracking-tight mt-2">
+          PodAtlas Changelog
+        </h1>
+        <p class="text-stone-600 mt-3 max-w-2xl leading-relaxed text-[15px]">
+          Every new city, country hub, podcast episode, book, and product release added to PodAtlas—updated automatically as our daily transcript pipeline runs.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-2 mt-5 text-xs">
+          <span class="px-3 py-1 rounded-full bg-stone-100 text-stone-700 font-medium">
+            {cities.length} Cities
+          </span>
+          <span class="px-3 py-1 rounded-full bg-stone-100 text-stone-700 font-medium">
+            {countries.length} Countries
+          </span>
+          <span class="px-3 py-1 rounded-full bg-sky-50 text-sky-800 font-medium">
+            {totalEpisodes} Episodes · {shows.length} Shows
+          </span>
+          <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-900 font-medium">
+            {totalBooks} Books
+          </span>
+          <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-900 font-medium">
+            {totalPlaces} Places &amp; Gear
+          </span>
+        </div>
+      </section>
+
+      <section aria-label="Release timeline" class="space-y-4">
+        {
+          entries.map((entry) => {
+            const isData = entry.kind === 'data';
+            return (
+              <article class="p-5 sm:p-6 rounded-2xl bg-white border border-stone-200/90 shadow-2xs space-y-3">
+                <div class="flex flex-wrap items-center gap-2 text-xs">
+                  <time
+                    datetime={entry.date}
+                    class="font-mono text-stone-500 font-medium"
+                  >
+                    {entry.date}
+                  </time>
+                  <span
+                    class:list={[
+                      'px-2.5 py-0.5 rounded-full text-[11px] font-semibold',
+                      isData
+                        ? 'bg-emerald-50 text-emerald-800 border border-emerald-200/80'
+                        : 'bg-sky-50 text-sky-800 border border-sky-200/80',
+                    ]}
+                  >
+                    {isData ? 'New Data' : 'Feature'}
+                  </span>
+                </div>
+
+                <h2 class="font-serif text-xl font-semibold text-stone-900 leading-snug">
+                  {entry.title}
+                </h2>
+                <p class="text-sm text-stone-600 leading-relaxed">{entry.summary}</p>
+
+                {entry.links && entry.links.length > 0 && (
+                  <div class="flex flex-wrap gap-2 pt-1">
+                    {entry.links.map((link) => (
+                      <a
+                        href={link.href}
+                        class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-stone-50 border border-stone-200/90 hover:border-sky-400 hover:text-sky-700 text-xs font-medium text-stone-700 transition"
+                      >
+                        <span>{link.label}</span>
+                        <span aria-hidden="true">→</span>
+                      </a>
+                    ))}
+                  </div>
+                )}
+              </article>
+            );
+          })
+        }
+      </section>
+    </main>
+  </div>
+</Layout>
