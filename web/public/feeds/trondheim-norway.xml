@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Trondheim, Norway Podcast Playlist</title>
+    <link>https://podatlas.app/city/trondheim-norway</link>
+    <atom:link href="https://podatlas.app/feeds/trondheim-norway.xml" rel="self" type="application/rss+xml" />
+    <description>Historic gateway to Trøndelag's Viking heritage and culinary scene</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic gateway to Trøndelag's Viking heritage and culinary scene</itunes:summary>
+    <item>
+      <title>Amateur Traveler — AT#1021 - Travel to Central Norway: Trondheim and Trøndelag</title>
+      <guid isPermaLink="false">podatlas:trondheim-norway:amateu-f690474297</guid>
+      <link>https://podatlas.app/city/trondheim-norway</link>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Amateur Traveler: Listeners learn about planning a road trip through Trondheim and Central Norway's Trøndelag region, which was named a European Region of Gastronomy in 2022. The episode highlights Viking history, pilgrimage routes, nature, and local food across stops including Trondheim, Røros, Oppdal, Hitra, Frøya, and Inderøu.</description>
+      <itunes:author>Amateur Traveler</itunes:author>
+      <itunes:duration>3104</itunes:duration>
+      <itunes:summary>Listeners learn about planning a road trip through Trondheim and Central Norway's Trøndelag region, which was named a European Region of Gastronomy in 2022. The episode highlights Viking history, pilgrimage routes, nature, and local food across stops including Trondheim, Røros, Oppdal, Hitra, Frøya, and Inderøu.</itunes:summary>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/pscrb.fm/rss/p/mgln.ai/e/485/traffic.megaphone.fm/GLSS1982677460.mp3?updated=1733860627" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

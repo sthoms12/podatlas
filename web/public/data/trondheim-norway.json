@@ -1,0 +1,25 @@
+{
+  "id": "trondheim-norway",
+  "name": "Trondheim",
+  "country": "Norway",
+  "lat": 63.4305,
+  "lon": 10.3951,
+  "primaryCategory": "Travel",
+  "tagline": "Historic gateway to Trøndelag's Viking heritage and culinary scene",
+  "episodes": [
+    {
+      "id": "amateu-f690474297",
+      "show": "Amateur Traveler",
+      "title": "AT#1021 - Travel to Central Norway: Trondheim and Trøndelag",
+      "category": "Travel",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/pscrb.fm/rss/p/mgln.ai/e/485/traffic.megaphone.fm/GLSS1982677460.mp3?updated=1733860627",
+      "durationSec": 3104,
+      "publishedAt": "2026-11-07",
+      "summary": "Listeners learn about planning a road trip through Trondheim and Central Norway's Trøndelag region, which was named a European Region of Gastronomy in 2022. The episode highlights Viking history, pilgrimage routes, nature, and local food across stops including Trondheim, Røros, Oppdal, Hitra, Frøya, and Inderøu.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": []
+}

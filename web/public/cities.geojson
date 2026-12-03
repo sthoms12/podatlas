@@ -191,6 +191,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          39.7269,
+          41.005
+        ]
+      },
+      "properties": {
+        "id": "trabzon-turkey",
+        "name": "Trabzon",
+        "country": "Turkey",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 2,
+        "bookCount": 0,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.7278,
           37.9838
         ]
@@ -301,17 +323,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.7269,
-          41.005
+          10.3951,
+          63.4305
         ]
       },
       "properties": {
-        "id": "trabzon-turkey",
-        "name": "Trabzon",
-        "country": "Turkey",
-        "primaryCategory": "History",
+        "id": "trondheim-norway",
+        "name": "Trondheim",
+        "country": "Norway",
+        "primaryCategory": "Travel",
         "categories": [
-          "History"
+          "Travel"
         ],
         "episodeCount": 1,
         "bookCount": 0,
