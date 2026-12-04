@@ -1,0 +1,177 @@
+{
+  "id": "recife-brazil",
+  "name": "Recife",
+  "country": "Brazil",
+  "lat": -8.0539,
+  "lon": -34.8811,
+  "primaryCategory": "Travel",
+  "tagline": "Vibrant cultural hub of Northeast Brazil hosting Festas Juninas and the 2027 FIFA Women's World Cup",
+  "episodes": [
+    {
+      "id": "unpack-4d3031293a",
+      "show": "Unpacked by AFAR",
+      "title": "Where to Go in 2027: Brazil Is Having a Moment, and Recife Is Ready",
+      "category": "Travel",
+      "audioUrl": "https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML6386221729.mp3",
+      "durationSec": 1091,
+      "publishedAt": "2026-12-04",
+      "summary": "Journalist Caio Braz shares why Recife and its sister city Olinda are prime destinations for 2027, coinciding with Festas Juninas and the FIFA Women's World Cup. Listeners learn where to find beachside seafood, ceramic sculpture parks, historic neighborhoods, and Brazilian craft and design.",
+      "mentions": [
+        {
+          "sec": 321,
+          "type": "place",
+          "label": "Vieira"
+        },
+        {
+          "sec": 370,
+          "type": "place",
+          "label": "Oficina Brennand"
+        },
+        {
+          "sec": 399,
+          "type": "place",
+          "label": "Brasília Teimosa"
+        },
+        {
+          "sec": 433,
+          "type": "place",
+          "label": "Olinda"
+        },
+        {
+          "sec": 484,
+          "type": "place",
+          "label": "Beaches of Recife"
+        },
+        {
+          "sec": 507,
+          "type": "place",
+          "label": "Ilha do Ferro"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Brasília Teimosa",
+      "type": "Landmark",
+      "note": "Beachside fishing neighborhood known as 'Stubborn Brasília' for its resistance to high-rise development.",
+      "episodeId": "unpack-4d3031293a",
+      "timestampSec": 399,
+      "show": "Unpacked by AFAR",
+      "lat": -8.08278,
+      "lon": -34.87896,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ilha do Ferro",
+      "type": "Landmark",
+      "note": "Small village of about 500 people in Alagoas trending in Brazil for its traditional wood carving.",
+      "episodeId": "unpack-4d3031293a",
+      "timestampSec": 507,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Oficina Brennand",
+      "type": "Landmark",
+      "note": "Sculpture park featuring massive ceramic works, described by Caio as a sanctuary.",
+      "episodeId": "unpack-4d3031293a",
+      "timestampSec": 370,
+      "show": "Unpacked by AFAR",
+      "lat": -8.05246,
+      "lon": -34.9742,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Olinda",
+      "type": "Landmark",
+      "note": "Recife's colorful sister city of colonial houses, hills, street music, and artisans where Carnival happens year-round.",
+      "episodeId": "unpack-4d3031293a",
+      "timestampSec": 433,
+      "show": "Unpacked by AFAR",
+      "lat": -8.01333,
+      "lon": -34.845,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": true,
+      "unescoId": "189",
+      "unescoName": "Historic Centre of the Town of Olinda",
+      "source": "podcast"
+    },
+    {
+      "name": "Vieira",
+      "type": "Food",
+      "note": "Seafood restaurant in the Brasília Teimosa beachside fishing community; Caio recommends the fried fish, shrimp, and stews.",
+      "episodeId": "unpack-4d3031293a",
+      "timestampSec": 321,
+      "show": "Unpacked by AFAR",
+      "lat": -8.05362,
+      "lon": -34.89246,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Beaches of Recife",
+      "type": "Landmark",
+      "note": "Mentioned as part of Recife's urban landscape, though noted as a city with a beach rather than a 'beachy city.'",
+      "episodeId": "unpack-4d3031293a",
+      "timestampSec": 484,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

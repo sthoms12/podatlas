@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Recife, Brazil Podcast Playlist</title>
+    <link>https://podatlas.app/city/recife-brazil</link>
+    <atom:link href="https://podatlas.app/feeds/recife-brazil.xml" rel="self" type="application/rss+xml" />
+    <description>Vibrant cultural hub of Northeast Brazil hosting Festas Juninas and the 2027 FIFA Women's World Cup</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Vibrant cultural hub of Northeast Brazil hosting Festas Juninas and the 2027 FIFA Women's World Cup</itunes:summary>
+    <item>
+      <title>Unpacked by AFAR — Where to Go in 2027: Brazil Is Having a Moment, and Recife Is Ready</title>
+      <guid isPermaLink="false">podatlas:recife-brazil:unpack-4d3031293a</guid>
+      <link>https://podatlas.app/city/recife-brazil</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Unpacked by AFAR: Journalist Caio Braz shares why Recife and its sister city Olinda are prime destinations for 2027, coinciding with Festas Juninas and the FIFA Women's World Cup. Listeners learn where to find beachside seafood, ceramic sculpture parks, historic neighborhoods, and Brazilian craft and design.
+
+Mentioned:
+• [05:21] Vieira (place)
+• [06:10] Oficina Brennand (place)
+• [06:39] Brasília Teimosa (place)
+• [07:13] Olinda (place)
+• [08:04] Beaches of Recife (place)
+• [08:27] Ilha do Ferro (place)</description>
+      <itunes:author>Unpacked by AFAR</itunes:author>
+      <itunes:duration>1091</itunes:duration>
+      <itunes:summary>Journalist Caio Braz shares why Recife and its sister city Olinda are prime destinations for 2027, coinciding with Festas Juninas and the FIFA Women's World Cup. Listeners learn where to find beachside seafood, ceramic sculpture parks, historic neighborhoods, and Brazilian craft and design.</itunes:summary>
+      <enclosure url="https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML6386221729.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

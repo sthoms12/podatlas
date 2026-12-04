@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-04",
+    "kind": "data",
+    "title": "Added Recife, Brazil, Olinda, Brazil",
+    "summary": "Automated pipeline refresh added 2 new cities, 2 new episodes, 12 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Recife, Brazil",
+        "href": "/city/recife-brazil"
+      },
+      {
+        "label": "Olinda, Brazil",
+        "href": "/city/olinda-brazil"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "kind": "data",
     "title": "Added Trondheim, Norway",

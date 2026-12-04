@@ -323,6 +323,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -34.8553,
+          -8.0089
+        ]
+      },
+      "properties": {
+        "id": "olinda-brazil",
+        "name": "Olinda",
+        "country": "Brazil",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -34.8811,
+          -8.0539
+        ]
+      },
+      "properties": {
+        "id": "recife-brazil",
+        "name": "Recife",
+        "country": "Brazil",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.3951,
           63.4305
         ]

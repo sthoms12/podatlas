@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Recife, Brazil</name>
+    <description>Vibrant cultural hub of Northeast Brazil hosting Festas Juninas and the 2027 FIFA Women's World Cup</description>
+    <Placemark>
+      <name>Brasília Teimosa</name>
+      <description>[Landmark] Beachside fishing neighborhood known as 'Stubborn Brasília' for its resistance to high-rise development. (Unpacked by AFAR @ 06:39)</description>
+      <Point>
+        <coordinates>-34.87896,-8.08278,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Oficina Brennand</name>
+      <description>[Landmark] Sculpture park featuring massive ceramic works, described by Caio as a sanctuary. (Unpacked by AFAR @ 06:10)</description>
+      <Point>
+        <coordinates>-34.9742,-8.05246,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Olinda</name>
+      <description>[Landmark] [UNESCO World Heritage] Recife's colorful sister city of colonial houses, hills, street music, and artisans where Carnival happens year-round. (Unpacked by AFAR @ 07:13)</description>
+      <Point>
+        <coordinates>-34.845,-8.01333,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Vieira</name>
+      <description>[Food] Seafood restaurant in the Brasília Teimosa beachside fishing community; Caio recommends the fried fish, shrimp, and stews. (Unpacked by AFAR @ 05:21)</description>
+      <Point>
+        <coordinates>-34.89246,-8.05362,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
