@@ -51,14 +51,14 @@
       "isbn": "9780609809990",
       "openLibraryKey": null,
       "episodeId": "ed-1",
-      "show": "In Our Time",
+      "show": "In Our Time (BBC)",
       "timestampSec": 1200,
       "quote": "Explains why Edinburgh’s New Town was built like a blueprint for reason.",
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "In Our Time"
+        "In Our Time (BBC)"
       ],
       "wikidataId": null,
       "source": "podcast"
@@ -69,14 +69,14 @@
       "isbn": "9780061711299",
       "openLibraryKey": null,
       "episodeId": "ed-2",
-      "show": "Rick Steves Audio",
+      "show": "Rick Steves Audio Europe",
       "timestampSec": 1440,
       "quote": "Razor-sharp 1930s Edinburgh classic.",
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "Rick Steves Audio"
+        "Rick Steves Audio Europe"
       ],
       "wikidataId": null,
       "source": "podcast"

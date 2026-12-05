@@ -56,14 +56,14 @@
       "isbn": "9780802130204",
       "openLibraryKey": null,
       "episodeId": "no-2",
-      "show": "Gravy",
+      "show": "Gravy (Southern Foodways)",
       "timestampSec": 1500,
       "quote": "The funniest French Quarter novel ever written.",
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "Gravy"
+        "Gravy (Southern Foodways)"
       ],
       "wikidataId": null,
       "source": "podcast"
@@ -74,14 +74,14 @@
       "isbn": "9780385523202",
       "openLibraryKey": null,
       "episodeId": "no-1",
-      "show": "500 Songs",
+      "show": "A History of Rock Music in 500 Songs",
       "timestampSec": 2340,
       "quote": "Follows nine real New Orleanians from Hurricane Betsy to Katrina.",
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "500 Songs"
+        "A History of Rock Music in 500 Songs"
       ],
       "wikidataId": null,
       "source": "podcast"

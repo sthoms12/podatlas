@@ -76,6 +76,16 @@ export interface ShowSummary {
   placesAndGear: CountryPlaceItem[];
 }
 
+const SHOW_NAME_ALIASES: Record<string, string> = {
+  'history of byzantium': 'The History of Byzantium',
+};
+
+export function canonicalShowName(showName: string): string {
+  const trimmed = showName.trim();
+  if (!trimmed) return '';
+  return SHOW_NAME_ALIASES[trimmed.toLowerCase()] ?? trimmed;
+}
+
 export function loadAllCountriesSync(): CountrySummary[] {
   const cities = loadAllCitiesSync();
   const bySlug = new Map<string, CountrySummary>();
@@ -97,11 +107,21 @@ export function loadAllCountriesSync(): CountrySummary[] {
       bySlug.set(slug, entry);
     }
     entry.cities.push(city);
+    const epShowById = new Map<string, string>();
     for (const episode of city.episodes) {
-      entry.episodes.push({ cityId: city.id, cityName: city.name, episode });
+      const normalizedShow = canonicalShowName(episode.show);
+      epShowById.set(episode.id, normalizedShow);
+      entry.episodes.push({
+        cityId: city.id,
+        cityName: city.name,
+        episode: normalizedShow === episode.show ? episode : { ...episode, show: normalizedShow },
+      });
     }
     for (const book of city.books) {
-      entry.books.push({ cityId: city.id, cityName: city.name, book });
+      const resolvedShow = epShowById.get(book.episodeId) || canonicalShowName(book.show);
+      const normalizedBook =
+        resolvedShow && resolvedShow !== book.show ? { ...book, show: resolvedShow } : book;
+      entry.books.push({ cityId: city.id, cityName: city.name, book: normalizedBook });
     }
     for (const place of city.placesAndGear) {
       entry.placesAndGear.push({ cityId: city.id, cityName: city.name, place });
@@ -135,13 +155,14 @@ export function loadAllShowsSync(): ShowSummary[] {
   >();
 
   const ensureShow = (showName: string) => {
-    const slug = slugify(showName);
+    const canonical = canonicalShowName(showName);
+    const slug = slugify(canonical);
     if (!slug) return null;
     let entry = bySlug.get(slug);
     if (!entry) {
       entry = {
         slug,
-        name: showName,
+        name: canonical,
         categorySet: new Set<string>(),
         cityMap: new Map(),
         episodes: [],
@@ -156,17 +177,24 @@ export function loadAllShowsSync(): ShowSummary[] {
   for (const city of cities) {
     const epShowById = new Map<string, string>();
     for (const ep of city.episodes) {
-      epShowById.set(ep.id, ep.show);
-      const entry = ensureShow(ep.show);
+      const canonical = canonicalShowName(ep.show);
+      epShowById.set(ep.id, canonical);
+      const entry = ensureShow(canonical);
       if (!entry) continue;
       entry.categorySet.add(ep.category);
       entry.cityMap.set(city.id, { id: city.id, name: city.name, country: city.country });
-      entry.episodes.push({ cityId: city.id, cityName: city.name, episode: ep });
+      entry.episodes.push({
+        cityId: city.id,
+        cityName: city.name,
+        episode: canonical === ep.show ? ep : { ...ep, show: canonical },
+      });
     }
     for (const book of city.books) {
-      const canonicalShow = epShowById.get(book.episodeId) || book.show;
+      const canonicalShow = epShowById.get(book.episodeId) || canonicalShowName(book.show);
       const showNames = book.mentionedByShows?.length
-        ? Array.from(new Set([canonicalShow, ...book.mentionedByShows]))
+        ? Array.from(
+            new Set([canonicalShow, ...book.mentionedByShows.map((s) => canonicalShowName(s))])
+          )
         : [canonicalShow];
       for (const showName of showNames) {
         const entry = bySlug.get(slugify(showName));
@@ -176,9 +204,14 @@ export function loadAllShowsSync(): ShowSummary[] {
       }
     }
     for (const place of city.placesAndGear) {
-      const canonicalShow = epShowById.get(place.episodeId) || place.show;
+      const canonicalShow = epShowById.get(place.episodeId) || canonicalShowName(place.show || '');
       const showNames = place.mentionedByShows?.length
-        ? Array.from(new Set([...(canonicalShow ? [canonicalShow] : []), ...place.mentionedByShows]))
+        ? Array.from(
+            new Set([
+              ...(canonicalShow ? [canonicalShow] : []),
+              ...place.mentionedByShows.map((s) => canonicalShowName(s)),
+            ])
+          )
         : canonicalShow
           ? [canonicalShow]
           : [];
@@ -229,6 +262,13 @@ export function getBookCoverUrl(isbn?: string | null): string | null {
 }
 
 export function buildGlobalBooksLeaderboard(cities: CityData[]): GlobalBookEntry[] {
+  const validShowSlugs = new Set<string>();
+  for (const city of cities) {
+    for (const ep of city.episodes) {
+      validShowSlugs.add(slugify(canonicalShowName(ep.show)));
+    }
+  }
+
   const groups = new Map<
     string,
     {
@@ -245,17 +285,28 @@ export function buildGlobalBooksLeaderboard(cities: CityData[]): GlobalBookEntry
 
   for (const city of cities) {
     const cityRef = { id: city.id, name: city.name, country: city.country };
+    const epShowById = new Map<string, string>();
+    for (const ep of city.episodes) {
+      epShowById.set(ep.id, canonicalShowName(ep.show));
+    }
     for (const book of city.books) {
       const key =
         book.openLibraryKey?.trim().toLowerCase() ||
         book.isbn?.replace(/[^0-9Xx]/g, '').toLowerCase() ||
         `${slugify(book.title)}|${slugify(book.author)}`;
-      const bookShows =
+      const epShow = epShowById.get(book.episodeId);
+      const rawShows =
         book.mentionedByShows && book.mentionedByShows.length > 0
-          ? book.mentionedByShows
-          : book.show
-            ? [book.show]
-            : [];
+          ? book.mentionedByShows.map((s) => {
+              const canon = canonicalShowName(s);
+              return validShowSlugs.has(slugify(canon)) ? canon : epShow || canon;
+            })
+          : epShow
+            ? [epShow]
+            : book.show
+              ? [canonicalShowName(book.show)]
+              : [];
+      const bookShows = Array.from(new Set(rawShows.filter(Boolean)));
       const existing = groups.get(key);
       if (!existing) {
         groups.set(key, {

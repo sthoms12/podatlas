@@ -9,7 +9,7 @@
   "episodes": [
     {
       "id": "is-1",
-      "show": "History of Byzantium",
+      "show": "The History of Byzantium",
       "title": "1453: The Walls of Constantinople & Hagia Sophia",
       "category": "History",
       "audioUrl": "",
@@ -56,14 +56,14 @@
       "isbn": "9781401308506",
       "openLibraryKey": null,
       "episodeId": "is-1",
-      "show": "History of Byzantium",
+      "show": "The History of Byzantium",
       "timestampSec": 1320,
       "quote": "Impossible to put down—every rampart you visit has a story.",
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "History of Byzantium"
+        "The History of Byzantium"
       ],
       "wikidataId": null,
       "source": "podcast"
@@ -74,14 +74,14 @@
       "isbn": "9781400033881",
       "openLibraryKey": null,
       "episodeId": "is-2",
-      "show": "Culinary Backstreets",
+      "show": "Culinary Backstreets Audio",
       "timestampSec": 1860,
       "quote": "Nobel laureate’s moody love letter to Bosphorus ferries.",
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "Culinary Backstreets"
+        "Culinary Backstreets Audio"
       ],
       "wikidataId": null,
       "source": "podcast"
@@ -94,14 +94,14 @@
       "note": "Subterranean forest of 336 Roman marble columns beneath Sultanahmet.",
       "episodeId": "is-1",
       "timestampSec": 2700,
-      "show": "History of Byzantium",
+      "show": "The History of Byzantium",
       "lat": 41.0084,
       "lon": 28.9779,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "History of Byzantium"
+        "The History of Byzantium"
       ],
       "isUnesco": false,
       "unescoId": null,

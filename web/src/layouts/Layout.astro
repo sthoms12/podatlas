@@ -13,7 +13,13 @@ interface Props {
 
 const { title, description, canonicalPath, rssUrl, rssTitle, jsonLd } = Astro.props;
 const siteOrigin = Astro.site?.toString().replace(/\/+$/, '') || 'https://podatlas.app';
-const resolvedPath = canonicalPath ?? Astro.url.pathname;
+const rawPath = canonicalPath ?? Astro.url.pathname;
+const resolvedPath =
+  rawPath === '/index.html'
+    ? '/'
+    : rawPath.endsWith('.html')
+      ? rawPath.slice(0, -'.html'.length)
+      : rawPath;
 const canonicalUrl = new URL(resolvedPath, `${siteOrigin}/`).toString();
 const fullRssUrl = rssUrl ? new URL(rssUrl, `${siteOrigin}/`).toString() : null;
 const ogImageUrl = `${siteOrigin}/og-image.jpg`;

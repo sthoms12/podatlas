@@ -25,9 +25,18 @@ const siteOrigin = Astro.site?.toString().replace(/\/+$/, '') || 'https://podatl
 const canonicalPath = `/show/${encodeURIComponent(show.slug)}`;
 const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
 
-const title = fitTitle(`${show.name} — Cities & Books Map`, ' | PodAtlas', 60);
+const plural = (n: number, singular: string, pluralForm = `${singular}s`) =>
+  `${n} ${n === 1 ? singular : pluralForm}`;
+const hasPodcastWord = /\bpodcast\b/i.test(show.name);
+const title = fitTitle(
+  hasPodcastWord
+    ? `${show.name} — Episodes & Cities`
+    : `${show.name} Podcast — Episodes & Cities`,
+  ' | PodAtlas',
+  60
+);
 const description = fitMetaDescription(
-  `Interactive index of ${show.name}: ${show.episodes.length} mapped episodes across ${show.cities.map((c) => c.name).join(', ')}, plus ${show.books.length} books and ${show.placesAndGear.length} landmarks.`,
+  `Explore ${show.name}: ${plural(show.episodes.length, 'mapped episode')} across ${show.cities.map((c) => c.name).join(', ')}, plus ${plural(show.books.length, 'book')} and ${plural(show.placesAndGear.length, 'landmark')}.`,
   155
 );
 
@@ -46,6 +55,13 @@ const jsonLd: Record<string, unknown>[] = [
     name: show.name,
     url: pageUrl,
     description,
+    episode: show.episodes.map(({ cityId, episode }) => ({
+      '@type': 'PodcastEpisode',
+      name: episode.title,
+      description: episode.summary,
+      datePublished: episode.publishedAt,
+      url: new URL(`/city/${encodeURIComponent(cityId)}`, `${siteOrigin}/`).toString(),
+    })),
   },
   ...(show.books.length > 0
     ? [
@@ -89,6 +105,11 @@ const jsonLd: Record<string, unknown>[] = [
 
     <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-10">
       <section class="bg-white rounded-3xl border border-stone-200/90 p-6 sm:p-8 shadow-2xs">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-xs text-stone-400 mb-2">
+          <a href="/" class="hover:text-stone-800 transition">PodAtlas</a>
+          <span aria-hidden="true">/</span>
+          <span class="font-medium text-stone-600">{show.name}</span>
+        </nav>
         <div class="text-xs font-semibold uppercase tracking-widest text-sky-700">
           Podcast Show Index
         </div>

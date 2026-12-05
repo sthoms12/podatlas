@@ -50,7 +50,7 @@ const demoMention = demoEpisode?.mentions[0];
         Interactive Podcast Atlas
       </div>
       <h1 class="font-serif text-[26px] font-semibold text-stone-900 tracking-tight leading-[1.15] mt-1">
-        Spin the globe.<br />Hear the city.
+        Spin the globe. <br />Hear the city.
       </h1>
       <p class="text-[13.5px] text-stone-600 mt-2.5 leading-relaxed">
         Click any city on the 3D globe to listen to curated podcasts about it—with every
@@ -206,7 +206,7 @@ const demoMention = demoEpisode?.mentions[0];
         </h2>
         <div class="flex flex-wrap gap-1.5">
           {
-            shows.slice(0, 12).map((show) => (
+            shows.map((show) => (
               <a
                 href={`/show/${encodeURIComponent(show.slug)}`}
                 class="px-2.5 py-1 rounded-full bg-stone-100/90 hover:bg-sky-50 hover:text-sky-700 text-[11px] font-medium text-stone-600 transition"
