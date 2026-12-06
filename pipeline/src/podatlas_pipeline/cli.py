@@ -249,9 +249,44 @@ def merge_extraction_into_cities(
     return updated
 
 
+_CITY_FOCUSED_AUDIO_KEYWORDS = (
+    "cities",
+    "city",
+    "urbanist",
+    "prague",
+    "bowery",
+    "three-castles",
+    "melbourne",
+    "paris",
+    "rome",
+    "byzantium",
+    "istanbul",
+    "dublin",
+    "london",
+    "tokyo",
+    "kyoto",
+)
+
+
+def is_audio_transcription_candidate(raw_ep) -> bool:
+    """Return True if an audio-only episode is high-yield enough to spend Whisper minutes on.
+
+    Free RSS <podcast:transcript> and <content:encoded> episodes are always ingested regardless
+    of category; this filter only gates audio transcription so scarce free-tier Whisper minutes
+    (e.g. Cloudflare's 10k Neurons/day) go toward destination-focused episodes.
+    """
+    if (raw_ep.category or "").strip().lower() == "travel":
+        return True
+    if (raw_ep.subject_location or "").strip():
+        return True
+    show_text = f"{raw_ep.show_slug} {raw_ep.show_title}".lower()
+    return any(kw in show_text for kw in _CITY_FOCUSED_AUDIO_KEYWORDS)
+
+
 def run_transcribe_pass(
     max_episodes: int | None = None,
     max_audio_minutes: float | None = None,
+    audio_destination_only: bool = True,
 ) -> dict[str, int]:
     """Pass 1: Fetch RSS feeds, skip trailers, check <podcast:transcript>, or run configured transcriber."""
     settings = PipelineSettings()
@@ -275,6 +310,7 @@ def run_transcribe_pass(
         "skippedAlreadyCached": 0,
         "skippedFiltered": 0,
         "skippedAudioNoTranscriber": 0,
+        "skippedAudioNonDestination": 0,
         "skippedAudioBudget": 0,
         "transcribeErrors": 0,
         "feedErrors": 0,
@@ -347,6 +383,9 @@ def run_transcribe_pass(
                     elif raw_ep.audio_url:
                         if transcriber is None:
                             stats["skippedAudioNoTranscriber"] += 1
+                            continue
+                        if audio_destination_only and not is_audio_transcription_candidate(raw_ep):
+                            stats["skippedAudioNonDestination"] += 1
                             continue
                         # Conservative 45-min fallback if RSS omits <itunes:duration>
                         est_duration_sec = float(raw_ep.duration_sec) if raw_ep.duration_sec > 0 else 2700.0

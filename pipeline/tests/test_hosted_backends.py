@@ -334,3 +334,62 @@ def test_run_transcribe_pass_enforces_max_audio_minutes_budget(tmp_path: Path, m
     assert slugs == ["audio-a", "rss-c"]
 
 
+def test_run_transcribe_pass_reserves_whisper_for_destination_shows(tmp_path: Path, monkeypatch):
+    from podatlas_pipeline import cli
+    from podatlas_pipeline.podcast_index import RawEpisode
+
+    shows_csv = tmp_path / "shows.csv"
+    shows_csv.write_text(
+        "slug,title,category,rss_url,podcast_index_id,max_episodes\n"
+        "good-food-kcrw,Good Food (KCRW),Food,https://example.com/food.rss,,10\n"
+        "travel-diaries,The Travel Diaries,Travel,https://example.com/travel.rss,,10\n"
+        "the-urbanist,The Urbanist (Monocle),Culture,https://example.com/urbanist.rss,,10\n"
+        "general-culture,General Culture,Culture,https://example.com/culture.rss,,10\n",
+        encoding="utf-8",
+    )
+    cache_dir = tmp_path / "cache"
+    monkeypatch.setenv("PODATLAS_SHOWS_CSV", str(shows_csv))
+    monkeypatch.setenv("PODATLAS_CACHE_DIR", str(cache_dir))
+
+    transcribed_urls: list[str] = []
+
+    class _FakeTranscriber:
+        def transcribe_audio_url(self, audio_url: str, timeout: float = 120.0):
+            transcribed_urls.append(audio_url)
+            return [TranscriptSegment(start=0.0, end=1200.0, text="Sample audio.")]
+
+    monkeypatch.setattr(cli, "build_transcriber", lambda settings, local_cls=None: (_FakeTranscriber(), "cloudflare_whisper"))
+
+    def _fake_fetch(show):
+        subject_loc = "Lisbon, PT" if show.slug == "general-culture" else None
+        return [
+            RawEpisode(
+                id=f"{show.slug}-ep1",
+                guid=f"guid-{show.slug}-1",
+                show_slug=show.slug,
+                show_title=show.title,
+                category=show.category,
+                title=f"{show.title} Ep 1",
+                audio_url=f"https://example.com/{show.slug}.mp3",
+                duration_sec=1200,
+                published_at="2026-10-01",
+                description="",
+                transcript_url=None,
+                subject_location=subject_loc,
+                content_encoded="",
+            )
+        ]
+
+    monkeypatch.setattr(cli, "fetch_rss_episodes", _fake_fetch)
+    monkeypatch.setattr(cli, "fetch_transcript_if_available", lambda url: None)
+
+    stats = cli.run_transcribe_pass(max_episodes=10, max_audio_minutes=180)
+    # Travel + city-focused Culture (the-urbanist) + <podcast:location> (general-culture) are transcribed;
+    # general Food show without <podcast:location> is skipped for Whisper.
+    assert stats["transcribedWithWhisper"] == 3
+    assert stats["skippedAudioNonDestination"] == 1
+    slugs = sorted(ep.showSlug for ep in cli.load_cached_transcripts(cache_dir))
+    assert slugs == ["general-culture", "the-urbanist", "travel-diaries"]
+
+
+
