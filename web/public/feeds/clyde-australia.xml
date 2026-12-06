@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Clyde, Australia Podcast Playlist</title>
+    <link>https://podatlas.app/city/clyde-australia</link>
+    <atom:link href="https://podatlas.app/feeds/clyde-australia.xml" rel="self" type="application/rss+xml" />
+    <description>Historic Central Otago gold rush town with preserved heritage buildings and museum artifacts</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic Central Otago gold rush town with preserved heritage buildings and museum artifacts</itunes:summary>
+    <item>
+      <title>Digging up Central: History and Tales from Central Otago — 2. Murder, Mayhem and Malcontents Part One</title>
+      <guid isPermaLink="false">podatlas:clyde-australia:diggin-a511d64f5b</guid>
+      <link>https://podatlas.app/city/clyde-australia</link>
+      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+      <description>Digging up Central: History and Tales from Central Otago: This episode explores Central Otago's 1860s and 1870s gold rush crime history, focusing on an 1863 armed bank robbery on the hill above Clyde and an 1870 inside-job gold heist at the Clyde police station. History fans also get a guide to Clyde's Sunderland Street heritage landmarks and the Clyde Museum's preserved jail dock, leg irons, and gold-era artifacts.
+
+Mentioned:
+• [33:31] Clyde Museum (place)
+• [33:18] Old Bank of New Zealand Building (Sunderland Street) (place)
+• [33:41] Clyde Police Camp Site (place)
+• [35:54] Hundred Objects Exhibition (place)
+• [16:25] Bankers Rock (place)
+• [34:53] Clyde Dam (place)
+• [06:13] Kawarau Gorge (place)</description>
+      <itunes:author>Digging up Central: History and Tales from Central Otago</itunes:author>
+      <itunes:duration>2188</itunes:duration>
+      <itunes:summary>This episode explores Central Otago's 1860s and 1870s gold rush crime history, focusing on an 1863 armed bank robbery on the hill above Clyde and an 1870 inside-job gold heist at the Clyde police station. History fans also get a guide to Clyde's Sunderland Street heritage landmarks and the Clyde Museum's preserved jail dock, leg irons, and gold-era artifacts.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/2595836/episodes/19206846-2-murder-mayhem-and-malcontents-part-one.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Ipswich, United Kingdom Podcast Playlist</title>
+    <link>https://podatlas.app/city/ipswich-united-kingdom</link>
+    <atom:link href="https://podatlas.app/feeds/ipswich-united-kingdom.xml" rel="self" type="application/rss+xml" />
+    <description>Cardinal Thomas Wolsey's historic Tudor birthplace and bustling Suffolk port town.</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Cardinal Thomas Wolsey's historic Tudor birthplace and bustling Suffolk port town.</itunes:summary>
+    <item>
+      <title>The Tudor History &amp; Travel Show — Thomas Wolsey's Tudor Ipswich</title>
+      <guid isPermaLink="false">podatlas:ipswich-united-kingdom:the-tu-426b767cfc</guid>
+      <link>https://podatlas.app/city/ipswich-united-kingdom</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The Tudor History &amp; Travel Show: Host Sarah Morris joins local historian Phil Roberts for an on-location walking tour of Ipswich, tracing Cardinal Thomas Wolsey's life from his likely birthplace near a famous medieval pilgrimage shrine to his boyhood home and ambitious college. Visitors and history enthusiasts learn about surviving medieval churches, Tudor timber-framed inns, the lost Shrine of Our Lady of Grace, and how Ipswich's port culture shaped one of Tudor England's most powerful figures.
+
+Mentioned:
+• [15:12] St Clement's Church (place)
+• [20:08] The Black Horse Pub (Black Horse Lane) (place)
+• [26:34] Site of the Shrine of Our Lady of Grace (place)
+• [37:52] St Mary at the Elms Church (place)
+• [46:07] 1430 Timber-Framed Tudor Inn (St Peter's Street) (place)
+• [56:07] Wolsey Boyhood Home Site &amp; Plaque (place)
+• [67:13] Cardinal Wolsey Statue (place)
+• [70:57] St Peter's Church (place)
+• [73:51] Christchurch Mansion (place)
+• [76:57] Wolsey's Gate (place)
+• [79:20] Magdalen College Great Hall (Oxford) (place)
+• [81:21] St Mary at the Key Church (place)</description>
+      <itunes:author>The Tudor History &amp; Travel Show</itunes:author>
+      <itunes:duration>5160</itunes:duration>
+      <itunes:summary>Host Sarah Morris joins local historian Phil Roberts for an on-location walking tour of Ipswich, tracing Cardinal Thomas Wolsey's life from his likely birthplace near a famous medieval pilgrimage shrine to his boyhood home and ambitious college. Visitors and history enthusiasts learn about surviving medieval churches, Tudor timber-framed inns, the lost Shrine of Our Lady of Grace, and how Ipswich's port culture shaped one of Tudor England's most powerful figures.</itunes:summary>
+      <enclosure url="https://episodes.castos.com/644b7bd726c9a3-77746600/2706856/c1e-7m0zntr2pmnsqpd48-v6691d1vak68-zfmgrk.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

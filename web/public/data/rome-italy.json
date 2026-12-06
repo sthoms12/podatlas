@@ -52,6 +52,54 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "histor-4c9c9a48df",
+      "show": "The History of Rome",
+      "title": "The Storm Before The Storm: Chapter 1- The Beasts of Italy",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/historyofrome/SBTS_Ch1_Master.mp3?dest-id=5627",
+      "durationSec": 3340,
+      "publishedAt": "2017-07-27",
+      "summary": "Mike Duncan reads the first chapter of his book on the fall of the Roman Republic, chronicling how Tiberius Gracchus's land-reform push sparked unprecedented political bloodshed in 133 BC. History fans learn about Italy's rural economic crisis and the key civic and sacred landmarks in Rome—including the Forum, Temple of Saturn, and Capitoline Hill—where the crisis unfolded.",
+      "mentions": [
+        {
+          "sec": 78,
+          "type": "book",
+          "label": "The Storm Before The Storm"
+        },
+        {
+          "sec": 577,
+          "type": "place",
+          "label": "Roman Forum"
+        },
+        {
+          "sec": 1906,
+          "type": "place",
+          "label": "Capitoline Hill"
+        },
+        {
+          "sec": 1916,
+          "type": "place",
+          "label": "Temple of Jupiter"
+        },
+        {
+          "sec": 2153,
+          "type": "place",
+          "label": "Temple of Saturn"
+        },
+        {
+          "sec": 2915,
+          "type": "place",
+          "label": "Temple of Fides"
+        },
+        {
+          "sec": 3184,
+          "type": "place",
+          "label": "Tiber River"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -89,6 +137,24 @@
         "Gastropod"
       ],
       "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "The Storm Before The Storm",
+      "author": "Mike Duncan",
+      "isbn": null,
+      "openLibraryKey": "/works/OL19722168W",
+      "episodeId": "histor-4c9c9a48df",
+      "show": "The History of Rome",
+      "timestampSec": 78,
+      "quote": "The host reads Chapter 1 of his book and urges listeners to pre-order it to explore the breakdown of the Roman Republic.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
+      ],
+      "wikidataId": "Q54007862",
       "source": "podcast"
     },
     {
@@ -207,6 +273,126 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Gastropod"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Capitoline Hill",
+      "type": "Landmark",
+      "note": "Hilltop in Rome where Tiberius Gracchus convened the assembly and where 300 of his supporters were killed.",
+      "episodeId": "histor-4c9c9a48df",
+      "timestampSec": 1906,
+      "show": "The History of Rome",
+      "lat": 41.89258,
+      "lon": 12.48222,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Roman Forum",
+      "type": "Landmark",
+      "note": "Civic heart of Rome where Tiberius Gracchus addressed citizens and debated Marcus Octavius from the rostra.",
+      "episodeId": "histor-4c9c9a48df",
+      "timestampSec": 577,
+      "show": "The History of Rome",
+      "lat": 41.89164,
+      "lon": 12.48673,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Temple of Fides",
+      "type": "Landmark",
+      "note": "Temple on the Capitoline Hill where the Senate met on the morning Scipio Nasica led a mob against Tiberius Gracchus.",
+      "episodeId": "histor-4c9c9a48df",
+      "timestampSec": 2915,
+      "show": "The History of Rome",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Temple of Jupiter",
+      "type": "Landmark",
+      "note": "Temple on the Capitoline Hill in front of which the voting assembly gathered and Tiberius Gracchus was beaten to death.",
+      "episodeId": "histor-4c9c9a48df",
+      "timestampSec": 1916,
+      "show": "The History of Rome",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Temple of Saturn",
+      "type": "Landmark",
+      "note": "Rome's state treasury, which Tiberius Gracchus locked with his personal seal to halt public business during the Lex Agraria standoff.",
+      "episodeId": "histor-4c9c9a48df",
+      "timestampSec": 2153,
+      "show": "The History of Rome",
+      "lat": 41.8924,
+      "lon": 12.48408,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tiber River",
+      "type": "Landmark",
+      "note": "River in Rome into which the bodies of Tiberius Gracchus and his slain supporters were dumped without funeral rites.",
+      "episodeId": "histor-4c9c9a48df",
+      "timestampSec": 3184,
+      "show": "The History of Rome",
+      "lat": 41.77169,
+      "lon": 12.23853,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
       ],
       "isUnesco": false,
       "unescoId": null,

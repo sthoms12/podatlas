@@ -17,5 +17,33 @@
         <coordinates>12.4754,41.8777,0</coordinates>
       </Point>
     </Placemark>
+    <Placemark>
+      <name>Capitoline Hill</name>
+      <description>[Landmark] Hilltop in Rome where Tiberius Gracchus convened the assembly and where 300 of his supporters were killed. (The History of Rome @ 31:46)</description>
+      <Point>
+        <coordinates>12.48222,41.89258,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Roman Forum</name>
+      <description>[Landmark] Civic heart of Rome where Tiberius Gracchus addressed citizens and debated Marcus Octavius from the rostra. (The History of Rome @ 09:37)</description>
+      <Point>
+        <coordinates>12.48673,41.89164,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Temple of Saturn</name>
+      <description>[Landmark] Rome's state treasury, which Tiberius Gracchus locked with his personal seal to halt public business during the Lex Agraria standoff. (The History of Rome @ 35:53)</description>
+      <Point>
+        <coordinates>12.48408,41.8924,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tiber River</name>
+      <description>[Landmark] River in Rome into which the bodies of Tiberius Gracchus and his slain supporters were dumped without funeral rites. (The History of Rome @ 53:04)</description>
+      <Point>
+        <coordinates>12.23853,41.77169,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>

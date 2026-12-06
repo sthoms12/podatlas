@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: London, United Kingdom Podcast Playlist</title>
+    <link>https://podatlas.app/city/london-united-kingdom</link>
+    <atom:link href="https://podatlas.app/feeds/london-united-kingdom.xml" rel="self" type="application/rss+xml" />
+    <description>Historic home of England's medieval guilds</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic home of England's medieval guilds</itunes:summary>
+    <item>
+      <title>Gone Medieval — Medieval Guilds: 700 years of Goldsmiths' Company</title>
+      <guid isPermaLink="false">podatlas:london-united-kingdom:gone-m-9494269023</guid>
+      <link>https://podatlas.app/city/london-united-kingdom</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Gone Medieval: Step inside Goldsmiths' Hall in the City of London to uncover 700 years of guild history preserved in 14th-century manuscripts. History fans learn about medieval street brawls, foiled murder plots, the Black Death's impact, and enduring traditions of community and apprenticeship.
+
+Mentioned:
+• [03:41] Goldsmiths' Hall (place)</description>
+      <itunes:author>Gone Medieval</itunes:author>
+      <itunes:duration>2480</itunes:duration>
+      <itunes:summary>Step inside Goldsmiths' Hall in the City of London to uncover 700 years of guild history preserved in 14th-century manuscripts. History fans learn about medieval street brawls, foiled murder plots, the Black Death's impact, and enduring traditions of community and apprenticeship.</itunes:summary>
+      <enclosure url="https://sphinx.acast.com/p/acast/s/gone-medieval/e/6b0707fdf37086a12764d110/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&amp;sig=Uz-xQUwfBB1kas_r1Nbr2fZFPQsYI_8F4MH9GDAZSSg" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

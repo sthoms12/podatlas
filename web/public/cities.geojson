@@ -30,6 +30,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      },
+      "properties": {
+        "id": "rome-italy",
+        "name": "Rome",
+        "country": "Italy",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Food"
+        ],
+        "episodeCount": 3,
+        "bookCount": 8,
+        "placeCount": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.1883,
           55.9533
         ]
@@ -168,29 +191,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.4964,
-          41.9028
-        ]
-      },
-      "properties": {
-        "id": "rome-italy",
-        "name": "Rome",
-        "country": "Italy",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Food"
-        ],
-        "episodeCount": 2,
-        "bookCount": 7,
-        "placeCount": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           39.7269,
           41.005
         ]
@@ -250,6 +250,28 @@
         "episodeCount": 1,
         "bookCount": 1,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.3333,
+          -38.1333
+        ]
+      },
+      "properties": {
+        "id": "clyde-australia",
+        "name": "Clyde",
+        "country": "Australia",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 7
       }
     },
     {
@@ -323,6 +345,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.194,
+          41.3681
+        ]
+      },
+      "properties": {
+        "id": "felgueiras-portugal",
+        "name": "Felgueiras",
+        "country": "Portugal",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.1555,
+          52.0592
+        ]
+      },
+      "properties": {
+        "id": "ipswich-united-kingdom",
+        "name": "Ipswich",
+        "country": "United Kingdom",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -116.3131,
           34.1347
         ]
@@ -382,6 +448,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1257,
+          51.5085
+        ]
+      },
+      "properties": {
+        "id": "london-united-kingdom",
+        "name": "London",
+        "country": "United Kingdom",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 1
       }
     },
     {
@@ -602,6 +690,28 @@
         "episodeCount": 1,
         "bookCount": 1,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4339,
+          40.6598
+        ]
+      },
+      "properties": {
+        "id": "vico-equense-italy",
+        "name": "Vico Equense",
+        "country": "Italy",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 12
       }
     }
   ]

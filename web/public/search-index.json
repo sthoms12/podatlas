@@ -1700,7 +1700,7 @@
   {
     "kind": "City",
     "title": "Rome, Italy",
-    "subtitle": "2 episodes · 7 books · 2 places",
+    "subtitle": "3 episodes · 8 books · 8 places",
     "cityId": "rome-italy",
     "tab": "episodes"
   },
@@ -1721,6 +1721,14 @@
     "episodeId": "ro-2"
   },
   {
+    "kind": "Episode",
+    "title": "The Storm Before The Storm: Chapter 1- The Beasts of Italy",
+    "subtitle": "The History of Rome · Rome",
+    "cityId": "rome-italy",
+    "tab": "episodes",
+    "episodeId": "histor-4c9c9a48df"
+  },
+  {
     "kind": "Book",
     "title": "SPQR: A History of Ancient Rome",
     "subtitle": "Mary Beard · Rome",
@@ -1737,6 +1745,15 @@
     "tab": "books",
     "episodeId": "ro-2",
     "timestampSec": 1980
+  },
+  {
+    "kind": "Book",
+    "title": "The Storm Before The Storm",
+    "subtitle": "Mike Duncan · Rome",
+    "cityId": "rome-italy",
+    "tab": "books",
+    "episodeId": "histor-4c9c9a48df",
+    "timestampSec": 78
   },
   {
     "kind": "Book",
@@ -1792,6 +1809,60 @@
     "timestampSec": 1440
   },
   {
+    "kind": "Landmark",
+    "title": "Capitoline Hill",
+    "subtitle": "Rome · Hilltop in Rome where Tiberius Gracchus convened the assembly an",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "histor-4c9c9a48df",
+    "timestampSec": 1906
+  },
+  {
+    "kind": "Landmark",
+    "title": "Roman Forum",
+    "subtitle": "Rome · Civic heart of Rome where Tiberius Gracchus addressed citizens a",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "histor-4c9c9a48df",
+    "timestampSec": 577
+  },
+  {
+    "kind": "Landmark",
+    "title": "Temple of Fides",
+    "subtitle": "Rome · Temple on the Capitoline Hill where the Senate met on the mornin",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "histor-4c9c9a48df",
+    "timestampSec": 2915
+  },
+  {
+    "kind": "Landmark",
+    "title": "Temple of Jupiter",
+    "subtitle": "Rome · Temple on the Capitoline Hill in front of which the voting assem",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "histor-4c9c9a48df",
+    "timestampSec": 1916
+  },
+  {
+    "kind": "Landmark",
+    "title": "Temple of Saturn",
+    "subtitle": "Rome · Rome's state treasury, which Tiberius Gracchus locked with his p",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "histor-4c9c9a48df",
+    "timestampSec": 2153
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tiber River",
+    "subtitle": "Rome · River in Rome into which the bodies of Tiberius Gracchus and his",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "histor-4c9c9a48df",
+    "timestampSec": 3184
+  },
+  {
     "kind": "City",
     "title": "Singapore, Singapore",
     "subtitle": "1 episodes · 0 books · 0 places",
@@ -1805,58 +1876,6 @@
     "cityId": "singapore-singapore",
     "tab": "episodes",
     "episodeId": "cbc-id-8ae294e4f8"
-  },
-  {
-    "kind": "City",
-    "title": "Trabzon, Turkey",
-    "subtitle": "2 episodes · 1 books · 0 places",
-    "cityId": "trabzon-turkey",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Episode 348 - Trebizond! Part Two",
-    "subtitle": "The History of Byzantium · Trabzon",
-    "cityId": "trabzon-turkey",
-    "tab": "episodes",
-    "episodeId": "histor-c50f180156"
-  },
-  {
-    "kind": "Episode",
-    "title": "Episode 347 - Trebizond! Part One",
-    "subtitle": "The History of Byzantium · Trabzon",
-    "cityId": "trabzon-turkey",
-    "tab": "episodes",
-    "episodeId": "histor-784841da38"
-  },
-  {
-    "kind": "Book",
-    "title": "Anabasis",
-    "subtitle": "Set in Trabzon · Xenophon",
-    "cityId": "trabzon-turkey",
-    "tab": "books"
-  },
-  {
-    "kind": "City",
-    "title": "Trondheim, Norway",
-    "subtitle": "1 episodes · 1 books · 0 places",
-    "cityId": "trondheim-norway",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "AT#1021 - Travel to Central Norway: Trondheim and Trøndelag",
-    "subtitle": "Amateur Traveler · Trondheim",
-    "cityId": "trondheim-norway",
-    "tab": "episodes",
-    "episodeId": "amateu-f690474297"
-  },
-  {
-    "kind": "Book",
-    "title": "Han d'Islande",
-    "subtitle": "Set in Trondheim · Victor Hugo",
-    "cityId": "trondheim-norway",
-    "tab": "books"
   },
   {
     "kind": "City",
@@ -2258,5 +2277,464 @@
     "tab": "places",
     "episodeId": "the-tr-5502b07c3a",
     "timestampSec": 1851
+  },
+  {
+    "kind": "City",
+    "title": "Trabzon, Turkey",
+    "subtitle": "2 episodes · 1 books · 0 places",
+    "cityId": "trabzon-turkey",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Episode 348 - Trebizond! Part Two",
+    "subtitle": "The History of Byzantium · Trabzon",
+    "cityId": "trabzon-turkey",
+    "tab": "episodes",
+    "episodeId": "histor-c50f180156"
+  },
+  {
+    "kind": "Episode",
+    "title": "Episode 347 - Trebizond! Part One",
+    "subtitle": "The History of Byzantium · Trabzon",
+    "cityId": "trabzon-turkey",
+    "tab": "episodes",
+    "episodeId": "histor-784841da38"
+  },
+  {
+    "kind": "Book",
+    "title": "Anabasis",
+    "subtitle": "Set in Trabzon · Xenophon",
+    "cityId": "trabzon-turkey",
+    "tab": "books"
+  },
+  {
+    "kind": "City",
+    "title": "Trondheim, Norway",
+    "subtitle": "1 episodes · 1 books · 0 places",
+    "cityId": "trondheim-norway",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "AT#1021 - Travel to Central Norway: Trondheim and Trøndelag",
+    "subtitle": "Amateur Traveler · Trondheim",
+    "cityId": "trondheim-norway",
+    "tab": "episodes",
+    "episodeId": "amateu-f690474297"
+  },
+  {
+    "kind": "Book",
+    "title": "Han d'Islande",
+    "subtitle": "Set in Trondheim · Victor Hugo",
+    "cityId": "trondheim-norway",
+    "tab": "books"
+  },
+  {
+    "kind": "City",
+    "title": "Clyde, Australia",
+    "subtitle": "1 episodes · 0 books · 7 places",
+    "cityId": "clyde-australia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "2. Murder, Mayhem and Malcontents Part One",
+    "subtitle": "Digging up Central: History and Tales from Central Otago · Clyde",
+    "cityId": "clyde-australia",
+    "tab": "episodes",
+    "episodeId": "diggin-a511d64f5b"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Clyde Museum",
+    "subtitle": "Clyde · Housed in the historic Vincent County Council building; displays",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2011
+  },
+  {
+    "kind": "Landmark",
+    "title": "Clyde Police Camp Site",
+    "subtitle": "Clyde · Located next door to the Clyde Museum; historic site of the 1870",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2021
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hundred Objects Exhibition",
+    "subtitle": "Clyde · Regional heritage exhibition hosted across five Central Otago mu",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2154
+  },
+  {
+    "kind": "Landmark",
+    "title": "Old Bank of New Zealand Building (Sunderland Street)",
+    "subtitle": "Clyde · Historic main-street building in Clyde from which bank manager J",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 1998
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bankers Rock",
+    "subtitle": "Clyde · Hilltop rock formation overlooking Clyde and roughly in line wit",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 985
+  },
+  {
+    "kind": "Landmark",
+    "title": "Clyde Dam",
+    "subtitle": "Clyde · Major dam near Clyde whose construction history is featured in d",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2093
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kawarau Gorge",
+    "subtitle": "Clyde · Gorge between Arrow and Cromwell historically haunted by goldfie",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 373
+  },
+  {
+    "kind": "City",
+    "title": "London, United Kingdom",
+    "subtitle": "1 episodes · 5 books · 1 places",
+    "cityId": "london-united-kingdom",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Medieval Guilds: 700 years of Goldsmiths' Company",
+    "subtitle": "Gone Medieval · London",
+    "cityId": "london-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "gone-m-9494269023"
+  },
+  {
+    "kind": "Book",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "subtitle": "Set in London · J. K. Rowling",
+    "cityId": "london-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "subtitle": "Set in London · J. K. Rowling",
+    "cityId": "london-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "subtitle": "Set in London · J. K. Rowling",
+    "cityId": "london-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Nineteen Eighty-Four",
+    "subtitle": "Set in London · George Orwell",
+    "cityId": "london-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Three Musketeers",
+    "subtitle": "Set in London · Alexandre Dumas",
+    "cityId": "london-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Goldsmiths' Hall",
+    "subtitle": "London · Historic London hall housing the Goldsmiths' Company library and",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "gone-m-9494269023",
+    "timestampSec": 221
+  },
+  {
+    "kind": "City",
+    "title": "Felgueiras, Portugal",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "felgueiras-portugal",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Ines Mendes Interprets Pao de Lo in Ceramics",
+    "subtitle": "The Portugal Chronicle Podcast · Felgueiras",
+    "cityId": "felgueiras-portugal",
+    "tab": "episodes",
+    "episodeId": "portug-b9a33329b2"
+  },
+  {
+    "kind": "Food",
+    "title": "Pão de Ló de Margaride",
+    "subtitle": "Felgueiras · Historic Felgueiras bakery and producer of traditional fluffy Pã",
+    "cityId": "felgueiras-portugal",
+    "tab": "places",
+    "episodeId": "portug-b9a33329b2",
+    "timestampSec": 78
+  },
+  {
+    "kind": "City",
+    "title": "Ipswich, United Kingdom",
+    "subtitle": "1 episodes · 0 books · 12 places",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Thomas Wolsey's Tudor Ipswich",
+    "subtitle": "The Tudor History & Travel Show · Ipswich",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "the-tu-426b767cfc"
+  },
+  {
+    "kind": "Landmark",
+    "title": "1430 Timber-Framed Tudor Inn (St Peter's Street)",
+    "subtitle": "Ipswich · Privately cared-for medieval building dated by dendrochronology ",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 2767
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cardinal Wolsey Statue",
+    "subtitle": "Ipswich · Street statue near Wolsey's boyhood home featuring a cat—reflect",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4033
+  },
+  {
+    "kind": "Landmark",
+    "title": "Site of the Shrine of Our Lady of Grace",
+    "subtitle": "Ipswich · Former location near Black Horse Lane of England's second most i",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 1594
+  },
+  {
+    "kind": "Landmark",
+    "title": "St Clement's Church",
+    "subtitle": "Ipswich · Medieval sailors' church near the Ipswich waterfront and burial ",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 912
+  },
+  {
+    "kind": "Landmark",
+    "title": "St Mary at the Elms Church",
+    "subtitle": "Ipswich · Historic parish church featuring a 1483 brick tower, one of Engl",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 2272
+  },
+  {
+    "kind": "Landmark",
+    "title": "St Peter's Church",
+    "subtitle": "Ipswich · Extant medieval church expanded by Wolsey in 1527 to serve as th",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4257
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Black Horse Pub (Black Horse Lane)",
+    "subtitle": "Ipswich · Historic pub with Tudor foundations identified by Phil Roberts a",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 1208
+  },
+  {
+    "kind": "Landmark",
+    "title": "Wolsey Boyhood Home Site & Plaque",
+    "subtitle": "Ipswich · Location near the waterfront where Robert and Joan Wolsey's inn ",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 3367
+  },
+  {
+    "kind": "Landmark",
+    "title": "Wolsey's Gate",
+    "subtitle": "Ipswich · Located just east of St Peter's Church, this Tudor brick gateway",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4617
+  },
+  {
+    "kind": "Landmark",
+    "title": "Christchurch Mansion",
+    "subtitle": "Ipswich · Site of the former Holy Trinity Monastery, one of two local reli",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4431
+  },
+  {
+    "kind": "Landmark",
+    "title": "Magdalen College Great Hall (Oxford)",
+    "subtitle": "Ipswich · Houses both the surviving seal of Wolsey's Ipswich College and i",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4760
+  },
+  {
+    "kind": "Landmark",
+    "title": "St Mary at the Key Church",
+    "subtitle": "Ipswich · Neighboring medieval church that houses the original hammerbeam ",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4881
+  },
+  {
+    "kind": "City",
+    "title": "Vico Equense, Italy",
+    "subtitle": "1 episodes · 0 books · 12 places",
+    "cityId": "vico-equense-italy",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Vico Equense, Italy: Why We'd Stay Here Instead of Sorrento",
+    "subtitle": "Truly Expat Travel · Vico Equense",
+    "cityId": "vico-equense-italy",
+    "tab": "episodes",
+    "episodeId": "truly--c73e6f2388"
+  },
+  {
+    "kind": "Food",
+    "title": "Chirase Restaurante",
+    "subtitle": "Vico Equense · Seafood restaurant right next to the Vico Equense train station ",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 481
+  },
+  {
+    "kind": "Landmark",
+    "title": "Church of Santissima Annunziata",
+    "subtitle": "Vico Equense · Clifftop cathedral and the town's most famous spot for taking su",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 587
+  },
+  {
+    "kind": "Food",
+    "title": "Gabrielle Gelateria",
+    "subtitle": "Vico Equense · Renowned gelateria awarded three cones by the Gambero Rosso food",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1495
+  },
+  {
+    "kind": "Food",
+    "title": "Giutino, University of Pizza",
+    "subtitle": "Vico Equense · Famous large, family-friendly restaurant where pizza by the mete",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 380
+  },
+  {
+    "kind": "Food",
+    "title": "Grand Cafe Zerilli",
+    "subtitle": "Vico Equense · Friendly cafe right on the main roundabout; go-to breakfast spot",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1463
+  },
+  {
+    "kind": "Landmark",
+    "title": "Naples Underground Tunnels",
+    "subtitle": "Vico Equense · Guided tunnel walking tour in Naples described as a highlight de",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1795
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pompeii",
+    "subtitle": "Vico Equense · Must-see archaeological ruins about 30 minutes away by train; be",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1696
+  },
+  {
+    "kind": "Food",
+    "title": "Taramia Restaurante",
+    "subtitle": "Vico Equense · Splurge dining spot with outdoor balcony seating; highly recomme",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1362
+  },
+  {
+    "kind": "Food",
+    "title": "Terasa Delfonso",
+    "subtitle": "Vico Equense · Alfresco restaurant with spectacular views near a local school; ",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1318
+  },
+  {
+    "kind": "Gear",
+    "title": "Umbrella (for sun shade)",
+    "subtitle": "Vico Equense · Recommended to pack when visiting Pompeii in summer due to inten",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1704
+  },
+  {
+    "kind": "Landmark",
+    "title": "Blue Grotto (Capri)",
+    "subtitle": "Vico Equense · Famous sea cave on Capri accessible via small rowboats depending",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1836
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lattari Hills",
+    "subtitle": "Vico Equense · Nearby hills known for hiking and local farms producing aged Pro",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1188
   }
 ]

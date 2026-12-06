@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Vico Equense, Italy Podcast Playlist</title>
+    <link>https://podatlas.app/city/vico-equense-italy</link>
+    <atom:link href="https://podatlas.app/feeds/vico-equense-italy.xml" rel="self" type="application/rss+xml" />
+    <description>Quiet, food-focused clifftop town on the Sorrento Peninsula</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Quiet, food-focused clifftop town on the Sorrento Peninsula</itunes:summary>
+    <item>
+      <title>Truly Expat Travel — Vico Equense, Italy: Why We'd Stay Here Instead of Sorrento</title>
+      <guid isPermaLink="false">podatlas:vico-equense-italy:truly--c73e6f2388</guid>
+      <link>https://podatlas.app/city/vico-equense-italy</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Truly Expat Travel: Host Paula shares why Vico Equense is a quieter, more affordable, and locally authentic alternative to Sorrento, featuring clifftop views of Mount Vesuvius, fresh seafood, Provolone del Monaco cheese, and the birthplace of pizza by the meter. She also outlines a seven-day itinerary using the town as a convenient train and ferry hub for day trips to Pompeii, Naples, Capri, Positano, and Amalfi.
+
+Mentioned:
+• [06:20] Giutino, University of Pizza (place)
+• [08:01] Chirase Restaurante (place)
+• [09:47] Church of Santissima Annunziata (place)
+• [19:48] Lattari Hills (place)
+• [21:58] Terasa Delfonso (place)
+• [22:42] Taramia Restaurante (place)
+• [24:23] Grand Cafe Zerilli (place)
+• [24:55] Gabrielle Gelateria (place)
+• [28:16] Pompeii (place)
+• [28:24] Umbrella (for sun shade) (gear)
+• [29:55] Naples Underground Tunnels (place)
+• [30:36] Blue Grotto (Capri) (place)</description>
+      <itunes:author>Truly Expat Travel</itunes:author>
+      <itunes:duration>2348</itunes:duration>
+      <itunes:summary>Host Paula shares why Vico Equense is a quieter, more affordable, and locally authentic alternative to Sorrento, featuring clifftop views of Mount Vesuvius, fresh seafood, Provolone del Monaco cheese, and the birthplace of pizza by the meter. She also outlines a seven-day itinerary using the town as a convenient train and ferry hub for day trips to Pompeii, Naples, Capri, Positano, and Amalfi.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/2469401/episodes/20205947-vico-equense-italy-why-we-d-stay-here-instead-of-sorrento.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

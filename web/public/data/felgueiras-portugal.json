@@ -1,0 +1,52 @@
+{
+  "id": "felgueiras-portugal",
+  "name": "Felgueiras",
+  "country": "Portugal",
+  "lat": 41.3681,
+  "lon": -8.194,
+  "primaryCategory": "History",
+  "tagline": "Historic home of Pão de Ló de Margaride sponge cake and local ceramic traditions",
+  "episodes": [
+    {
+      "id": "portug-b9a33329b2",
+      "show": "The Portugal Chronicle Podcast",
+      "title": "Ines Mendes Interprets Pao de Lo in Ceramics",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/2461673/episodes/18962271-ines-mendes-interprets-pao-de-lo-in-ceramics.mp3",
+      "durationSec": 644,
+      "publishedAt": "2026-04-04",
+      "summary": "Ceramic artist Inês Mendes explores the cultural heritage of her hometown Felgueiras through its signature Pão de Ló de Margaride, a light, dry sponge cake traditionally baked in ceramic vessels and enjoyed with port wine or cheese. Travelers and food fans learn about the town's family-run baking history and Mendes's ceramic exhibition hosted at Pão de Ló de Margaride.",
+      "mentions": [
+        {
+          "sec": 78,
+          "type": "place",
+          "label": "Pão de Ló de Margaride"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Pão de Ló de Margaride",
+      "type": "Food",
+      "note": "Historic Felgueiras bakery and producer of traditional fluffy Pão de Ló sponge cake baked in ceramic dishes, also hosting Inês Mendes's ceramic art exhibition.",
+      "episodeId": "portug-b9a33329b2",
+      "timestampSec": 78,
+      "show": "The Portugal Chronicle Podcast",
+      "lat": 41.36596,
+      "lon": -8.19837,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Portugal Chronicle Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

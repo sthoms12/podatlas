@@ -1,0 +1,327 @@
+{
+  "id": "ipswich-united-kingdom",
+  "name": "Ipswich",
+  "country": "United Kingdom",
+  "lat": 52.0592,
+  "lon": 1.1555,
+  "primaryCategory": "Travel",
+  "tagline": "Cardinal Thomas Wolsey's historic Tudor birthplace and bustling Suffolk port town.",
+  "episodes": [
+    {
+      "id": "the-tu-426b767cfc",
+      "show": "The Tudor History & Travel Show",
+      "title": "Thomas Wolsey's Tudor Ipswich",
+      "category": "Travel",
+      "audioUrl": "https://episodes.castos.com/644b7bd726c9a3-77746600/2706856/c1e-7m0zntr2pmnsqpd48-v6691d1vak68-zfmgrk.mp3",
+      "durationSec": 5160,
+      "publishedAt": "2026-11-28",
+      "summary": "Host Sarah Morris joins local historian Phil Roberts for an on-location walking tour of Ipswich, tracing Cardinal Thomas Wolsey's life from his likely birthplace near a famous medieval pilgrimage shrine to his boyhood home and ambitious college. Visitors and history enthusiasts learn about surviving medieval churches, Tudor timber-framed inns, the lost Shrine of Our Lady of Grace, and how Ipswich's port culture shaped one of Tudor England's most powerful figures.",
+      "mentions": [
+        {
+          "sec": 912,
+          "type": "place",
+          "label": "St Clement's Church"
+        },
+        {
+          "sec": 1208,
+          "type": "place",
+          "label": "The Black Horse Pub (Black Horse Lane)"
+        },
+        {
+          "sec": 1594,
+          "type": "place",
+          "label": "Site of the Shrine of Our Lady of Grace"
+        },
+        {
+          "sec": 2272,
+          "type": "place",
+          "label": "St Mary at the Elms Church"
+        },
+        {
+          "sec": 2767,
+          "type": "place",
+          "label": "1430 Timber-Framed Tudor Inn (St Peter's Street)"
+        },
+        {
+          "sec": 3367,
+          "type": "place",
+          "label": "Wolsey Boyhood Home Site & Plaque"
+        },
+        {
+          "sec": 4033,
+          "type": "place",
+          "label": "Cardinal Wolsey Statue"
+        },
+        {
+          "sec": 4257,
+          "type": "place",
+          "label": "St Peter's Church"
+        },
+        {
+          "sec": 4431,
+          "type": "place",
+          "label": "Christchurch Mansion"
+        },
+        {
+          "sec": 4617,
+          "type": "place",
+          "label": "Wolsey's Gate"
+        },
+        {
+          "sec": 4760,
+          "type": "place",
+          "label": "Magdalen College Great Hall (Oxford)"
+        },
+        {
+          "sec": 4881,
+          "type": "place",
+          "label": "St Mary at the Key Church"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "1430 Timber-Framed Tudor Inn (St Peter's Street)",
+      "type": "Landmark",
+      "note": "Privately cared-for medieval building dated by dendrochronology to 1430 with rare carved wyvern and pomegranate woodwork, standing opposite the former site of Lord Curzon's mansion.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 2767,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cardinal Wolsey Statue",
+      "type": "Landmark",
+      "note": "Street statue near Wolsey's boyhood home featuring a cat—reflecting his documented fondness for cats—and an inscription about his philosophy on learning.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 4033,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Site of the Shrine of Our Lady of Grace",
+      "type": "Landmark",
+      "note": "Former location near Black Horse Lane of England's second most important Marian pilgrimage shrine after Walsingham, once visited by Henry VIII, Catherine of Aragon, and Wolsey.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 1594,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St Clement's Church",
+      "type": "Landmark",
+      "note": "Medieval sailors' church near the Ipswich waterfront and burial place of circumnavigator Thomas Eldred, now converted into an arts and concert venue.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 912,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St Mary at the Elms Church",
+      "type": "Landmark",
+      "note": "Historic parish church featuring a 1483 brick tower, one of England's oldest doors, a Tudor-era font where Wolsey was likely baptized, and a recreated shrine of Our Lady of Grace.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 2272,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St Peter's Church",
+      "type": "Landmark",
+      "note": "Extant medieval church expanded by Wolsey in 1527 to serve as the chapel and initial schoolroom for his Ipswich college, still retaining Wolsey's roof.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 4257,
+      "show": "The Tudor History & Travel Show",
+      "lat": 52.05317,
+      "lon": 1.15416,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Black Horse Pub (Black Horse Lane)",
+      "type": "Landmark",
+      "note": "Historic pub with Tudor foundations identified by Phil Roberts as the most probable site of the inn where Thomas Wolsey was born.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 1208,
+      "show": "The Tudor History & Travel Show",
+      "lat": 52.0573,
+      "lon": 1.14956,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Wolsey Boyhood Home Site & Plaque",
+      "type": "Landmark",
+      "note": "Location near the waterfront where Robert and Joan Wolsey's inn stood in 1472, marked by a commemorative plaque detailing Wolsey's rise and fall.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 3367,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Wolsey's Gate",
+      "type": "Landmark",
+      "note": "Located just east of St Peter's Church, this Tudor brick gateway is the sole surviving structure of Wolsey's unfinished St Mary's College of Ipswich.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 4617,
+      "show": "The Tudor History & Travel Show",
+      "lat": 52.05296,
+      "lon": 1.15453,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Christchurch Mansion",
+      "type": "Landmark",
+      "note": "Site of the former Holy Trinity Monastery, one of two local religious houses Wolsey closed down in the 1520s with Thomas Cromwell's assistance.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 4431,
+      "show": "The Tudor History & Travel Show",
+      "lat": 52.06059,
+      "lon": 1.15825,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Magdalen College Great Hall (Oxford)",
+      "type": "Landmark",
+      "note": "Houses both the surviving seal of Wolsey's Ipswich College and its original foundation stone set into a wall.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 4760,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St Mary at the Key Church",
+      "type": "Landmark",
+      "note": "Neighboring medieval church that houses the original hammerbeam roof moved from St Peter's Church when Wolsey expanded the college.",
+      "episodeId": "the-tu-426b767cfc",
+      "timestampSec": 4881,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

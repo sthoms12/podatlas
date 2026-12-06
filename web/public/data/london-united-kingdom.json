@@ -1,0 +1,133 @@
+{
+  "id": "london-united-kingdom",
+  "name": "London",
+  "country": "United Kingdom",
+  "lat": 51.5085,
+  "lon": -0.1257,
+  "primaryCategory": "History",
+  "tagline": "Historic home of England's medieval guilds",
+  "episodes": [
+    {
+      "id": "gone-m-9494269023",
+      "show": "Gone Medieval",
+      "title": "Medieval Guilds: 700 years of Goldsmiths' Company",
+      "category": "History",
+      "audioUrl": "https://sphinx.acast.com/p/acast/s/gone-medieval/e/6b0707fdf37086a12764d110/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=Uz-xQUwfBB1kas_r1Nbr2fZFPQsYI_8F4MH9GDAZSSg",
+      "durationSec": 2480,
+      "publishedAt": "2026-12-01",
+      "summary": "Step inside Goldsmiths' Hall in the City of London to uncover 700 years of guild history preserved in 14th-century manuscripts. History fans learn about medieval street brawls, foiled murder plots, the Black Death's impact, and enduring traditions of community and apprenticeship.",
+      "mentions": [
+        {
+          "sec": 221,
+          "type": "place",
+          "label": "Goldsmiths' Hall"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Harry Potter and the Half-Blood Prince",
+      "author": "J. K. Rowling",
+      "isbn": null,
+      "openLibraryKey": "/works/OL82565W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in London (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q46887",
+      "source": "wikidata"
+    },
+    {
+      "title": "Harry Potter and the Philosopher's Stone",
+      "author": "J. K. Rowling",
+      "isbn": null,
+      "openLibraryKey": "/works/OL82563W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in London (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q43361",
+      "source": "wikidata"
+    },
+    {
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "author": "J. K. Rowling",
+      "isbn": null,
+      "openLibraryKey": "/works/OL82536W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in London (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q47598",
+      "source": "wikidata"
+    },
+    {
+      "title": "Nineteen Eighty-Four",
+      "author": "George Orwell",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1168083W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in London (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q208460",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Three Musketeers",
+      "author": "Alexandre Dumas",
+      "isbn": null,
+      "openLibraryKey": "/works/OL15561436W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in London (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q140527",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Goldsmiths' Hall",
+      "type": "Landmark",
+      "note": "Historic London hall housing the Goldsmiths' Company library and vault of 14th-century manuscripts documenting 700 years of guild history.",
+      "episodeId": "gone-m-9494269023",
+      "timestampSec": 221,
+      "show": "Gone Medieval",
+      "lat": 51.51571,
+      "lon": -0.09584,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Gone Medieval"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

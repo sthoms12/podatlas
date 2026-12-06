@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Felgueiras, Portugal</name>
+    <description>Historic home of Pão de Ló de Margaride sponge cake and local ceramic traditions</description>
+    <Placemark>
+      <name>Pão de Ló de Margaride</name>
+      <description>[Food] Historic Felgueiras bakery and producer of traditional fluffy Pão de Ló sponge cake baked in ceramic dishes, also hosting Inês Mendes's ceramic art exhibition. (The Portugal Chronicle Podcast @ 01:18)</description>
+      <Point>
+        <coordinates>-8.19837,41.36596,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,327 @@
+{
+  "id": "vico-equense-italy",
+  "name": "Vico Equense",
+  "country": "Italy",
+  "lat": 40.6598,
+  "lon": 14.4339,
+  "primaryCategory": "Travel",
+  "tagline": "Quiet, food-focused clifftop town on the Sorrento Peninsula",
+  "episodes": [
+    {
+      "id": "truly--c73e6f2388",
+      "show": "Truly Expat Travel",
+      "title": "Vico Equense, Italy: Why We'd Stay Here Instead of Sorrento",
+      "category": "Travel",
+      "audioUrl": "https://www.buzzsprout.com/2469401/episodes/20205947-vico-equense-italy-why-we-d-stay-here-instead-of-sorrento.mp3",
+      "durationSec": 2348,
+      "publishedAt": "2026-12-01",
+      "summary": "Host Paula shares why Vico Equense is a quieter, more affordable, and locally authentic alternative to Sorrento, featuring clifftop views of Mount Vesuvius, fresh seafood, Provolone del Monaco cheese, and the birthplace of pizza by the meter. She also outlines a seven-day itinerary using the town as a convenient train and ferry hub for day trips to Pompeii, Naples, Capri, Positano, and Amalfi.",
+      "mentions": [
+        {
+          "sec": 380,
+          "type": "place",
+          "label": "Giutino, University of Pizza"
+        },
+        {
+          "sec": 481,
+          "type": "place",
+          "label": "Chirase Restaurante"
+        },
+        {
+          "sec": 587,
+          "type": "place",
+          "label": "Church of Santissima Annunziata"
+        },
+        {
+          "sec": 1188,
+          "type": "place",
+          "label": "Lattari Hills"
+        },
+        {
+          "sec": 1318,
+          "type": "place",
+          "label": "Terasa Delfonso"
+        },
+        {
+          "sec": 1362,
+          "type": "place",
+          "label": "Taramia Restaurante"
+        },
+        {
+          "sec": 1463,
+          "type": "place",
+          "label": "Grand Cafe Zerilli"
+        },
+        {
+          "sec": 1495,
+          "type": "place",
+          "label": "Gabrielle Gelateria"
+        },
+        {
+          "sec": 1696,
+          "type": "place",
+          "label": "Pompeii"
+        },
+        {
+          "sec": 1704,
+          "type": "gear",
+          "label": "Umbrella (for sun shade)"
+        },
+        {
+          "sec": 1795,
+          "type": "place",
+          "label": "Naples Underground Tunnels"
+        },
+        {
+          "sec": 1836,
+          "type": "place",
+          "label": "Blue Grotto (Capri)"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Chirase Restaurante",
+      "type": "Food",
+      "note": "Seafood restaurant right next to the Vico Equense train station with balcony views; notable for sesame-crusted tuna and octopus.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 481,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Church of Santissima Annunziata",
+      "type": "Landmark",
+      "note": "Clifftop cathedral and the town's most famous spot for taking sunset photos overlooking the Bay of Naples and Mount Vesuvius.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 587,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Gabrielle Gelateria",
+      "type": "Food",
+      "note": "Renowned gelateria awarded three cones by the Gambero Rosso food guide and known for long lines.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 1495,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Giutino, University of Pizza",
+      "type": "Food",
+      "note": "Famous large, family-friendly restaurant where pizza by the meter originated; host visited three times.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 380,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Grand Cafe Zerilli",
+      "type": "Food",
+      "note": "Friendly cafe right on the main roundabout; go-to breakfast spot for omelets with bacon and Nutella croissants.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 1463,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Naples Underground Tunnels",
+      "type": "Landmark",
+      "note": "Guided tunnel walking tour in Naples described as a highlight despite involving lots of walking.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 1795,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pompeii",
+      "type": "Landmark",
+      "note": "Must-see archaeological ruins about 30 minutes away by train; best visited early in the morning with an audio or live guide.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 1696,
+      "show": "Truly Expat Travel",
+      "lat": 40.75111,
+      "lon": 14.48611,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": true,
+      "unescoId": "829",
+      "unescoName": "Archaeological Areas of Pompei, Herculaneum and Torre Annunziata",
+      "source": "podcast"
+    },
+    {
+      "name": "Taramia Restaurante",
+      "type": "Food",
+      "note": "Splurge dining spot with outdoor balcony seating; highly recommended for its full lobster pasta.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 1362,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Terasa Delfonso",
+      "type": "Food",
+      "note": "Alfresco restaurant with spectacular views near a local school; recommended for its fresh fish caught that morning.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 1318,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Umbrella (for sun shade)",
+      "type": "Gear",
+      "note": "Recommended to pack when visiting Pompeii in summer due to intense heat and lack of shade.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 1704,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Blue Grotto (Capri)",
+      "type": "Landmark",
+      "note": "Famous sea cave on Capri accessible via small rowboats depending on weather; alongside the Green and White Grottoes.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 1836,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lattari Hills",
+      "type": "Landmark",
+      "note": "Nearby hills known for hiking and local farms producing aged Provolone del Monaco cheese.",
+      "episodeId": "truly--c73e6f2388",
+      "timestampSec": 1188,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

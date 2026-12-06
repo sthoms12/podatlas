@@ -1,0 +1,202 @@
+{
+  "id": "clyde-australia",
+  "name": "Clyde",
+  "country": "Australia",
+  "lat": -38.1333,
+  "lon": 145.3333,
+  "primaryCategory": "History",
+  "tagline": "Historic Central Otago gold rush town with preserved heritage buildings and museum artifacts",
+  "episodes": [
+    {
+      "id": "diggin-a511d64f5b",
+      "show": "Digging up Central: History and Tales from Central Otago",
+      "title": "2. Murder, Mayhem and Malcontents Part One",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/2595836/episodes/19206846-2-murder-mayhem-and-malcontents-part-one.mp3",
+      "durationSec": 2188,
+      "publishedAt": "2026-05-20",
+      "summary": "This episode explores Central Otago's 1860s and 1870s gold rush crime history, focusing on an 1863 armed bank robbery on the hill above Clyde and an 1870 inside-job gold heist at the Clyde police station. History fans also get a guide to Clyde's Sunderland Street heritage landmarks and the Clyde Museum's preserved jail dock, leg irons, and gold-era artifacts.",
+      "mentions": [
+        {
+          "sec": 2011,
+          "type": "place",
+          "label": "Clyde Museum"
+        },
+        {
+          "sec": 1998,
+          "type": "place",
+          "label": "Old Bank of New Zealand Building (Sunderland Street)"
+        },
+        {
+          "sec": 2021,
+          "type": "place",
+          "label": "Clyde Police Camp Site"
+        },
+        {
+          "sec": 2154,
+          "type": "place",
+          "label": "Hundred Objects Exhibition"
+        },
+        {
+          "sec": 985,
+          "type": "place",
+          "label": "Bankers Rock"
+        },
+        {
+          "sec": 2093,
+          "type": "place",
+          "label": "Clyde Dam"
+        },
+        {
+          "sec": 373,
+          "type": "place",
+          "label": "Kawarau Gorge"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Clyde Museum",
+      "type": "Landmark",
+      "note": "Housed in the historic Vincent County Council building; displays gold rush artifacts, Vincent Pike's cabinet of curiosities, the original prisoner's dock, leg irons, and Clyde Dam history. Open late October to early May, 1–4 p.m. (closed Mondays).",
+      "episodeId": "diggin-a511d64f5b",
+      "timestampSec": 2011,
+      "show": "Digging up Central: History and Tales from Central Otago",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Digging up Central: History and Tales from Central Otago"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Clyde Police Camp Site",
+      "type": "Landmark",
+      "note": "Located next door to the Clyde Museum; historic site of the 1870 gold escort lockup heist.",
+      "episodeId": "diggin-a511d64f5b",
+      "timestampSec": 2021,
+      "show": "Digging up Central: History and Tales from Central Otago",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Digging up Central: History and Tales from Central Otago"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hundred Objects Exhibition",
+      "type": "Landmark",
+      "note": "Regional heritage exhibition hosted across five Central Otago museums, including 20 featured objects at the Clyde Museum.",
+      "episodeId": "diggin-a511d64f5b",
+      "timestampSec": 2154,
+      "show": "Digging up Central: History and Tales from Central Otago",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Digging up Central: History and Tales from Central Otago"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Old Bank of New Zealand Building (Sunderland Street)",
+      "type": "Landmark",
+      "note": "Historic main-street building in Clyde from which bank manager Joseph Skinner departed before the 1863 armed robbery.",
+      "episodeId": "diggin-a511d64f5b",
+      "timestampSec": 1998,
+      "show": "Digging up Central: History and Tales from Central Otago",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Digging up Central: History and Tales from Central Otago"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bankers Rock",
+      "type": "Landmark",
+      "note": "Hilltop rock formation overlooking Clyde and roughly in line with the Clyde Dam wall, where the 1863 Bank of New Zealand robbery occurred and loot was rumored to be hidden.",
+      "episodeId": "diggin-a511d64f5b",
+      "timestampSec": 985,
+      "show": "Digging up Central: History and Tales from Central Otago",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Digging up Central: History and Tales from Central Otago"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Clyde Dam",
+      "type": "Landmark",
+      "note": "Major dam near Clyde whose construction history is featured in displays at the Clyde Museum.",
+      "episodeId": "diggin-a511d64f5b",
+      "timestampSec": 2093,
+      "show": "Digging up Central: History and Tales from Central Otago",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Digging up Central: History and Tales from Central Otago"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kawarau Gorge",
+      "type": "Landmark",
+      "note": "Gorge between Arrow and Cromwell historically haunted by goldfields bandits and home to a ruined lookout hut along the river track.",
+      "episodeId": "diggin-a511d64f5b",
+      "timestampSec": 373,
+      "show": "Digging up Central: History and Tales from Central Otago",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Digging up Central: History and Tales from Central Otago"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

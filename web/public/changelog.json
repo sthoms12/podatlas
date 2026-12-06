@@ -2,6 +2,34 @@
   {
     "date": "2026-12-06",
     "kind": "data",
+    "title": "Added Clyde, Australia, London, United Kingdom, Felgueiras, Portugal +2 more",
+    "summary": "Automated pipeline refresh added 5 new cities, 6 new episodes, 6 books, 39 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Clyde, Australia",
+        "href": "/city/clyde-australia"
+      },
+      {
+        "label": "London, United Kingdom",
+        "href": "/city/london-united-kingdom"
+      },
+      {
+        "label": "Felgueiras, Portugal",
+        "href": "/city/felgueiras-portugal"
+      },
+      {
+        "label": "Ipswich, United Kingdom",
+        "href": "/city/ipswich-united-kingdom"
+      },
+      {
+        "label": "Vico Equense, Italy",
+        "href": "/city/vico-equense-italy"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "data",
     "title": "Added Toronto, Canada",
     "summary": "Automated pipeline refresh added 1 new city, 1 new episode, 6 books, 39 places & gear to PodAtlas.",
     "links": [

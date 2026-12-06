@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Ipswich, United Kingdom</name>
+    <description>Cardinal Thomas Wolsey's historic Tudor birthplace and bustling Suffolk port town.</description>
+    <Placemark>
+      <name>St Peter's Church</name>
+      <description>[Landmark] Extant medieval church expanded by Wolsey in 1527 to serve as the chapel and initial schoolroom for his Ipswich college, still retaining Wolsey's roof. (The Tudor History &amp; Travel Show @ 70:57)</description>
+      <Point>
+        <coordinates>1.15416,52.05317,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Black Horse Pub (Black Horse Lane)</name>
+      <description>[Landmark] Historic pub with Tudor foundations identified by Phil Roberts as the most probable site of the inn where Thomas Wolsey was born. (The Tudor History &amp; Travel Show @ 20:08)</description>
+      <Point>
+        <coordinates>1.14956,52.0573,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Wolsey's Gate</name>
+      <description>[Landmark] Located just east of St Peter's Church, this Tudor brick gateway is the sole surviving structure of Wolsey's unfinished St Mary's College of Ipswich. (The Tudor History &amp; Travel Show @ 76:57)</description>
+      <Point>
+        <coordinates>1.15453,52.05296,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Christchurch Mansion</name>
+      <description>[Landmark] Site of the former Holy Trinity Monastery, one of two local religious houses Wolsey closed down in the 1520s with Thomas Cromwell's assistance. (The Tudor History &amp; Travel Show @ 73:51)</description>
+      <Point>
+        <coordinates>1.15825,52.06059,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

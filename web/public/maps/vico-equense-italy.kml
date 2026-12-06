@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Vico Equense, Italy</name>
+    <description>Quiet, food-focused clifftop town on the Sorrento Peninsula</description>
+    <Placemark>
+      <name>Pompeii</name>
+      <description>[Landmark] [UNESCO World Heritage] Must-see archaeological ruins about 30 minutes away by train; best visited early in the morning with an audio or live guide. (Truly Expat Travel @ 28:16)</description>
+      <Point>
+        <coordinates>14.48611,40.75111,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

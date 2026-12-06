@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — London, United Kingdom</name>
+    <description>Historic home of England's medieval guilds</description>
+    <Placemark>
+      <name>Goldsmiths' Hall</name>
+      <description>[Landmark] Historic London hall housing the Goldsmiths' Company library and vault of 14th-century manuscripts documenting 700 years of guild history. (Gone Medieval @ 03:41)</description>
+      <Point>
+        <coordinates>-0.09584,51.51571,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
