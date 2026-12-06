@@ -222,14 +222,20 @@ const jsonLd: Record<string, unknown>[] = [
                 <article class="p-5 rounded-2xl bg-white border border-stone-200/90 flex flex-col justify-between gap-3">
                   <div>
                     <div class="text-[11px] font-medium text-amber-800">
-                      Mentioned on{' '}
-                      <a
-                        href={`/show/${encodeURIComponent(slugify(book.show))}`}
-                        class="underline hover:text-sky-700"
-                      >
-                        {book.show}
-                      </a>{' '}
-                      ({cityName})
+                      {book.show && slugify(book.show) ? (
+                        <>
+                          Mentioned on{' '}
+                          <a
+                            href={`/show/${encodeURIComponent(slugify(book.show))}`}
+                            class="underline hover:text-sky-700"
+                          >
+                            {book.show}
+                          </a>{' '}
+                          ({cityName})
+                        </>
+                      ) : (
+                        <>Set in {cityName} · Wikidata Literary Atlas</>
+                      )}
                     </div>
                     <h3 class="font-serif text-lg font-semibold text-stone-900 mt-1">{book.title}</h3>
                     <div class="text-xs text-stone-500">by {book.author}</div>
