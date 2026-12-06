@@ -178,9 +178,78 @@ def test_run_transcribe_pass_round_robin_across_shows(tmp_path: Path, monkeypatc
 
     stats = cli.run_transcribe_pass(max_episodes=4)
     assert stats["cachedFromRss"] == 4
+    assert stats["roundRobinStartIndex"] == 0
+    assert stats["roundRobinNextIndex"] == 1
     cached = cli.load_cached_transcripts(cache_dir)
     slugs = [ep.showSlug for ep in cached]
     # Round 1 takes 1 each from show-a, show-b, show-c; Round 2 takes 1 more from show-a
     assert slugs.count("show-a") == 2
     assert slugs.count("show-b") == 1
     assert slugs.count("show-c") == 1
+
+
+def test_run_transcribe_pass_persists_round_robin_cursor_across_runs(tmp_path: Path, monkeypatch):
+    from podatlas_pipeline import cli
+    from podatlas_pipeline.podcast_index import RawEpisode
+
+    shows_csv = tmp_path / "shows.csv"
+    shows_csv.write_text(
+        "slug,title,category,rss_url,podcast_index_id,max_episodes\n"
+        "show-a,Show A,Travel,https://example.com/a.rss,,10\n"
+        "show-b,Show B,History,https://example.com/b.rss,,10\n"
+        "show-c,Show C,Food,https://example.com/c.rss,,10\n"
+        "show-d,Show D,Culture,https://example.com/d.rss,,10\n",
+        encoding="utf-8",
+    )
+    cache_dir = tmp_path / "cache"
+    monkeypatch.setenv("PODATLAS_SHOWS_CSV", str(shows_csv))
+    monkeypatch.setenv("PODATLAS_CACHE_DIR", str(cache_dir))
+    monkeypatch.setenv("PODATLAS_TRANSCRIBE_BACKEND", "skip_audio")
+
+    def _fake_fetch(show):
+        return [
+            RawEpisode(
+                id=f"{show.slug}-ep{i}",
+                guid=f"guid-{show.slug}-{i}",
+                show_slug=show.slug,
+                show_title=show.title,
+                category=show.category,
+                title=f"{show.title} Ep {i}",
+                audio_url=f"https://example.com/{show.slug}-{i}.mp3",
+                duration_sec=1800,
+                published_at="2026-10-01",
+                description="",
+                transcript_url=f"https://example.com/{show.slug}-{i}.vtt",
+                content_encoded="",
+            )
+            for i in range(1, 4)
+        ]
+
+    monkeypatch.setattr(cli, "fetch_rss_episodes", _fake_fetch)
+    monkeypatch.setattr(
+        cli,
+        "fetch_transcript_if_available",
+        lambda url: [TranscriptSegment(start=0.0, end=5.0, text="Sample transcript.")],
+    )
+
+    # Run 1 takes show-a and show-b, saving next index = 2 (show-c)
+    stats1 = cli.run_transcribe_pass(max_episodes=2)
+    assert stats1["roundRobinStartIndex"] == 0
+    assert stats1["roundRobinNextIndex"] == 2
+    slugs1 = sorted(ep.showSlug for ep in cli.load_cached_transcripts(cache_dir))
+    assert slugs1 == ["show-a", "show-b"]
+
+    # Simulate Pass 2 saving processed_guids via _save_checkpoint — must preserve round_robin_index=2
+    checkpoint_path = cache_dir / "last_processed.json"
+    cli._save_checkpoint(checkpoint_path, {"guid-show-a-1", "guid-show-b-1"})
+    processed, rr_idx = cli._load_checkpoint_state(checkpoint_path)
+    assert rr_idx == 2
+    assert processed == {"guid-show-a-1", "guid-show-b-1"}
+
+    # Run 2 resumes at index 2 (show-c) and visits show-c and show-d instead of restarting at show-a
+    stats2 = cli.run_transcribe_pass(max_episodes=2)
+    assert stats2["roundRobinStartIndex"] == 2
+    assert stats2["roundRobinNextIndex"] == 0
+    slugs2 = sorted(ep.showSlug for ep in cli.load_cached_transcripts(cache_dir))
+    assert slugs2 == ["show-a", "show-b", "show-c", "show-d"]
+

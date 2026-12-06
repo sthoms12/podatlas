@@ -48,19 +48,42 @@ from .wikidata_books import (
 )
 
 
-def _load_checkpoint(path: Path) -> set[str]:
+def _load_checkpoint_state(path: Path) -> tuple[set[str], int]:
     if not path.exists():
-        return set()
+        return set(), 0
     data = json.loads(path.read_text(encoding="utf-8"))
-    return set(data.get("processed_guids", []))
+    processed = set(data.get("processed_guids", []))
+    raw_idx = data.get("round_robin_index", 0)
+    try:
+        rr_idx = max(0, int(raw_idx))
+    except (TypeError, ValueError):
+        rr_idx = 0
+    return processed, rr_idx
+
+
+def _save_checkpoint_state(path: Path, processed: set[str], round_robin_index: int = 0) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        json.dumps(
+            {
+                "processed_guids": sorted(processed),
+                "round_robin_index": max(0, int(round_robin_index)),
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+
+def _load_checkpoint(path: Path) -> set[str]:
+    processed, _ = _load_checkpoint_state(path)
+    return processed
 
 
 def _save_checkpoint(path: Path, processed: set[str]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(
-        json.dumps({"processed_guids": sorted(processed)}, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    _, existing_rr_idx = _load_checkpoint_state(path)
+    _save_checkpoint_state(path, processed, round_robin_index=existing_rr_idx)
 
 
 def transcript_cache_path(cache_dir: Path, episode_id: str) -> Path:
@@ -231,10 +254,13 @@ def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
     settings = PipelineSettings()
     shows = load_shows_csv(settings.shows_csv)
     checkpoint_path = settings.cache_dir / "last_processed.json"
-    processed = _load_checkpoint(checkpoint_path)
+    processed, saved_rr_index = _load_checkpoint_state(checkpoint_path)
 
     transcriber, audio_source = build_transcriber(settings, local_cls=WhisperTranscriber)
     print(f"[transcribe] Audio transcription backend: {audio_source}")
+
+    start_rr_index = saved_rr_index % len(shows) if shows else 0
+    next_rr_index = start_rr_index
 
     stats = {
         "cachedFromRss": 0,
@@ -245,21 +271,31 @@ def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
         "skippedAudioNoTranscriber": 0,
         "transcribeErrors": 0,
         "feedErrors": 0,
+        "roundRobinStartIndex": start_rr_index,
+        "roundRobinNextIndex": next_rr_index,
     }
+    if not shows:
+        _save_checkpoint_state(checkpoint_path, processed, round_robin_index=0)
+        return stats
+
     newly_cached = 0
     fetched_episodes: dict[str, list] = {}
     cursors: dict[str, int] = {}
     exhausted: set[str] = set()
+    ordered_indices = [(start_rr_index + offset) % len(shows) for offset in range(len(shows))]
 
     while len(exhausted) < len(shows):
         if max_episodes is not None and newly_cached >= max_episodes:
             break
 
-        for show in shows:
+        for show_idx in ordered_indices:
             if max_episodes is not None and newly_cached >= max_episodes:
                 break
+            show = shows[show_idx]
             if show.slug in exhausted:
                 continue
+
+            next_rr_index = (show_idx + 1) % len(shows)
 
             if show.slug not in fetched_episodes:
                 try:
@@ -345,7 +381,8 @@ def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
             if idx >= len(raw_episodes) or not cached_for_show:
                 exhausted.add(show.slug)
 
-    _save_checkpoint(checkpoint_path, processed)
+    stats["roundRobinNextIndex"] = next_rr_index
+    _save_checkpoint_state(checkpoint_path, processed, round_robin_index=next_rr_index)
     return stats
 
 

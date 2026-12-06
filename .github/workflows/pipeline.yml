@@ -9,7 +9,7 @@ on:
       max_episodes:
         description: "Max new episodes to transcribe & extract this run"
         required: false
-        default: "15"
+        default: "40"
         type: string
       llm_model:
         description: "Gemini model ID (OpenAI-compatible endpoint)"
@@ -29,7 +29,7 @@ on:
       fill_cold_start_books:
         description: "Backfill cold-start cities with Wikidata P840 books"
         required: false
-        default: false
+        default: true
         type: boolean
       dry_run:
         description: "Run pipeline & validate without committing web/public/ to main"
@@ -127,8 +127,8 @@ jobs:
       - name: Run Pass 1 (transcribe) & Pass 2 (extract with Gemini)
         working-directory: pipeline
         env:
-          MAX_EPISODES: ${{ inputs.max_episodes || '15' }}
-          FILL_COLD_START: ${{ inputs.fill_cold_start_books || false }}
+          MAX_EPISODES: ${{ inputs.max_episodes || '40' }}
+          FILL_COLD_START: ${{ github.event_name == 'schedule' && 'true' || inputs.fill_cold_start_books }}
           PODATLAS_LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/
           PODATLAS_LLM_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PODATLAS_LLM_MODEL: ${{ inputs.llm_model || vars.PODATLAS_LLM_MODEL || 'gemini-4-hydrogen' }}
