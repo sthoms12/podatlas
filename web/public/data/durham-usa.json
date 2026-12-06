@@ -1,0 +1,52 @@
+{
+  "id": "durham-usa",
+  "name": "Durham",
+  "country": "USA",
+  "lat": 35.994,
+  "lon": -78.8986,
+  "primaryCategory": "Food",
+  "tagline": "Independent culinary scene rooted in community",
+  "episodes": [
+    {
+      "id": "the-so-3ff3e2de76",
+      "show": "The Southern Fork",
+      "title": "Cookie Wishes and Cinnamon Bun Dreams: Chris McLaurin's Lutra Cafe (Durham, NC)",
+      "category": "Food",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/thesouthernfork/FINAL_chris_lutra.mp3?dest-id=624305",
+      "durationSec": 1724,
+      "publishedAt": "2026-12-04",
+      "summary": "Food travelers learn about Lutra Cafe and Bakery in Durham, North Carolina, where chef-owner Chris McLaurin turned two and a half years of pop-ups and a nostalgic orange cinnamon bun into a community-rooted independent restaurant.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Lutra Cafe and Bakery"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Lutra Cafe and Bakery",
+      "type": "Food",
+      "note": "Independent Durham cafe and bakery known for its nostalgic orange cinnamon bun and community-focused hospitality.",
+      "episodeId": "the-so-3ff3e2de76",
+      "timestampSec": 0,
+      "show": "The Southern Fork",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Southern Fork"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

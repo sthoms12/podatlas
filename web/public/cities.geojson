@@ -44,7 +44,7 @@
           "Travel"
         ],
         "episodeCount": 2,
-        "bookCount": 2,
+        "bookCount": 7,
         "placeCount": 2
       }
     },
@@ -67,7 +67,7 @@
           "Food"
         ],
         "episodeCount": 2,
-        "bookCount": 2,
+        "bookCount": 7,
         "placeCount": 2
       }
     },
@@ -90,7 +90,7 @@
           "Travel"
         ],
         "episodeCount": 2,
-        "bookCount": 2,
+        "bookCount": 7,
         "placeCount": 4
       }
     },
@@ -113,7 +113,7 @@
           "Culture"
         ],
         "episodeCount": 2,
-        "bookCount": 2,
+        "bookCount": 7,
         "placeCount": 2
       }
     },
@@ -136,7 +136,7 @@
           "Food"
         ],
         "episodeCount": 2,
-        "bookCount": 2,
+        "bookCount": 6,
         "placeCount": 2
       }
     },
@@ -159,7 +159,7 @@
           "History"
         ],
         "episodeCount": 2,
-        "bookCount": 2,
+        "bookCount": 7,
         "placeCount": 2
       }
     },
@@ -182,7 +182,7 @@
           "Food"
         ],
         "episodeCount": 2,
-        "bookCount": 2,
+        "bookCount": 7,
         "placeCount": 2
       }
     },
@@ -226,8 +226,30 @@
           "Travel"
         ],
         "episodeCount": 1,
-        "bookCount": 0,
+        "bookCount": 5,
         "placeCount": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.7804,
+          30.5085
+        ]
+      },
+      "properties": {
+        "id": "basrah-iraq",
+        "name": "Basrah",
+        "country": "Iraq",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 1,
+        "placeCount": 0
       }
     },
     {
@@ -257,6 +279,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -6.2489,
+          53.3331
+        ]
+      },
+      "properties": {
+        "id": "dublin-ireland",
+        "name": "Dublin",
+        "country": "Ireland",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.8986,
+          35.994
+        ]
+      },
+      "properties": {
+        "id": "durham-usa",
+        "name": "Durham",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -116.3131,
           34.1347
         ]
@@ -268,6 +334,50 @@
         "primaryCategory": "Travel",
         "categories": [
           "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1372,
+          36.175
+        ]
+      },
+      "properties": {
+        "id": "las-vegas-usa",
+        "name": "Las Vegas",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 6,
+        "placeCount": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0562,
+          50.7671
+        ]
+      },
+      "properties": {
+        "id": "liberec-czechia",
+        "name": "Liberec",
+        "country": "Czechia",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
         ],
         "episodeCount": 1,
         "bookCount": 0,
@@ -314,7 +424,51 @@
           "Travel"
         ],
         "episodeCount": 1,
-        "bookCount": 1,
+        "bookCount": 5,
+        "placeCount": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5878,
+          45.5088
+        ]
+      },
+      "properties": {
+        "id": "montreal-canada",
+        "name": "Montréal",
+        "country": "Canada",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.7143
+        ]
+      },
+      "properties": {
+        "id": "new-york-city-usa",
+        "name": "New York City",
+        "country": "USA",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
         "placeCount": 5
       }
     },
@@ -345,6 +499,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.3488,
+          48.8534
+        ]
+      },
+      "properties": {
+        "id": "paris-france",
+        "name": "Paris",
+        "country": "France",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -34.8811,
           -8.0539
         ]
@@ -367,6 +543,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          103.8501,
+          1.2897
+        ]
+      },
+      "properties": {
+        "id": "singapore-singapore",
+        "name": "Singapore",
+        "country": "Singapore",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           10.3951,
           63.4305
         ]
@@ -380,7 +578,7 @@
           "Travel"
         ],
         "episodeCount": 1,
-        "bookCount": 0,
+        "bookCount": 1,
         "placeCount": 0
       }
     }

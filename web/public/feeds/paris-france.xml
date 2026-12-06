@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Paris, France Podcast Playlist</title>
+    <link>https://podatlas.app/city/paris-france</link>
+    <atom:link href="https://podatlas.app/feeds/paris-france.xml" rel="self" type="application/rss+xml" />
+    <description>Annual late-August culinary retreat</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Annual late-August culinary retreat</itunes:summary>
+    <item>
+      <title>Taste of Prague Podcast — Taste of Prague Podcast, Ep. 118, o našem výletu do Paříže a o stavu pohostinství v Čechách</title>
+      <guid isPermaLink="false">podatlas:paris-france:taste--b7e5086c4d</guid>
+      <link>https://podatlas.app/city/paris-france</link>
+      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Taste of Prague Podcast: The hosts discuss their annual late-August food trip to Paris, alongside dining experiences in Liberec, a visit to Karlštejn, and broader reflections on the state of gastronomy and hospitality in Czechia.
+
+Mentioned:
+• [28:58] Oda (place)
+• [32:21] Lami (place)
+• [45:16] Karlštejn (place)</description>
+      <itunes:author>Taste of Prague Podcast</itunes:author>
+      <itunes:duration>3979</itunes:duration>
+      <itunes:summary>The hosts discuss their annual late-August food trip to Paris, alongside dining experiences in Liberec, a visit to Karlštejn, and broader reflections on the state of gastronomy and hospitality in Czechia.</itunes:summary>
+      <enclosure url="https://media.transistor.fm/d61af200/b370e8da.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

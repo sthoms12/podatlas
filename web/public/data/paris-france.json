@@ -1,0 +1,183 @@
+{
+  "id": "paris-france",
+  "name": "Paris",
+  "country": "France",
+  "lat": 48.8534,
+  "lon": 2.3488,
+  "primaryCategory": "Food",
+  "tagline": "Annual late-August culinary retreat",
+  "episodes": [
+    {
+      "id": "taste--b7e5086c4d",
+      "show": "Taste of Prague Podcast",
+      "title": "Taste of Prague Podcast, Ep. 118, o našem výletu do Paříže a o stavu pohostinství v Čechách",
+      "category": "Food",
+      "audioUrl": "https://media.transistor.fm/d61af200/b370e8da.mp3",
+      "durationSec": 3979,
+      "publishedAt": "2026-09-07",
+      "summary": "The hosts discuss their annual late-August food trip to Paris, alongside dining experiences in Liberec, a visit to Karlštejn, and broader reflections on the state of gastronomy and hospitality in Czechia.",
+      "mentions": [
+        {
+          "sec": 1738,
+          "type": "place",
+          "label": "Oda"
+        },
+        {
+          "sec": 1941,
+          "type": "place",
+          "label": "Lami"
+        },
+        {
+          "sec": 2716,
+          "type": "place",
+          "label": "Karlštejn"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Les Misérables",
+      "author": "Victor Hugo",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1063588W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Paris (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q180736",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Count of Monte Cristo",
+      "author": "Alexandre Dumas",
+      "isbn": null,
+      "openLibraryKey": "/works/OL15197048W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Paris (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q191838",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Da Vinci Code",
+      "author": "Dan Brown",
+      "isbn": null,
+      "openLibraryKey": "/works/OL15290484W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Paris (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q81689",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Hunchback of Notre Dame",
+      "author": "Victor Hugo",
+      "isbn": null,
+      "openLibraryKey": "/works/OL15202030W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Paris (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q191380",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Three Musketeers",
+      "author": "Alexandre Dumas",
+      "isbn": null,
+      "openLibraryKey": "/works/OL15561436W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Paris (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q140527",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Karlštejn",
+      "type": "Landmark",
+      "note": "Czech castle and town visited on a day trip.",
+      "episodeId": "taste--b7e5086c4d",
+      "timestampSec": 2716,
+      "show": "Taste of Prague Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lami",
+      "type": "Food",
+      "note": "Restaurant visited by the hosts for lunch.",
+      "episodeId": "taste--b7e5086c4d",
+      "timestampSec": 1941,
+      "show": "Taste of Prague Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Oda",
+      "type": "Food",
+      "note": "Restaurant visited by the hosts for dinner.",
+      "episodeId": "taste--b7e5086c4d",
+      "timestampSec": 1738,
+      "show": "Taste of Prague Podcast",
+      "lat": 48.87465,
+      "lon": 2.33837,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

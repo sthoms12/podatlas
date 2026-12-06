@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Paris, France</name>
+    <description>Annual late-August culinary retreat</description>
+    <Placemark>
+      <name>Oda</name>
+      <description>[Food] Restaurant visited by the hosts for dinner. (Taste of Prague Podcast @ 28:58)</description>
+      <Point>
+        <coordinates>2.33837,48.87465,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

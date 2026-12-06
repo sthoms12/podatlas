@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Las Vegas, USA</name>
+    <description>Cinematic cliches versus the real city</description>
+    <Placemark>
+      <name>Las Vegas Chinatown</name>
+      <description>[Landmark] District in Las Vegas noted beyond the standard Strip tropes. (Deviate with Rolf Potts @ 35:49)</description>
+      <Point>
+        <coordinates>-115.18434,36.12476,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Las Vegas Strip</name>
+      <description>[Landmark] Famous tourist gambling corridor often depicted in cinema at the expense of the rest of the city. (Deviate with Rolf Potts @ 31:24)</description>
+      <Point>
+        <coordinates>-115.1575,36.14367,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Naked City</name>
+      <description>[Landmark] Las Vegas neighborhood mentioned outside the typical tourist narrative. (Deviate with Rolf Potts @ 47:36)</description>
+      <Point>
+        <coordinates>-115.15115,36.10603,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sphere</name>
+      <description>[Landmark] Entertainment venue representing the modern evolution of Las Vegas. (Deviate with Rolf Potts @ 50:12)</description>
+      <Point>
+        <coordinates>-115.16207,36.12121,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Summerlin</name>
+      <description>[Landmark] Las Vegas residential neighborhood discussed in contrast to The Strip. (Deviate with Rolf Potts @ 48:18)</description>
+      <Point>
+        <coordinates>-115.30189,36.19133,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

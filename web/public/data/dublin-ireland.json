@@ -1,0 +1,133 @@
+{
+  "id": "dublin-ireland",
+  "name": "Dublin",
+  "country": "Ireland",
+  "lat": 53.3331,
+  "lon": -6.2489,
+  "primaryCategory": "History",
+  "tagline": "Ireland's capital through the lens of 1980s investigative journalism",
+  "episodes": [
+    {
+      "id": "three--10af71d38d",
+      "show": "Three Castles Burning",
+      "title": "The Dublin of Magill Magazine: From Merrion Row to the Ballymun Towers",
+      "category": "History",
+      "audioUrl": "https://traffic.libsyn.com/secure/threecastlesburning/Magill.mp3?dest-id=1696553",
+      "durationSec": 2245,
+      "publishedAt": "2026-10-14",
+      "summary": "This episode journeys through key Dublin stories and locations covered by Vincent Browne's influential Magill magazine. History enthusiasts learn about pivotal moments in the Irish capital, including the suburban heroin crisis and the failures of the Ballymun project.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Ballymun"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "A Portrait of the Artist as a Young Man",
+      "author": "James Joyce",
+      "isbn": null,
+      "openLibraryKey": "/works/OL86343W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Dublin (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q465360",
+      "source": "wikidata"
+    },
+    {
+      "title": "Exiles",
+      "author": "James Joyce",
+      "isbn": null,
+      "openLibraryKey": "/works/OL86340W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Dublin (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q2297900",
+      "source": "wikidata"
+    },
+    {
+      "title": "Juno and the Paycock",
+      "author": "Seán O'Casey",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Dublin (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q14689155",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Informer",
+      "author": "Liam O'Flaherty",
+      "isbn": null,
+      "openLibraryKey": "/works/OL109344W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Dublin (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q2356919",
+      "source": "wikidata"
+    },
+    {
+      "title": "Ulysses",
+      "author": "James Joyce",
+      "isbn": null,
+      "openLibraryKey": "/works/OL86318W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Dublin (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q6511",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Ballymun",
+      "type": "Landmark",
+      "note": "Dublin area and site of the Ballymun housing project, highlighted for Magill magazine's reporting on its failures.",
+      "episodeId": "three--10af71d38d",
+      "timestampSec": 0,
+      "show": "Three Castles Burning",
+      "lat": 53.39486,
+      "lon": -6.26519,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

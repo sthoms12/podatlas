@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Montréal, Canada Podcast Playlist</title>
+    <link>https://podatlas.app/city/montreal-canada</link>
+    <atom:link href="https://podatlas.app/feeds/montreal-canada.xml" rel="self" type="application/rss+xml" />
+    <description>Home to the sub-zero outdoor dance festival Igloofest</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Home to the sub-zero outdoor dance festival Igloofest</itunes:summary>
+    <item>
+      <title>Armchair Explorer — LONELY PLANET: Winterapy in Québec: Igloofest, Ice Hotel and the Best Winter Adventures on Earth</title>
+      <guid isPermaLink="false">podatlas:montreal-canada:armcha-a844b9e29a</guid>
+      <link>https://podatlas.app/city/montreal-canada</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Armchair Explorer: This episode explores Québec's 'Winterapy' philosophy across Montréal and Québec City, featuring sub-zero dancing at Igloofest alongside dog sledding, snowmobiling, ice canoeing, and inn-to-inn Nordic skiing. Travelers also learn about cozy fireside traditions like cheese fondue and maple syrup on snow, plus sleeping inside the Hôtel de Glace.
+
+Mentioned:
+• [07:41] Igloofest (place)
+• [16:02] Hôtel de Glace (place)</description>
+      <itunes:author>Armchair Explorer</itunes:author>
+      <itunes:duration>2072</itunes:duration>
+      <itunes:summary>This episode explores Québec's 'Winterapy' philosophy across Montréal and Québec City, featuring sub-zero dancing at Igloofest alongside dog sledding, snowmobiling, ice canoeing, and inn-to-inn Nordic skiing. Travelers also learn about cozy fireside traditions like cheese fondue and maple syrup on snow, plus sleeping inside the Hôtel de Glace.</itunes:summary>
+      <enclosure url="https://episodes.captivate.fm/episode/c0d97374-a014-473a-9832-b8e5e1685325.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

@@ -5,9 +5,13 @@
   <url><loc>https://podatlas.app/road-trip-podcasts</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/changelog</loc><priority>0.6</priority></url>
   <url><loc>https://podatlas.app/country/brazil</loc><priority>0.9</priority></url>
+  <url><loc>https://podatlas.app/country/canada</loc><priority>0.9</priority></url>
+  <url><loc>https://podatlas.app/country/czechia</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/france</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/greece</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/iceland</loc><priority>0.9</priority></url>
+  <url><loc>https://podatlas.app/country/iraq</loc><priority>0.9</priority></url>
+  <url><loc>https://podatlas.app/country/ireland</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/italy</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/japan</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/mexico</loc><priority>0.9</priority></url>
@@ -16,41 +20,59 @@
   <url><loc>https://podatlas.app/country/peru</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/portugal</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/scotland</loc><priority>0.9</priority></url>
+  <url><loc>https://podatlas.app/country/singapore</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/turkey</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/usa</loc><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/city/athens-greece</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/basrah-iraq</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/cusco-peru</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/dublin-ireland</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/durham-usa</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/edinburgh-scotland</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/istanbul-turkey</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/joshua-tree-usa</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/kyoto-japan</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/las-vegas-usa</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/liberec-czechia</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/lisbon-portugal</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/marrakech-morocco</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/marseille-france</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/mexico-city-mexico</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/montreal-canada</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/new-orleans-usa</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/new-york-city-usa</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/olinda-brazil</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/paris-france</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/recife-brazil</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/reykjavik-iceland</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/rome-italy</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/singapore-singapore</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/trabzon-turkey</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/trondheim-norway</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/show/99-invisible</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/a-history-of-rock-music-in-500-songs</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/amateur-traveler</loc><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/armchair-explorer</loc><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/cbc-ideas</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/culinary-backstreets-audio</loc><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/deviate-with-rolf-potts</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/fall-of-civilizations</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/gastropod</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/gravy-southern-foodways</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/history-of-japan-podcast</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/in-our-time-bbc</loc><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/ottoman-history-podcast</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/proof-america-s-test-kitchen</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/rick-steves-audio-europe</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/saga-thing</loc><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/taste-of-prague-podcast</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/the-atlas-obscura-podcast</loc><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/the-bowery-boys</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/the-history-of-byzantium</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/the-rest-is-history</loc><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/the-southern-fork</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/the-sporkful</loc><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/three-castles-burning</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/travel-with-rick-steves</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/unpacked-by-afar</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/women-who-travel</loc><priority>0.7</priority></url>

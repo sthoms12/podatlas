@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Dublin, Ireland</name>
+    <description>Ireland's capital through the lens of 1980s investigative journalism</description>
+    <Placemark>
+      <name>Ballymun</name>
+      <description>[Landmark] Dublin area and site of the Ballymun housing project, highlighted for Magill magazine's reporting on its failures. (Three Castles Burning @ 00:00)</description>
+      <Point>
+        <coordinates>-6.26519,53.39486,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

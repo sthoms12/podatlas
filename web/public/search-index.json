@@ -2,7 +2,7 @@
   {
     "kind": "City",
     "title": "Athens, Greece",
-    "subtitle": "1 episodes · 0 books · 10 places",
+    "subtitle": "1 episodes · 5 books · 10 places",
     "cityId": "athens-greece",
     "tab": "episodes"
   },
@@ -13,6 +13,41 @@
     "cityId": "athens-greece",
     "tab": "episodes",
     "episodeId": "unpack-61d18c8849"
+  },
+  {
+    "kind": "Book",
+    "title": "A Midsummer Night's Dream",
+    "subtitle": "Set in Athens · William Shakespeare",
+    "cityId": "athens-greece",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Apology",
+    "subtitle": "Set in Athens · Plato",
+    "cityId": "athens-greece",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Asterix at the Olympic Games",
+    "subtitle": "Set in Athens · René Goscinny",
+    "cityId": "athens-greece",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "First Alcibiades",
+    "subtitle": "Set in Athens · Plato",
+    "cityId": "athens-greece",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Tragedy of Man",
+    "subtitle": "Set in Athens · Imre Madách",
+    "cityId": "athens-greece",
+    "tab": "books"
   },
   {
     "kind": "Food",
@@ -158,7 +193,7 @@
   {
     "kind": "City",
     "title": "Edinburgh, Scotland",
-    "subtitle": "2 episodes · 2 books · 2 places",
+    "subtitle": "2 episodes · 7 books · 2 places",
     "cityId": "edinburgh-scotland",
     "tab": "episodes"
   },
@@ -197,6 +232,41 @@
     "timestampSec": 1440
   },
   {
+    "kind": "Book",
+    "title": "Filth",
+    "subtitle": "Set in Edinburgh · Irvine Welsh",
+    "cityId": "edinburgh-scotland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Glue",
+    "subtitle": "Set in Edinburgh · Irvine Welsh",
+    "cityId": "edinburgh-scotland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Porno",
+    "subtitle": "Set in Edinburgh · Irvine Welsh",
+    "cityId": "edinburgh-scotland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Skagboys",
+    "subtitle": "Set in Edinburgh · Irvine Welsh",
+    "cityId": "edinburgh-scotland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Trainspotting",
+    "subtitle": "Set in Edinburgh · Irvine Welsh",
+    "cityId": "edinburgh-scotland",
+    "tab": "books"
+  },
+  {
     "kind": "Landmark",
     "title": "Dean Village",
     "subtitle": "Edinburgh · 19th-century milling hamlet tucked 10 minutes below Princes Stre",
@@ -217,7 +287,7 @@
   {
     "kind": "City",
     "title": "Istanbul, Turkey",
-    "subtitle": "2 episodes · 2 books · 2 places",
+    "subtitle": "2 episodes · 7 books · 2 places",
     "cityId": "istanbul-turkey",
     "tab": "episodes"
   },
@@ -254,6 +324,41 @@
     "tab": "books",
     "episodeId": "is-2",
     "timestampSec": 1860
+  },
+  {
+    "kind": "Book",
+    "title": "From Russia, with Love",
+    "subtitle": "Set in Istanbul · Ian Fleming",
+    "cityId": "istanbul-turkey",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "My Name Is Red",
+    "subtitle": "Set in Istanbul · Orhan Pamuk",
+    "cityId": "istanbul-turkey",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Orlando: A Biography",
+    "subtitle": "Set in Istanbul · Virginia Woolf",
+    "cityId": "istanbul-turkey",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Dervish House",
+    "subtitle": "Set in Istanbul · Ian McDonald",
+    "cityId": "istanbul-turkey",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Museum of Innocence",
+    "subtitle": "Set in Istanbul · Orhan Pamuk",
+    "cityId": "istanbul-turkey",
+    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -421,7 +526,7 @@
   {
     "kind": "City",
     "title": "Lisbon, Portugal",
-    "subtitle": "2 episodes · 2 books · 4 places",
+    "subtitle": "2 episodes · 7 books · 4 places",
     "cityId": "lisbon-portugal",
     "tab": "episodes"
   },
@@ -458,6 +563,41 @@
     "tab": "books",
     "episodeId": "li-2",
     "timestampSec": 1800
+  },
+  {
+    "kind": "Book",
+    "title": "Arrival and Departure",
+    "subtitle": "Set in Lisbon · Arthur Koestler",
+    "cityId": "lisbon-portugal",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Confessions of Felix Krull",
+    "subtitle": "Set in Lisbon · Thomas Mann",
+    "cityId": "lisbon-portugal",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Night Train to Lisbon",
+    "subtitle": "Set in Lisbon · Peter Bieri",
+    "cityId": "lisbon-portugal",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Os Maias",
+    "subtitle": "Set in Lisbon · José Maria de Eça de Queirós",
+    "cityId": "lisbon-portugal",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Night in Lisbon",
+    "subtitle": "Set in Lisbon · Erich Maria Remarque",
+    "cityId": "lisbon-portugal",
+    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -540,7 +680,7 @@
   {
     "kind": "City",
     "title": "Marseille, France",
-    "subtitle": "1 episodes · 1 books · 5 places",
+    "subtitle": "1 episodes · 5 books · 5 places",
     "cityId": "marseille-france",
     "tab": "episodes"
   },
@@ -560,6 +700,34 @@
     "tab": "books",
     "episodeId": "unpack-194c337fca",
     "timestampSec": 425
+  },
+  {
+    "kind": "Book",
+    "title": "Fanny",
+    "subtitle": "Set in Marseille · Unknown Author",
+    "cityId": "marseille-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Fanny",
+    "subtitle": "Set in Marseille · Marcel Pagnol",
+    "cityId": "marseille-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Mémoires d'un touriste",
+    "subtitle": "Set in Marseille · Stendhal",
+    "cityId": "marseille-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Count of Monte Cristo",
+    "subtitle": "Set in Marseille · Alexandre Dumas",
+    "cityId": "marseille-france",
+    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -609,7 +777,7 @@
   {
     "kind": "City",
     "title": "Mexico City, Mexico",
-    "subtitle": "2 episodes · 2 books · 2 places",
+    "subtitle": "2 episodes · 7 books · 2 places",
     "cityId": "mexico-city-mexico",
     "tab": "episodes"
   },
@@ -648,6 +816,41 @@
     "timestampSec": 1680
   },
   {
+    "kind": "Book",
+    "title": "Adonis Garcia",
+    "subtitle": "Set in Mexico City · Luis Zapata",
+    "cityId": "mexico-city-mexico",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Amulet",
+    "subtitle": "Set in Mexico City · Roberto Bolaño",
+    "cityId": "mexico-city-mexico",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "La Tumba",
+    "subtitle": "Set in Mexico City · José Agustín",
+    "cityId": "mexico-city-mexico",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Los días y los años",
+    "subtitle": "Set in Mexico City · Luis González de Alba",
+    "cityId": "mexico-city-mexico",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Where the Air Is Clear",
+    "subtitle": "Set in Mexico City · Carlos Fuentes",
+    "cityId": "mexico-city-mexico",
+    "tab": "books"
+  },
+  {
     "kind": "Food",
     "title": "El Vilsito",
     "subtitle": "Mexico City · Working mechanic garage by day that transforms into a legendary ",
@@ -668,7 +871,7 @@
   {
     "kind": "City",
     "title": "New Orleans, USA",
-    "subtitle": "2 episodes · 2 books · 2 places",
+    "subtitle": "2 episodes · 6 books · 2 places",
     "cityId": "new-orleans-usa",
     "tab": "episodes"
   },
@@ -705,6 +908,34 @@
     "tab": "books",
     "episodeId": "no-1",
     "timestampSec": 2340
+  },
+  {
+    "kind": "Book",
+    "title": "Interview with the Vampire",
+    "subtitle": "Set in New Orleans · Anne Rice",
+    "cityId": "new-orleans-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Manon Lescaut",
+    "subtitle": "Set in New Orleans · Unknown Author",
+    "cityId": "new-orleans-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Manon Lescaut",
+    "subtitle": "Set in New Orleans · Antoine François Prévost",
+    "cityId": "new-orleans-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Call of Cthulhu",
+    "subtitle": "Set in New Orleans · H. P. Lovecraft",
+    "cityId": "new-orleans-usa",
+    "tab": "books"
   },
   {
     "kind": "Food",
@@ -865,7 +1096,7 @@
   {
     "kind": "City",
     "title": "Reykjavik, Iceland",
-    "subtitle": "2 episodes · 2 books · 2 places",
+    "subtitle": "2 episodes · 7 books · 2 places",
     "cityId": "reykjavik-iceland",
     "tab": "episodes"
   },
@@ -904,6 +1135,41 @@
     "timestampSec": 1140
   },
   {
+    "kind": "Book",
+    "title": "Jar City",
+    "subtitle": "Set in Reykjavik · Arnaldur Indriðason",
+    "cityId": "reykjavik-iceland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Silence of the Grave",
+    "subtitle": "Set in Reykjavik · Arnaldur Indriðason",
+    "cityId": "reykjavik-iceland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Falsifiers",
+    "subtitle": "Set in Reykjavik · Antoine Bello",
+    "cityId": "reykjavik-iceland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Shooting Star",
+    "subtitle": "Set in Reykjavik · Hergé",
+    "cityId": "reykjavik-iceland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Voices",
+    "subtitle": "Set in Reykjavik · Arnaldur Indriðason",
+    "cityId": "reykjavik-iceland",
+    "tab": "books"
+  },
+  {
     "kind": "Gear",
     "title": "Darn Tough Merino Socks",
     "subtitle": "Reykjavik · Lifetime warranty wool socks praised for wet waterfall hikes.",
@@ -924,7 +1190,7 @@
   {
     "kind": "City",
     "title": "Rome, Italy",
-    "subtitle": "2 episodes · 2 books · 2 places",
+    "subtitle": "2 episodes · 7 books · 2 places",
     "cityId": "rome-italy",
     "tab": "episodes"
   },
@@ -961,6 +1227,41 @@
     "tab": "books",
     "episodeId": "ro-2",
     "timestampSec": 1980
+  },
+  {
+    "kind": "Book",
+    "title": "Attila",
+    "subtitle": "Set in Rome · Unknown Author",
+    "cityId": "rome-italy",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Don Pasquale",
+    "subtitle": "Set in Rome · Unknown Author",
+    "cityId": "rome-italy",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Count of Monte Cristo",
+    "subtitle": "Set in Rome · Alexandre Dumas",
+    "cityId": "rome-italy",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Talented Mr. Ripley",
+    "subtitle": "Set in Rome · Patricia Highsmith",
+    "cityId": "rome-italy",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Tosca",
+    "subtitle": "Set in Rome · Unknown Author",
+    "cityId": "rome-italy",
+    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -1006,7 +1307,7 @@
   {
     "kind": "City",
     "title": "Trondheim, Norway",
-    "subtitle": "1 episodes · 0 books · 0 places",
+    "subtitle": "1 episodes · 1 books · 0 places",
     "cityId": "trondheim-norway",
     "tab": "episodes"
   },
@@ -1017,5 +1318,537 @@
     "cityId": "trondheim-norway",
     "tab": "episodes",
     "episodeId": "amateu-f690474297"
+  },
+  {
+    "kind": "Book",
+    "title": "Han d'Islande",
+    "subtitle": "Set in Trondheim · Victor Hugo",
+    "cityId": "trondheim-norway",
+    "tab": "books"
+  },
+  {
+    "kind": "City",
+    "title": "Montréal, Canada",
+    "subtitle": "1 episodes · 5 books · 2 places",
+    "cityId": "montreal-canada",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "LONELY PLANET: Winterapy in Québec: Igloofest, Ice Hotel and the Best Winter Adventures on Earth",
+    "subtitle": "Armchair Explorer · Montréal",
+    "cityId": "montreal-canada",
+    "tab": "episodes",
+    "episodeId": "armcha-a844b9e29a"
+  },
+  {
+    "kind": "Book",
+    "title": "After",
+    "subtitle": "Set in Montréal · Francis Chalifour",
+    "cityId": "montreal-canada",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Bones to Ashes",
+    "subtitle": "Set in Montréal · Kathy Reichs",
+    "cityId": "montreal-canada",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Fatal Voyage",
+    "subtitle": "Set in Montréal · Kathy Reichs",
+    "cityId": "montreal-canada",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Les Aurores montréales",
+    "subtitle": "Set in Montréal · Monique Proulx",
+    "cityId": "montreal-canada",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Apprenticeship of Duddy Kravitz",
+    "subtitle": "Set in Montréal · Mordecai Richler",
+    "cityId": "montreal-canada",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hôtel de Glace",
+    "subtitle": "Montréal · Bucket-list hotel near Québec City sculpted entirely from ice an",
+    "cityId": "montreal-canada",
+    "tab": "places",
+    "episodeId": "armcha-a844b9e29a",
+    "timestampSec": 962
+  },
+  {
+    "kind": "Landmark",
+    "title": "Igloofest",
+    "subtitle": "Montréal · Outdoor winter music festival in Montréal where thousands of att",
+    "cityId": "montreal-canada",
+    "tab": "places",
+    "episodeId": "armcha-a844b9e29a",
+    "timestampSec": 461
+  },
+  {
+    "kind": "City",
+    "title": "Singapore, Singapore",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "singapore-singapore",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "How port cities like Singapore shaped the world",
+    "subtitle": "CBC Ideas · Singapore",
+    "cityId": "singapore-singapore",
+    "tab": "episodes",
+    "episodeId": "cbc-id-8ae294e4f8"
+  },
+  {
+    "kind": "City",
+    "title": "Las Vegas, USA",
+    "subtitle": "1 episodes · 6 books · 6 places",
+    "cityId": "las-vegas-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Sense of place in cinema: Las Vegas Never Plays Itself, with Tod Goldberg",
+    "subtitle": "Deviate with Rolf Potts · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "episodes",
+    "episodeId": "deviat-cfda9f1a60"
+  },
+  {
+    "kind": "Book",
+    "title": "Beautiful Children",
+    "subtitle": "Charles Bock · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 3172
+  },
+  {
+    "kind": "Book",
+    "title": "Class: A Guide Through the American Status System",
+    "subtitle": "Paul Fussell · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 2563
+  },
+  {
+    "kind": "Book",
+    "title": "Dragonfish",
+    "subtitle": "Vu Tran · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 3137
+  },
+  {
+    "kind": "Book",
+    "title": "Gangsterland",
+    "subtitle": "Tod Goldberg · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 1400
+  },
+  {
+    "kind": "Book",
+    "title": "Souvenir",
+    "subtitle": "Rolf Potts · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 1794
+  },
+  {
+    "kind": "Book",
+    "title": "The Stand",
+    "subtitle": "Stephen King · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 3097
+  },
+  {
+    "kind": "Landmark",
+    "title": "Las Vegas Chinatown",
+    "subtitle": "Las Vegas · District in Las Vegas noted beyond the standard Strip tropes.",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 2149
+  },
+  {
+    "kind": "Landmark",
+    "title": "Las Vegas Strip",
+    "subtitle": "Las Vegas · Famous tourist gambling corridor often depicted in cinema at the",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 1884
+  },
+  {
+    "kind": "Landmark",
+    "title": "Naked City",
+    "subtitle": "Las Vegas · Las Vegas neighborhood mentioned outside the typical tourist nar",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 2856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Sphere",
+    "subtitle": "Las Vegas · Entertainment venue representing the modern evolution of Las Veg",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 3012
+  },
+  {
+    "kind": "Landmark",
+    "title": "Star Trek: The Experience",
+    "subtitle": "Las Vegas · Former Las Vegas attraction referenced when discussing bygone ci",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 2278
+  },
+  {
+    "kind": "Landmark",
+    "title": "Summerlin",
+    "subtitle": "Las Vegas · Las Vegas residential neighborhood discussed in contrast to The ",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 2898
+  },
+  {
+    "kind": "City",
+    "title": "Basrah, Iraq",
+    "subtitle": "1 episodes · 1 books · 0 places",
+    "cityId": "basrah-iraq",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Capitalism and Belonging in Late Ottoman Iraq",
+    "subtitle": "Ottoman History Podcast · Basrah",
+    "cityId": "basrah-iraq",
+    "tab": "episodes",
+    "episodeId": "ottoma-80a3322f40"
+  },
+  {
+    "kind": "Book",
+    "title": "The Three Apples",
+    "subtitle": "Set in Basrah · Unknown Author",
+    "cityId": "basrah-iraq",
+    "tab": "books"
+  },
+  {
+    "kind": "City",
+    "title": "Paris, France",
+    "subtitle": "1 episodes · 5 books · 3 places",
+    "cityId": "paris-france",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Taste of Prague Podcast, Ep. 118, o našem výletu do Paříže a o stavu pohostinství v Čechách",
+    "subtitle": "Taste of Prague Podcast · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "taste--b7e5086c4d"
+  },
+  {
+    "kind": "Book",
+    "title": "Les Misérables",
+    "subtitle": "Set in Paris · Victor Hugo",
+    "cityId": "paris-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Count of Monte Cristo",
+    "subtitle": "Set in Paris · Alexandre Dumas",
+    "cityId": "paris-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Da Vinci Code",
+    "subtitle": "Set in Paris · Dan Brown",
+    "cityId": "paris-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Hunchback of Notre Dame",
+    "subtitle": "Set in Paris · Victor Hugo",
+    "cityId": "paris-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Three Musketeers",
+    "subtitle": "Set in Paris · Alexandre Dumas",
+    "cityId": "paris-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Karlštejn",
+    "subtitle": "Paris · Czech castle and town visited on a day trip.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 2716
+  },
+  {
+    "kind": "Food",
+    "title": "Lami",
+    "subtitle": "Paris · Restaurant visited by the hosts for lunch.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 1941
+  },
+  {
+    "kind": "Food",
+    "title": "Oda",
+    "subtitle": "Paris · Restaurant visited by the hosts for dinner.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 1738
+  },
+  {
+    "kind": "City",
+    "title": "Liberec, Czechia",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "liberec-czechia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Taste of Prague Podcast, Ep. 118, o našem výletu do Paříže a o stavu pohostinství v Čechách",
+    "subtitle": "Taste of Prague Podcast · Liberec",
+    "cityId": "liberec-czechia",
+    "tab": "episodes",
+    "episodeId": "taste--b7e5086c4d"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Karlštejn",
+    "subtitle": "Liberec · Czech castle and town visited on a day trip.",
+    "cityId": "liberec-czechia",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 2716
+  },
+  {
+    "kind": "Food",
+    "title": "Lami",
+    "subtitle": "Liberec · Restaurant visited by the hosts for lunch.",
+    "cityId": "liberec-czechia",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 1941
+  },
+  {
+    "kind": "Food",
+    "title": "Oda",
+    "subtitle": "Liberec · Restaurant visited by the hosts for dinner.",
+    "cityId": "liberec-czechia",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 1738
+  },
+  {
+    "kind": "City",
+    "title": "New York City, USA",
+    "subtitle": "1 episodes · 5 books · 5 places",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "#497 Seltzer and Egg Creams: A Nostalgic New York Story",
+    "subtitle": "The Bowery Boys · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "the-bo-79f372f558"
+  },
+  {
+    "kind": "Book",
+    "title": "Around the World in Eighty Days",
+    "subtitle": "Set in New York City · Jules Verne",
+    "cityId": "new-york-city-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Little Women",
+    "subtitle": "Set in New York City · Louisa May Alcott",
+    "cityId": "new-york-city-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Catcher in the Rye",
+    "subtitle": "Set in New York City · J. D. Salinger",
+    "cityId": "new-york-city-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Great Gatsby",
+    "subtitle": "Set in New York City · F. Scott Fitzgerald",
+    "cityId": "new-york-city-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Twenty Thousand Leagues Under the Sea",
+    "subtitle": "Set in New York City · Jules Verne",
+    "cityId": "new-york-city-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Food",
+    "title": "Brooklyn Farmacy",
+    "subtitle": "New York City · Restored historic pharmacy and dessert shop serving award-winnin",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-79f372f558",
+    "timestampSec": 3301
+  },
+  {
+    "kind": "Food",
+    "title": "The Brooklyn Seltzer Boys",
+    "subtitle": "New York City · Legacy seltzer business dating back to the 1950s that bottles Ne",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-79f372f558",
+    "timestampSec": 1852
+  },
+  {
+    "kind": "Landmark",
+    "title": "Carroll Gardens",
+    "subtitle": "New York City · Brooklyn neighborhood visited for classic soda fountain treats.",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-79f372f558",
+    "timestampSec": 3301
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cypress Hills",
+    "subtitle": "New York City · Brooklyn neighborhood home to The Brooklyn Seltzer Boys factory.",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-79f372f558",
+    "timestampSec": 1852
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lower East Side",
+    "subtitle": "New York City · Historic neighborhood where seltzer delivery men once served the",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-79f372f558",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
+    "title": "Durham, USA",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "durham-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Cookie Wishes and Cinnamon Bun Dreams: Chris McLaurin's Lutra Cafe (Durham, NC)",
+    "subtitle": "The Southern Fork · Durham",
+    "cityId": "durham-usa",
+    "tab": "episodes",
+    "episodeId": "the-so-3ff3e2de76"
+  },
+  {
+    "kind": "Food",
+    "title": "Lutra Cafe and Bakery",
+    "subtitle": "Durham · Independent Durham cafe and bakery known for its nostalgic orang",
+    "cityId": "durham-usa",
+    "tab": "places",
+    "episodeId": "the-so-3ff3e2de76",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
+    "title": "Dublin, Ireland",
+    "subtitle": "1 episodes · 5 books · 1 places",
+    "cityId": "dublin-ireland",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Dublin of Magill Magazine: From Merrion Row to the Ballymun Towers",
+    "subtitle": "Three Castles Burning · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "episodes",
+    "episodeId": "three--10af71d38d"
+  },
+  {
+    "kind": "Book",
+    "title": "A Portrait of the Artist as a Young Man",
+    "subtitle": "Set in Dublin · James Joyce",
+    "cityId": "dublin-ireland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Exiles",
+    "subtitle": "Set in Dublin · James Joyce",
+    "cityId": "dublin-ireland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Juno and the Paycock",
+    "subtitle": "Set in Dublin · Seán O'Casey",
+    "cityId": "dublin-ireland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Informer",
+    "subtitle": "Set in Dublin · Liam O'Flaherty",
+    "cityId": "dublin-ireland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Ulysses",
+    "subtitle": "Set in Dublin · James Joyce",
+    "cityId": "dublin-ireland",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ballymun",
+    "subtitle": "Dublin · Dublin area and site of the Ballymun housing project, highlighte",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--10af71d38d",
+    "timestampSec": 0
   }
 ]

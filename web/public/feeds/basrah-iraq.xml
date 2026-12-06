@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Basrah, Iraq Podcast Playlist</title>
+    <link>https://podatlas.app/city/basrah-iraq</link>
+    <atom:link href="https://podatlas.app/feeds/basrah-iraq.xml" rel="self" type="application/rss+xml" />
+    <description>Historic Ottoman Gulf port and commercial hub</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic Ottoman Gulf port and commercial hub</itunes:summary>
+    <item>
+      <title>Ottoman History Podcast — Capitalism and Belonging in Late Ottoman Iraq</title>
+      <guid isPermaLink="false">podatlas:basrah-iraq:ottoma-80a3322f40</guid>
+      <link>https://podatlas.app/city/basrah-iraq</link>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Ottoman History Podcast: This episode explores how turn-of-the-century Basra served as a pivotal Ottoman port where local elites used state instruments to harness resources and accumulate capital. History fans learn how cross-border family ventures in Basra connected Iraq, Kuwait, and Iran during the empire's final century.</description>
+      <itunes:author>Ottoman History Podcast</itunes:author>
+      <itunes:duration>0</itunes:duration>
+      <itunes:summary>This episode explores how turn-of-the-century Basra served as a pivotal Ottoman port where local elites used state instruments to harness resources and accumulate capital. History fans learn how cross-border family ventures in Basra connected Iraq, Kuwait, and Iran during the empire's final century.</itunes:summary>
+      <enclosure url="https://feeds.soundcloud.com/stream/2437692624-ottoman-history-podcast-cole.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

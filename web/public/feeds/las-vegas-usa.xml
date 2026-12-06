@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Las Vegas, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/las-vegas-usa</link>
+    <atom:link href="https://podatlas.app/feeds/las-vegas-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Cinematic cliches versus the real city</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Cinematic cliches versus the real city</itunes:summary>
+    <item>
+      <title>Deviate with Rolf Potts — Sense of place in cinema: Las Vegas Never Plays Itself, with Tod Goldberg</title>
+      <guid isPermaLink="false">podatlas:las-vegas-usa:deviat-cfda9f1a60</guid>
+      <link>https://podatlas.app/city/las-vegas-usa</link>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Deviate with Rolf Potts: Novelist Tod Goldberg and Rolf Potts examine how movies have defined and stereotyped Las Vegas around The Strip, contrasting film tropes with the city's actual neighborhoods, vanished attractions, and evolving sports and entertainment culture.
+
+Mentioned:
+• [23:20] Gangsterland (book)
+• [29:54] Souvenir (book)
+• [42:43] Class: A Guide Through the American Status System (book)
+• [51:37] The Stand (book)
+• [52:17] Dragonfish (book)
+• [52:52] Beautiful Children (book)
+• [31:24] Las Vegas Strip (place)
+• [35:49] Las Vegas Chinatown (place)
+• [37:58] Star Trek: The Experience (place)
+• [47:36] Naked City (place)
+• [48:18] Summerlin (place)
+• [50:12] Sphere (place)</description>
+      <itunes:author>Deviate with Rolf Potts</itunes:author>
+      <itunes:duration>3562</itunes:duration>
+      <itunes:summary>Novelist Tod Goldberg and Rolf Potts examine how movies have defined and stereotyped Las Vegas around The Strip, contrasting film tropes with the city's actual neighborhoods, vanished attractions, and evolving sports and entertainment culture.</itunes:summary>
+      <enclosure url="https://episodes.castos.com/deviate/2645452/c1e-4jms8pkzgam3wgw-25o1go4zid1d-xwpvac.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

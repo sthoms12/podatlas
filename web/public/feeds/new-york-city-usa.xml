@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: New York City, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/new-york-city-usa</link>
+    <atom:link href="https://podatlas.app/feeds/new-york-city-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Historic hub of door-to-door seltzer delivery and classic soda fountain egg creams</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic hub of door-to-door seltzer delivery and classic soda fountain egg creams</itunes:summary>
+    <item>
+      <title>The Bowery Boys — #497 Seltzer and Egg Creams: A Nostalgic New York Story</title>
+      <guid isPermaLink="false">podatlas:new-york-city-usa:the-bo-79f372f558</guid>
+      <link>https://podatlas.app/city/new-york-city-usa</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Bowery Boys: Explore the nostalgic history of New York City's seltzer delivery industry and classic soda fountain culture, from vintage siphon bottling in Cypress Hills to award-winning egg creams in Carroll Gardens.
+
+Mentioned:
+• [00:00] Lower East Side (place)
+• [30:52] The Brooklyn Seltzer Boys (place)
+• [30:52] Cypress Hills (place)
+• [55:01] Carroll Gardens (place)
+• [55:01] Brooklyn Farmacy (place)</description>
+      <itunes:author>The Bowery Boys</itunes:author>
+      <itunes:duration>4518</itunes:duration>
+      <itunes:summary>Explore the nostalgic history of New York City's seltzer delivery industry and classic soda fountain culture, from vintage siphon bottling in Cypress Hills to award-winning egg creams in Carroll Gardens.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/1f011b4d-9695-4bfa-9a23-6560cc92a4fc/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&amp;awEpisodeId=1f011b4d-9695-4bfa-9a23-6560cc92a4fc&amp;feed=mkeh0Frc" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

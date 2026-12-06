@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Singapore, Singapore Podcast Playlist</title>
+    <link>https://podatlas.app/city/singapore-singapore</link>
+    <atom:link href="https://podatlas.app/feeds/singapore-singapore.xml" rel="self" type="application/rss+xml" />
+    <description>Constantly-evolving maritime port city with 13th-century roots</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Constantly-evolving maritime port city with 13th-century roots</itunes:summary>
+    <item>
+      <title>CBC Ideas — How port cities like Singapore shaped the world</title>
+      <guid isPermaLink="false">podatlas:singapore-singapore:cbc-id-8ae294e4f8</guid>
+      <link>https://podatlas.app/city/singapore-singapore</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CBC Ideas: Listeners explore Singapore's role as a historic and evolving port city with maritime roots dating back to the 13th century, examining how ports serve as hubs of cultural, economic, political, and religious exchange.</description>
+      <itunes:author>CBC Ideas</itunes:author>
+      <itunes:duration>3247</itunes:duration>
+      <itunes:summary>Listeners explore Singapore's role as a historic and evolving port city with maritime roots dating back to the 13th century, examining how ports serve as hubs of cultural, economic, political, and religious exchange.</itunes:summary>
+      <enclosure url="https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_IDEAS_P/media/ideas/ideas-4GbvFOUp-20261204.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

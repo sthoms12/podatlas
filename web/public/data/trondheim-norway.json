@@ -20,6 +20,23 @@
       "source": "podcast"
     }
   ],
-  "books": [],
+  "books": [
+    {
+      "title": "Han d'Islande",
+      "author": "Victor Hugo",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1064106W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Trondheim (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q2496854",
+      "source": "wikidata"
+    }
+  ],
   "placesAndGear": []
 }

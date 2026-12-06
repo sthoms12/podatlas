@@ -1,0 +1,158 @@
+{
+  "id": "montreal-canada",
+  "name": "Montréal",
+  "country": "Canada",
+  "lat": 45.5088,
+  "lon": -73.5878,
+  "primaryCategory": "Travel",
+  "tagline": "Home to the sub-zero outdoor dance festival Igloofest",
+  "episodes": [
+    {
+      "id": "armcha-a844b9e29a",
+      "show": "Armchair Explorer",
+      "title": "LONELY PLANET: Winterapy in Québec: Igloofest, Ice Hotel and the Best Winter Adventures on Earth",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/c0d97374-a014-473a-9832-b8e5e1685325.mp3",
+      "durationSec": 2072,
+      "publishedAt": "2026-12-03",
+      "summary": "This episode explores Québec's 'Winterapy' philosophy across Montréal and Québec City, featuring sub-zero dancing at Igloofest alongside dog sledding, snowmobiling, ice canoeing, and inn-to-inn Nordic skiing. Travelers also learn about cozy fireside traditions like cheese fondue and maple syrup on snow, plus sleeping inside the Hôtel de Glace.",
+      "mentions": [
+        {
+          "sec": 461,
+          "type": "place",
+          "label": "Igloofest"
+        },
+        {
+          "sec": 962,
+          "type": "place",
+          "label": "Hôtel de Glace"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "After",
+      "author": "Francis Chalifour",
+      "isbn": null,
+      "openLibraryKey": "/works/OL15395117W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Montréal (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q4690446",
+      "source": "wikidata"
+    },
+    {
+      "title": "Bones to Ashes",
+      "author": "Kathy Reichs",
+      "isbn": null,
+      "openLibraryKey": "/works/OL14870342W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Montréal (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1777266",
+      "source": "wikidata"
+    },
+    {
+      "title": "Fatal Voyage",
+      "author": "Kathy Reichs",
+      "isbn": null,
+      "openLibraryKey": "/works/OL14870348W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Montréal (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1266863",
+      "source": "wikidata"
+    },
+    {
+      "title": "Les Aurores montréales",
+      "author": "Monique Proulx",
+      "isbn": null,
+      "openLibraryKey": "/works/OL2059755W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Montréal (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3230734",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Apprenticeship of Duddy Kravitz",
+      "author": "Mordecai Richler",
+      "isbn": null,
+      "openLibraryKey": "/works/OL674949W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Montréal (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q2085749",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Hôtel de Glace",
+      "type": "Landmark",
+      "note": "Bucket-list hotel near Québec City sculpted entirely from ice and snow, complete with a gourmet restaurant, bar, and weekly DJ.",
+      "episodeId": "armcha-a844b9e29a",
+      "timestampSec": 962,
+      "show": "Armchair Explorer",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Igloofest",
+      "type": "Landmark",
+      "note": "Outdoor winter music festival in Montréal where thousands of attendees dance in fluorescent ski onesies in sub-zero temperatures.",
+      "episodeId": "armcha-a844b9e29a",
+      "timestampSec": 461,
+      "show": "Armchair Explorer",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Dublin, Ireland Podcast Playlist</title>
+    <link>https://podatlas.app/city/dublin-ireland</link>
+    <atom:link href="https://podatlas.app/feeds/dublin-ireland.xml" rel="self" type="application/rss+xml" />
+    <description>Ireland's capital through the lens of 1980s investigative journalism</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Ireland's capital through the lens of 1980s investigative journalism</itunes:summary>
+    <item>
+      <title>Three Castles Burning — The Dublin of Magill Magazine: From Merrion Row to the Ballymun Towers</title>
+      <guid isPermaLink="false">podatlas:dublin-ireland:three--10af71d38d</guid>
+      <link>https://podatlas.app/city/dublin-ireland</link>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Three Castles Burning: This episode journeys through key Dublin stories and locations covered by Vincent Browne's influential Magill magazine. History enthusiasts learn about pivotal moments in the Irish capital, including the suburban heroin crisis and the failures of the Ballymun project.
+
+Mentioned:
+• [00:00] Ballymun (place)</description>
+      <itunes:author>Three Castles Burning</itunes:author>
+      <itunes:duration>2245</itunes:duration>
+      <itunes:summary>This episode journeys through key Dublin stories and locations covered by Vincent Browne's influential Magill magazine. History enthusiasts learn about pivotal moments in the Irish capital, including the suburban heroin crisis and the failures of the Ballymun project.</itunes:summary>
+      <enclosure url="https://traffic.libsyn.com/secure/threecastlesburning/Magill.mp3?dest-id=1696553" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

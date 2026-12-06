@@ -1,0 +1,233 @@
+{
+  "id": "new-york-city-usa",
+  "name": "New York City",
+  "country": "USA",
+  "lat": 40.7143,
+  "lon": -74.006,
+  "primaryCategory": "History",
+  "tagline": "Historic hub of door-to-door seltzer delivery and classic soda fountain egg creams",
+  "episodes": [
+    {
+      "id": "the-bo-79f372f558",
+      "show": "The Bowery Boys",
+      "title": "#497 Seltzer and Egg Creams: A Nostalgic New York Story",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/1f011b4d-9695-4bfa-9a23-6560cc92a4fc/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=1f011b4d-9695-4bfa-9a23-6560cc92a4fc&feed=mkeh0Frc",
+      "durationSec": 4518,
+      "publishedAt": "2026-12-04",
+      "summary": "Explore the nostalgic history of New York City's seltzer delivery industry and classic soda fountain culture, from vintage siphon bottling in Cypress Hills to award-winning egg creams in Carroll Gardens.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Lower East Side"
+        },
+        {
+          "sec": 1852,
+          "type": "place",
+          "label": "The Brooklyn Seltzer Boys"
+        },
+        {
+          "sec": 1852,
+          "type": "place",
+          "label": "Cypress Hills"
+        },
+        {
+          "sec": 3301,
+          "type": "place",
+          "label": "Carroll Gardens"
+        },
+        {
+          "sec": 3301,
+          "type": "place",
+          "label": "Brooklyn Farmacy"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Around the World in Eighty Days",
+      "author": "Jules Verne",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1100007W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in New York City (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1219561",
+      "source": "wikidata"
+    },
+    {
+      "title": "Little Women",
+      "author": "Louisa May Alcott",
+      "isbn": null,
+      "openLibraryKey": "/works/OL29983W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in New York City (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q523076",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Catcher in the Rye",
+      "author": "J. D. Salinger",
+      "isbn": null,
+      "openLibraryKey": "/works/OL3335245W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in New York City (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q183883",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "isbn": null,
+      "openLibraryKey": "/works/OL3871697W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in New York City (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q214371",
+      "source": "wikidata"
+    },
+    {
+      "title": "Twenty Thousand Leagues Under the Sea",
+      "author": "Jules Verne",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1099280W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in New York City (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q183565",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Brooklyn Farmacy",
+      "type": "Food",
+      "note": "Restored historic pharmacy and dessert shop serving award-winning egg creams in tribute to New York's soda fountain past.",
+      "episodeId": "the-bo-79f372f558",
+      "timestampSec": 3301,
+      "show": "The Bowery Boys",
+      "lat": 40.684,
+      "lon": -73.99931,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Brooklyn Seltzer Boys",
+      "type": "Food",
+      "note": "Legacy seltzer business dating back to the 1950s that bottles New York drinking water in vintage soda siphons at its Cypress Hills factory.",
+      "episodeId": "the-bo-79f372f558",
+      "timestampSec": 1852,
+      "show": "The Bowery Boys",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Carroll Gardens",
+      "type": "Landmark",
+      "note": "Brooklyn neighborhood visited for classic soda fountain treats.",
+      "episodeId": "the-bo-79f372f558",
+      "timestampSec": 3301,
+      "show": "The Bowery Boys",
+      "lat": 40.67842,
+      "lon": -73.9948,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cypress Hills",
+      "type": "Landmark",
+      "note": "Brooklyn neighborhood home to The Brooklyn Seltzer Boys factory.",
+      "episodeId": "the-bo-79f372f558",
+      "timestampSec": 1852,
+      "show": "The Bowery Boys",
+      "lat": 40.67705,
+      "lon": -73.89125,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lower East Side",
+      "type": "Landmark",
+      "note": "Historic neighborhood where seltzer delivery men once served the streets.",
+      "episodeId": "the-bo-79f372f558",
+      "timestampSec": 0,
+      "show": "The Bowery Boys",
+      "lat": 40.71594,
+      "lon": -73.98681,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

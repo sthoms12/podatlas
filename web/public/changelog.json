@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-06",
+    "kind": "data",
+    "title": "Added Montréal, Canada, Singapore, Singapore, Las Vegas, USA +6 more",
+    "summary": "Automated pipeline refresh added 9 new cities, 9 new episodes, 71 books, 21 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Montréal, Canada",
+        "href": "/city/montreal-canada"
+      },
+      {
+        "label": "Singapore, Singapore",
+        "href": "/city/singapore-singapore"
+      },
+      {
+        "label": "Las Vegas, USA",
+        "href": "/city/las-vegas-usa"
+      },
+      {
+        "label": "Basrah, Iraq",
+        "href": "/city/basrah-iraq"
+      },
+      {
+        "label": "Paris, France",
+        "href": "/city/paris-france"
+      },
+      {
+        "label": "Liberec, Czechia",
+        "href": "/city/liberec-czechia"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "kind": "data",
     "title": "Added Recife, Brazil, Olinda, Brazil",

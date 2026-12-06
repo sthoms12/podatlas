@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — New York City, USA</name>
+    <description>Historic hub of door-to-door seltzer delivery and classic soda fountain egg creams</description>
+    <Placemark>
+      <name>Brooklyn Farmacy</name>
+      <description>[Food] Restored historic pharmacy and dessert shop serving award-winning egg creams in tribute to New York's soda fountain past. (The Bowery Boys @ 55:01)</description>
+      <Point>
+        <coordinates>-73.99931,40.684,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Carroll Gardens</name>
+      <description>[Landmark] Brooklyn neighborhood visited for classic soda fountain treats. (The Bowery Boys @ 55:01)</description>
+      <Point>
+        <coordinates>-73.9948,40.67842,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cypress Hills</name>
+      <description>[Landmark] Brooklyn neighborhood home to The Brooklyn Seltzer Boys factory. (The Bowery Boys @ 30:52)</description>
+      <Point>
+        <coordinates>-73.89125,40.67705,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lower East Side</name>
+      <description>[Landmark] Historic neighborhood where seltzer delivery men once served the streets. (The Bowery Boys @ 00:00)</description>
+      <Point>
+        <coordinates>-73.98681,40.71594,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

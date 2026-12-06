@@ -1,0 +1,316 @@
+{
+  "id": "las-vegas-usa",
+  "name": "Las Vegas",
+  "country": "USA",
+  "lat": 36.175,
+  "lon": -115.1372,
+  "primaryCategory": "Travel",
+  "tagline": "Cinematic cliches versus the real city",
+  "episodes": [
+    {
+      "id": "deviat-cfda9f1a60",
+      "show": "Deviate with Rolf Potts",
+      "title": "Sense of place in cinema: Las Vegas Never Plays Itself, with Tod Goldberg",
+      "category": "Travel",
+      "audioUrl": "https://episodes.castos.com/deviate/2645452/c1e-4jms8pkzgam3wgw-25o1go4zid1d-xwpvac.mp3",
+      "durationSec": 3562,
+      "publishedAt": "2026-10-06",
+      "summary": "Novelist Tod Goldberg and Rolf Potts examine how movies have defined and stereotyped Las Vegas around The Strip, contrasting film tropes with the city's actual neighborhoods, vanished attractions, and evolving sports and entertainment culture.",
+      "mentions": [
+        {
+          "sec": 1400,
+          "type": "book",
+          "label": "Gangsterland"
+        },
+        {
+          "sec": 1794,
+          "type": "book",
+          "label": "Souvenir"
+        },
+        {
+          "sec": 2563,
+          "type": "book",
+          "label": "Class: A Guide Through the American Status System"
+        },
+        {
+          "sec": 3097,
+          "type": "book",
+          "label": "The Stand"
+        },
+        {
+          "sec": 3137,
+          "type": "book",
+          "label": "Dragonfish"
+        },
+        {
+          "sec": 3172,
+          "type": "book",
+          "label": "Beautiful Children"
+        },
+        {
+          "sec": 1884,
+          "type": "place",
+          "label": "Las Vegas Strip"
+        },
+        {
+          "sec": 2149,
+          "type": "place",
+          "label": "Las Vegas Chinatown"
+        },
+        {
+          "sec": 2278,
+          "type": "place",
+          "label": "Star Trek: The Experience"
+        },
+        {
+          "sec": 2856,
+          "type": "place",
+          "label": "Naked City"
+        },
+        {
+          "sec": 2898,
+          "type": "place",
+          "label": "Summerlin"
+        },
+        {
+          "sec": 3012,
+          "type": "place",
+          "label": "Sphere"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Beautiful Children",
+      "author": "Charles Bock",
+      "isbn": null,
+      "openLibraryKey": "/works/OL9680096W",
+      "episodeId": "deviat-cfda9f1a60",
+      "show": "Deviate with Rolf Potts",
+      "timestampSec": 3172,
+      "quote": "Referenced in the episode's notable links as a Las Vegas novel.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Class: A Guide Through the American Status System",
+      "author": "Paul Fussell",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "deviat-cfda9f1a60",
+      "show": "Deviate with Rolf Potts",
+      "timestampSec": 2563,
+      "quote": "Referenced during the discussion on what social classes are drawn to Las Vegas.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "wikidataId": "Q65052609",
+      "source": "podcast"
+    },
+    {
+      "title": "Dragonfish",
+      "author": "Vu Tran",
+      "isbn": null,
+      "openLibraryKey": "/works/OL20005633W",
+      "episodeId": "deviat-cfda9f1a60",
+      "show": "Deviate with Rolf Potts",
+      "timestampSec": 3137,
+      "quote": "Referenced in the episode's notable links as a Las Vegas novel.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Gangsterland",
+      "author": "Tod Goldberg",
+      "isbn": null,
+      "openLibraryKey": "/works/OL19987503W",
+      "episodeId": "deviat-cfda9f1a60",
+      "show": "Deviate with Rolf Potts",
+      "timestampSec": 1400,
+      "quote": "Mentioned in guest bio as Tod Goldberg's notable crime novel series.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Souvenir",
+      "author": "Rolf Potts",
+      "isbn": null,
+      "openLibraryKey": "/works/OL20366183W",
+      "episodeId": "deviat-cfda9f1a60",
+      "show": "Deviate with Rolf Potts",
+      "timestampSec": 1794,
+      "quote": "Listed in notable links discussed during the episode.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "The Stand",
+      "author": "Stephen King",
+      "isbn": null,
+      "openLibraryKey": "/works/OL81618W",
+      "episodeId": "deviat-cfda9f1a60",
+      "show": "Deviate with Rolf Potts",
+      "timestampSec": 3097,
+      "quote": "Referenced in the episode's notable links regarding Las Vegas in fiction.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Las Vegas Chinatown",
+      "type": "Landmark",
+      "note": "District in Las Vegas noted beyond the standard Strip tropes.",
+      "episodeId": "deviat-cfda9f1a60",
+      "timestampSec": 2149,
+      "show": "Deviate with Rolf Potts",
+      "lat": 36.12476,
+      "lon": -115.18434,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Las Vegas Strip",
+      "type": "Landmark",
+      "note": "Famous tourist gambling corridor often depicted in cinema at the expense of the rest of the city.",
+      "episodeId": "deviat-cfda9f1a60",
+      "timestampSec": 1884,
+      "show": "Deviate with Rolf Potts",
+      "lat": 36.14367,
+      "lon": -115.1575,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Naked City",
+      "type": "Landmark",
+      "note": "Las Vegas neighborhood mentioned outside the typical tourist narrative.",
+      "episodeId": "deviat-cfda9f1a60",
+      "timestampSec": 2856,
+      "show": "Deviate with Rolf Potts",
+      "lat": 36.10603,
+      "lon": -115.15115,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sphere",
+      "type": "Landmark",
+      "note": "Entertainment venue representing the modern evolution of Las Vegas.",
+      "episodeId": "deviat-cfda9f1a60",
+      "timestampSec": 3012,
+      "show": "Deviate with Rolf Potts",
+      "lat": 36.12121,
+      "lon": -115.16207,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Star Trek: The Experience",
+      "type": "Landmark",
+      "note": "Former Las Vegas attraction referenced when discussing bygone city landmarks.",
+      "episodeId": "deviat-cfda9f1a60",
+      "timestampSec": 2278,
+      "show": "Deviate with Rolf Potts",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Summerlin",
+      "type": "Landmark",
+      "note": "Las Vegas residential neighborhood discussed in contrast to The Strip.",
+      "episodeId": "deviat-cfda9f1a60",
+      "timestampSec": 2898,
+      "show": "Deviate with Rolf Potts",
+      "lat": 36.19133,
+      "lon": -115.30189,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

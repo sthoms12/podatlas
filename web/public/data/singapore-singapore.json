@@ -1,0 +1,25 @@
+{
+  "id": "singapore-singapore",
+  "name": "Singapore",
+  "country": "Singapore",
+  "lat": 1.2897,
+  "lon": 103.8501,
+  "primaryCategory": "Culture",
+  "tagline": "Constantly-evolving maritime port city with 13th-century roots",
+  "episodes": [
+    {
+      "id": "cbc-id-8ae294e4f8",
+      "show": "CBC Ideas",
+      "title": "How port cities like Singapore shaped the world",
+      "category": "Culture",
+      "audioUrl": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_IDEAS_P/media/ideas/ideas-4GbvFOUp-20261204.mp3",
+      "durationSec": 3247,
+      "publishedAt": "2026-12-04",
+      "summary": "Listeners explore Singapore's role as a historic and evolving port city with maritime roots dating back to the 13th century, examining how ports serve as hubs of cultural, economic, political, and religious exchange.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": []
+}

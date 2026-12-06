@@ -1,0 +1,42 @@
+{
+  "id": "basrah-iraq",
+  "name": "Basrah",
+  "country": "Iraq",
+  "lat": 30.5085,
+  "lon": 47.7804,
+  "primaryCategory": "History",
+  "tagline": "Historic Ottoman Gulf port and commercial hub",
+  "episodes": [
+    {
+      "id": "ottoma-80a3322f40",
+      "show": "Ottoman History Podcast",
+      "title": "Capitalism and Belonging in Late Ottoman Iraq",
+      "category": "History",
+      "audioUrl": "https://feeds.soundcloud.com/stream/2437692624-ottoman-history-podcast-cole.mp3",
+      "durationSec": 0,
+      "publishedAt": "2026-11-13",
+      "summary": "This episode explores how turn-of-the-century Basra served as a pivotal Ottoman port where local elites used state instruments to harness resources and accumulate capital. History fans learn how cross-border family ventures in Basra connected Iraq, Kuwait, and Iran during the empire's final century.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "The Three Apples",
+      "author": "Unknown Author",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Basrah (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q7768944",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": []
+}
