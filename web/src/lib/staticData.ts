@@ -290,6 +290,7 @@ export function buildGlobalBooksLeaderboard(cities: CityData[]): GlobalBookEntry
       epShowById.set(ep.id, canonicalShowName(ep.show));
     }
     for (const book of city.books) {
+      if (book.source === 'wikidata') continue;
       const key =
         book.openLibraryKey?.trim().toLowerCase() ||
         book.isbn?.replace(/[^0-9Xx]/g, '').toLowerCase() ||

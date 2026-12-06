@@ -63,4 +63,37 @@ describe('buildGlobalBooksLeaderboard', () => {
     expect(books[0].uniqueShowCount).toBe(2);
     expect(books[1].title).toBe('The Last Day');
   });
+
+  it('excludes wikidata cold-start books from the podcast leaderboard', () => {
+    const withWikidata: CityData[] = [
+      ...MOCK_CITIES,
+      {
+        id: 'athens-greece',
+        name: 'Athens',
+        country: 'Greece',
+        lat: 37.98,
+        lon: 23.72,
+        primaryCategory: 'Travel',
+        tagline: 'Rebetiko and ruins.',
+        episodes: [],
+        books: [
+          {
+            title: 'Asterix at the Olympic Games',
+            author: 'René Goscinny',
+            source: 'wikidata',
+            episodeId: '',
+            show: '',
+            timestampSec: 0,
+            quote: 'Set in Athens (Wikidata narrative location).',
+            endorsement: 'casual_mention',
+            mentionedByShows: [],
+          },
+        ],
+        placesAndGear: [],
+      },
+    ];
+    const books = buildGlobalBooksLeaderboard(withWikidata);
+    expect(books).toHaveLength(2);
+    expect(books.map((b) => b.title)).not.toContain('Asterix at the Olympic Games');
+  });
 });
