@@ -163,6 +163,7 @@ jobs:
           podatlas-pipeline validate --output-dir ../web/public
 
       - name: Commit and push updated static data
+        id: commit
         if: ${{ inputs.dry_run != true }}
         run: |
           set -euo pipefail
@@ -172,12 +173,53 @@ jobs:
           git add web/public/
           if git diff --cached --quiet; then
             echo "No changes to web/public/ — skipping commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
           git commit -m "chore(data): automated PodAtlas refresh via GitHub Actions"
           git pull --rebase origin main
           git push origin main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Notify IndexNow of updated sitemap URLs
+        if: ${{ steps.commit.outputs.pushed == 'true' && inputs.dry_run != true }}
+        continue-on-error: true
+        run: |
+          python3 - << 'EOF'
+          import json, pathlib, re, urllib.request
+          import xml.etree.ElementTree as ET
+
+          public_dir = pathlib.Path("web/public")
+          key_files = [p for p in public_dir.glob("*.txt") if re.fullmatch(r"[0-9a-f]{32}", p.stem)]
+          if not key_files:
+              print("No IndexNow key file found in web/public/ — skipping.")
+              raise SystemExit(0)
+
+          key = key_files[0].read_text(encoding="utf-8").strip()
+          sitemap_path = public_dir / "sitemap.xml"
+          tree = ET.parse(sitemap_path)
+          ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [el.text.strip() for el in tree.getroot().findall("s:url/s:loc", ns) if el.text]
+          if not urls:
+              print("No URLs in sitemap.xml — skipping IndexNow.")
+              raise SystemExit(0)
+
+          payload = {
+              "host": "podatlas.app",
+              "key": key,
+              "keyLocation": f"https://podatlas.app/{key}.txt",
+              "urlList": urls,
+          }
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              print(f"IndexNow submitted {len(urls)} URLs -> HTTP {resp.status}")
+          EOF
 
       - name: Sync PodAtlas pipeline cache to Cloudflare R2
         if: ${{ success() && steps.r2.outputs.enabled == 'true' && inputs.dry_run != true }}
