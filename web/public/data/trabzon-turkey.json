@@ -32,6 +32,23 @@
       "source": "podcast"
     }
   ],
-  "books": [],
+  "books": [
+    {
+      "title": "Anabasis",
+      "author": "Xenophon",
+      "isbn": null,
+      "openLibraryKey": "/works/OL687015W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Trabzon (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q73112",
+      "source": "wikidata"
+    }
+  ],
   "placesAndGear": []
 }

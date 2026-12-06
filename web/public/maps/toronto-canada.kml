@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Toronto, Canada</name>
+    <description>The world in a city overlooking Lake Ontario</description>
+    <Placemark>
+      <name>Toronto Islands</name>
+      <description>[Landmark] Just a short ferry ride from downtown, offering beaches, leafy cycling paths, and skyline views. (The Travel Diaries @ 19:54)</description>
+      <Point>
+        <coordinates>-79.3943,43.62288,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>360 Restaurant</name>
+      <description>[Food] Toronto restaurant at the CN Tower highlighted in the destination recap. (The Travel Diaries @ 28:12)</description>
+      <Point>
+        <coordinates>-79.38706,43.64258,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ace Hotel</name>
+      <description>[Landmark] Toronto hotel highlighted in the destination recap. (The Travel Diaries @ 33:37)</description>
+      <Point>
+        <coordinates>-79.39805,43.64671,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Art Gallery of Ontario</name>
+      <description>[Landmark] Toronto art museum highlighted in the destination recap. (The Travel Diaries @ 29:46)</description>
+      <Point>
+        <coordinates>-79.39278,43.65361,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bar Vendetta</name>
+      <description>[Food] Toronto restaurant and wine bar highlighted in the destination recap. (The Travel Diaries @ 39:45)</description>
+      <Point>
+        <coordinates>-79.41325,43.65095,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Carousel Bakery</name>
+      <description>[Food] Toronto bakery highlighted in the destination recap. (The Travel Diaries @ 37:05)</description>
+      <Point>
+        <coordinates>-79.37182,43.64875,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Centre Island</name>
+      <description>[Landmark] Part of the Toronto Islands highlighted in the destination recap. (The Travel Diaries @ 37:57)</description>
+      <Point>
+        <coordinates>-79.3943,43.62288,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chinatown</name>
+      <description>[Landmark] Toronto neighbourhood highlighted in the destination recap. (The Travel Diaries @ 36:16)</description>
+      <Point>
+        <coordinates>-79.39803,43.65292,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>CN Tower</name>
+      <description>[Landmark] Iconic Toronto landmark highlighted in the destination recap. (The Travel Diaries @ 27:54)</description>
+      <Point>
+        <coordinates>-79.38709,43.64256,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Edulis</name>
+      <description>[Food] Toronto restaurant highlighted in the destination recap. (The Travel Diaries @ 34:14)</description>
+      <Point>
+        <coordinates>-79.40655,43.64197,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fairmont Royal York</name>
+      <description>[Landmark] Historic Toronto hotel highlighted in the destination recap. (The Travel Diaries @ 41:50)</description>
+      <Point>
+        <coordinates>-79.38136,43.64591,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Four Seasons Hotel</name>
+      <description>[Landmark] Toronto hotel highlighted in the destination recap. (The Travel Diaries @ 31:10)</description>
+      <Point>
+        <coordinates>-79.38986,43.67181,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>General Public</name>
+      <description>[Food] Toronto restaurant highlighted in the destination recap. (The Travel Diaries @ 40:08)</description>
+      <Point>
+        <coordinates>-79.43782,43.66957,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Khazana</name>
+      <description>[Food] Toronto restaurant highlighted in the destination recap. (The Travel Diaries @ 42:20)</description>
+      <Point>
+        <coordinates>-79.38025,43.65518,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>King West</name>
+      <description>[Landmark] Toronto neighbourhood highlighted in the destination recap. (The Travel Diaries @ 33:18)</description>
+      <Point>
+        <coordinates>-79.40267,43.64391,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Koreatown</name>
+      <description>[Landmark] Toronto neighbourhood highlighted in the destination recap. (The Travel Diaries @ 35:57)</description>
+      <Point>
+        <coordinates>-79.41842,43.66356,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lao Lao Bar</name>
+      <description>[Food] Toronto restaurant and bar highlighted in the destination recap. (The Travel Diaries @ 40:48)</description>
+      <Point>
+        <coordinates>-79.38568,43.66575,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Le Germain Hotel</name>
+      <description>[Landmark] Toronto hotel highlighted in the destination recap. (The Travel Diaries @ 32:52)</description>
+      <Point>
+        <coordinates>-79.39097,43.6458,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Little Italy</name>
+      <description>[Landmark] Toronto neighbourhood highlighted in the destination recap. (The Travel Diaries @ 35:35)</description>
+      <Point>
+        <coordinates>-79.41488,43.65521,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Little Jamaica</name>
+      <description>[Landmark] Toronto neighbourhood highlighted in the destination recap. (The Travel Diaries @ 35:10)</description>
+      <Point>
+        <coordinates>-79.44276,43.69728,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Muskoka</name>
+      <description>[Landmark] Ontario region highlighted in the destination recap. (The Travel Diaries @ 41:33)</description>
+      <Point>
+        <coordinates>-79.53302,43.59136,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Niagara Falls</name>
+      <description>[Landmark] Ontario destination highlighted in the destination recap. (The Travel Diaries @ 41:10)</description>
+      <Point>
+        <coordinates>-79.5929,43.68378,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ossington Avenue</name>
+      <description>[Landmark] Toronto street and neighbourhood highlighted in the destination recap. (The Travel Diaries @ 27:27)</description>
+      <Point>
+        <coordinates>-79.42776,43.66707,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Park Hyatt</name>
+      <description>[Landmark] Toronto hotel highlighted in the destination recap. (The Travel Diaries @ 31:39)</description>
+      <Point>
+        <coordinates>-79.39462,43.6692,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Patois</name>
+      <description>[Food] Toronto restaurant highlighted in the destination recap. (The Travel Diaries @ 40:32)</description>
+      <Point>
+        <coordinates>-79.40819,43.65198,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Queen West</name>
+      <description>[Landmark] Toronto neighbourhood highlighted in the destination recap. (The Travel Diaries @ 27:07)</description>
+      <Point>
+        <coordinates>-79.39636,43.64875,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rhum Corner</name>
+      <description>[Food] Toronto restaurant and bar highlighted in the destination recap. (The Travel Diaries @ 39:24)</description>
+      <Point>
+        <coordinates>-79.41319,43.65096,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ripley’s Aquarium of Canada</name>
+      <description>[Landmark] Toronto attraction highlighted in the destination recap. (The Travel Diaries @ 28:37)</description>
+      <Point>
+        <coordinates>-79.38613,43.64248,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Royal Ontario Museum</name>
+      <description>[Landmark] Toronto museum highlighted in the destination recap. (The Travel Diaries @ 29:15)</description>
+      <Point>
+        <coordinates>-79.3947,43.66766,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>St. Lawrence Market</name>
+      <description>[Food] Historic Toronto food market highlighted in the destination recap. (The Travel Diaries @ 36:36)</description>
+      <Point>
+        <coordinates>-79.37157,43.64874,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Drake Hotel</name>
+      <description>[Landmark] Toronto hotel highlighted in the destination recap. (The Travel Diaries @ 38:20)</description>
+      <Point>
+        <coordinates>-79.42452,43.64325,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Hazelton Hotel</name>
+      <description>[Landmark] Toronto hotel highlighted in the destination recap. (The Travel Diaries @ 31:59)</description>
+      <Point>
+        <coordinates>-79.39367,43.67089,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The St. Regis</name>
+      <description>[Landmark] Toronto hotel highlighted in the destination recap. (The Travel Diaries @ 32:28)</description>
+      <Point>
+        <coordinates>-79.38031,43.64977,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Trinity Bellwoods</name>
+      <description>[Landmark] Toronto neighbourhood and park highlighted in the destination recap. (The Travel Diaries @ 26:39)</description>
+      <Point>
+        <coordinates>-79.41529,43.65063,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>University of Toronto</name>
+      <description>[Landmark] Toronto campus and landmark highlighted in the destination recap. (The Travel Diaries @ 30:19)</description>
+      <Point>
+        <coordinates>-79.39682,43.66347,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Yorkville</name>
+      <description>[Landmark] Toronto neighbourhood highlighted in the destination recap. (The Travel Diaries @ 30:51)</description>
+      <Point>
+        <coordinates>-79.39017,43.67139,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

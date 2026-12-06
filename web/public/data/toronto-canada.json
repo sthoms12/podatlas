@@ -1,0 +1,1083 @@
+{
+  "id": "toronto-canada",
+  "name": "Toronto",
+  "country": "Canada",
+  "lat": 43.6533,
+  "lon": -79.3839,
+  "primaryCategory": "Travel",
+  "tagline": "The world in a city overlooking Lake Ontario",
+  "episodes": [
+    {
+      "id": "the-tr-5502b07c3a",
+      "show": "The Travel Diaries",
+      "title": "Totally Toronto - Destination Special with Paul Theroux and Caroline Aksich",
+      "category": "Travel",
+      "audioUrl": "https://sphinx.acast.com/p/acast/s/thetraveldiaries/e/6aeee9e57e8956b430b5890f/media.mp3",
+      "durationSec": 2805,
+      "publishedAt": "2026-11-10",
+      "summary": "Listeners get an insider's guide to Toronto's diverse neighbourhoods, standout restaurants, hotels, cultural landmarks, and the leafy Toronto Islands. Guests Caroline Aksich and Paul Theroux also reflect on how the city has evolved since the 1980s and the communities that shape its cultural identity.",
+      "mentions": [
+        {
+          "sec": 1194,
+          "type": "place",
+          "label": "Toronto Islands"
+        },
+        {
+          "sec": 1599,
+          "type": "place",
+          "label": "Trinity Bellwoods"
+        },
+        {
+          "sec": 1627,
+          "type": "place",
+          "label": "Queen West"
+        },
+        {
+          "sec": 1647,
+          "type": "place",
+          "label": "Ossington Avenue"
+        },
+        {
+          "sec": 1674,
+          "type": "place",
+          "label": "CN Tower"
+        },
+        {
+          "sec": 1692,
+          "type": "place",
+          "label": "360 Restaurant"
+        },
+        {
+          "sec": 1717,
+          "type": "place",
+          "label": "Ripley’s Aquarium of Canada"
+        },
+        {
+          "sec": 1755,
+          "type": "place",
+          "label": "Royal Ontario Museum"
+        },
+        {
+          "sec": 1786,
+          "type": "place",
+          "label": "Art Gallery of Ontario"
+        },
+        {
+          "sec": 1819,
+          "type": "place",
+          "label": "University of Toronto"
+        },
+        {
+          "sec": 1851,
+          "type": "place",
+          "label": "Yorkville"
+        },
+        {
+          "sec": 1870,
+          "type": "place",
+          "label": "Four Seasons Hotel"
+        },
+        {
+          "sec": 1899,
+          "type": "place",
+          "label": "Park Hyatt"
+        },
+        {
+          "sec": 1919,
+          "type": "place",
+          "label": "The Hazelton Hotel"
+        },
+        {
+          "sec": 1948,
+          "type": "place",
+          "label": "The St. Regis"
+        },
+        {
+          "sec": 1972,
+          "type": "place",
+          "label": "Le Germain Hotel"
+        },
+        {
+          "sec": 1998,
+          "type": "place",
+          "label": "King West"
+        },
+        {
+          "sec": 2017,
+          "type": "place",
+          "label": "Ace Hotel"
+        },
+        {
+          "sec": 2037,
+          "type": "place",
+          "label": "1 Hotel"
+        },
+        {
+          "sec": 2054,
+          "type": "place",
+          "label": "Edulis"
+        },
+        {
+          "sec": 2070,
+          "type": "place",
+          "label": "Yan Dining Room at Hong Shing"
+        },
+        {
+          "sec": 2110,
+          "type": "place",
+          "label": "Little Jamaica"
+        },
+        {
+          "sec": 2135,
+          "type": "place",
+          "label": "Little Italy"
+        },
+        {
+          "sec": 2157,
+          "type": "place",
+          "label": "Koreatown"
+        },
+        {
+          "sec": 2176,
+          "type": "place",
+          "label": "Chinatown"
+        },
+        {
+          "sec": 2196,
+          "type": "place",
+          "label": "St. Lawrence Market"
+        },
+        {
+          "sec": 2225,
+          "type": "place",
+          "label": "Carousel Bakery"
+        },
+        {
+          "sec": 2277,
+          "type": "place",
+          "label": "Centre Island"
+        },
+        {
+          "sec": 2300,
+          "type": "place",
+          "label": "The Drake Hotel"
+        },
+        {
+          "sec": 2326,
+          "type": "place",
+          "label": "Sky Yard at The Drake Hotel"
+        },
+        {
+          "sec": 2364,
+          "type": "place",
+          "label": "Rhum Corner"
+        },
+        {
+          "sec": 2385,
+          "type": "place",
+          "label": "Bar Vendetta"
+        },
+        {
+          "sec": 2408,
+          "type": "place",
+          "label": "General Public"
+        },
+        {
+          "sec": 2432,
+          "type": "place",
+          "label": "Patois"
+        },
+        {
+          "sec": 2448,
+          "type": "place",
+          "label": "Lao Lao Bar"
+        },
+        {
+          "sec": 2470,
+          "type": "place",
+          "label": "Niagara Falls"
+        },
+        {
+          "sec": 2493,
+          "type": "place",
+          "label": "Muskoka"
+        },
+        {
+          "sec": 2510,
+          "type": "place",
+          "label": "Fairmont Royal York"
+        },
+        {
+          "sec": 2540,
+          "type": "place",
+          "label": "Khazana"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Brown Girl in the Ring",
+      "author": "Nalo Hopkinson",
+      "isbn": null,
+      "openLibraryKey": "/works/OL477817W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Toronto (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3212402",
+      "source": "wikidata"
+    },
+    {
+      "title": "Last Night in Twisted River",
+      "author": "John Irving",
+      "isbn": null,
+      "openLibraryKey": "/works/OL27739169W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Toronto (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1821307",
+      "source": "wikidata"
+    },
+    {
+      "title": "Paying for It",
+      "author": "Chester Brown",
+      "isbn": null,
+      "openLibraryKey": "/works/OL24343964W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Toronto (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3560151",
+      "source": "wikidata"
+    },
+    {
+      "title": "Scott Pilgrim",
+      "author": "Bryan Lee O'Malley",
+      "isbn": null,
+      "openLibraryKey": "/works/OL17481869W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Toronto (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1199291",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Edible Woman",
+      "author": "Margaret Atwood",
+      "isbn": null,
+      "openLibraryKey": "/works/OL675696W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Toronto (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q7731579",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Toronto Islands",
+      "type": "Landmark",
+      "note": "Just a short ferry ride from downtown, offering beaches, leafy cycling paths, and skyline views.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1194,
+      "show": "The Travel Diaries",
+      "lat": 43.62288,
+      "lon": -79.3943,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "1 Hotel",
+      "type": "Landmark",
+      "note": "Toronto hotel highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2037,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "360 Restaurant",
+      "type": "Food",
+      "note": "Toronto restaurant at the CN Tower highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1692,
+      "show": "The Travel Diaries",
+      "lat": 43.64258,
+      "lon": -79.38706,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ace Hotel",
+      "type": "Landmark",
+      "note": "Toronto hotel highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2017,
+      "show": "The Travel Diaries",
+      "lat": 43.64671,
+      "lon": -79.39805,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Art Gallery of Ontario",
+      "type": "Landmark",
+      "note": "Toronto art museum highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1786,
+      "show": "The Travel Diaries",
+      "lat": 43.65361,
+      "lon": -79.39278,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bar Vendetta",
+      "type": "Food",
+      "note": "Toronto restaurant and wine bar highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2385,
+      "show": "The Travel Diaries",
+      "lat": 43.65095,
+      "lon": -79.41325,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Carousel Bakery",
+      "type": "Food",
+      "note": "Toronto bakery highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2225,
+      "show": "The Travel Diaries",
+      "lat": 43.64875,
+      "lon": -79.37182,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Centre Island",
+      "type": "Landmark",
+      "note": "Part of the Toronto Islands highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2277,
+      "show": "The Travel Diaries",
+      "lat": 43.62288,
+      "lon": -79.3943,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chinatown",
+      "type": "Landmark",
+      "note": "Toronto neighbourhood highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2176,
+      "show": "The Travel Diaries",
+      "lat": 43.65292,
+      "lon": -79.39803,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "CN Tower",
+      "type": "Landmark",
+      "note": "Iconic Toronto landmark highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1674,
+      "show": "The Travel Diaries",
+      "lat": 43.64256,
+      "lon": -79.38709,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Edulis",
+      "type": "Food",
+      "note": "Toronto restaurant highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2054,
+      "show": "The Travel Diaries",
+      "lat": 43.64197,
+      "lon": -79.40655,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fairmont Royal York",
+      "type": "Landmark",
+      "note": "Historic Toronto hotel highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2510,
+      "show": "The Travel Diaries",
+      "lat": 43.64591,
+      "lon": -79.38136,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Four Seasons Hotel",
+      "type": "Landmark",
+      "note": "Toronto hotel highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1870,
+      "show": "The Travel Diaries",
+      "lat": 43.67181,
+      "lon": -79.38986,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "General Public",
+      "type": "Food",
+      "note": "Toronto restaurant highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2408,
+      "show": "The Travel Diaries",
+      "lat": 43.66957,
+      "lon": -79.43782,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Khazana",
+      "type": "Food",
+      "note": "Toronto restaurant highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2540,
+      "show": "The Travel Diaries",
+      "lat": 43.65518,
+      "lon": -79.38025,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "King West",
+      "type": "Landmark",
+      "note": "Toronto neighbourhood highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1998,
+      "show": "The Travel Diaries",
+      "lat": 43.64391,
+      "lon": -79.40267,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Koreatown",
+      "type": "Landmark",
+      "note": "Toronto neighbourhood highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2157,
+      "show": "The Travel Diaries",
+      "lat": 43.66356,
+      "lon": -79.41842,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lao Lao Bar",
+      "type": "Food",
+      "note": "Toronto restaurant and bar highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2448,
+      "show": "The Travel Diaries",
+      "lat": 43.66575,
+      "lon": -79.38568,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Le Germain Hotel",
+      "type": "Landmark",
+      "note": "Toronto hotel highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1972,
+      "show": "The Travel Diaries",
+      "lat": 43.6458,
+      "lon": -79.39097,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Little Italy",
+      "type": "Landmark",
+      "note": "Toronto neighbourhood highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2135,
+      "show": "The Travel Diaries",
+      "lat": 43.65521,
+      "lon": -79.41488,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Little Jamaica",
+      "type": "Landmark",
+      "note": "Toronto neighbourhood highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2110,
+      "show": "The Travel Diaries",
+      "lat": 43.69728,
+      "lon": -79.44276,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Muskoka",
+      "type": "Landmark",
+      "note": "Ontario region highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2493,
+      "show": "The Travel Diaries",
+      "lat": 43.59136,
+      "lon": -79.53302,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Niagara Falls",
+      "type": "Landmark",
+      "note": "Ontario destination highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2470,
+      "show": "The Travel Diaries",
+      "lat": 43.68378,
+      "lon": -79.5929,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ossington Avenue",
+      "type": "Landmark",
+      "note": "Toronto street and neighbourhood highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1647,
+      "show": "The Travel Diaries",
+      "lat": 43.66707,
+      "lon": -79.42776,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Park Hyatt",
+      "type": "Landmark",
+      "note": "Toronto hotel highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1899,
+      "show": "The Travel Diaries",
+      "lat": 43.6692,
+      "lon": -79.39462,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Patois",
+      "type": "Food",
+      "note": "Toronto restaurant highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2432,
+      "show": "The Travel Diaries",
+      "lat": 43.65198,
+      "lon": -79.40819,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Queen West",
+      "type": "Landmark",
+      "note": "Toronto neighbourhood highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1627,
+      "show": "The Travel Diaries",
+      "lat": 43.64875,
+      "lon": -79.39636,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rhum Corner",
+      "type": "Food",
+      "note": "Toronto restaurant and bar highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2364,
+      "show": "The Travel Diaries",
+      "lat": 43.65096,
+      "lon": -79.41319,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ripley’s Aquarium of Canada",
+      "type": "Landmark",
+      "note": "Toronto attraction highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1717,
+      "show": "The Travel Diaries",
+      "lat": 43.64248,
+      "lon": -79.38613,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Royal Ontario Museum",
+      "type": "Landmark",
+      "note": "Toronto museum highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1755,
+      "show": "The Travel Diaries",
+      "lat": 43.66766,
+      "lon": -79.3947,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sky Yard at The Drake Hotel",
+      "type": "Food",
+      "note": "Rooftop bar and patio at The Drake Hotel highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2326,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St. Lawrence Market",
+      "type": "Food",
+      "note": "Historic Toronto food market highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2196,
+      "show": "The Travel Diaries",
+      "lat": 43.64874,
+      "lon": -79.37157,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Drake Hotel",
+      "type": "Landmark",
+      "note": "Toronto hotel highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2300,
+      "show": "The Travel Diaries",
+      "lat": 43.64325,
+      "lon": -79.42452,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Hazelton Hotel",
+      "type": "Landmark",
+      "note": "Toronto hotel highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1919,
+      "show": "The Travel Diaries",
+      "lat": 43.67089,
+      "lon": -79.39367,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The St. Regis",
+      "type": "Landmark",
+      "note": "Toronto hotel highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1948,
+      "show": "The Travel Diaries",
+      "lat": 43.64977,
+      "lon": -79.38031,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Trinity Bellwoods",
+      "type": "Landmark",
+      "note": "Toronto neighbourhood and park highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1599,
+      "show": "The Travel Diaries",
+      "lat": 43.65063,
+      "lon": -79.41529,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "University of Toronto",
+      "type": "Landmark",
+      "note": "Toronto campus and landmark highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1819,
+      "show": "The Travel Diaries",
+      "lat": 43.66347,
+      "lon": -79.39682,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Yan Dining Room at Hong Shing",
+      "type": "Food",
+      "note": "Toronto dining spot highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 2070,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Yorkville",
+      "type": "Landmark",
+      "note": "Toronto neighbourhood highlighted in the destination recap.",
+      "episodeId": "the-tr-5502b07c3a",
+      "timestampSec": 1851,
+      "show": "The Travel Diaries",
+      "lat": 43.67139,
+      "lon": -79.39017,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

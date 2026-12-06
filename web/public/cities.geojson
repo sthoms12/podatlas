@@ -204,7 +204,7 @@
           "History"
         ],
         "episodeCount": 2,
-        "bookCount": 0,
+        "bookCount": 1,
         "placeCount": 0
       }
     },
@@ -558,6 +558,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3839,
+          43.6533
+        ]
+      },
+      "properties": {
+        "id": "toronto-canada",
+        "name": "Toronto",
+        "country": "Canada",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 39
       }
     },
     {

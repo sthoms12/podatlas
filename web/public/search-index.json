@@ -141,6 +141,28 @@
   },
   {
     "kind": "City",
+    "title": "Basrah, Iraq",
+    "subtitle": "1 episodes · 1 books · 0 places",
+    "cityId": "basrah-iraq",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Capitalism and Belonging in Late Ottoman Iraq",
+    "subtitle": "Ottoman History Podcast · Basrah",
+    "cityId": "basrah-iraq",
+    "tab": "episodes",
+    "episodeId": "ottoma-80a3322f40"
+  },
+  {
+    "kind": "Book",
+    "title": "The Three Apples",
+    "subtitle": "Set in Basrah · Unknown Author",
+    "cityId": "basrah-iraq",
+    "tab": "books"
+  },
+  {
+    "kind": "City",
     "title": "Cusco, Peru",
     "subtitle": "1 episodes · 2 books · 2 places",
     "cityId": "cusco-peru",
@@ -189,6 +211,89 @@
     "tab": "places",
     "episodeId": "cu-1",
     "timestampSec": 3120
+  },
+  {
+    "kind": "City",
+    "title": "Dublin, Ireland",
+    "subtitle": "1 episodes · 5 books · 1 places",
+    "cityId": "dublin-ireland",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Dublin of Magill Magazine: From Merrion Row to the Ballymun Towers",
+    "subtitle": "Three Castles Burning · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "episodes",
+    "episodeId": "three--10af71d38d"
+  },
+  {
+    "kind": "Book",
+    "title": "A Portrait of the Artist as a Young Man",
+    "subtitle": "Set in Dublin · James Joyce",
+    "cityId": "dublin-ireland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Exiles",
+    "subtitle": "Set in Dublin · James Joyce",
+    "cityId": "dublin-ireland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Juno and the Paycock",
+    "subtitle": "Set in Dublin · Seán O'Casey",
+    "cityId": "dublin-ireland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Informer",
+    "subtitle": "Set in Dublin · Liam O'Flaherty",
+    "cityId": "dublin-ireland",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Ulysses",
+    "subtitle": "Set in Dublin · James Joyce",
+    "cityId": "dublin-ireland",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ballymun",
+    "subtitle": "Dublin · Dublin area and site of the Ballymun housing project, highlighte",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--10af71d38d",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
+    "title": "Durham, USA",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "durham-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Cookie Wishes and Cinnamon Bun Dreams: Chris McLaurin's Lutra Cafe (Durham, NC)",
+    "subtitle": "The Southern Fork · Durham",
+    "cityId": "durham-usa",
+    "tab": "episodes",
+    "episodeId": "the-so-3ff3e2de76"
+  },
+  {
+    "kind": "Food",
+    "title": "Lutra Cafe and Bakery",
+    "subtitle": "Durham · Independent Durham cafe and bakery known for its nostalgic orang",
+    "cityId": "durham-usa",
+    "tab": "places",
+    "episodeId": "the-so-3ff3e2de76",
+    "timestampSec": 0
   },
   {
     "kind": "City",
@@ -522,6 +627,171 @@
     "tab": "places",
     "episodeId": "ky-2",
     "timestampSec": 2410
+  },
+  {
+    "kind": "City",
+    "title": "Las Vegas, USA",
+    "subtitle": "1 episodes · 6 books · 6 places",
+    "cityId": "las-vegas-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Sense of place in cinema: Las Vegas Never Plays Itself, with Tod Goldberg",
+    "subtitle": "Deviate with Rolf Potts · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "episodes",
+    "episodeId": "deviat-cfda9f1a60"
+  },
+  {
+    "kind": "Book",
+    "title": "Beautiful Children",
+    "subtitle": "Charles Bock · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 3172
+  },
+  {
+    "kind": "Book",
+    "title": "Class: A Guide Through the American Status System",
+    "subtitle": "Paul Fussell · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 2563
+  },
+  {
+    "kind": "Book",
+    "title": "Dragonfish",
+    "subtitle": "Vu Tran · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 3137
+  },
+  {
+    "kind": "Book",
+    "title": "Gangsterland",
+    "subtitle": "Tod Goldberg · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 1400
+  },
+  {
+    "kind": "Book",
+    "title": "Souvenir",
+    "subtitle": "Rolf Potts · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 1794
+  },
+  {
+    "kind": "Book",
+    "title": "The Stand",
+    "subtitle": "Stephen King · Las Vegas",
+    "cityId": "las-vegas-usa",
+    "tab": "books",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 3097
+  },
+  {
+    "kind": "Landmark",
+    "title": "Las Vegas Chinatown",
+    "subtitle": "Las Vegas · District in Las Vegas noted beyond the standard Strip tropes.",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 2149
+  },
+  {
+    "kind": "Landmark",
+    "title": "Las Vegas Strip",
+    "subtitle": "Las Vegas · Famous tourist gambling corridor often depicted in cinema at the",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 1884
+  },
+  {
+    "kind": "Landmark",
+    "title": "Naked City",
+    "subtitle": "Las Vegas · Las Vegas neighborhood mentioned outside the typical tourist nar",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 2856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Sphere",
+    "subtitle": "Las Vegas · Entertainment venue representing the modern evolution of Las Veg",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 3012
+  },
+  {
+    "kind": "Landmark",
+    "title": "Star Trek: The Experience",
+    "subtitle": "Las Vegas · Former Las Vegas attraction referenced when discussing bygone ci",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 2278
+  },
+  {
+    "kind": "Landmark",
+    "title": "Summerlin",
+    "subtitle": "Las Vegas · Las Vegas residential neighborhood discussed in contrast to The ",
+    "cityId": "las-vegas-usa",
+    "tab": "places",
+    "episodeId": "deviat-cfda9f1a60",
+    "timestampSec": 2898
+  },
+  {
+    "kind": "City",
+    "title": "Liberec, Czechia",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "liberec-czechia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Taste of Prague Podcast, Ep. 118, o našem výletu do Paříže a o stavu pohostinství v Čechách",
+    "subtitle": "Taste of Prague Podcast · Liberec",
+    "cityId": "liberec-czechia",
+    "tab": "episodes",
+    "episodeId": "taste--b7e5086c4d"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Karlštejn",
+    "subtitle": "Liberec · Czech castle and town visited on a day trip.",
+    "cityId": "liberec-czechia",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 2716
+  },
+  {
+    "kind": "Food",
+    "title": "Lami",
+    "subtitle": "Liberec · Restaurant visited by the hosts for lunch.",
+    "cityId": "liberec-czechia",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 1941
+  },
+  {
+    "kind": "Food",
+    "title": "Oda",
+    "subtitle": "Liberec · Restaurant visited by the hosts for dinner.",
+    "cityId": "liberec-czechia",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 1738
   },
   {
     "kind": "City",
@@ -870,6 +1140,74 @@
   },
   {
     "kind": "City",
+    "title": "Montréal, Canada",
+    "subtitle": "1 episodes · 5 books · 2 places",
+    "cityId": "montreal-canada",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "LONELY PLANET: Winterapy in Québec: Igloofest, Ice Hotel and the Best Winter Adventures on Earth",
+    "subtitle": "Armchair Explorer · Montréal",
+    "cityId": "montreal-canada",
+    "tab": "episodes",
+    "episodeId": "armcha-a844b9e29a"
+  },
+  {
+    "kind": "Book",
+    "title": "After",
+    "subtitle": "Set in Montréal · Francis Chalifour",
+    "cityId": "montreal-canada",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Bones to Ashes",
+    "subtitle": "Set in Montréal · Kathy Reichs",
+    "cityId": "montreal-canada",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Fatal Voyage",
+    "subtitle": "Set in Montréal · Kathy Reichs",
+    "cityId": "montreal-canada",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Les Aurores montréales",
+    "subtitle": "Set in Montréal · Monique Proulx",
+    "cityId": "montreal-canada",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Apprenticeship of Duddy Kravitz",
+    "subtitle": "Set in Montréal · Mordecai Richler",
+    "cityId": "montreal-canada",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hôtel de Glace",
+    "subtitle": "Montréal · Bucket-list hotel near Québec City sculpted entirely from ice an",
+    "cityId": "montreal-canada",
+    "tab": "places",
+    "episodeId": "armcha-a844b9e29a",
+    "timestampSec": 962
+  },
+  {
+    "kind": "Landmark",
+    "title": "Igloofest",
+    "subtitle": "Montréal · Outdoor winter music festival in Montréal where thousands of att",
+    "cityId": "montreal-canada",
+    "tab": "places",
+    "episodeId": "armcha-a844b9e29a",
+    "timestampSec": 461
+  },
+  {
+    "kind": "City",
     "title": "New Orleans, USA",
     "subtitle": "2 episodes · 6 books · 2 places",
     "cityId": "new-orleans-usa",
@@ -957,6 +1295,101 @@
   },
   {
     "kind": "City",
+    "title": "New York City, USA",
+    "subtitle": "1 episodes · 5 books · 5 places",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "#497 Seltzer and Egg Creams: A Nostalgic New York Story",
+    "subtitle": "The Bowery Boys · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "the-bo-79f372f558"
+  },
+  {
+    "kind": "Book",
+    "title": "Around the World in Eighty Days",
+    "subtitle": "Set in New York City · Jules Verne",
+    "cityId": "new-york-city-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Little Women",
+    "subtitle": "Set in New York City · Louisa May Alcott",
+    "cityId": "new-york-city-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Catcher in the Rye",
+    "subtitle": "Set in New York City · J. D. Salinger",
+    "cityId": "new-york-city-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Great Gatsby",
+    "subtitle": "Set in New York City · F. Scott Fitzgerald",
+    "cityId": "new-york-city-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Twenty Thousand Leagues Under the Sea",
+    "subtitle": "Set in New York City · Jules Verne",
+    "cityId": "new-york-city-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Food",
+    "title": "Brooklyn Farmacy",
+    "subtitle": "New York City · Restored historic pharmacy and dessert shop serving award-winnin",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-79f372f558",
+    "timestampSec": 3301
+  },
+  {
+    "kind": "Food",
+    "title": "The Brooklyn Seltzer Boys",
+    "subtitle": "New York City · Legacy seltzer business dating back to the 1950s that bottles Ne",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-79f372f558",
+    "timestampSec": 1852
+  },
+  {
+    "kind": "Landmark",
+    "title": "Carroll Gardens",
+    "subtitle": "New York City · Brooklyn neighborhood visited for classic soda fountain treats.",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-79f372f558",
+    "timestampSec": 3301
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cypress Hills",
+    "subtitle": "New York City · Brooklyn neighborhood home to The Brooklyn Seltzer Boys factory.",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-79f372f558",
+    "timestampSec": 1852
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lower East Side",
+    "subtitle": "New York City · Historic neighborhood where seltzer delivery men once served the",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-79f372f558",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
     "title": "Olinda, Brazil",
     "subtitle": "1 episodes · 0 books · 6 places",
     "cityId": "olinda-brazil",
@@ -1023,6 +1456,83 @@
     "tab": "places",
     "episodeId": "unpack-4d3031293a",
     "timestampSec": 484
+  },
+  {
+    "kind": "City",
+    "title": "Paris, France",
+    "subtitle": "1 episodes · 5 books · 3 places",
+    "cityId": "paris-france",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Taste of Prague Podcast, Ep. 118, o našem výletu do Paříže a o stavu pohostinství v Čechách",
+    "subtitle": "Taste of Prague Podcast · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "taste--b7e5086c4d"
+  },
+  {
+    "kind": "Book",
+    "title": "Les Misérables",
+    "subtitle": "Set in Paris · Victor Hugo",
+    "cityId": "paris-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Count of Monte Cristo",
+    "subtitle": "Set in Paris · Alexandre Dumas",
+    "cityId": "paris-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Da Vinci Code",
+    "subtitle": "Set in Paris · Dan Brown",
+    "cityId": "paris-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Hunchback of Notre Dame",
+    "subtitle": "Set in Paris · Victor Hugo",
+    "cityId": "paris-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Three Musketeers",
+    "subtitle": "Set in Paris · Alexandre Dumas",
+    "cityId": "paris-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Karlštejn",
+    "subtitle": "Paris · Czech castle and town visited on a day trip.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 2716
+  },
+  {
+    "kind": "Food",
+    "title": "Lami",
+    "subtitle": "Paris · Restaurant visited by the hosts for lunch.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 1941
+  },
+  {
+    "kind": "Food",
+    "title": "Oda",
+    "subtitle": "Paris · Restaurant visited by the hosts for dinner.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "taste--b7e5086c4d",
+    "timestampSec": 1738
   },
   {
     "kind": "City",
@@ -1283,8 +1793,23 @@
   },
   {
     "kind": "City",
+    "title": "Singapore, Singapore",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "singapore-singapore",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "How port cities like Singapore shaped the world",
+    "subtitle": "CBC Ideas · Singapore",
+    "cityId": "singapore-singapore",
+    "tab": "episodes",
+    "episodeId": "cbc-id-8ae294e4f8"
+  },
+  {
+    "kind": "City",
     "title": "Trabzon, Turkey",
-    "subtitle": "2 episodes · 0 books · 0 places",
+    "subtitle": "2 episodes · 1 books · 0 places",
     "cityId": "trabzon-turkey",
     "tab": "episodes"
   },
@@ -1303,6 +1828,13 @@
     "cityId": "trabzon-turkey",
     "tab": "episodes",
     "episodeId": "histor-784841da38"
+  },
+  {
+    "kind": "Book",
+    "title": "Anabasis",
+    "subtitle": "Set in Trabzon · Xenophon",
+    "cityId": "trabzon-turkey",
+    "tab": "books"
   },
   {
     "kind": "City",
@@ -1328,527 +1860,403 @@
   },
   {
     "kind": "City",
-    "title": "Montréal, Canada",
-    "subtitle": "1 episodes · 5 books · 2 places",
-    "cityId": "montreal-canada",
+    "title": "Toronto, Canada",
+    "subtitle": "1 episodes · 5 books · 39 places",
+    "cityId": "toronto-canada",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "LONELY PLANET: Winterapy in Québec: Igloofest, Ice Hotel and the Best Winter Adventures on Earth",
-    "subtitle": "Armchair Explorer · Montréal",
-    "cityId": "montreal-canada",
+    "title": "Totally Toronto - Destination Special with Paul Theroux and Caroline Aksich",
+    "subtitle": "The Travel Diaries · Toronto",
+    "cityId": "toronto-canada",
     "tab": "episodes",
-    "episodeId": "armcha-a844b9e29a"
+    "episodeId": "the-tr-5502b07c3a"
   },
   {
     "kind": "Book",
-    "title": "After",
-    "subtitle": "Set in Montréal · Francis Chalifour",
-    "cityId": "montreal-canada",
+    "title": "Brown Girl in the Ring",
+    "subtitle": "Set in Toronto · Nalo Hopkinson",
+    "cityId": "toronto-canada",
     "tab": "books"
   },
   {
     "kind": "Book",
-    "title": "Bones to Ashes",
-    "subtitle": "Set in Montréal · Kathy Reichs",
-    "cityId": "montreal-canada",
+    "title": "Last Night in Twisted River",
+    "subtitle": "Set in Toronto · John Irving",
+    "cityId": "toronto-canada",
     "tab": "books"
   },
   {
     "kind": "Book",
-    "title": "Fatal Voyage",
-    "subtitle": "Set in Montréal · Kathy Reichs",
-    "cityId": "montreal-canada",
+    "title": "Paying for It",
+    "subtitle": "Set in Toronto · Chester Brown",
+    "cityId": "toronto-canada",
     "tab": "books"
   },
   {
     "kind": "Book",
-    "title": "Les Aurores montréales",
-    "subtitle": "Set in Montréal · Monique Proulx",
-    "cityId": "montreal-canada",
+    "title": "Scott Pilgrim",
+    "subtitle": "Set in Toronto · Bryan Lee O'Malley",
+    "cityId": "toronto-canada",
     "tab": "books"
   },
   {
     "kind": "Book",
-    "title": "The Apprenticeship of Duddy Kravitz",
-    "subtitle": "Set in Montréal · Mordecai Richler",
-    "cityId": "montreal-canada",
-    "tab": "books"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Hôtel de Glace",
-    "subtitle": "Montréal · Bucket-list hotel near Québec City sculpted entirely from ice an",
-    "cityId": "montreal-canada",
-    "tab": "places",
-    "episodeId": "armcha-a844b9e29a",
-    "timestampSec": 962
-  },
-  {
-    "kind": "Landmark",
-    "title": "Igloofest",
-    "subtitle": "Montréal · Outdoor winter music festival in Montréal where thousands of att",
-    "cityId": "montreal-canada",
-    "tab": "places",
-    "episodeId": "armcha-a844b9e29a",
-    "timestampSec": 461
-  },
-  {
-    "kind": "City",
-    "title": "Singapore, Singapore",
-    "subtitle": "1 episodes · 0 books · 0 places",
-    "cityId": "singapore-singapore",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "How port cities like Singapore shaped the world",
-    "subtitle": "CBC Ideas · Singapore",
-    "cityId": "singapore-singapore",
-    "tab": "episodes",
-    "episodeId": "cbc-id-8ae294e4f8"
-  },
-  {
-    "kind": "City",
-    "title": "Las Vegas, USA",
-    "subtitle": "1 episodes · 6 books · 6 places",
-    "cityId": "las-vegas-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Sense of place in cinema: Las Vegas Never Plays Itself, with Tod Goldberg",
-    "subtitle": "Deviate with Rolf Potts · Las Vegas",
-    "cityId": "las-vegas-usa",
-    "tab": "episodes",
-    "episodeId": "deviat-cfda9f1a60"
-  },
-  {
-    "kind": "Book",
-    "title": "Beautiful Children",
-    "subtitle": "Charles Bock · Las Vegas",
-    "cityId": "las-vegas-usa",
-    "tab": "books",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 3172
-  },
-  {
-    "kind": "Book",
-    "title": "Class: A Guide Through the American Status System",
-    "subtitle": "Paul Fussell · Las Vegas",
-    "cityId": "las-vegas-usa",
-    "tab": "books",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 2563
-  },
-  {
-    "kind": "Book",
-    "title": "Dragonfish",
-    "subtitle": "Vu Tran · Las Vegas",
-    "cityId": "las-vegas-usa",
-    "tab": "books",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 3137
-  },
-  {
-    "kind": "Book",
-    "title": "Gangsterland",
-    "subtitle": "Tod Goldberg · Las Vegas",
-    "cityId": "las-vegas-usa",
-    "tab": "books",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 1400
-  },
-  {
-    "kind": "Book",
-    "title": "Souvenir",
-    "subtitle": "Rolf Potts · Las Vegas",
-    "cityId": "las-vegas-usa",
-    "tab": "books",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 1794
-  },
-  {
-    "kind": "Book",
-    "title": "The Stand",
-    "subtitle": "Stephen King · Las Vegas",
-    "cityId": "las-vegas-usa",
-    "tab": "books",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 3097
-  },
-  {
-    "kind": "Landmark",
-    "title": "Las Vegas Chinatown",
-    "subtitle": "Las Vegas · District in Las Vegas noted beyond the standard Strip tropes.",
-    "cityId": "las-vegas-usa",
-    "tab": "places",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 2149
-  },
-  {
-    "kind": "Landmark",
-    "title": "Las Vegas Strip",
-    "subtitle": "Las Vegas · Famous tourist gambling corridor often depicted in cinema at the",
-    "cityId": "las-vegas-usa",
-    "tab": "places",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 1884
-  },
-  {
-    "kind": "Landmark",
-    "title": "Naked City",
-    "subtitle": "Las Vegas · Las Vegas neighborhood mentioned outside the typical tourist nar",
-    "cityId": "las-vegas-usa",
-    "tab": "places",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 2856
-  },
-  {
-    "kind": "Landmark",
-    "title": "Sphere",
-    "subtitle": "Las Vegas · Entertainment venue representing the modern evolution of Las Veg",
-    "cityId": "las-vegas-usa",
-    "tab": "places",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 3012
-  },
-  {
-    "kind": "Landmark",
-    "title": "Star Trek: The Experience",
-    "subtitle": "Las Vegas · Former Las Vegas attraction referenced when discussing bygone ci",
-    "cityId": "las-vegas-usa",
-    "tab": "places",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 2278
-  },
-  {
-    "kind": "Landmark",
-    "title": "Summerlin",
-    "subtitle": "Las Vegas · Las Vegas residential neighborhood discussed in contrast to The ",
-    "cityId": "las-vegas-usa",
-    "tab": "places",
-    "episodeId": "deviat-cfda9f1a60",
-    "timestampSec": 2898
-  },
-  {
-    "kind": "City",
-    "title": "Basrah, Iraq",
-    "subtitle": "1 episodes · 1 books · 0 places",
-    "cityId": "basrah-iraq",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Capitalism and Belonging in Late Ottoman Iraq",
-    "subtitle": "Ottoman History Podcast · Basrah",
-    "cityId": "basrah-iraq",
-    "tab": "episodes",
-    "episodeId": "ottoma-80a3322f40"
-  },
-  {
-    "kind": "Book",
-    "title": "The Three Apples",
-    "subtitle": "Set in Basrah · Unknown Author",
-    "cityId": "basrah-iraq",
-    "tab": "books"
-  },
-  {
-    "kind": "City",
-    "title": "Paris, France",
-    "subtitle": "1 episodes · 5 books · 3 places",
-    "cityId": "paris-france",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Taste of Prague Podcast, Ep. 118, o našem výletu do Paříže a o stavu pohostinství v Čechách",
-    "subtitle": "Taste of Prague Podcast · Paris",
-    "cityId": "paris-france",
-    "tab": "episodes",
-    "episodeId": "taste--b7e5086c4d"
-  },
-  {
-    "kind": "Book",
-    "title": "Les Misérables",
-    "subtitle": "Set in Paris · Victor Hugo",
-    "cityId": "paris-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Count of Monte Cristo",
-    "subtitle": "Set in Paris · Alexandre Dumas",
-    "cityId": "paris-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Da Vinci Code",
-    "subtitle": "Set in Paris · Dan Brown",
-    "cityId": "paris-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Hunchback of Notre Dame",
-    "subtitle": "Set in Paris · Victor Hugo",
-    "cityId": "paris-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Three Musketeers",
-    "subtitle": "Set in Paris · Alexandre Dumas",
-    "cityId": "paris-france",
+    "title": "The Edible Woman",
+    "subtitle": "Set in Toronto · Margaret Atwood",
+    "cityId": "toronto-canada",
     "tab": "books"
   },
   {
     "kind": "Landmark",
-    "title": "Karlštejn",
-    "subtitle": "Paris · Czech castle and town visited on a day trip.",
-    "cityId": "paris-france",
+    "title": "Toronto Islands",
+    "subtitle": "Toronto · Just a short ferry ride from downtown, offering beaches, leafy c",
+    "cityId": "toronto-canada",
     "tab": "places",
-    "episodeId": "taste--b7e5086c4d",
-    "timestampSec": 2716
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1194
+  },
+  {
+    "kind": "Landmark",
+    "title": "1 Hotel",
+    "subtitle": "Toronto · Toronto hotel highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2037
   },
   {
     "kind": "Food",
-    "title": "Lami",
-    "subtitle": "Paris · Restaurant visited by the hosts for lunch.",
-    "cityId": "paris-france",
+    "title": "360 Restaurant",
+    "subtitle": "Toronto · Toronto restaurant at the CN Tower highlighted in the destinatio",
+    "cityId": "toronto-canada",
     "tab": "places",
-    "episodeId": "taste--b7e5086c4d",
-    "timestampSec": 1941
-  },
-  {
-    "kind": "Food",
-    "title": "Oda",
-    "subtitle": "Paris · Restaurant visited by the hosts for dinner.",
-    "cityId": "paris-france",
-    "tab": "places",
-    "episodeId": "taste--b7e5086c4d",
-    "timestampSec": 1738
-  },
-  {
-    "kind": "City",
-    "title": "Liberec, Czechia",
-    "subtitle": "1 episodes · 0 books · 3 places",
-    "cityId": "liberec-czechia",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Taste of Prague Podcast, Ep. 118, o našem výletu do Paříže a o stavu pohostinství v Čechách",
-    "subtitle": "Taste of Prague Podcast · Liberec",
-    "cityId": "liberec-czechia",
-    "tab": "episodes",
-    "episodeId": "taste--b7e5086c4d"
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1692
   },
   {
     "kind": "Landmark",
-    "title": "Karlštejn",
-    "subtitle": "Liberec · Czech castle and town visited on a day trip.",
-    "cityId": "liberec-czechia",
+    "title": "Ace Hotel",
+    "subtitle": "Toronto · Toronto hotel highlighted in the destination recap.",
+    "cityId": "toronto-canada",
     "tab": "places",
-    "episodeId": "taste--b7e5086c4d",
-    "timestampSec": 2716
-  },
-  {
-    "kind": "Food",
-    "title": "Lami",
-    "subtitle": "Liberec · Restaurant visited by the hosts for lunch.",
-    "cityId": "liberec-czechia",
-    "tab": "places",
-    "episodeId": "taste--b7e5086c4d",
-    "timestampSec": 1941
-  },
-  {
-    "kind": "Food",
-    "title": "Oda",
-    "subtitle": "Liberec · Restaurant visited by the hosts for dinner.",
-    "cityId": "liberec-czechia",
-    "tab": "places",
-    "episodeId": "taste--b7e5086c4d",
-    "timestampSec": 1738
-  },
-  {
-    "kind": "City",
-    "title": "New York City, USA",
-    "subtitle": "1 episodes · 5 books · 5 places",
-    "cityId": "new-york-city-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "#497 Seltzer and Egg Creams: A Nostalgic New York Story",
-    "subtitle": "The Bowery Boys · New York City",
-    "cityId": "new-york-city-usa",
-    "tab": "episodes",
-    "episodeId": "the-bo-79f372f558"
-  },
-  {
-    "kind": "Book",
-    "title": "Around the World in Eighty Days",
-    "subtitle": "Set in New York City · Jules Verne",
-    "cityId": "new-york-city-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Little Women",
-    "subtitle": "Set in New York City · Louisa May Alcott",
-    "cityId": "new-york-city-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Catcher in the Rye",
-    "subtitle": "Set in New York City · J. D. Salinger",
-    "cityId": "new-york-city-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Great Gatsby",
-    "subtitle": "Set in New York City · F. Scott Fitzgerald",
-    "cityId": "new-york-city-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Twenty Thousand Leagues Under the Sea",
-    "subtitle": "Set in New York City · Jules Verne",
-    "cityId": "new-york-city-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Food",
-    "title": "Brooklyn Farmacy",
-    "subtitle": "New York City · Restored historic pharmacy and dessert shop serving award-winnin",
-    "cityId": "new-york-city-usa",
-    "tab": "places",
-    "episodeId": "the-bo-79f372f558",
-    "timestampSec": 3301
-  },
-  {
-    "kind": "Food",
-    "title": "The Brooklyn Seltzer Boys",
-    "subtitle": "New York City · Legacy seltzer business dating back to the 1950s that bottles Ne",
-    "cityId": "new-york-city-usa",
-    "tab": "places",
-    "episodeId": "the-bo-79f372f558",
-    "timestampSec": 1852
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2017
   },
   {
     "kind": "Landmark",
-    "title": "Carroll Gardens",
-    "subtitle": "New York City · Brooklyn neighborhood visited for classic soda fountain treats.",
-    "cityId": "new-york-city-usa",
+    "title": "Art Gallery of Ontario",
+    "subtitle": "Toronto · Toronto art museum highlighted in the destination recap.",
+    "cityId": "toronto-canada",
     "tab": "places",
-    "episodeId": "the-bo-79f372f558",
-    "timestampSec": 3301
-  },
-  {
-    "kind": "Landmark",
-    "title": "Cypress Hills",
-    "subtitle": "New York City · Brooklyn neighborhood home to The Brooklyn Seltzer Boys factory.",
-    "cityId": "new-york-city-usa",
-    "tab": "places",
-    "episodeId": "the-bo-79f372f558",
-    "timestampSec": 1852
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lower East Side",
-    "subtitle": "New York City · Historic neighborhood where seltzer delivery men once served the",
-    "cityId": "new-york-city-usa",
-    "tab": "places",
-    "episodeId": "the-bo-79f372f558",
-    "timestampSec": 0
-  },
-  {
-    "kind": "City",
-    "title": "Durham, USA",
-    "subtitle": "1 episodes · 0 books · 1 places",
-    "cityId": "durham-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Cookie Wishes and Cinnamon Bun Dreams: Chris McLaurin's Lutra Cafe (Durham, NC)",
-    "subtitle": "The Southern Fork · Durham",
-    "cityId": "durham-usa",
-    "tab": "episodes",
-    "episodeId": "the-so-3ff3e2de76"
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1786
   },
   {
     "kind": "Food",
-    "title": "Lutra Cafe and Bakery",
-    "subtitle": "Durham · Independent Durham cafe and bakery known for its nostalgic orang",
-    "cityId": "durham-usa",
+    "title": "Bar Vendetta",
+    "subtitle": "Toronto · Toronto restaurant and wine bar highlighted in the destination r",
+    "cityId": "toronto-canada",
     "tab": "places",
-    "episodeId": "the-so-3ff3e2de76",
-    "timestampSec": 0
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2385
   },
   {
-    "kind": "City",
-    "title": "Dublin, Ireland",
-    "subtitle": "1 episodes · 5 books · 1 places",
-    "cityId": "dublin-ireland",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "The Dublin of Magill Magazine: From Merrion Row to the Ballymun Towers",
-    "subtitle": "Three Castles Burning · Dublin",
-    "cityId": "dublin-ireland",
-    "tab": "episodes",
-    "episodeId": "three--10af71d38d"
-  },
-  {
-    "kind": "Book",
-    "title": "A Portrait of the Artist as a Young Man",
-    "subtitle": "Set in Dublin · James Joyce",
-    "cityId": "dublin-ireland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Exiles",
-    "subtitle": "Set in Dublin · James Joyce",
-    "cityId": "dublin-ireland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Juno and the Paycock",
-    "subtitle": "Set in Dublin · Seán O'Casey",
-    "cityId": "dublin-ireland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Informer",
-    "subtitle": "Set in Dublin · Liam O'Flaherty",
-    "cityId": "dublin-ireland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Ulysses",
-    "subtitle": "Set in Dublin · James Joyce",
-    "cityId": "dublin-ireland",
-    "tab": "books"
+    "kind": "Food",
+    "title": "Carousel Bakery",
+    "subtitle": "Toronto · Toronto bakery highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2225
   },
   {
     "kind": "Landmark",
-    "title": "Ballymun",
-    "subtitle": "Dublin · Dublin area and site of the Ballymun housing project, highlighte",
-    "cityId": "dublin-ireland",
+    "title": "Centre Island",
+    "subtitle": "Toronto · Part of the Toronto Islands highlighted in the destination recap",
+    "cityId": "toronto-canada",
     "tab": "places",
-    "episodeId": "three--10af71d38d",
-    "timestampSec": 0
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2277
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chinatown",
+    "subtitle": "Toronto · Toronto neighbourhood highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2176
+  },
+  {
+    "kind": "Landmark",
+    "title": "CN Tower",
+    "subtitle": "Toronto · Iconic Toronto landmark highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1674
+  },
+  {
+    "kind": "Food",
+    "title": "Edulis",
+    "subtitle": "Toronto · Toronto restaurant highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2054
+  },
+  {
+    "kind": "Landmark",
+    "title": "Fairmont Royal York",
+    "subtitle": "Toronto · Historic Toronto hotel highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2510
+  },
+  {
+    "kind": "Landmark",
+    "title": "Four Seasons Hotel",
+    "subtitle": "Toronto · Toronto hotel highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1870
+  },
+  {
+    "kind": "Food",
+    "title": "General Public",
+    "subtitle": "Toronto · Toronto restaurant highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2408
+  },
+  {
+    "kind": "Food",
+    "title": "Khazana",
+    "subtitle": "Toronto · Toronto restaurant highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2540
+  },
+  {
+    "kind": "Landmark",
+    "title": "King West",
+    "subtitle": "Toronto · Toronto neighbourhood highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1998
+  },
+  {
+    "kind": "Landmark",
+    "title": "Koreatown",
+    "subtitle": "Toronto · Toronto neighbourhood highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2157
+  },
+  {
+    "kind": "Food",
+    "title": "Lao Lao Bar",
+    "subtitle": "Toronto · Toronto restaurant and bar highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2448
+  },
+  {
+    "kind": "Landmark",
+    "title": "Le Germain Hotel",
+    "subtitle": "Toronto · Toronto hotel highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1972
+  },
+  {
+    "kind": "Landmark",
+    "title": "Little Italy",
+    "subtitle": "Toronto · Toronto neighbourhood highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2135
+  },
+  {
+    "kind": "Landmark",
+    "title": "Little Jamaica",
+    "subtitle": "Toronto · Toronto neighbourhood highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2110
+  },
+  {
+    "kind": "Landmark",
+    "title": "Muskoka",
+    "subtitle": "Toronto · Ontario region highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2493
+  },
+  {
+    "kind": "Landmark",
+    "title": "Niagara Falls",
+    "subtitle": "Toronto · Ontario destination highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2470
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ossington Avenue",
+    "subtitle": "Toronto · Toronto street and neighbourhood highlighted in the destination ",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1647
+  },
+  {
+    "kind": "Landmark",
+    "title": "Park Hyatt",
+    "subtitle": "Toronto · Toronto hotel highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1899
+  },
+  {
+    "kind": "Food",
+    "title": "Patois",
+    "subtitle": "Toronto · Toronto restaurant highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2432
+  },
+  {
+    "kind": "Landmark",
+    "title": "Queen West",
+    "subtitle": "Toronto · Toronto neighbourhood highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1627
+  },
+  {
+    "kind": "Food",
+    "title": "Rhum Corner",
+    "subtitle": "Toronto · Toronto restaurant and bar highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2364
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ripley’s Aquarium of Canada",
+    "subtitle": "Toronto · Toronto attraction highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1717
+  },
+  {
+    "kind": "Landmark",
+    "title": "Royal Ontario Museum",
+    "subtitle": "Toronto · Toronto museum highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1755
+  },
+  {
+    "kind": "Food",
+    "title": "Sky Yard at The Drake Hotel",
+    "subtitle": "Toronto · Rooftop bar and patio at The Drake Hotel highlighted in the dest",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2326
+  },
+  {
+    "kind": "Food",
+    "title": "St. Lawrence Market",
+    "subtitle": "Toronto · Historic Toronto food market highlighted in the destination reca",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2196
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Drake Hotel",
+    "subtitle": "Toronto · Toronto hotel highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2300
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Hazelton Hotel",
+    "subtitle": "Toronto · Toronto hotel highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1919
+  },
+  {
+    "kind": "Landmark",
+    "title": "The St. Regis",
+    "subtitle": "Toronto · Toronto hotel highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1948
+  },
+  {
+    "kind": "Landmark",
+    "title": "Trinity Bellwoods",
+    "subtitle": "Toronto · Toronto neighbourhood and park highlighted in the destination re",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1599
+  },
+  {
+    "kind": "Landmark",
+    "title": "University of Toronto",
+    "subtitle": "Toronto · Toronto campus and landmark highlighted in the destination recap",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1819
+  },
+  {
+    "kind": "Food",
+    "title": "Yan Dining Room at Hong Shing",
+    "subtitle": "Toronto · Toronto dining spot highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 2070
+  },
+  {
+    "kind": "Landmark",
+    "title": "Yorkville",
+    "subtitle": "Toronto · Toronto neighbourhood highlighted in the destination recap.",
+    "cityId": "toronto-canada",
+    "tab": "places",
+    "episodeId": "the-tr-5502b07c3a",
+    "timestampSec": 1851
   }
 ]

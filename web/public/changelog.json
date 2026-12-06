@@ -2,6 +2,18 @@
   {
     "date": "2026-12-06",
     "kind": "data",
+    "title": "Added Toronto, Canada",
+    "summary": "Automated pipeline refresh added 1 new city, 1 new episode, 6 books, 39 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Toronto, Canada",
+        "href": "/city/toronto-canada"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "kind": "data",
     "title": "Added Montréal, Canada, Singapore, Singapore, Las Vegas, USA +6 more",
     "summary": "Automated pipeline refresh added 9 new cities, 9 new episodes, 71 books, 21 places & gear to PodAtlas.",
     "links": [

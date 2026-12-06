@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Toronto, Canada Podcast Playlist</title>
+    <link>https://podatlas.app/city/toronto-canada</link>
+    <atom:link href="https://podatlas.app/feeds/toronto-canada.xml" rel="self" type="application/rss+xml" />
+    <description>The world in a city overlooking Lake Ontario</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>The world in a city overlooking Lake Ontario</itunes:summary>
+    <item>
+      <title>The Travel Diaries — Totally Toronto - Destination Special with Paul Theroux and Caroline Aksich</title>
+      <guid isPermaLink="false">podatlas:toronto-canada:the-tr-5502b07c3a</guid>
+      <link>https://podatlas.app/city/toronto-canada</link>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The Travel Diaries: Listeners get an insider's guide to Toronto's diverse neighbourhoods, standout restaurants, hotels, cultural landmarks, and the leafy Toronto Islands. Guests Caroline Aksich and Paul Theroux also reflect on how the city has evolved since the 1980s and the communities that shape its cultural identity.
+
+Mentioned:
+• [19:54] Toronto Islands (place)
+• [26:39] Trinity Bellwoods (place)
+• [27:07] Queen West (place)
+• [27:27] Ossington Avenue (place)
+• [27:54] CN Tower (place)
+• [28:12] 360 Restaurant (place)
+• [28:37] Ripley’s Aquarium of Canada (place)
+• [29:15] Royal Ontario Museum (place)
+• [29:46] Art Gallery of Ontario (place)
+• [30:19] University of Toronto (place)
+• [30:51] Yorkville (place)
+• [31:10] Four Seasons Hotel (place)
+• [31:39] Park Hyatt (place)
+• [31:59] The Hazelton Hotel (place)
+• [32:28] The St. Regis (place)
+• [32:52] Le Germain Hotel (place)
+• [33:18] King West (place)
+• [33:37] Ace Hotel (place)
+• [33:57] 1 Hotel (place)
+• [34:14] Edulis (place)
+• [34:30] Yan Dining Room at Hong Shing (place)
+• [35:10] Little Jamaica (place)
+• [35:35] Little Italy (place)
+• [35:57] Koreatown (place)
+• [36:16] Chinatown (place)
+• [36:36] St. Lawrence Market (place)
+• [37:05] Carousel Bakery (place)
+• [37:57] Centre Island (place)
+• [38:20] The Drake Hotel (place)
+• [38:46] Sky Yard at The Drake Hotel (place)
+• [39:24] Rhum Corner (place)
+• [39:45] Bar Vendetta (place)
+• [40:08] General Public (place)
+• [40:32] Patois (place)
+• [40:48] Lao Lao Bar (place)
+• [41:10] Niagara Falls (place)
+• [41:33] Muskoka (place)
+• [41:50] Fairmont Royal York (place)
+• [42:20] Khazana (place)</description>
+      <itunes:author>The Travel Diaries</itunes:author>
+      <itunes:duration>2805</itunes:duration>
+      <itunes:summary>Listeners get an insider's guide to Toronto's diverse neighbourhoods, standout restaurants, hotels, cultural landmarks, and the leafy Toronto Islands. Guests Caroline Aksich and Paul Theroux also reflect on how the city has evolved since the 1980s and the communities that shape its cultural identity.</itunes:summary>
+      <enclosure url="https://sphinx.acast.com/p/acast/s/thetraveldiaries/e/6aeee9e57e8956b430b5890f/media.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

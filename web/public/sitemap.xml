@@ -47,6 +47,7 @@
   <url><loc>https://podatlas.app/city/reykjavik-iceland</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/rome-italy</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/singapore-singapore</loc><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/toronto-canada</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/trabzon-turkey</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/trondheim-norway</loc><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/show/99-invisible</loc><priority>0.7</priority></url>
@@ -72,6 +73,7 @@
   <url><loc>https://podatlas.app/show/the-rest-is-history</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/the-southern-fork</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/the-sporkful</loc><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/the-travel-diaries</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/three-castles-burning</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/travel-with-rick-steves</loc><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/unpacked-by-afar</loc><priority>0.7</priority></url>
