@@ -253,3 +253,84 @@ def test_run_transcribe_pass_persists_round_robin_cursor_across_runs(tmp_path: P
     slugs2 = sorted(ep.showSlug for ep in cli.load_cached_transcripts(cache_dir))
     assert slugs2 == ["show-a", "show-b", "show-c", "show-d"]
 
+
+def test_run_transcribe_pass_enforces_max_audio_minutes_budget(tmp_path: Path, monkeypatch):
+    from podatlas_pipeline import cli
+    from podatlas_pipeline.podcast_index import RawEpisode
+
+    shows_csv = tmp_path / "shows.csv"
+    shows_csv.write_text(
+        "slug,title,category,rss_url,podcast_index_id,max_episodes\n"
+        "audio-a,Audio A,Travel,https://example.com/a.rss,,10\n"
+        "audio-b,Audio B,Travel,https://example.com/b.rss,,10\n"
+        "rss-c,RSS C,Travel,https://example.com/c.rss,,10\n",
+        encoding="utf-8",
+    )
+    cache_dir = tmp_path / "cache"
+    monkeypatch.setenv("PODATLAS_SHOWS_CSV", str(shows_csv))
+    monkeypatch.setenv("PODATLAS_CACHE_DIR", str(cache_dir))
+
+    class _FakeTranscriber:
+        def __init__(self):
+            self.calls = 0
+
+        def transcribe_audio_url(self, audio_url: str, timeout: float = 120.0):
+            self.calls += 1
+            return [TranscriptSegment(start=0.0, end=3000.0, text="Audio transcript.")]
+
+    fake_transcriber = _FakeTranscriber()
+    monkeypatch.setattr(cli, "build_transcriber", lambda settings, local_cls=None: (fake_transcriber, "cloudflare_whisper"))
+
+    def _fake_fetch(show):
+        if show.slug == "rss-c":
+            return [
+                RawEpisode(
+                    id="rss-c-ep1",
+                    guid="guid-rss-c-1",
+                    show_slug=show.slug,
+                    show_title=show.title,
+                    category=show.category,
+                    title="Free RSS Episode",
+                    audio_url="https://example.com/c.mp3",
+                    duration_sec=3600,
+                    published_at="2026-10-01",
+                    description="",
+                    transcript_url="https://example.com/c.vtt",
+                    content_encoded="",
+                )
+            ]
+        return [
+            RawEpisode(
+                id=f"{show.slug}-ep1",
+                guid=f"guid-{show.slug}-1",
+                show_slug=show.slug,
+                show_title=show.title,
+                category=show.category,
+                title=f"{show.title} 50-min Ep",
+                audio_url=f"https://example.com/{show.slug}.mp3",
+                duration_sec=3000,  # 50 minutes
+                published_at="2026-10-01",
+                description="",
+                transcript_url=None,
+                content_encoded="",
+            )
+        ]
+
+    monkeypatch.setattr(cli, "fetch_rss_episodes", _fake_fetch)
+    monkeypatch.setattr(
+        cli,
+        "fetch_transcript_if_available",
+        lambda url: [TranscriptSegment(start=0.0, end=10.0, text="RSS transcript.")] if url else None,
+    )
+
+    # Budget of 60 min fits audio-a (50 min), skips audio-b (50+50 > 60), and still caches free rss-c
+    stats = cli.run_transcribe_pass(max_episodes=10, max_audio_minutes=60)
+    assert fake_transcriber.calls == 1
+    assert stats["transcribedWithWhisper"] == 1
+    assert stats["audioMinutesTranscribed"] == 50
+    assert stats["skippedAudioBudget"] == 1
+    assert stats["cachedFromRss"] == 1
+    slugs = sorted(ep.showSlug for ep in cli.load_cached_transcripts(cache_dir))
+    assert slugs == ["audio-a", "rss-c"]
+
+

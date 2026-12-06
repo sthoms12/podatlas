@@ -11,6 +11,11 @@ on:
         required: false
         default: "40"
         type: string
+      max_audio_minutes:
+        description: "Max audio minutes to transcribe via Whisper this run (180 stays under Cloudflare's 10k free Neurons/day)"
+        required: false
+        default: "180"
+        type: string
       llm_model:
         description: "Gemini model ID (OpenAI-compatible endpoint)"
         required: false
@@ -128,6 +133,7 @@ jobs:
         working-directory: pipeline
         env:
           MAX_EPISODES: ${{ inputs.max_episodes || '40' }}
+          MAX_AUDIO_MINUTES: ${{ inputs.max_audio_minutes || '180' }}
           FILL_COLD_START: ${{ github.event_name == 'schedule' && 'true' || inputs.fill_cold_start_books }}
           PODATLAS_LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/
           PODATLAS_LLM_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -143,8 +149,8 @@ jobs:
           PODATLAS_NPS_API_KEY: ${{ secrets.NPS_API_KEY }}
         run: |
           set -euo pipefail
-          echo "=== Pass 1: Transcribe (max_episodes=$MAX_EPISODES, backend=$PODATLAS_TRANSCRIBE_BACKEND) ==="
-          podatlas-pipeline transcribe --max-episodes "$MAX_EPISODES"
+          echo "=== Pass 1: Transcribe (max_episodes=$MAX_EPISODES, max_audio_minutes=$MAX_AUDIO_MINUTES, backend=$PODATLAS_TRANSCRIBE_BACKEND) ==="
+          podatlas-pipeline transcribe --max-episodes "$MAX_EPISODES" --max-audio-minutes "$MAX_AUDIO_MINUTES"
 
           echo "=== Pass 2: Extract (model=$PODATLAS_LLM_MODEL, max_episodes=$MAX_EPISODES) ==="
           EXTRACT_ARGS=(--max-episodes "$MAX_EPISODES")

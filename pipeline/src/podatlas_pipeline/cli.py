@@ -249,7 +249,10 @@ def merge_extraction_into_cities(
     return updated
 
 
-def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
+def run_transcribe_pass(
+    max_episodes: int | None = None,
+    max_audio_minutes: float | None = None,
+) -> dict[str, int]:
     """Pass 1: Fetch RSS feeds, skip trailers, check <podcast:transcript>, or run configured transcriber."""
     settings = PipelineSettings()
     shows = load_shows_csv(settings.shows_csv)
@@ -261,14 +264,18 @@ def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
 
     start_rr_index = saved_rr_index % len(shows) if shows else 0
     next_rr_index = start_rr_index
+    max_audio_sec = max_audio_minutes * 60.0 if max_audio_minutes is not None else None
+    audio_sec_used = 0.0
 
     stats = {
         "cachedFromRss": 0,
         "cachedFromContentEncoded": 0,
         "transcribedWithWhisper": 0,
+        "audioMinutesTranscribed": 0,
         "skippedAlreadyCached": 0,
         "skippedFiltered": 0,
         "skippedAudioNoTranscriber": 0,
+        "skippedAudioBudget": 0,
         "transcribeErrors": 0,
         "feedErrors": 0,
         "roundRobinStartIndex": start_rr_index,
@@ -341,6 +348,11 @@ def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
                         if transcriber is None:
                             stats["skippedAudioNoTranscriber"] += 1
                             continue
+                        # Conservative 45-min fallback if RSS omits <itunes:duration>
+                        est_duration_sec = float(raw_ep.duration_sec) if raw_ep.duration_sec > 0 else 2700.0
+                        if max_audio_sec is not None and (audio_sec_used + est_duration_sec) > max_audio_sec:
+                            stats["skippedAudioBudget"] += 1
+                            continue
                         try:
                             segments = transcriber.transcribe_audio_url(raw_ep.audio_url)
                         except Exception as exc:
@@ -350,6 +362,8 @@ def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
                         if not segments:
                             stats["transcribeErrors"] += 1
                             continue
+                        actual_sec = max((seg.end for seg in segments), default=0.0)
+                        audio_sec_used += actual_sec if actual_sec > 0 else est_duration_sec
                         source = audio_source
                         stats["transcribedWithWhisper"] += 1
                     else:
@@ -381,6 +395,7 @@ def run_transcribe_pass(max_episodes: int | None = None) -> dict[str, int]:
             if idx >= len(raw_episodes) or not cached_for_show:
                 exhausted.add(show.slug)
 
+    stats["audioMinutesTranscribed"] = round(audio_sec_used / 60.0)
     stats["roundRobinNextIndex"] = next_rr_index
     _save_checkpoint_state(checkpoint_path, processed, round_robin_index=next_rr_index)
     return stats
@@ -612,6 +627,12 @@ def main() -> None:
 
     p1 = sub.add_parser("transcribe", help="Pass 1: Fetch RSS / <podcast:transcript> / faster-whisper into cache")
     p1.add_argument("--max-episodes", type=int, default=None, help="Max new episodes to cache this run")
+    p1.add_argument(
+        "--max-audio-minutes",
+        type=float,
+        default=None,
+        help="Max audio minutes to transcribe via hosted/local Whisper this run (e.g. 180 for Cloudflare free tier)",
+    )
 
     p2 = sub.add_parser("extract", help="Pass 2: Run vLLM extraction over cached transcripts and export static JSON")
     p2.add_argument("--max-episodes", type=int, default=None, help="Max cached episodes to extract this run")
@@ -634,6 +655,7 @@ def main() -> None:
 
     run_cmd = sub.add_parser("run", help="Run Pass 1 (transcribe) followed by Pass 2 (extract)")
     run_cmd.add_argument("--max-episodes", type=int, default=None)
+    run_cmd.add_argument("--max-audio-minutes", type=float, default=None)
     run_cmd.add_argument("--skip-book-verify", action="store_true")
     run_cmd.add_argument("--skip-place-geocode", action="store_true")
     run_cmd.add_argument("--skip-unesco", action="store_true")
@@ -665,7 +687,15 @@ def main() -> None:
 
     args = parser.parse_args()
     if args.command == "transcribe":
-        print(json.dumps(run_transcribe_pass(max_episodes=args.max_episodes), indent=2))
+        print(
+            json.dumps(
+                run_transcribe_pass(
+                    max_episodes=args.max_episodes,
+                    max_audio_minutes=args.max_audio_minutes,
+                ),
+                indent=2,
+            )
+        )
     elif args.command == "extract":
         print(
             json.dumps(
@@ -683,7 +713,10 @@ def main() -> None:
             )
         )
     elif args.command == "run":
-        t_stats = run_transcribe_pass(max_episodes=args.max_episodes)
+        t_stats = run_transcribe_pass(
+            max_episodes=args.max_episodes,
+            max_audio_minutes=args.max_audio_minutes,
+        )
         e_stats = run_extract_pass(
             max_episodes=args.max_episodes,
             verify_books=not args.skip_book_verify,
