@@ -16,11 +16,42 @@ const countries = loadAllCountriesSync();
 const shows = loadAllShowsSync();
 const consensusCount = books.filter((b) => b.uniqueShowCount >= 2).length;
 
+const siteOrigin = Astro.site?.toString().replace(/\/+$/, '') || 'https://podatlas.app';
+const canonicalPath = '/books';
+const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
+
 const title = 'Top Travel & History Books on Podcasts | PodAtlas';
 const description = `Browse ${books.length} books recommended across ${shows.length} travel, history, food & culture podcasts in ${cities.length} cities, ranked by cross-show consensus.`;
+
+const jsonLd: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'PodAtlas World Map', item: `${siteOrigin}/` },
+      { '@type': 'ListItem', position: 2, name: 'Top Books', item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Most-Recommended Travel & History Books on Podcasts',
+    numberOfItems: books.length,
+    itemListElement: books.slice(0, 50).map((book, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      item: {
+        '@type': 'Book',
+        name: book.title,
+        author: { '@type': 'Person', name: book.author },
+        ...(book.isbn ? { isbn: book.isbn } : {}),
+      },
+    })),
+  },
+];
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
   <div class="min-h-dvh bg-[#faf9f6] text-stone-900">
     <header class="sticky top-0 z-30 border-b border-stone-200/90 bg-white/95 backdrop-blur">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
@@ -191,7 +222,7 @@ const description = `Browse ${books.length} books recommended across ${shows.len
                   <a
                     href={buildBookshopUrl(book)}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener noreferrer sponsored"
                     class="flex-1 text-center py-2 rounded-xl text-xs font-semibold bg-stone-900 text-white hover:bg-sky-700 transition"
                   >
                     Bookshop.org
@@ -199,7 +230,7 @@ const description = `Browse ${books.length} books recommended across ${shows.len
                   <a
                     href={buildAmazonUrl(`${book.title} ${book.author}`)}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener noreferrer sponsored"
                     class="flex-1 text-center py-2 rounded-xl text-xs font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition"
                   >
                     Amazon

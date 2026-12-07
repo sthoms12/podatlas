@@ -116,4 +116,37 @@ describe('SEO data integrity', () => {
     }
     expect(broken, `Broken internal links found:\n${broken.join('\n')}`).toEqual([]);
   });
+
+  it('enforces noindex on 404, JSON-LD on hub pages, rel="sponsored" on affiliate links, and trailing slash on BreadcrumbList root', () => {
+    const distDir = path.resolve(process.cwd(), 'dist');
+    const htmlFiles = walkHtmlFiles(distDir);
+    if (htmlFiles.length === 0) return;
+
+    const notFoundHtml = fs.readFileSync(path.join(distDir, '404.html'), 'utf-8');
+    expect(notFoundHtml).toContain('<meta name="robots" content="noindex, nofollow">');
+    expect(notFoundHtml).not.toContain('<link rel="canonical"');
+
+    for (const hub of ['books.html', 'road-trip-podcasts.html']) {
+      const html = fs.readFileSync(path.join(distDir, hub), 'utf-8');
+      expect(html, `${hub} missing JSON-LD`).toContain('application/ld+json');
+    }
+
+    const missingSponsored: string[] = [];
+    const badBreadcrumbRoot: string[] = [];
+    for (const file of htmlFiles) {
+      const html = fs.readFileSync(file, 'utf-8');
+      const rel = path.relative(distDir, file);
+      for (const match of html.matchAll(/<a\b[^>]*href="https:\/\/(?:www\.)?(?:amazon\.com|bookshop\.org|viator\.com)[^"]*"[^>]*>/gi)) {
+        const tag = match[0];
+        if (!/rel="[^"]*\bsponsored\b[^"]*"/i.test(tag)) {
+          missingSponsored.push(`${rel}: ${tag.slice(0, 120)}`);
+        }
+      }
+      if (html.includes('"item":"https://podatlas.app"')) {
+        badBreadcrumbRoot.push(rel);
+      }
+    }
+    expect(missingSponsored, `Affiliate links missing rel="sponsored":\n${missingSponsored.slice(0, 5).join('\n')}`).toEqual([]);
+    expect(badBreadcrumbRoot, `BreadcrumbList root missing trailing slash:\n${badBreadcrumbRoot.slice(0, 5).join('\n')}`).toEqual([]);
+  });
 });

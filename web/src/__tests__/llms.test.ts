@@ -40,6 +40,9 @@ describe('GET /llms.txt', () => {
     const body = await response.text();
 
     expect(body).toContain('https://podatlas.app/');
+    expect(body).toContain('https://podatlas.app/books');
+    expect(body).toContain('https://podatlas.app/road-trip-podcasts');
+    expect(body).toContain('https://podatlas.app/changelog');
     expect(body).toContain('https://podatlas.app/sitemap.xml');
 
     for (const country of countries) {

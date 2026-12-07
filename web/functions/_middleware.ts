@@ -116,6 +116,13 @@ function htmlToSimpleMarkdown(html: string, url: string): string {
 export async function onRequest(context: PagesContext): Promise<Response> {
   const { request, env, next } = context;
   const url = new URL(request.url);
+
+  // Consolidate www host onto canonical apex domain to prevent duplicate indexing
+  if (url.hostname === 'www.podatlas.app') {
+    const canonical = new URL(url.pathname + url.search, 'https://podatlas.app');
+    return Response.redirect(canonical.toString(), 301);
+  }
+
   const pathname = url.pathname;
 
   // Skip static files / well-known / feeds / maps / assets
@@ -147,7 +154,13 @@ export async function onRequest(context: PagesContext): Promise<Response> {
           markdown = renderCityMarkdown(city);
         }
       }
-    } else if (pathname.startsWith('/country/') || pathname.startsWith('/show/')) {
+    } else if (
+      pathname.startsWith('/country/') ||
+      pathname.startsWith('/show/') ||
+      pathname === '/books' ||
+      pathname === '/road-trip-podcasts' ||
+      pathname === '/changelog'
+    ) {
       const htmlRes = await next();
       if (htmlRes.ok && (htmlRes.headers.get('content-type') || '').includes('text/html')) {
         const html = await htmlRes.text();
