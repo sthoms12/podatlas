@@ -149,6 +149,12 @@ jobs:
           PODATLAS_NPS_API_KEY: ${{ secrets.NPS_API_KEY }}
         run: |
           set -euo pipefail
+          # Cloudflare Workers AI resets at 00:00 UTC. Keep Wednesdays light (~2,800 Neurons)
+          # on scheduled runs so ~7,200 free Neurons remain available for other apps Wednesday morning.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%u)" = "3" ]; then
+            MAX_AUDIO_MINUTES="60"
+            echo "Wednesday UTC scheduled run detected — capping audio transcription to ${MAX_AUDIO_MINUTES} min."
+          fi
           echo "=== Pass 1: Transcribe (max_episodes=$MAX_EPISODES, max_audio_minutes=$MAX_AUDIO_MINUTES, backend=$PODATLAS_TRANSCRIBE_BACKEND) ==="
           podatlas-pipeline transcribe --max-episodes "$MAX_EPISODES" --max-audio-minutes "$MAX_AUDIO_MINUTES"
 
