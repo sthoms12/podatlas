@@ -1,0 +1,102 @@
+{
+  "id": "flagstaff-usa",
+  "name": "Flagstaff",
+  "country": "USA",
+  "lat": 35.1981,
+  "lon": -111.6513,
+  "primaryCategory": "Travel",
+  "tagline": "The world's first International Dark Sky City",
+  "episodes": [
+    {
+      "id": "armcha-b59f1f41fe",
+      "show": "Armchair Explorer",
+      "title": "IMMERSION:The Wonders of Arizona Road Trip (part 4): Moon Landings, Giant Meteor Craters and the World's First Dark Sky City",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/67b2fcce-0724-4d35-9815-8c44db448aeb.mp3",
+      "durationSec": 1473,
+      "publishedAt": "2026-11-26",
+      "summary": "This episode explores Flagstaff and Northern Arizona's exceptional night skies and space history, taking travelers to the rim of the 50,000-year-old Barringer Meteor Crater, inside the historic Lowell Observatory, and beneath the protected stars of downtown Flagstaff.",
+      "mentions": [
+        {
+          "sec": 300,
+          "type": "place",
+          "label": "Barringer Meteor Crater"
+        },
+        {
+          "sec": 490,
+          "type": "place",
+          "label": "Giovale Open Deck Observatory"
+        },
+        {
+          "sec": 572,
+          "type": "place",
+          "label": "Lowell Observatory"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Barringer Meteor Crater",
+      "type": "Landmark",
+      "note": "The best-preserved meteorite impact crater on Earth, measuring three-quarters of a mile across and over 550 feet deep, with ties to NASA's Apollo and Artemis space programs.",
+      "episodeId": "armcha-b59f1f41fe",
+      "timestampSec": 300,
+      "show": "Armchair Explorer",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Giovale Open Deck Observatory",
+      "type": "Landmark",
+      "note": "Located at Lowell Observatory, offering views of the sun's sunspots, arcing prominences, and plasma through a specially filtered telescope.",
+      "episodeId": "armcha-b59f1f41fe",
+      "timestampSec": 490,
+      "show": "Armchair Explorer",
+      "lat": 35.20346,
+      "lon": -111.66573,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lowell Observatory",
+      "type": "Landmark",
+      "note": "Historic observatory famous for the discovery of Pluto and home to the 1896 Clark Telescope inside a wooden dome.",
+      "episodeId": "armcha-b59f1f41fe",
+      "timestampSec": 572,
+      "show": "Armchair Explorer",
+      "lat": 35.20169,
+      "lon": -111.66528,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "providence-usa",
+  "name": "Providence",
+  "country": "USA",
+  "lat": 41.824,
+  "lon": -71.4128,
+  "primaryCategory": "Travel",
+  "tagline": "A creative, multicultural city known for fiery festivals, award-winning dining, and vibrant arts.",
+  "episodes": [
+    {
+      "id": "fromme-9abfa9608b",
+      "show": "The Frommer's Travel Show",
+      "title": "Providence, Rhode Island for the Win",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/b324d88a-3ef2-4591-9b5e-f3fcb5d6a413.mp3",
+      "durationSec": 1821,
+      "publishedAt": "2026-10-18",
+      "summary": "Listeners are introduced to Providence, Rhode Island, with a representative from the Providence Tourism Council highlighting the city's multicultural appeal, fiery festivals, award-winning restaurants, and vibrant arts scene.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "The Call of Cthulhu",
+      "author": "H. P. Lovecraft",
+      "isbn": null,
+      "openLibraryKey": "/works/OL27299426W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Providence (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1141815",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Haunter of the Dark",
+      "author": "H. P. Lovecraft",
+      "isbn": null,
+      "openLibraryKey": "/works/OL30017797W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Providence (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3818169",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Octette Bridge Club",
+      "author": "Unknown Author",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Providence (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q7754675",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Shunned House",
+      "author": "H. P. Lovecraft",
+      "isbn": null,
+      "openLibraryKey": "/works/OL19660873W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Providence (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3210430",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": []
+}

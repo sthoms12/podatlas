@@ -1,0 +1,181 @@
+{
+  "id": "manchester-united-kingdom",
+  "name": "Manchester",
+  "country": "United Kingdom",
+  "lat": 53.4809,
+  "lon": -2.2374,
+  "primaryCategory": "Travel",
+  "tagline": "UNESCO City of Literature featuring Victorian literary landmarks and historic libraries",
+  "episodes": [
+    {
+      "id": "strong-dd5e56b70d",
+      "show": "Strong Sense of Place",
+      "title": "Join Us for a Bookish Weekend at a Manor House in Wales",
+      "category": "Travel",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP3677904782.mp3?updated=1773330728",
+      "durationSec": 1528,
+      "publishedAt": "2026-03-13",
+      "summary": "This episode previews a five-day literary retreat beginning in Manchester, England—a UNESCO City of Literature home to Elizabeth Gaskell's Victorian villa—before traveling through the countryside to Llangollen, Wales. Listeners learn about staying at Trevor Hall, a historic Georgian manor house overlooking the River Dee valley featuring Great Hall dining, hillside rambles, and a Celtic ceilidh.",
+      "mentions": [
+        {
+          "sec": 504,
+          "type": "book",
+          "label": "North and South"
+        },
+        {
+          "sec": 93,
+          "type": "place",
+          "label": "Trevor Hall"
+        },
+        {
+          "sec": 504,
+          "type": "place",
+          "label": "Elizabeth Gaskell’s House"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "North and South",
+      "author": "Elizabeth Cleghorn Gaskell",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1103203W",
+      "episodeId": "strong-dd5e56b70d",
+      "show": "Strong Sense of Place",
+      "timestampSec": 504,
+      "quote": "Written at Elizabeth Gaskell’s House in Manchester, where the tour takes place.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Strong Sense of Place"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Cordelia",
+      "author": "Winston Graham",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Manchester (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q86010252",
+      "source": "wikidata"
+    },
+    {
+      "title": "Kalooki Nights",
+      "author": "Howard Jacobson",
+      "isbn": null,
+      "openLibraryKey": "/works/OL12927301W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Manchester (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3812639",
+      "source": "wikidata"
+    },
+    {
+      "title": "Marnie",
+      "author": "Winston Graham",
+      "isbn": null,
+      "openLibraryKey": "/works/OL2961287W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Manchester (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q6772232",
+      "source": "wikidata"
+    },
+    {
+      "title": "Mary Barton",
+      "author": "Elizabeth Gaskell",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1103204W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Manchester (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q2607078",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Mighty Walzer",
+      "author": "Howard Jacobson",
+      "isbn": null,
+      "openLibraryKey": "/works/OL12062112W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Manchester (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3819174",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Elizabeth Gaskell’s House",
+      "type": "Landmark",
+      "note": "Victorian villa in Manchester where Elizabeth Gaskell wrote 'North and South' and hosted Charlotte Brontë and Charles Dickens.",
+      "episodeId": "strong-dd5e56b70d",
+      "timestampSec": 504,
+      "show": "Strong Sense of Place",
+      "lat": 53.46356,
+      "lon": -2.22125,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Strong Sense of Place"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Trevor Hall",
+      "type": "Landmark",
+      "note": "Georgian manor house on a wooded hilltop in Llangollen with gardens, eclectic rooms, and a Great Hall for dining.",
+      "episodeId": "strong-dd5e56b70d",
+      "timestampSec": 93,
+      "show": "Strong Sense of Place",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Strong Sense of Place"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

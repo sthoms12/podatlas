@@ -1,0 +1,102 @@
+{
+  "id": "lynn-usa",
+  "name": "Lynn",
+  "country": "USA",
+  "lat": 42.4668,
+  "lon": -70.9495,
+  "primaryCategory": "Travel",
+  "tagline": "Historic Massachusetts city where Lydia Pinkham built a Victorian women's health empire",
+  "episodes": [
+    {
+      "id": "atlas--a9d3b7f03f",
+      "show": "The Atlas Obscura Podcast",
+      "title": "The Victorian Tonic Queen",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/5c294edc-c147-416a-a4ea-dce7b040acbf/episodes/9f2c29a9-635e-4804-ab57-efafc42f47a9/audio/128/default.mp3?aid=rss_feed&awCollectionId=5c294edc-c147-416a-a4ea-dce7b040acbf&awEpisodeId=9f2c29a9-635e-4804-ab57-efafc42f47a9&feed=xKJ93w_w",
+      "durationSec": 1138,
+      "publishedAt": "2026-12-07",
+      "summary": "In Lynn, Massachusetts, history buffs can visit the National Historic Landmark clapboard house at 285 Western Ave where Lydia E. Pinkham brewed her famous 19th-century herbal tonic. Just a few doors down at 271 Western Ave, her massive former red brick laboratory still bears her name and now houses a thriving community of local artists and makers.",
+      "mentions": [
+        {
+          "sec": 147,
+          "type": "place",
+          "label": "Lydia E. Pinkham House (285 Western Ave)"
+        },
+        {
+          "sec": 32,
+          "type": "place",
+          "label": "Lydia Pinkham Laboratory Building (271 Western Ave)"
+        },
+        {
+          "sec": 755,
+          "type": "place",
+          "label": "Lydia E. Pinkham Memorial Clinic"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Lydia E. Pinkham House (285 Western Ave)",
+      "type": "Landmark",
+      "note": "A modest two-and-a-half-story white clapboard National Historic Landmark where Lydia Pinkham brewed her Vegetable Compound on her kitchen stove.",
+      "episodeId": "atlas--a9d3b7f03f",
+      "timestampSec": 147,
+      "show": "The Atlas Obscura Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Atlas Obscura Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lydia Pinkham Laboratory Building (271 Western Ave)",
+      "type": "Landmark",
+      "note": "A four-story red brick factory with Lydia E. Pinkham's name still visible on the facade, now converted into a thriving space for local artists, painters, and makers.",
+      "episodeId": "atlas--a9d3b7f03f",
+      "timestampSec": 32,
+      "show": "The Atlas Obscura Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Atlas Obscura Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lydia E. Pinkham Memorial Clinic",
+      "type": "Landmark",
+      "note": "Opened in nearby Salem in 1922 by Lydia's daughter to provide scientifically backed healthcare to mothers and babies.",
+      "episodeId": "atlas--a9d3b7f03f",
+      "timestampSec": 755,
+      "show": "The Atlas Obscura Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Atlas Obscura Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

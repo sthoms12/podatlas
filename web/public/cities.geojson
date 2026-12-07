@@ -367,6 +367,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -111.6513,
+          35.1981
+        ]
+      },
+      "properties": {
+        "id": "flagstaff-usa",
+        "name": "Flagstaff",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.1555,
           52.0592
         ]
@@ -470,6 +492,72 @@
         "episodeCount": 1,
         "bookCount": 5,
         "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.8552,
+          33.5779
+        ]
+      },
+      "properties": {
+        "id": "lubbock-usa",
+        "name": "Lubbock",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.9495,
+          42.4668
+        ]
+      },
+      "properties": {
+        "id": "lynn-usa",
+        "name": "Lynn",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2374,
+          53.4809
+        ]
+      },
+      "properties": {
+        "id": "manchester-united-kingdom",
+        "name": "Manchester",
+        "country": "United Kingdom",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 6,
+        "placeCount": 2
       }
     },
     {
@@ -609,6 +697,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -71.4128,
+          41.824
+        ]
+      },
+      "properties": {
+        "id": "providence-usa",
+        "name": "Providence",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 4,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -34.8811,
           -8.0539
         ]
@@ -646,6 +756,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.6793,
+          27.7709
+        ]
+      },
+      "properties": {
+        "id": "st-petersburg-usa",
+        "name": "St. Petersburg",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 1,
+        "placeCount": 22
       }
     },
     {
@@ -697,6 +829,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.6868,
+          45.0705
+        ]
+      },
+      "properties": {
+        "id": "turin-italy",
+        "name": "Turin",
+        "country": "Italy",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.4339,
           40.6598
         ]
@@ -708,6 +862,28 @@
         "primaryCategory": "Travel",
         "categories": [
           "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.592,
+          40.8681
+        ]
+      },
+      "properties": {
+        "id": "york-usa",
+        "name": "York",
+        "country": "USA",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
         ],
         "episodeCount": 1,
         "bookCount": 0,

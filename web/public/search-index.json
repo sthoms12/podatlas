@@ -163,6 +163,84 @@
   },
   {
     "kind": "City",
+    "title": "Clyde, Australia",
+    "subtitle": "1 episodes · 0 books · 7 places",
+    "cityId": "clyde-australia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "2. Murder, Mayhem and Malcontents Part One",
+    "subtitle": "Digging up Central: History and Tales from Central Otago · Clyde",
+    "cityId": "clyde-australia",
+    "tab": "episodes",
+    "episodeId": "diggin-a511d64f5b"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Clyde Museum",
+    "subtitle": "Clyde · Housed in the historic Vincent County Council building; displays",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2011
+  },
+  {
+    "kind": "Landmark",
+    "title": "Clyde Police Camp Site",
+    "subtitle": "Clyde · Located next door to the Clyde Museum; historic site of the 1870",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2021
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hundred Objects Exhibition",
+    "subtitle": "Clyde · Regional heritage exhibition hosted across five Central Otago mu",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2154
+  },
+  {
+    "kind": "Landmark",
+    "title": "Old Bank of New Zealand Building (Sunderland Street)",
+    "subtitle": "Clyde · Historic main-street building in Clyde from which bank manager J",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 1998
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bankers Rock",
+    "subtitle": "Clyde · Hilltop rock formation overlooking Clyde and roughly in line wit",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 985
+  },
+  {
+    "kind": "Landmark",
+    "title": "Clyde Dam",
+    "subtitle": "Clyde · Major dam near Clyde whose construction history is featured in d",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2093
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kawarau Gorge",
+    "subtitle": "Clyde · Gorge between Arrow and Cromwell historically haunted by goldfie",
+    "cityId": "clyde-australia",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 373
+  },
+  {
+    "kind": "City",
     "title": "Cusco, Peru",
     "subtitle": "1 episodes · 2 books · 2 places",
     "cityId": "cusco-peru",
@@ -388,6 +466,153 @@
     "tab": "places",
     "episodeId": "ed-2",
     "timestampSec": 1620
+  },
+  {
+    "kind": "City",
+    "title": "Felgueiras, Portugal",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "felgueiras-portugal",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Ines Mendes Interprets Pao de Lo in Ceramics",
+    "subtitle": "The Portugal Chronicle Podcast · Felgueiras",
+    "cityId": "felgueiras-portugal",
+    "tab": "episodes",
+    "episodeId": "portug-b9a33329b2"
+  },
+  {
+    "kind": "Food",
+    "title": "Pão de Ló de Margaride",
+    "subtitle": "Felgueiras · Historic Felgueiras bakery and producer of traditional fluffy Pã",
+    "cityId": "felgueiras-portugal",
+    "tab": "places",
+    "episodeId": "portug-b9a33329b2",
+    "timestampSec": 78
+  },
+  {
+    "kind": "City",
+    "title": "Ipswich, United Kingdom",
+    "subtitle": "1 episodes · 0 books · 12 places",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Thomas Wolsey's Tudor Ipswich",
+    "subtitle": "The Tudor History & Travel Show · Ipswich",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "the-tu-426b767cfc"
+  },
+  {
+    "kind": "Landmark",
+    "title": "1430 Timber-Framed Tudor Inn (St Peter's Street)",
+    "subtitle": "Ipswich · Privately cared-for medieval building dated by dendrochronology ",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 2767
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cardinal Wolsey Statue",
+    "subtitle": "Ipswich · Street statue near Wolsey's boyhood home featuring a cat—reflect",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4033
+  },
+  {
+    "kind": "Landmark",
+    "title": "Site of the Shrine of Our Lady of Grace",
+    "subtitle": "Ipswich · Former location near Black Horse Lane of England's second most i",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 1594
+  },
+  {
+    "kind": "Landmark",
+    "title": "St Clement's Church",
+    "subtitle": "Ipswich · Medieval sailors' church near the Ipswich waterfront and burial ",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 912
+  },
+  {
+    "kind": "Landmark",
+    "title": "St Mary at the Elms Church",
+    "subtitle": "Ipswich · Historic parish church featuring a 1483 brick tower, one of Engl",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 2272
+  },
+  {
+    "kind": "Landmark",
+    "title": "St Peter's Church",
+    "subtitle": "Ipswich · Extant medieval church expanded by Wolsey in 1527 to serve as th",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4257
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Black Horse Pub (Black Horse Lane)",
+    "subtitle": "Ipswich · Historic pub with Tudor foundations identified by Phil Roberts a",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 1208
+  },
+  {
+    "kind": "Landmark",
+    "title": "Wolsey Boyhood Home Site & Plaque",
+    "subtitle": "Ipswich · Location near the waterfront where Robert and Joan Wolsey's inn ",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 3367
+  },
+  {
+    "kind": "Landmark",
+    "title": "Wolsey's Gate",
+    "subtitle": "Ipswich · Located just east of St Peter's Church, this Tudor brick gateway",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4617
+  },
+  {
+    "kind": "Landmark",
+    "title": "Christchurch Mansion",
+    "subtitle": "Ipswich · Site of the former Holy Trinity Monastery, one of two local reli",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4431
+  },
+  {
+    "kind": "Landmark",
+    "title": "Magdalen College Great Hall (Oxford)",
+    "subtitle": "Ipswich · Houses both the surviving seal of Wolsey's Ipswich College and i",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4760
+  },
+  {
+    "kind": "Landmark",
+    "title": "St Mary at the Key Church",
+    "subtitle": "Ipswich · Neighboring medieval church that houses the original hammerbeam ",
+    "cityId": "ipswich-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-426b767cfc",
+    "timestampSec": 4881
   },
   {
     "kind": "City",
@@ -904,6 +1129,65 @@
     "tab": "places",
     "episodeId": "li-2",
     "timestampSec": 1350
+  },
+  {
+    "kind": "City",
+    "title": "London, United Kingdom",
+    "subtitle": "1 episodes · 5 books · 1 places",
+    "cityId": "london-united-kingdom",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Medieval Guilds: 700 years of Goldsmiths' Company",
+    "subtitle": "Gone Medieval · London",
+    "cityId": "london-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "gone-m-9494269023"
+  },
+  {
+    "kind": "Book",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "subtitle": "Set in London · J. K. Rowling",
+    "cityId": "london-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "subtitle": "Set in London · J. K. Rowling",
+    "cityId": "london-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "subtitle": "Set in London · J. K. Rowling",
+    "cityId": "london-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Nineteen Eighty-Four",
+    "subtitle": "Set in London · George Orwell",
+    "cityId": "london-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Three Musketeers",
+    "subtitle": "Set in London · Alexandre Dumas",
+    "cityId": "london-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Goldsmiths' Hall",
+    "subtitle": "London · Historic London hall housing the Goldsmiths' Company library and",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "gone-m-9494269023",
+    "timestampSec": 221
   },
   {
     "kind": "City",
@@ -2332,290 +2616,6 @@
   },
   {
     "kind": "City",
-    "title": "Clyde, Australia",
-    "subtitle": "1 episodes · 0 books · 7 places",
-    "cityId": "clyde-australia",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "2. Murder, Mayhem and Malcontents Part One",
-    "subtitle": "Digging up Central: History and Tales from Central Otago · Clyde",
-    "cityId": "clyde-australia",
-    "tab": "episodes",
-    "episodeId": "diggin-a511d64f5b"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Clyde Museum",
-    "subtitle": "Clyde · Housed in the historic Vincent County Council building; displays",
-    "cityId": "clyde-australia",
-    "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2011
-  },
-  {
-    "kind": "Landmark",
-    "title": "Clyde Police Camp Site",
-    "subtitle": "Clyde · Located next door to the Clyde Museum; historic site of the 1870",
-    "cityId": "clyde-australia",
-    "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2021
-  },
-  {
-    "kind": "Landmark",
-    "title": "Hundred Objects Exhibition",
-    "subtitle": "Clyde · Regional heritage exhibition hosted across five Central Otago mu",
-    "cityId": "clyde-australia",
-    "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2154
-  },
-  {
-    "kind": "Landmark",
-    "title": "Old Bank of New Zealand Building (Sunderland Street)",
-    "subtitle": "Clyde · Historic main-street building in Clyde from which bank manager J",
-    "cityId": "clyde-australia",
-    "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 1998
-  },
-  {
-    "kind": "Landmark",
-    "title": "Bankers Rock",
-    "subtitle": "Clyde · Hilltop rock formation overlooking Clyde and roughly in line wit",
-    "cityId": "clyde-australia",
-    "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 985
-  },
-  {
-    "kind": "Landmark",
-    "title": "Clyde Dam",
-    "subtitle": "Clyde · Major dam near Clyde whose construction history is featured in d",
-    "cityId": "clyde-australia",
-    "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2093
-  },
-  {
-    "kind": "Landmark",
-    "title": "Kawarau Gorge",
-    "subtitle": "Clyde · Gorge between Arrow and Cromwell historically haunted by goldfie",
-    "cityId": "clyde-australia",
-    "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 373
-  },
-  {
-    "kind": "City",
-    "title": "London, United Kingdom",
-    "subtitle": "1 episodes · 5 books · 1 places",
-    "cityId": "london-united-kingdom",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Medieval Guilds: 700 years of Goldsmiths' Company",
-    "subtitle": "Gone Medieval · London",
-    "cityId": "london-united-kingdom",
-    "tab": "episodes",
-    "episodeId": "gone-m-9494269023"
-  },
-  {
-    "kind": "Book",
-    "title": "Harry Potter and the Half-Blood Prince",
-    "subtitle": "Set in London · J. K. Rowling",
-    "cityId": "london-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Harry Potter and the Philosopher's Stone",
-    "subtitle": "Set in London · J. K. Rowling",
-    "cityId": "london-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Harry Potter and the Prisoner of Azkaban",
-    "subtitle": "Set in London · J. K. Rowling",
-    "cityId": "london-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Nineteen Eighty-Four",
-    "subtitle": "Set in London · George Orwell",
-    "cityId": "london-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Three Musketeers",
-    "subtitle": "Set in London · Alexandre Dumas",
-    "cityId": "london-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Goldsmiths' Hall",
-    "subtitle": "London · Historic London hall housing the Goldsmiths' Company library and",
-    "cityId": "london-united-kingdom",
-    "tab": "places",
-    "episodeId": "gone-m-9494269023",
-    "timestampSec": 221
-  },
-  {
-    "kind": "City",
-    "title": "Felgueiras, Portugal",
-    "subtitle": "1 episodes · 0 books · 1 places",
-    "cityId": "felgueiras-portugal",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Ines Mendes Interprets Pao de Lo in Ceramics",
-    "subtitle": "The Portugal Chronicle Podcast · Felgueiras",
-    "cityId": "felgueiras-portugal",
-    "tab": "episodes",
-    "episodeId": "portug-b9a33329b2"
-  },
-  {
-    "kind": "Food",
-    "title": "Pão de Ló de Margaride",
-    "subtitle": "Felgueiras · Historic Felgueiras bakery and producer of traditional fluffy Pã",
-    "cityId": "felgueiras-portugal",
-    "tab": "places",
-    "episodeId": "portug-b9a33329b2",
-    "timestampSec": 78
-  },
-  {
-    "kind": "City",
-    "title": "Ipswich, United Kingdom",
-    "subtitle": "1 episodes · 0 books · 12 places",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Thomas Wolsey's Tudor Ipswich",
-    "subtitle": "The Tudor History & Travel Show · Ipswich",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "episodes",
-    "episodeId": "the-tu-426b767cfc"
-  },
-  {
-    "kind": "Landmark",
-    "title": "1430 Timber-Framed Tudor Inn (St Peter's Street)",
-    "subtitle": "Ipswich · Privately cared-for medieval building dated by dendrochronology ",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 2767
-  },
-  {
-    "kind": "Landmark",
-    "title": "Cardinal Wolsey Statue",
-    "subtitle": "Ipswich · Street statue near Wolsey's boyhood home featuring a cat—reflect",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 4033
-  },
-  {
-    "kind": "Landmark",
-    "title": "Site of the Shrine of Our Lady of Grace",
-    "subtitle": "Ipswich · Former location near Black Horse Lane of England's second most i",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 1594
-  },
-  {
-    "kind": "Landmark",
-    "title": "St Clement's Church",
-    "subtitle": "Ipswich · Medieval sailors' church near the Ipswich waterfront and burial ",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 912
-  },
-  {
-    "kind": "Landmark",
-    "title": "St Mary at the Elms Church",
-    "subtitle": "Ipswich · Historic parish church featuring a 1483 brick tower, one of Engl",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 2272
-  },
-  {
-    "kind": "Landmark",
-    "title": "St Peter's Church",
-    "subtitle": "Ipswich · Extant medieval church expanded by Wolsey in 1527 to serve as th",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 4257
-  },
-  {
-    "kind": "Landmark",
-    "title": "The Black Horse Pub (Black Horse Lane)",
-    "subtitle": "Ipswich · Historic pub with Tudor foundations identified by Phil Roberts a",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 1208
-  },
-  {
-    "kind": "Landmark",
-    "title": "Wolsey Boyhood Home Site & Plaque",
-    "subtitle": "Ipswich · Location near the waterfront where Robert and Joan Wolsey's inn ",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 3367
-  },
-  {
-    "kind": "Landmark",
-    "title": "Wolsey's Gate",
-    "subtitle": "Ipswich · Located just east of St Peter's Church, this Tudor brick gateway",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 4617
-  },
-  {
-    "kind": "Landmark",
-    "title": "Christchurch Mansion",
-    "subtitle": "Ipswich · Site of the former Holy Trinity Monastery, one of two local reli",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 4431
-  },
-  {
-    "kind": "Landmark",
-    "title": "Magdalen College Great Hall (Oxford)",
-    "subtitle": "Ipswich · Houses both the surviving seal of Wolsey's Ipswich College and i",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 4760
-  },
-  {
-    "kind": "Landmark",
-    "title": "St Mary at the Key Church",
-    "subtitle": "Ipswich · Neighboring medieval church that houses the original hammerbeam ",
-    "cityId": "ipswich-united-kingdom",
-    "tab": "places",
-    "episodeId": "the-tu-426b767cfc",
-    "timestampSec": 4881
-  },
-  {
-    "kind": "City",
     "title": "Vico Equense, Italy",
     "subtitle": "1 episodes · 0 books · 12 places",
     "cityId": "vico-equense-italy",
@@ -2736,5 +2736,654 @@
     "tab": "places",
     "episodeId": "truly--c73e6f2388",
     "timestampSec": 1188
+  },
+  {
+    "kind": "City",
+    "title": "Flagstaff, USA",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "flagstaff-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "IMMERSION:The Wonders of Arizona Road Trip (part 4): Moon Landings, Giant Meteor Craters and the World's First Dark Sky City",
+    "subtitle": "Armchair Explorer · Flagstaff",
+    "cityId": "flagstaff-usa",
+    "tab": "episodes",
+    "episodeId": "armcha-b59f1f41fe"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Barringer Meteor Crater",
+    "subtitle": "Flagstaff · The best-preserved meteorite impact crater on Earth, measuring t",
+    "cityId": "flagstaff-usa",
+    "tab": "places",
+    "episodeId": "armcha-b59f1f41fe",
+    "timestampSec": 300
+  },
+  {
+    "kind": "Landmark",
+    "title": "Giovale Open Deck Observatory",
+    "subtitle": "Flagstaff · Located at Lowell Observatory, offering views of the sun's sunsp",
+    "cityId": "flagstaff-usa",
+    "tab": "places",
+    "episodeId": "armcha-b59f1f41fe",
+    "timestampSec": 490
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lowell Observatory",
+    "subtitle": "Flagstaff · Historic observatory famous for the discovery of Pluto and home ",
+    "cityId": "flagstaff-usa",
+    "tab": "places",
+    "episodeId": "armcha-b59f1f41fe",
+    "timestampSec": 572
+  },
+  {
+    "kind": "City",
+    "title": "Lynn, USA",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "lynn-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Victorian Tonic Queen",
+    "subtitle": "The Atlas Obscura Podcast · Lynn",
+    "cityId": "lynn-usa",
+    "tab": "episodes",
+    "episodeId": "atlas--a9d3b7f03f"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lydia E. Pinkham House (285 Western Ave)",
+    "subtitle": "Lynn · A modest two-and-a-half-story white clapboard National Historic ",
+    "cityId": "lynn-usa",
+    "tab": "places",
+    "episodeId": "atlas--a9d3b7f03f",
+    "timestampSec": 147
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lydia Pinkham Laboratory Building (271 Western Ave)",
+    "subtitle": "Lynn · A four-story red brick factory with Lydia E. Pinkham's name stil",
+    "cityId": "lynn-usa",
+    "tab": "places",
+    "episodeId": "atlas--a9d3b7f03f",
+    "timestampSec": 32
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lydia E. Pinkham Memorial Clinic",
+    "subtitle": "Lynn · Opened in nearby Salem in 1922 by Lydia's daughter to provide sc",
+    "cityId": "lynn-usa",
+    "tab": "places",
+    "episodeId": "atlas--a9d3b7f03f",
+    "timestampSec": 755
+  },
+  {
+    "kind": "City",
+    "title": "Providence, USA",
+    "subtitle": "1 episodes · 4 books · 0 places",
+    "cityId": "providence-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Providence, Rhode Island for the Win",
+    "subtitle": "The Frommer's Travel Show · Providence",
+    "cityId": "providence-usa",
+    "tab": "episodes",
+    "episodeId": "fromme-9abfa9608b"
+  },
+  {
+    "kind": "Book",
+    "title": "The Call of Cthulhu",
+    "subtitle": "Set in Providence · H. P. Lovecraft",
+    "cityId": "providence-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Haunter of the Dark",
+    "subtitle": "Set in Providence · H. P. Lovecraft",
+    "cityId": "providence-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Octette Bridge Club",
+    "subtitle": "Set in Providence · Unknown Author",
+    "cityId": "providence-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Shunned House",
+    "subtitle": "Set in Providence · H. P. Lovecraft",
+    "cityId": "providence-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "City",
+    "title": "Manchester, United Kingdom",
+    "subtitle": "1 episodes · 6 books · 2 places",
+    "cityId": "manchester-united-kingdom",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Join Us for a Bookish Weekend at a Manor House in Wales",
+    "subtitle": "Strong Sense of Place · Manchester",
+    "cityId": "manchester-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "strong-dd5e56b70d"
+  },
+  {
+    "kind": "Book",
+    "title": "North and South",
+    "subtitle": "Elizabeth Cleghorn Gaskell · Manchester",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books",
+    "episodeId": "strong-dd5e56b70d",
+    "timestampSec": 504
+  },
+  {
+    "kind": "Book",
+    "title": "Cordelia",
+    "subtitle": "Set in Manchester · Winston Graham",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Kalooki Nights",
+    "subtitle": "Set in Manchester · Howard Jacobson",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Marnie",
+    "subtitle": "Set in Manchester · Winston Graham",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Mary Barton",
+    "subtitle": "Set in Manchester · Elizabeth Gaskell",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Mighty Walzer",
+    "subtitle": "Set in Manchester · Howard Jacobson",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Elizabeth Gaskell’s House",
+    "subtitle": "Manchester · Victorian villa in Manchester where Elizabeth Gaskell wrote 'Nor",
+    "cityId": "manchester-united-kingdom",
+    "tab": "places",
+    "episodeId": "strong-dd5e56b70d",
+    "timestampSec": 504
+  },
+  {
+    "kind": "Landmark",
+    "title": "Trevor Hall",
+    "subtitle": "Manchester · Georgian manor house on a wooded hilltop in Llangollen with gard",
+    "cityId": "manchester-united-kingdom",
+    "tab": "places",
+    "episodeId": "strong-dd5e56b70d",
+    "timestampSec": 93
+  },
+  {
+    "kind": "City",
+    "title": "Lubbock, USA",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "lubbock-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Exploring the Wines of the Texas High Plains with Kim McPherson of McPherson Cellars (Lubbock, TX)",
+    "subtitle": "The Southern Fork · Lubbock",
+    "cityId": "lubbock-usa",
+    "tab": "episodes",
+    "episodeId": "the-so-83f68b7a26"
+  },
+  {
+    "kind": "Food",
+    "title": "McPherson Cellars",
+    "subtitle": "Lubbock · Lubbock winery run by Kim McPherson, building on his father Doc ",
+    "cityId": "lubbock-usa",
+    "tab": "places",
+    "episodeId": "the-so-83f68b7a26",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
+    "title": "York, USA",
+    "subtitle": "1 episodes · 0 books · 12 places",
+    "cityId": "york-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Can you renovate Penn Station while preserving its character and keeping New Yorkers happy?",
+    "subtitle": "The Urbanist (Monocle) · York",
+    "cityId": "york-usa",
+    "tab": "episodes",
+    "episodeId": "the-ur-b2758f411e"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Domino Sugar Refinery",
+    "subtitle": "York · Completed adaptive-reuse landmark in New York designed by Practi",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 646
+  },
+  {
+    "kind": "Landmark",
+    "title": "Grand Central Station",
+    "subtitle": "York · Historic New York train station saved from demolition in the 196",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 295
+  },
+  {
+    "kind": "Landmark",
+    "title": "LaGuardia Airport",
+    "subtitle": "York · New York airport noted for transforming from one of the world's ",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 824
+  },
+  {
+    "kind": "Landmark",
+    "title": "Madison Square Garden",
+    "subtitle": "York · New York's 20,000-seat circular arena sitting above Penn Station",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 195
+  },
+  {
+    "kind": "Landmark",
+    "title": "Sawa",
+    "subtitle": "York · A 50-meter-high residential block in Rotterdam built entirely of",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 1070
+  },
+  {
+    "kind": "Landmark",
+    "title": "Baths of Caracalla",
+    "subtitle": "York · Ancient Roman landmark that inspired Charles McKim's original 19",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 402
+  },
+  {
+    "kind": "Landmark",
+    "title": "Farley Building (Moynihan Station)",
+    "subtitle": "York · Historic McKim, Mead & White stone building across from Penn Sta",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 705
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pennsylvania Station (Penn Station)",
+    "subtitle": "York · The Western Hemisphere's busiest transit hub in New York; origin",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 168
+  },
+  {
+    "kind": "Landmark",
+    "title": "Rock and Roll Hall of Fame",
+    "subtitle": "York · I.M. Pei-designed museum in Cleveland undergoing a metal, glass,",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 554
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Pancras and King's Cross",
+    "subtitle": "York · Adjacent London rail stations cited as a rare comparison to the ",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 727
+  },
+  {
+    "kind": "Landmark",
+    "title": "Stockholm Library",
+    "subtitle": "York · Famous Stockholm building cited as an architectural precedent fo",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 600
+  },
+  {
+    "kind": "Landmark",
+    "title": "The High Line",
+    "subtitle": "York · Elevated linear park in New York designed by Liz Diller, mention",
+    "cityId": "york-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 1006
+  },
+  {
+    "kind": "City",
+    "title": "St. Petersburg, USA",
+    "subtitle": "1 episodes · 1 books · 22 places",
+    "cityId": "st-petersburg-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Where to Go in 2027: St. Petersburg, the Next Big Southern Food City",
+    "subtitle": "Unpacked by AFAR · St. Petersburg",
+    "cityId": "st-petersburg-usa",
+    "tab": "episodes",
+    "episodeId": "unpack-be84956086"
+  },
+  {
+    "kind": "Book",
+    "title": "The Way Station",
+    "subtitle": "Set in St. Petersburg · Unknown Author",
+    "cityId": "st-petersburg-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Food",
+    "title": "15th Street Farm",
+    "subtitle": "St. Petersburg · Highlighted on AFAR's Where to Go list as a place to eat.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 675
+  },
+  {
+    "kind": "Food",
+    "title": "86 Wine Bar",
+    "subtitle": "St. Petersburg · Recommended wine bar from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 705
+  },
+  {
+    "kind": "Food",
+    "title": "Café Clementine",
+    "subtitle": "St. Petersburg · Recommended cafe located at the Museum of Fine Arts.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 416
+  },
+  {
+    "kind": "Food",
+    "title": "Café Gala",
+    "subtitle": "St. Petersburg · Located at the Dalí Museum and described by Helen as delicious.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 393
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chihuly Collection",
+    "subtitle": "St. Petersburg · Recommended museum exhibition to include in a cultural itinerary",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 503
+  },
+  {
+    "kind": "Landmark",
+    "title": "FloridaRAMA",
+    "subtitle": "St. Petersburg · Quirky immersive art space located in the Warehouse Arts Distric",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 557
+  },
+  {
+    "kind": "Food",
+    "title": "Fortu",
+    "subtitle": "St. Petersburg · Recommended dining spot within walking distance of downtown arts",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 453
+  },
+  {
+    "kind": "Food",
+    "title": "Il Ritorno",
+    "subtitle": "St. Petersburg · Recommended restaurant within walking distance of downtown arts ",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 453
+  },
+  {
+    "kind": "Landmark",
+    "title": "Imagine Museum",
+    "subtitle": "St. Petersburg · Recommended museum option for visitors exploring the local art s",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 503
+  },
+  {
+    "kind": "Food",
+    "title": "In Between Days",
+    "subtitle": "St. Petersburg · Recommended spot for drinks from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 705
+  },
+  {
+    "kind": "Landmark",
+    "title": "Luce, St. Pete Beach",
+    "subtitle": "St. Petersburg · Recommended 200-room resort that opened in June 2026.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 725
+  },
+  {
+    "kind": "Food",
+    "title": "Mei",
+    "subtitle": "St. Petersburg · Featured dining recommendation from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 675
+  },
+  {
+    "kind": "Landmark",
+    "title": "Museum of Fine Arts",
+    "subtitle": "St. Petersburg · Featured art museum to explore in St. Petersburg.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 488
+  },
+  {
+    "kind": "Food",
+    "title": "Perry's Porch",
+    "subtitle": "St. Petersburg · Recommended spot by the St. Pete Pier for sunrise coffee.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 432
+  },
+  {
+    "kind": "Food",
+    "title": "Pho Social Club",
+    "subtitle": "St. Petersburg · Featured dining recommendation from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 675
+  },
+  {
+    "kind": "Landmark",
+    "title": "SHINE murals",
+    "subtitle": "St. Petersburg · Public street art murals found throughout St. Petersburg.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 542
+  },
+  {
+    "kind": "Food",
+    "title": "Slim Charmer",
+    "subtitle": "St. Petersburg · Recommended spot for drinks from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 705
+  },
+  {
+    "kind": "Food",
+    "title": "Ted Peters Famous Smoked Fish",
+    "subtitle": "St. Petersburg · Featured dining recommendation from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 675
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Dalí Museum",
+    "subtitle": "St. Petersburg · Key art museum highlighted in the St. Pete itinerary.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 488
+  },
+  {
+    "kind": "Landmark",
+    "title": "The James Museum",
+    "subtitle": "St. Petersburg · One of the city's notable museums; Helen suggests picking one or",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 503
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Pete Pier",
+    "subtitle": "St. Petersburg · Waterfront landmark near Perry's Porch.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 432
+  },
+  {
+    "kind": "Landmark",
+    "title": "Warehouse Arts District",
+    "subtitle": "St. Petersburg · Neighborhood home to FloridaRAMA.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 557
+  },
+  {
+    "kind": "City",
+    "title": "Turin, Italy",
+    "subtitle": "1 episodes · 0 books · 7 places",
+    "cityId": "turin-italy",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "352. Secrets of the Shroud of Turin: From Ancient Relic to Modern Icon",
+    "subtitle": "Untold Italy · Turin",
+    "cityId": "turin-italy",
+    "tab": "episodes",
+    "episodeId": "untold-e88fc1ef45"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chambéry Castle",
+    "subtitle": "Turin · Former seat of the Savoy family in France before they moved the ",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 740
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chapel of the Holy Shroud",
+    "subtitle": "Turin · A Baroque masterpiece by architect-priest Guarino Guarini connec",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1358
+  },
+  {
+    "kind": "Landmark",
+    "title": "Church of St. Lawrence (Piazza Castello)",
+    "subtitle": "Turin · Located on Turin's main square; its sacristy displays a real-siz",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1347
+  },
+  {
+    "kind": "Landmark",
+    "title": "Duomo of Torino (Turin Cathedral)",
+    "subtitle": "Turin · Located next to the Royal Palace, this cathedral houses the Shro",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1166
+  },
+  {
+    "kind": "Food",
+    "title": "Gianduiotto",
+    "subtitle": "Turin · Turin's signature hazelnut chocolate; praised by the host as the",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1879
+  },
+  {
+    "kind": "Landmark",
+    "title": "Shroud Museum (Museo della Sindone)",
+    "subtitle": "Turin · Located a few blocks from the cathedral; showcases scientific st",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1276
+  },
+  {
+    "kind": "Landmark",
+    "title": "Royal Palace of Turin",
+    "subtitle": "Turin · Former residence of the Savoy royal family, situated steps from ",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1365
   }
 ]

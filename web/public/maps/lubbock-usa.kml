@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Lubbock, USA</name>
+    <description>Hub of the Texas High Plains wine region</description>
+    <Placemark>
+      <name>McPherson Cellars</name>
+      <description>[Food] Lubbock winery run by Kim McPherson, building on his father Doc McPherson's pioneering Texas wine legacy. (The Southern Fork @ 00:00)</description>
+      <Point>
+        <coordinates>-101.84531,33.58043,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

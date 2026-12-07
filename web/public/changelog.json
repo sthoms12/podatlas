@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-07",
+    "kind": "data",
+    "title": "Added Flagstaff, USA, Lynn, USA, Providence, USA +5 more",
+    "summary": "Automated pipeline refresh added 8 new cities, 8 new episodes, 11 books, 50 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Flagstaff, USA",
+        "href": "/city/flagstaff-usa"
+      },
+      {
+        "label": "Lynn, USA",
+        "href": "/city/lynn-usa"
+      },
+      {
+        "label": "Providence, USA",
+        "href": "/city/providence-usa"
+      },
+      {
+        "label": "Manchester, United Kingdom",
+        "href": "/city/manchester-united-kingdom"
+      },
+      {
+        "label": "Lubbock, USA",
+        "href": "/city/lubbock-usa"
+      },
+      {
+        "label": "York, USA",
+        "href": "/city/york-usa"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "kind": "data",
     "title": "Added Clyde, Australia, London, United Kingdom, Felgueiras, Portugal +2 more",

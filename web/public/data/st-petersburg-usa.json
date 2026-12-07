@@ -1,0 +1,594 @@
+{
+  "id": "st-petersburg-usa",
+  "name": "St. Petersburg",
+  "country": "USA",
+  "lat": 27.7709,
+  "lon": -82.6793,
+  "primaryCategory": "Travel",
+  "tagline": "Sunny beaches, vibrant arts, and a rising Southern food scene",
+  "episodes": [
+    {
+      "id": "unpack-be84956086",
+      "show": "Unpacked by AFAR",
+      "title": "Where to Go in 2027: St. Petersburg, the Next Big Southern Food City",
+      "category": "Travel",
+      "audioUrl": "https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML4248925340.mp3",
+      "durationSec": 1038,
+      "publishedAt": "2026-12-04",
+      "summary": "Local arts leader Helen French shares an insider's guide to St. Petersburg, Florida, highlighting its thriving museum and mural scene alongside its emergence as a standout Southern food destination.",
+      "mentions": [
+        {
+          "sec": 393,
+          "type": "place",
+          "label": "Café Gala"
+        },
+        {
+          "sec": 416,
+          "type": "place",
+          "label": "Café Clementine"
+        },
+        {
+          "sec": 432,
+          "type": "place",
+          "label": "Perry's Porch"
+        },
+        {
+          "sec": 432,
+          "type": "place",
+          "label": "St. Pete Pier"
+        },
+        {
+          "sec": 453,
+          "type": "place",
+          "label": "Fortu"
+        },
+        {
+          "sec": 453,
+          "type": "place",
+          "label": "Il Ritorno"
+        },
+        {
+          "sec": 488,
+          "type": "place",
+          "label": "The Dalí Museum"
+        },
+        {
+          "sec": 488,
+          "type": "place",
+          "label": "Museum of Fine Arts"
+        },
+        {
+          "sec": 503,
+          "type": "place",
+          "label": "The James Museum"
+        },
+        {
+          "sec": 503,
+          "type": "place",
+          "label": "Imagine Museum"
+        },
+        {
+          "sec": 503,
+          "type": "place",
+          "label": "Chihuly Collection"
+        },
+        {
+          "sec": 542,
+          "type": "place",
+          "label": "SHINE murals"
+        },
+        {
+          "sec": 557,
+          "type": "place",
+          "label": "FloridaRAMA"
+        },
+        {
+          "sec": 557,
+          "type": "place",
+          "label": "Warehouse Arts District"
+        },
+        {
+          "sec": 675,
+          "type": "place",
+          "label": "15th Street Farm"
+        },
+        {
+          "sec": 675,
+          "type": "place",
+          "label": "Mei"
+        },
+        {
+          "sec": 675,
+          "type": "place",
+          "label": "Pho Social Club"
+        },
+        {
+          "sec": 675,
+          "type": "place",
+          "label": "Ted Peters Famous Smoked Fish"
+        },
+        {
+          "sec": 705,
+          "type": "place",
+          "label": "Slim Charmer"
+        },
+        {
+          "sec": 705,
+          "type": "place",
+          "label": "In Between Days"
+        },
+        {
+          "sec": 705,
+          "type": "place",
+          "label": "86 Wine Bar"
+        },
+        {
+          "sec": 725,
+          "type": "place",
+          "label": "Luce, St. Pete Beach"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "The Way Station",
+      "author": "Unknown Author",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in St. Petersburg (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q109330335",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "15th Street Farm",
+      "type": "Food",
+      "note": "Highlighted on AFAR's Where to Go list as a place to eat.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 675,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "86 Wine Bar",
+      "type": "Food",
+      "note": "Recommended wine bar from AFAR's Where to Go list.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 705,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Café Clementine",
+      "type": "Food",
+      "note": "Recommended cafe located at the Museum of Fine Arts.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 416,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Café Gala",
+      "type": "Food",
+      "note": "Located at the Dalí Museum and described by Helen as delicious.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 393,
+      "show": "Unpacked by AFAR",
+      "lat": 27.76615,
+      "lon": -82.63125,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chihuly Collection",
+      "type": "Landmark",
+      "note": "Recommended museum exhibition to include in a cultural itinerary.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 503,
+      "show": "Unpacked by AFAR",
+      "lat": 27.77073,
+      "lon": -82.64428,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "FloridaRAMA",
+      "type": "Landmark",
+      "note": "Quirky immersive art space located in the Warehouse Arts District.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 557,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fortu",
+      "type": "Food",
+      "note": "Recommended dining spot within walking distance of downtown arts and culture.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 453,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Il Ritorno",
+      "type": "Food",
+      "note": "Recommended restaurant within walking distance of downtown arts and culture.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 453,
+      "show": "Unpacked by AFAR",
+      "lat": 27.77146,
+      "lon": -82.6396,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Imagine Museum",
+      "type": "Landmark",
+      "note": "Recommended museum option for visitors exploring the local art scene.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 503,
+      "show": "Unpacked by AFAR",
+      "lat": 27.7713,
+      "lon": -82.65954,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "In Between Days",
+      "type": "Food",
+      "note": "Recommended spot for drinks from AFAR's Where to Go list.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 705,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Luce, St. Pete Beach",
+      "type": "Landmark",
+      "note": "Recommended 200-room resort that opened in June 2026.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 725,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mei",
+      "type": "Food",
+      "note": "Featured dining recommendation from AFAR's Where to Go list.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 675,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Museum of Fine Arts",
+      "type": "Landmark",
+      "note": "Featured art museum to explore in St. Petersburg.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 488,
+      "show": "Unpacked by AFAR",
+      "lat": 27.77447,
+      "lon": -82.63183,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Perry's Porch",
+      "type": "Food",
+      "note": "Recommended spot by the St. Pete Pier for sunrise coffee.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 432,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pho Social Club",
+      "type": "Food",
+      "note": "Featured dining recommendation from AFAR's Where to Go list.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 675,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "SHINE murals",
+      "type": "Landmark",
+      "note": "Public street art murals found throughout St. Petersburg.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 542,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Slim Charmer",
+      "type": "Food",
+      "note": "Recommended spot for drinks from AFAR's Where to Go list.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 705,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ted Peters Famous Smoked Fish",
+      "type": "Food",
+      "note": "Featured dining recommendation from AFAR's Where to Go list.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 675,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Dalí Museum",
+      "type": "Landmark",
+      "note": "Key art museum highlighted in the St. Pete itinerary.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 488,
+      "show": "Unpacked by AFAR",
+      "lat": 27.76599,
+      "lon": -82.63146,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The James Museum",
+      "type": "Landmark",
+      "note": "One of the city's notable museums; Helen suggests picking one or two to visit.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 503,
+      "show": "Unpacked by AFAR",
+      "lat": 27.77102,
+      "lon": -82.63476,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St. Pete Pier",
+      "type": "Landmark",
+      "note": "Waterfront landmark near Perry's Porch.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 432,
+      "show": "Unpacked by AFAR",
+      "lat": 27.77383,
+      "lon": -82.6228,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Warehouse Arts District",
+      "type": "Landmark",
+      "note": "Neighborhood home to FloridaRAMA.",
+      "episodeId": "unpack-be84956086",
+      "timestampSec": 557,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

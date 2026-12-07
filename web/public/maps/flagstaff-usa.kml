@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Flagstaff, USA</name>
+    <description>The world's first International Dark Sky City</description>
+    <Placemark>
+      <name>Giovale Open Deck Observatory</name>
+      <description>[Landmark] Located at Lowell Observatory, offering views of the sun's sunspots, arcing prominences, and plasma through a specially filtered telescope. (Armchair Explorer @ 08:10)</description>
+      <Point>
+        <coordinates>-111.66573,35.20346,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lowell Observatory</name>
+      <description>[Landmark] Historic observatory famous for the discovery of Pluto and home to the 1896 Clark Telescope inside a wooden dome. (Armchair Explorer @ 09:32)</description>
+      <Point>
+        <coordinates>-111.66528,35.20169,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

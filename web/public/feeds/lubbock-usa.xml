@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Lubbock, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/lubbock-usa</link>
+    <atom:link href="https://podatlas.app/feeds/lubbock-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Hub of the Texas High Plains wine region</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Hub of the Texas High Plains wine region</itunes:summary>
+    <item>
+      <title>The Southern Fork — Exploring the Wines of the Texas High Plains with Kim McPherson of McPherson Cellars (Lubbock, TX)</title>
+      <guid isPermaLink="false">podatlas:lubbock-usa:the-so-83f68b7a26</guid>
+      <link>https://podatlas.app/city/lubbock-usa</link>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The Southern Fork: Food and wine fans learn about the pioneering wine history and demanding growing conditions of the Texas High Plains around Lubbock through Kim McPherson of McPherson Cellars. The discussion explores thriving regional grape varieties like Texas Albariño and a pragmatic, fruit-first winemaking philosophy.
+
+Mentioned:
+• [00:00] McPherson Cellars (place)</description>
+      <itunes:author>The Southern Fork</itunes:author>
+      <itunes:duration>1680</itunes:duration>
+      <itunes:summary>Food and wine fans learn about the pioneering wine history and demanding growing conditions of the Texas High Plains around Lubbock through Kim McPherson of McPherson Cellars. The discussion explores thriving regional grape varieties like Texas Albariño and a pragmatic, fruit-first winemaking philosophy.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/thesouthernfork/Kim_mcpherson_FINAL.mp3?dest-id=624305" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

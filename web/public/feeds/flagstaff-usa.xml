@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Flagstaff, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/flagstaff-usa</link>
+    <atom:link href="https://podatlas.app/feeds/flagstaff-usa.xml" rel="self" type="application/rss+xml" />
+    <description>The world's first International Dark Sky City</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>The world's first International Dark Sky City</itunes:summary>
+    <item>
+      <title>Armchair Explorer — IMMERSION:The Wonders of Arizona Road Trip (part 4): Moon Landings, Giant Meteor Craters and the World's First Dark Sky City</title>
+      <guid isPermaLink="false">podatlas:flagstaff-usa:armcha-b59f1f41fe</guid>
+      <link>https://podatlas.app/city/flagstaff-usa</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Armchair Explorer: This episode explores Flagstaff and Northern Arizona's exceptional night skies and space history, taking travelers to the rim of the 50,000-year-old Barringer Meteor Crater, inside the historic Lowell Observatory, and beneath the protected stars of downtown Flagstaff.
+
+Mentioned:
+• [05:00] Barringer Meteor Crater (place)
+• [08:10] Giovale Open Deck Observatory (place)
+• [09:32] Lowell Observatory (place)</description>
+      <itunes:author>Armchair Explorer</itunes:author>
+      <itunes:duration>1473</itunes:duration>
+      <itunes:summary>This episode explores Flagstaff and Northern Arizona's exceptional night skies and space history, taking travelers to the rim of the 50,000-year-old Barringer Meteor Crater, inside the historic Lowell Observatory, and beneath the protected stars of downtown Flagstaff.</itunes:summary>
+      <enclosure url="https://episodes.captivate.fm/episode/67b2fcce-0724-4d35-9815-8c44db448aeb.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

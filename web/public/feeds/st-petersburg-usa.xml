@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: St. Petersburg, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/st-petersburg-usa</link>
+    <atom:link href="https://podatlas.app/feeds/st-petersburg-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Sunny beaches, vibrant arts, and a rising Southern food scene</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Sunny beaches, vibrant arts, and a rising Southern food scene</itunes:summary>
+    <item>
+      <title>Unpacked by AFAR — Where to Go in 2027: St. Petersburg, the Next Big Southern Food City</title>
+      <guid isPermaLink="false">podatlas:st-petersburg-usa:unpack-be84956086</guid>
+      <link>https://podatlas.app/city/st-petersburg-usa</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Unpacked by AFAR: Local arts leader Helen French shares an insider's guide to St. Petersburg, Florida, highlighting its thriving museum and mural scene alongside its emergence as a standout Southern food destination.
+
+Mentioned:
+• [06:33] Café Gala (place)
+• [06:56] Café Clementine (place)
+• [07:12] Perry's Porch (place)
+• [07:12] St. Pete Pier (place)
+• [07:33] Fortu (place)
+• [07:33] Il Ritorno (place)
+• [08:08] The Dalí Museum (place)
+• [08:08] Museum of Fine Arts (place)
+• [08:23] The James Museum (place)
+• [08:23] Imagine Museum (place)
+• [08:23] Chihuly Collection (place)
+• [09:02] SHINE murals (place)
+• [09:17] FloridaRAMA (place)
+• [09:17] Warehouse Arts District (place)
+• [11:15] 15th Street Farm (place)
+• [11:15] Mei (place)
+• [11:15] Pho Social Club (place)
+• [11:15] Ted Peters Famous Smoked Fish (place)
+• [11:45] Slim Charmer (place)
+• [11:45] In Between Days (place)
+• [11:45] 86 Wine Bar (place)
+• [12:05] Luce, St. Pete Beach (place)</description>
+      <itunes:author>Unpacked by AFAR</itunes:author>
+      <itunes:duration>1038</itunes:duration>
+      <itunes:summary>Local arts leader Helen French shares an insider's guide to St. Petersburg, Florida, highlighting its thriving museum and mural scene alongside its emergence as a standout Southern food destination.</itunes:summary>
+      <enclosure url="https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML4248925340.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

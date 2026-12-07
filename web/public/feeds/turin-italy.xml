@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Turin, Italy Podcast Playlist</title>
+    <link>https://podatlas.app/city/turin-italy</link>
+    <atom:link href="https://podatlas.app/feeds/turin-italy.xml" rel="self" type="application/rss+xml" />
+    <description>Piedmont's historic Savoy capital, home to the Shroud of Turin and Italy's finest chocolate</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Piedmont's historic Savoy capital, home to the Shroud of Turin and Italy's finest chocolate</itunes:summary>
+    <item>
+      <title>Untold Italy — 352. Secrets of the Shroud of Turin: From Ancient Relic to Modern Icon</title>
+      <guid isPermaLink="false">podatlas:turin-italy:untold-e88fc1ef45</guid>
+      <link>https://podatlas.app/city/turin-italy</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Untold Italy: Listeners learn the history, science, and religious mystery behind the Shroud of Turin—from its origins with the Savoy family in France to modern carbon dating debates—along with where travelers can explore its legacy in Turin even when the relic isn't on public display.
+
+Mentioned:
+• [12:20] Chambéry Castle (place)
+• [19:26] Duomo of Torino (Turin Cathedral) (place)
+• [21:16] Shroud Museum (Museo della Sindone) (place)
+• [22:27] Church of St. Lawrence (Piazza Castello) (place)
+• [22:38] Chapel of the Holy Shroud (place)
+• [22:45] Royal Palace of Turin (place)
+• [31:19] Gianduiotto (place)</description>
+      <itunes:author>Untold Italy</itunes:author>
+      <itunes:duration>2068</itunes:duration>
+      <itunes:summary>Listeners learn the history, science, and religious mystery behind the Shroud of Turin—from its origins with the Savoy family in France to modern carbon dating debates—along with where travelers can explore its legacy in Turin even when the relic isn't on public display.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/api.spreaker.com/download/episode/76420959/ep352_untold_italy_shroud_of_turin_master.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

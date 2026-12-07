@@ -1,0 +1,202 @@
+{
+  "id": "turin-italy",
+  "name": "Turin",
+  "country": "Italy",
+  "lat": 45.0705,
+  "lon": 7.6868,
+  "primaryCategory": "Travel",
+  "tagline": "Piedmont's historic Savoy capital, home to the Shroud of Turin and Italy's finest chocolate",
+  "episodes": [
+    {
+      "id": "untold-e88fc1ef45",
+      "show": "Untold Italy",
+      "title": "352. Secrets of the Shroud of Turin: From Ancient Relic to Modern Icon",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/api.spreaker.com/download/episode/76420959/ep352_untold_italy_shroud_of_turin_master.mp3",
+      "durationSec": 2068,
+      "publishedAt": "2026-11-27",
+      "summary": "Listeners learn the history, science, and religious mystery behind the Shroud of Turin—from its origins with the Savoy family in France to modern carbon dating debates—along with where travelers can explore its legacy in Turin even when the relic isn't on public display.",
+      "mentions": [
+        {
+          "sec": 740,
+          "type": "place",
+          "label": "Chambéry Castle"
+        },
+        {
+          "sec": 1166,
+          "type": "place",
+          "label": "Duomo of Torino (Turin Cathedral)"
+        },
+        {
+          "sec": 1276,
+          "type": "place",
+          "label": "Shroud Museum (Museo della Sindone)"
+        },
+        {
+          "sec": 1347,
+          "type": "place",
+          "label": "Church of St. Lawrence (Piazza Castello)"
+        },
+        {
+          "sec": 1358,
+          "type": "place",
+          "label": "Chapel of the Holy Shroud"
+        },
+        {
+          "sec": 1365,
+          "type": "place",
+          "label": "Royal Palace of Turin"
+        },
+        {
+          "sec": 1879,
+          "type": "place",
+          "label": "Gianduiotto"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Chambéry Castle",
+      "type": "Landmark",
+      "note": "Former seat of the Savoy family in France before they moved the capital and the Shroud to Turin; praised by the host as a very nice castle to visit.",
+      "episodeId": "untold-e88fc1ef45",
+      "timestampSec": 740,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chapel of the Holy Shroud",
+      "type": "Landmark",
+      "note": "A Baroque masterpiece by architect-priest Guarino Guarini connecting the Royal Palace and the cathedral, where the Shroud was historically kept.",
+      "episodeId": "untold-e88fc1ef45",
+      "timestampSec": 1358,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Church of St. Lawrence (Piazza Castello)",
+      "type": "Landmark",
+      "note": "Located on Turin's main square; its sacristy displays a real-size replica of the Shroud for visitors wanting to see what the image looks like.",
+      "episodeId": "untold-e88fc1ef45",
+      "timestampSec": 1347,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Duomo of Torino (Turin Cathedral)",
+      "type": "Landmark",
+      "note": "Located next to the Royal Palace, this cathedral houses the Shroud of Turin inside a protective, gas-filled bulletproof case in a side chapel.",
+      "episodeId": "untold-e88fc1ef45",
+      "timestampSec": 1166,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Gianduiotto",
+      "type": "Food",
+      "note": "Turin's signature hazelnut chocolate; praised by the host as the best chocolate in Italy.",
+      "episodeId": "untold-e88fc1ef45",
+      "timestampSec": 1879,
+      "show": "Untold Italy",
+      "lat": 45.06695,
+      "lon": 7.69181,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Shroud Museum (Museo della Sindone)",
+      "type": "Landmark",
+      "note": "Located a few blocks from the cathedral; showcases scientific studies, historic facts, old reliquary boxes, and connects to a church with a full-size Shroud replica.",
+      "episodeId": "untold-e88fc1ef45",
+      "timestampSec": 1276,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Royal Palace of Turin",
+      "type": "Landmark",
+      "note": "Former residence of the Savoy royal family, situated steps from the cathedral and connected to the Chapel of the Holy Shroud.",
+      "episodeId": "untold-e88fc1ef45",
+      "timestampSec": 1365,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

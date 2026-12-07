@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Manchester, United Kingdom</name>
+    <description>UNESCO City of Literature featuring Victorian literary landmarks and historic libraries</description>
+    <Placemark>
+      <name>Elizabeth Gaskell’s House</name>
+      <description>[Landmark] Victorian villa in Manchester where Elizabeth Gaskell wrote 'North and South' and hosted Charlotte Brontë and Charles Dickens. (Strong Sense of Place @ 08:24)</description>
+      <Point>
+        <coordinates>-2.22125,53.46356,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

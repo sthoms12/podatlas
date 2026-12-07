@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Lynn, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/lynn-usa</link>
+    <atom:link href="https://podatlas.app/feeds/lynn-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Historic Massachusetts city where Lydia Pinkham built a Victorian women's health empire</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic Massachusetts city where Lydia Pinkham built a Victorian women's health empire</itunes:summary>
+    <item>
+      <title>The Atlas Obscura Podcast — The Victorian Tonic Queen</title>
+      <guid isPermaLink="false">podatlas:lynn-usa:atlas--a9d3b7f03f</guid>
+      <link>https://podatlas.app/city/lynn-usa</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Atlas Obscura Podcast: In Lynn, Massachusetts, history buffs can visit the National Historic Landmark clapboard house at 285 Western Ave where Lydia E. Pinkham brewed her famous 19th-century herbal tonic. Just a few doors down at 271 Western Ave, her massive former red brick laboratory still bears her name and now houses a thriving community of local artists and makers.
+
+Mentioned:
+• [02:27] Lydia E. Pinkham House (285 Western Ave) (place)
+• [00:32] Lydia Pinkham Laboratory Building (271 Western Ave) (place)
+• [12:35] Lydia E. Pinkham Memorial Clinic (place)</description>
+      <itunes:author>The Atlas Obscura Podcast</itunes:author>
+      <itunes:duration>1138</itunes:duration>
+      <itunes:summary>In Lynn, Massachusetts, history buffs can visit the National Historic Landmark clapboard house at 285 Western Ave where Lydia E. Pinkham brewed her famous 19th-century herbal tonic. Just a few doors down at 271 Western Ave, her massive former red brick laboratory still bears her name and now houses a thriving community of local artists and makers.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/5c294edc-c147-416a-a4ea-dce7b040acbf/episodes/9f2c29a9-635e-4804-ab57-efafc42f47a9/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=5c294edc-c147-416a-a4ea-dce7b040acbf&amp;awEpisodeId=9f2c29a9-635e-4804-ab57-efafc42f47a9&amp;feed=xKJ93w_w" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

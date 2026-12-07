@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Manchester, United Kingdom Podcast Playlist</title>
+    <link>https://podatlas.app/city/manchester-united-kingdom</link>
+    <atom:link href="https://podatlas.app/feeds/manchester-united-kingdom.xml" rel="self" type="application/rss+xml" />
+    <description>UNESCO City of Literature featuring Victorian literary landmarks and historic libraries</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>UNESCO City of Literature featuring Victorian literary landmarks and historic libraries</itunes:summary>
+    <item>
+      <title>Strong Sense of Place — Join Us for a Bookish Weekend at a Manor House in Wales</title>
+      <guid isPermaLink="false">podatlas:manchester-united-kingdom:strong-dd5e56b70d</guid>
+      <link>https://podatlas.app/city/manchester-united-kingdom</link>
+      <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+      <description>Strong Sense of Place: This episode previews a five-day literary retreat beginning in Manchester, England—a UNESCO City of Literature home to Elizabeth Gaskell's Victorian villa—before traveling through the countryside to Llangollen, Wales. Listeners learn about staying at Trevor Hall, a historic Georgian manor house overlooking the River Dee valley featuring Great Hall dining, hillside rambles, and a Celtic ceilidh.
+
+Mentioned:
+• [08:24] North and South (book)
+• [01:33] Trevor Hall (place)
+• [08:24] Elizabeth Gaskell’s House (place)</description>
+      <itunes:author>Strong Sense of Place</itunes:author>
+      <itunes:duration>1528</itunes:duration>
+      <itunes:summary>This episode previews a five-day literary retreat beginning in Manchester, England—a UNESCO City of Literature home to Elizabeth Gaskell's Victorian villa—before traveling through the countryside to Llangollen, Wales. Listeners learn about staying at Trevor Hall, a historic Georgian manor house overlooking the River Dee valley featuring Great Hall dining, hillside rambles, and a Celtic ceilidh.</itunes:summary>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP3677904782.mp3?updated=1773330728" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

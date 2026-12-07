@@ -1,0 +1,327 @@
+{
+  "id": "york-usa",
+  "name": "York",
+  "country": "USA",
+  "lat": 40.8681,
+  "lon": -97.592,
+  "primaryCategory": "Culture",
+  "tagline": "Restoring civic grandeur at Penn Station and reimagining transit landmarks",
+  "episodes": [
+    {
+      "id": "the-ur-b2758f411e",
+      "show": "The Urbanist (Monocle)",
+      "title": "Can you renovate Penn Station while preserving its character and keeping New Yorkers happy?",
+      "category": "Culture",
+      "audioUrl": "https://traffic.omny.fm/d/clips/e6127ab7-b81e-456b-893c-a8d600215365/7903d81a-7481-40dd-85ff-a8db009e611f/a4f794ac-1fd4-45c7-a989-b51500eec050/audio.mp3?utm_source=Podcast&in_playlist=ff59014c-a954-4271-8920-a8db009e612d",
+      "durationSec": 1823,
+      "publishedAt": "2026-12-03",
+      "summary": "Explore the architectural history of New York's 1910 Beaux-Arts Penn Station, how its 1960s demolition sparked the U.S. historic preservation movement, and architect Vishaan Chakrabarti's plan to rebuild it with natural light beneath Madison Square Garden. The episode also features urbanism highlights from Turin's Utopian Hours festival, including a mass-timber residential tower in Rotterdam and a swimming pool built on a disused freight rail ramp in Basel.",
+      "mentions": [
+        {
+          "sec": 168,
+          "type": "place",
+          "label": "Pennsylvania Station (Penn Station)"
+        },
+        {
+          "sec": 195,
+          "type": "place",
+          "label": "Madison Square Garden"
+        },
+        {
+          "sec": 295,
+          "type": "place",
+          "label": "Grand Central Station"
+        },
+        {
+          "sec": 402,
+          "type": "place",
+          "label": "Baths of Caracalla"
+        },
+        {
+          "sec": 554,
+          "type": "place",
+          "label": "Rock and Roll Hall of Fame"
+        },
+        {
+          "sec": 600,
+          "type": "place",
+          "label": "Stockholm Library"
+        },
+        {
+          "sec": 646,
+          "type": "place",
+          "label": "Domino Sugar Refinery"
+        },
+        {
+          "sec": 705,
+          "type": "place",
+          "label": "Farley Building (Moynihan Station)"
+        },
+        {
+          "sec": 727,
+          "type": "place",
+          "label": "St. Pancras and King's Cross"
+        },
+        {
+          "sec": 824,
+          "type": "place",
+          "label": "LaGuardia Airport"
+        },
+        {
+          "sec": 1006,
+          "type": "place",
+          "label": "The High Line"
+        },
+        {
+          "sec": 1070,
+          "type": "place",
+          "label": "Sawa"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Domino Sugar Refinery",
+      "type": "Landmark",
+      "note": "Completed adaptive-reuse landmark in New York designed by Practice for Architecture and Urbanism that retains historical memory.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 646,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Grand Central Station",
+      "type": "Landmark",
+      "note": "Historic New York train station saved from demolition in the 1960s and praised as a premier civic space and urban destination.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 295,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "LaGuardia Airport",
+      "type": "Landmark",
+      "note": "New York airport noted for transforming from one of the world's worst airports into one of the best in the U.S. without shutting down.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 824,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Madison Square Garden",
+      "type": "Landmark",
+      "note": "New York's 20,000-seat circular arena sitting above Penn Station, praised for its distinctive round form and cultural significance.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 195,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sawa",
+      "type": "Landmark",
+      "note": "A 50-meter-high residential block in Rotterdam built entirely of mass timber with expansive terraces, praised as an innovative low-carbon building.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 1070,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Baths of Caracalla",
+      "type": "Landmark",
+      "note": "Ancient Roman landmark that inspired Charles McKim's original 1910 Penn Station design.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 402,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Farley Building (Moynihan Station)",
+      "type": "Landmark",
+      "note": "Historic McKim, Mead & White stone building across from Penn Station that houses Moynihan Station.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 705,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pennsylvania Station (Penn Station)",
+      "type": "Landmark",
+      "note": "The Western Hemisphere's busiest transit hub in New York; originally a 1910 McKim, Mead & White Beaux-Arts masterpiece demolished in the 1960s, now slated for a major overhaul.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 168,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rock and Roll Hall of Fame",
+      "type": "Landmark",
+      "note": "I.M. Pei-designed museum in Cleveland undergoing a metal, glass, and steel expansion by Practice for Architecture and Urbanism.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 554,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St. Pancras and King's Cross",
+      "type": "Landmark",
+      "note": "Adjacent London rail stations cited as a rare comparison to the pairing of Penn Station and the Farley Building.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 727,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Stockholm Library",
+      "type": "Landmark",
+      "note": "Famous Stockholm building cited as an architectural precedent for merging a cylinder atop a square.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 600,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The High Line",
+      "type": "Landmark",
+      "note": "Elevated linear park in New York designed by Liz Diller, mentioned as a touchstone for adaptive infrastructure reuse.",
+      "episodeId": "the-ur-b2758f411e",
+      "timestampSec": 1006,
+      "show": "The Urbanist (Monocle)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

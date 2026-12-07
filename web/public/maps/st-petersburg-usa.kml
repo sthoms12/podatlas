@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — St. Petersburg, USA</name>
+    <description>Sunny beaches, vibrant arts, and a rising Southern food scene</description>
+    <Placemark>
+      <name>Café Gala</name>
+      <description>[Food] Located at the Dalí Museum and described by Helen as delicious. (Unpacked by AFAR @ 06:33)</description>
+      <Point>
+        <coordinates>-82.63125,27.76615,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chihuly Collection</name>
+      <description>[Landmark] Recommended museum exhibition to include in a cultural itinerary. (Unpacked by AFAR @ 08:23)</description>
+      <Point>
+        <coordinates>-82.64428,27.77073,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Il Ritorno</name>
+      <description>[Food] Recommended restaurant within walking distance of downtown arts and culture. (Unpacked by AFAR @ 07:33)</description>
+      <Point>
+        <coordinates>-82.6396,27.77146,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Imagine Museum</name>
+      <description>[Landmark] Recommended museum option for visitors exploring the local art scene. (Unpacked by AFAR @ 08:23)</description>
+      <Point>
+        <coordinates>-82.65954,27.7713,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Museum of Fine Arts</name>
+      <description>[Landmark] Featured art museum to explore in St. Petersburg. (Unpacked by AFAR @ 08:08)</description>
+      <Point>
+        <coordinates>-82.63183,27.77447,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Dalí Museum</name>
+      <description>[Landmark] Key art museum highlighted in the St. Pete itinerary. (Unpacked by AFAR @ 08:08)</description>
+      <Point>
+        <coordinates>-82.63146,27.76599,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The James Museum</name>
+      <description>[Landmark] One of the city's notable museums; Helen suggests picking one or two to visit. (Unpacked by AFAR @ 08:23)</description>
+      <Point>
+        <coordinates>-82.63476,27.77102,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>St. Pete Pier</name>
+      <description>[Landmark] Waterfront landmark near Perry's Porch. (Unpacked by AFAR @ 07:12)</description>
+      <Point>
+        <coordinates>-82.6228,27.77383,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

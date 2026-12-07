@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Providence, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/providence-usa</link>
+    <atom:link href="https://podatlas.app/feeds/providence-usa.xml" rel="self" type="application/rss+xml" />
+    <description>A creative, multicultural city known for fiery festivals, award-winning dining, and vibrant arts.</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>A creative, multicultural city known for fiery festivals, award-winning dining, and vibrant arts.</itunes:summary>
+    <item>
+      <title>The Frommer's Travel Show — Providence, Rhode Island for the Win</title>
+      <guid isPermaLink="false">podatlas:providence-usa:fromme-9abfa9608b</guid>
+      <link>https://podatlas.app/city/providence-usa</link>
+      <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
+      <description>The Frommer's Travel Show: Listeners are introduced to Providence, Rhode Island, with a representative from the Providence Tourism Council highlighting the city's multicultural appeal, fiery festivals, award-winning restaurants, and vibrant arts scene.</description>
+      <itunes:author>The Frommer's Travel Show</itunes:author>
+      <itunes:duration>1821</itunes:duration>
+      <itunes:summary>Listeners are introduced to Providence, Rhode Island, with a representative from the Providence Tourism Council highlighting the city's multicultural appeal, fiery festivals, award-winning restaurants, and vibrant arts scene.</itunes:summary>
+      <enclosure url="https://episodes.captivate.fm/episode/b324d88a-3ef2-4591-9b5e-f3fcb5d6a413.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
