@@ -1,0 +1,338 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { buildAmazonUrl, buildBookshopUrl } from '../config/monetization';
+import { CATEGORY_COLORS, fitMetaDescription, formatTime } from '../lib/format';
+import { buildCategoryFaqs, buildFaqJsonLd } from '../lib/faq';
+import { loadCategorySummarySync, slugify } from '../lib/staticData';
+import type { Category } from '../types/podatlas';
+
+interface Props {
+  category: Category;
+  slug: string;
+  title: string;
+  headline: string;
+  eyebrow: string;
+  intro: string;
+  breadcrumbLabel: string;
+}
+
+const { category, slug, title, headline, eyebrow, intro, breadcrumbLabel } = Astro.props;
+const summary = loadCategorySummarySync(category);
+const siteOrigin = Astro.site?.toString().replace(/\/+$/, '') || 'https://podatlas.app';
+const canonicalPath = `/${slug}`;
+const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
+const catColor = CATEGORY_COLORS[category] ?? '#0284c7';
+
+const plural = (n: number, singular: string, pluralForm = `${singular}s`) =>
+  `${n} ${n === 1 ? singular : pluralForm}`;
+
+const description = fitMetaDescription(
+  `Explore ${plural(summary.episodes.length, `${category.toLowerCase()} podcast episode`)} across ${plural(summary.shows.length, 'show')} and ${plural(summary.cities.length, 'city', 'cities')}, with ${plural(summary.books.length, 'recommended book')} and interactive Story Maps.`,
+  155
+);
+
+const faqs = buildCategoryFaqs(category, summary);
+
+const jsonLd: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'PodAtlas World Map', item: `${siteOrigin}/` },
+      { '@type': 'ListItem', position: 2, name: breadcrumbLabel, item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: headline,
+    numberOfItems: summary.episodes.length,
+    itemListElement: summary.episodes.map(({ cityId, episode }, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      item: {
+        '@type': 'PodcastEpisode',
+        name: episode.title,
+        description: episode.summary,
+        datePublished: episode.publishedAt,
+        url: new URL(`/city/${encodeURIComponent(cityId)}`, `${siteOrigin}/`).toString(),
+        partOfSeries: { '@type': 'PodcastSeries', name: episode.show },
+      },
+    })),
+  },
+  buildFaqJsonLd(faqs),
+];
+
+const hubLinks = [
+  { href: '/history-podcasts', label: 'History', active: slug === 'history-podcasts' },
+  { href: '/travel-podcasts', label: 'Travel', active: slug === 'travel-podcasts' },
+  { href: '/food-podcasts', label: 'Food', active: slug === 'food-podcasts' },
+  { href: '/books', label: 'Top Books', active: false },
+  { href: '/road-trip-podcasts', label: 'Road Trips', active: false },
+  { href: '/gear', label: 'Gear', active: false },
+];
+---
+
+<Layout title={title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
+  <div class="min-h-dvh bg-[#faf9f6] text-stone-900">
+    <header class="sticky top-0 z-30 border-b border-stone-200/90 bg-white/95 backdrop-blur">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+        <a href="/" class="flex items-center gap-2 group shrink-0">
+          <div
+            class="w-8 h-8 rounded-xl bg-stone-900 text-[#faf9f6] flex items-center justify-center shadow-xs group-hover:bg-sky-700 transition"
+          >
+            <svg
+              class="w-4 h-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              ></path>
+            </svg>
+          </div>
+          <span class="font-serif font-semibold text-base text-stone-900 tracking-tight">
+            PodAtlas
+          </span>
+        </a>
+        <nav class="flex items-center gap-1.5 text-xs font-semibold overflow-x-auto no-scrollbar">
+          <a
+            href="/"
+            class="shrink-0 px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 hover:bg-stone-200 transition"
+          >
+            3D Globe
+          </a>
+          {
+            hubLinks.map((item) =>
+              item.active ? (
+                <span class="shrink-0 px-3 py-1.5 rounded-full bg-stone-900 text-white">
+                  {item.label}
+                </span>
+              ) : (
+                <a
+                  href={item.href}
+                  class="shrink-0 px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 hover:bg-stone-200 transition"
+                >
+                  {item.label}
+                </a>
+              )
+            )
+          }
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-10">
+      <section class="bg-white rounded-3xl border border-stone-200/90 p-6 sm:p-8 shadow-2xs">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-xs text-stone-400 mb-2">
+          <a href="/" class="hover:text-stone-800 transition">PodAtlas</a>
+          <span aria-hidden="true">/</span>
+          <span class="font-medium text-stone-600">{breadcrumbLabel}</span>
+        </nav>
+        <div class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-stone-600">
+          <span class="w-2 h-2 rounded-full" style={`background-color: ${catColor};`} aria-hidden="true" />
+          <span>{eyebrow}</span>
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-900 tracking-tight mt-2">
+          {headline}
+        </h1>
+        <p class="text-stone-600 mt-3 max-w-2xl leading-relaxed text-[15px]">
+          {intro}
+        </p>
+
+        <div class="flex flex-wrap items-center gap-2 mt-5 text-xs">
+          <span class="px-3 py-1 rounded-full bg-sky-50 text-sky-800 font-medium">
+            {plural(summary.episodes.length, 'Episode')}
+          </span>
+          <span class="px-3 py-1 rounded-full bg-stone-100 text-stone-700 font-medium">
+            {plural(summary.shows.length, 'Show')}
+          </span>
+          <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-900 font-medium">
+            {plural(summary.cities.length, 'City', 'Cities')}
+          </span>
+          <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-900 font-medium">
+            {plural(summary.books.length, 'Mentioned Book')}
+          </span>
+        </div>
+      </section>
+
+      <!-- Top Shows -->
+      <section class="space-y-3">
+        <h2 class="font-serif text-2xl font-semibold text-stone-900">
+          Top {category} Podcast Shows
+        </h2>
+        <div class="flex flex-wrap gap-2">
+          {
+            summary.shows.map((show) => (
+              <a
+                href={`/show/${encodeURIComponent(show.slug)}`}
+                class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-stone-200 hover:border-sky-500 hover:text-sky-700 text-xs font-medium text-stone-800 transition"
+              >
+                <span>{show.name}</span>
+                <span class="text-stone-400">({show.episodeCount})</span>
+              </a>
+            ))
+          }
+        </div>
+      </section>
+
+      <!-- Destinations Covered -->
+      <section class="space-y-3">
+        <h2 class="font-serif text-2xl font-semibold text-stone-900">
+          Destinations Mapped for {category} Listeners
+        </h2>
+        <div class="flex flex-wrap gap-2">
+          {
+            summary.cities.map((c) => (
+              <a
+                href={`/city/${encodeURIComponent(c.id)}`}
+                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-stone-200 hover:border-stone-900 text-xs font-medium text-stone-700 transition"
+              >
+                <span>{c.name}</span>
+                <span class="text-stone-400">{c.country}</span>
+              </a>
+            ))
+          }
+        </div>
+      </section>
+
+      <!-- Episodes Grid -->
+      <section class="space-y-4">
+        <h2 class="font-serif text-2xl font-semibold text-stone-900">
+          Curated {category} Podcast Episodes ({summary.episodes.length})
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {
+            summary.episodes.map(({ cityId, cityName, episode }) => (
+              <article class="p-5 rounded-2xl bg-white border border-stone-200/90 flex flex-col justify-between gap-3">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs">
+                    <a
+                      href={`/show/${encodeURIComponent(slugify(episode.show))}`}
+                      class="font-semibold text-sky-700 hover:underline truncate"
+                    >
+                      {episode.show}
+                    </a>
+                    <span class="text-stone-400 shrink-0">{cityName}</span>
+                  </div>
+                  <h3 class="font-serif text-lg font-semibold text-stone-900 mt-1 leading-snug">
+                    {episode.title}
+                  </h3>
+                  <p class="text-xs text-stone-600 mt-2 leading-relaxed">{episode.summary}</p>
+                </div>
+                <div class="flex items-center justify-between pt-2 border-t border-stone-100 text-xs">
+                  <span class="text-stone-400 font-mono">{formatTime(episode.durationSec)}</span>
+                  <a
+                    href={`/city/${encodeURIComponent(cityId)}`}
+                    class="font-semibold text-stone-900 hover:text-sky-700 transition"
+                  >
+                    Stream on {cityName} map →
+                  </a>
+                </div>
+              </article>
+            ))
+          }
+        </div>
+      </section>
+
+      <!-- Mentioned Books -->
+      {
+        summary.books.length > 0 && (
+          <section class="space-y-4">
+            <h2 class="font-serif text-2xl font-semibold text-stone-900">
+              Books Mentioned on {category} Podcasts
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {summary.books.slice(0, 12).map(({ cityId, cityName, book }) => (
+                <article class="p-5 rounded-2xl bg-white border border-stone-200/90 flex flex-col justify-between gap-3">
+                  <div>
+                    <div class="text-[11px] font-medium text-amber-800">
+                      {book.show && slugify(book.show) ? (
+                        <>
+                          Mentioned on{' '}
+                          <a
+                            href={`/show/${encodeURIComponent(slugify(book.show))}`}
+                            class="underline hover:text-sky-700"
+                          >
+                            {book.show}
+                          </a>{' '}
+                          ({cityName})
+                        </>
+                      ) : (
+                        <>Featured in {cityName}</>
+                      )}
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-stone-900 mt-1">
+                      {book.title}
+                    </h3>
+                    <div class="text-xs text-stone-500">by {book.author}</div>
+                    {book.quote && (
+                      <blockquote class="text-xs text-stone-600 italic mt-2 pl-3 border-l-2 border-amber-300">
+                        “{book.quote}”
+                      </blockquote>
+                    )}
+                  </div>
+                  <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-stone-100 text-xs">
+                    <a
+                      href={buildBookshopUrl(book)}
+                      target="_blank"
+                      rel="noopener noreferrer sponsored"
+                      class="px-3 py-1.5 rounded-lg bg-stone-900 text-white hover:bg-sky-700 font-medium transition"
+                    >
+                      Bookshop.org
+                    </a>
+                    <a
+                      href={buildAmazonUrl(`${book.title} ${book.author}`)}
+                      target="_blank"
+                      rel="noopener noreferrer sponsored"
+                      class="px-3 py-1.5 rounded-lg bg-stone-100 text-stone-800 hover:bg-stone-200 font-medium transition"
+                    >
+                      Amazon
+                    </a>
+                    <a
+                      href={`/city/${encodeURIComponent(cityId)}`}
+                      class="ml-auto text-stone-500 hover:text-sky-700 font-medium"
+                    >
+                      Jump to {formatTime(book.timestampSec)} →
+                    </a>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        )
+      }
+
+      <!-- FAQ Section (matches FAQPage JSON-LD) -->
+      <section class="space-y-4">
+        <h2 class="font-serif text-2xl font-semibold text-stone-900">
+          Frequently Asked Questions About {category} Podcasts
+        </h2>
+        <div class="space-y-2.5">
+          {
+            faqs.map((faq) => (
+              <details class="group rounded-2xl bg-white border border-stone-200/90 px-5 py-4">
+                <summary class="flex items-center justify-between gap-3 text-sm font-semibold text-stone-900 cursor-pointer list-none">
+                  <span>{faq.question}</span>
+                  <span
+                    class="text-stone-400 group-open:rotate-180 transition-transform shrink-0"
+                    aria-hidden="true"
+                  >
+                    ▾
+                  </span>
+                </summary>
+                <p class="text-sm text-stone-600 mt-2.5 leading-relaxed">{faq.answer}</p>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+    </main>
+  </div>
+</Layout>

@@ -159,7 +159,11 @@ export async function onRequest(context: PagesContext): Promise<Response> {
       pathname.startsWith('/show/') ||
       pathname === '/books' ||
       pathname === '/road-trip-podcasts' ||
-      pathname === '/changelog'
+      pathname === '/changelog' ||
+      pathname === '/history-podcasts' ||
+      pathname === '/travel-podcasts' ||
+      pathname === '/food-podcasts' ||
+      pathname === '/gear'
     ) {
       const htmlRes = await next();
       if (htmlRes.ok && (htmlRes.headers.get('content-type') || '').includes('text/html')) {

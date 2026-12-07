@@ -394,3 +394,135 @@ export function loadChangelogSync(): ChangelogEntry[] {
     return [];
   }
 }
+
+export interface CategorySummary {
+  category: CityData['primaryCategory'];
+  episodes: CountryEpisodeItem[];
+  shows: Array<{ slug: string; name: string; episodeCount: number }>;
+  cities: Array<{ id: string; name: string; country: string; episodeCount: number }>;
+  books: CountryBookItem[];
+  placesAndGear: CountryPlaceItem[];
+}
+
+export function loadCategorySummarySync(
+  category: CityData['primaryCategory']
+): CategorySummary {
+  const allCities = loadAllCitiesSync();
+  const episodes: CountryEpisodeItem[] = [];
+  const showCounts = new Map<string, { slug: string; name: string; episodeCount: number }>();
+  const cityCounts = new Map<
+    string,
+    { id: string; name: string; country: string; episodeCount: number }
+  >();
+  const books: CountryBookItem[] = [];
+  const placesAndGear: CountryPlaceItem[] = [];
+
+  for (const city of allCities) {
+    const matchingEpIds = new Set<string>();
+    const epShowById = new Map<string, string>();
+
+    for (const episode of city.episodes) {
+      if (episode.category !== category) continue;
+      const normalizedShow = canonicalShowName(episode.show);
+      matchingEpIds.add(episode.id);
+      epShowById.set(episode.id, normalizedShow);
+      episodes.push({
+        cityId: city.id,
+        cityName: city.name,
+        episode:
+          normalizedShow === episode.show ? episode : { ...episode, show: normalizedShow },
+      });
+
+      const showSlug = slugify(normalizedShow);
+      if (showSlug) {
+        const prev = showCounts.get(showSlug);
+        if (prev) prev.episodeCount += 1;
+        else showCounts.set(showSlug, { slug: showSlug, name: normalizedShow, episodeCount: 1 });
+      }
+
+      const prevCity = cityCounts.get(city.id);
+      if (prevCity) prevCity.episodeCount += 1;
+      else
+        cityCounts.set(city.id, {
+          id: city.id,
+          name: city.name,
+          country: city.country,
+          episodeCount: 1,
+        });
+    }
+
+    if (matchingEpIds.size === 0) continue;
+
+    for (const book of city.books) {
+      if (book.episodeId && matchingEpIds.has(book.episodeId)) {
+        const show = book.show ? canonicalShowName(book.show) : (epShowById.get(book.episodeId) ?? '');
+        books.push({
+          cityId: city.id,
+          cityName: city.name,
+          book: show === book.show ? book : { ...book, show },
+        });
+      }
+    }
+
+    for (const place of city.placesAndGear) {
+      if (place.episodeId && matchingEpIds.has(place.episodeId)) {
+        placesAndGear.push({ cityId: city.id, cityName: city.name, place });
+      }
+    }
+  }
+
+  return {
+    category,
+    episodes: episodes.sort((a, b) => b.episode.publishedAt.localeCompare(a.episode.publishedAt)),
+    shows: Array.from(showCounts.values()).sort(
+      (a, b) => b.episodeCount - a.episodeCount || a.name.localeCompare(b.name)
+    ),
+    cities: Array.from(cityCounts.values()).sort(
+      (a, b) => b.episodeCount - a.episodeCount || a.name.localeCompare(b.name)
+    ),
+    books,
+    placesAndGear,
+  };
+}
+
+export interface GlobalGearItem {
+  name: string;
+  note: string;
+  cityId: string;
+  cityName: string;
+  country: string;
+  episodeId: string;
+  episodeTitle: string;
+  show: string;
+  showSlug: string;
+  timestampSec: number;
+}
+
+export function loadAllGearSync(): GlobalGearItem[] {
+  const cities = loadAllCitiesSync();
+  const items: GlobalGearItem[] = [];
+
+  for (const city of cities) {
+    const epById = new Map(city.episodes.map((ep) => [ep.id, ep]));
+    for (const place of city.placesAndGear) {
+      if (place.type !== 'Gear') continue;
+      const ep = place.episodeId ? epById.get(place.episodeId) : undefined;
+      const show = ep ? canonicalShowName(ep.show) : '';
+      items.push({
+        name: place.name,
+        note: place.note,
+        cityId: city.id,
+        cityName: city.name,
+        country: city.country,
+        episodeId: place.episodeId,
+        episodeTitle: ep?.title ?? '',
+        show,
+        showSlug: show ? slugify(show) : '',
+        timestampSec: place.timestampSec,
+      });
+    }
+  }
+
+  return items.sort((a, b) => a.name.localeCompare(b.name));
+}
+

@@ -54,7 +54,7 @@ describe('programmatic FAQ & FAQPage JSON-LD builders', () => {
     expect(faqs).toHaveLength(3);
     expect(faqs[0].question).toContain('podcasts about Rome, Italy');
     expect(faqs[0].answer).toContain('The Rest Is History');
-    expect(faqs[1].question).toContain('books should I read before visiting Rome');
+    expect(faqs[1].question).toContain('books set in Rome to read before visiting');
     expect(faqs[1].answer).toContain('"SPQR" by Mary Beard');
     expect(faqs[2].question).toContain('free self-guided audio tour map for Rome');
     expect(faqs[2].answer).toContain('1 geocoded landmarks');

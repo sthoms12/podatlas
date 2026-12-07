@@ -440,32 +440,69 @@ def _slugify(value: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", ascii_only).strip("-")
 
 
+def _latest_iso_date(dates: list[str], fallback: str) -> str:
+    best = ""
+    for raw in dates:
+        if not raw:
+            continue
+        m = re.match(r"^(\d{4}-\d{2}-\d{2})", raw.strip())
+        if m and m.group(1) > best:
+            best = m.group(1)
+    return best or fallback
+
+
 def build_sitemap_xml(cities: list[CityData], base_url: str) -> str:
     clean_base = base_url.rstrip("/")
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    all_ep_dates = [ep.publishedAt for c in cities for ep in c.episodes]
+    site_lastmod = _latest_iso_date(all_ep_dates, today)
+
+    def _cat_lastmod(category: str) -> str:
+        return _latest_iso_date(
+            [ep.publishedAt for c in cities for ep in c.episodes if ep.category == category],
+            site_lastmod,
+        )
+
     urls = [
-        f"  <url><loc>{escape(clean_base)}/</loc><priority>1.0</priority></url>",
-        f"  <url><loc>{escape(clean_base)}/books</loc><priority>0.9</priority></url>",
-        f"  <url><loc>{escape(clean_base)}/road-trip-podcasts</loc><priority>0.9</priority></url>",
-        f"  <url><loc>{escape(clean_base)}/changelog</loc><priority>0.6</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/</loc><lastmod>{site_lastmod}</lastmod><priority>1.0</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/history-podcasts</loc><lastmod>{_cat_lastmod('History')}</lastmod><priority>0.9</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/travel-podcasts</loc><lastmod>{_cat_lastmod('Travel')}</lastmod><priority>0.9</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/food-podcasts</loc><lastmod>{_cat_lastmod('Food')}</lastmod><priority>0.9</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/books</loc><lastmod>{site_lastmod}</lastmod><priority>0.9</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/road-trip-podcasts</loc><lastmod>{site_lastmod}</lastmod><priority>0.9</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/gear</loc><lastmod>{site_lastmod}</lastmod><priority>0.8</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/changelog</loc><lastmod>{site_lastmod}</lastmod><priority>0.6</priority></url>",
     ]
 
-    country_slugs = sorted({slug for c in cities if (slug := _slugify(c.country))})
-    for slug in country_slugs:
+    country_dates: dict[str, list[str]] = {}
+    for c in cities:
+        slug = _slugify(c.country)
+        if not slug:
+            continue
+        country_dates.setdefault(slug, []).extend(ep.publishedAt for ep in c.episodes)
+    for slug in sorted(country_dates):
+        lm = _latest_iso_date(country_dates[slug], site_lastmod)
         urls.append(
-            f"  <url><loc>{escape(clean_base)}/country/{escape(slug)}</loc><priority>0.9</priority></url>"
+            f"  <url><loc>{escape(clean_base)}/country/{escape(slug)}</loc><lastmod>{lm}</lastmod><priority>0.9</priority></url>"
         )
 
     for city in sorted(cities, key=lambda c: c.id):
+        lm = _latest_iso_date([ep.publishedAt for ep in city.episodes], site_lastmod)
         urls.append(
-            f"  <url><loc>{escape(clean_base)}/city/{escape(city.id)}</loc><priority>0.8</priority></url>"
+            f"  <url><loc>{escape(clean_base)}/city/{escape(city.id)}</loc><lastmod>{lm}</lastmod><priority>0.8</priority></url>"
         )
 
-    show_slugs = sorted(
-        {slug for c in cities for ep in c.episodes if (slug := _slugify(ep.show))}
-    )
-    for slug in show_slugs:
+    show_dates: dict[str, list[str]] = {}
+    for c in cities:
+        for ep in c.episodes:
+            slug = _slugify(ep.show)
+            if not slug:
+                continue
+            show_dates.setdefault(slug, []).append(ep.publishedAt)
+    for slug in sorted(show_dates):
+        lm = _latest_iso_date(show_dates[slug], site_lastmod)
         urls.append(
-            f"  <url><loc>{escape(clean_base)}/show/{escape(slug)}</loc><priority>0.7</priority></url>"
+            f"  <url><loc>{escape(clean_base)}/show/{escape(slug)}</loc><lastmod>{lm}</lastmod><priority>0.7</priority></url>"
         )
 
     return "\n".join(

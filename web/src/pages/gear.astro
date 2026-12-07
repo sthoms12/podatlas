@@ -1,0 +1,220 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { buildAmazonUrl } from '../config/monetization';
+import { fitMetaDescription, formatTime } from '../lib/format';
+import { buildFaqJsonLd, buildGearFaqs } from '../lib/faq';
+import { loadAllGearSync } from '../lib/staticData';
+
+const gearItems = loadAllGearSync();
+const uniqueCities = Array.from(new Set(gearItems.map((g) => g.cityName)));
+const uniqueShows = Array.from(new Set(gearItems.map((g) => g.show).filter(Boolean)));
+
+const siteOrigin = Astro.site?.toString().replace(/\/+$/, '') || 'https://podatlas.app';
+const canonicalPath = '/gear';
+const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
+
+const title = 'Best Travel Gear Recommended on Podcasts | PodAtlas';
+const description = fitMetaDescription(
+  `Field-tested travel gear mentioned on air across ${uniqueShows.length} travel and history podcasts (${gearItems.length} items across ${uniqueCities.length} destinations), linked to exact episode timestamps.`,
+  155
+);
+
+const faqs = buildGearFaqs(gearItems);
+
+const jsonLd: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'PodAtlas World Map', item: `${siteOrigin}/` },
+      { '@type': 'ListItem', position: 2, name: 'Travel Gear', item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Best Travel Gear Recommended on Podcasts',
+    numberOfItems: gearItems.length,
+    itemListElement: gearItems.map((item, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      item: {
+        '@type': 'Thing',
+        name: item.name,
+        description: item.note,
+      },
+    })),
+  },
+  buildFaqJsonLd(faqs),
+];
+---
+
+<Layout title={title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
+  <div class="min-h-dvh bg-[#faf9f6] text-stone-900">
+    <header class="sticky top-0 z-30 border-b border-stone-200/90 bg-white/95 backdrop-blur">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+        <a href="/" class="flex items-center gap-2 group shrink-0">
+          <div
+            class="w-8 h-8 rounded-xl bg-stone-900 text-[#faf9f6] flex items-center justify-center shadow-xs group-hover:bg-sky-700 transition"
+          >
+            <svg
+              class="w-4 h-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              ></path>
+            </svg>
+          </div>
+          <span class="font-serif font-semibold text-base text-stone-900 tracking-tight">
+            PodAtlas
+          </span>
+        </a>
+        <nav class="flex items-center gap-1.5 text-xs font-semibold overflow-x-auto no-scrollbar">
+          <a
+            href="/"
+            class="shrink-0 px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 hover:bg-stone-200 transition"
+          >
+            3D Globe
+          </a>
+          <a
+            href="/history-podcasts"
+            class="shrink-0 px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 hover:bg-stone-200 transition"
+          >
+            History
+          </a>
+          <a
+            href="/travel-podcasts"
+            class="shrink-0 px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 hover:bg-stone-200 transition"
+          >
+            Travel
+          </a>
+          <a
+            href="/books"
+            class="shrink-0 px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 hover:bg-stone-200 transition"
+          >
+            Top Books
+          </a>
+          <span class="shrink-0 px-3 py-1.5 rounded-full bg-stone-900 text-white">Gear</span>
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-10">
+      <section class="bg-white rounded-3xl border border-stone-200/90 p-6 sm:p-8 shadow-2xs">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-xs text-stone-400 mb-2">
+          <a href="/" class="hover:text-stone-800 transition">PodAtlas</a>
+          <span aria-hidden="true">/</span>
+          <span class="font-medium text-stone-600">Travel Gear</span>
+        </nav>
+        <div class="text-xs font-semibold uppercase tracking-widest text-sky-700">
+          Podcaster-Recommended Packing List
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-900 tracking-tight mt-2">
+          Best Travel Gear Mentioned on Podcasts
+        </h1>
+        <p class="text-stone-600 mt-3 max-w-2xl leading-relaxed text-[15px]">
+          Every backpack, shell, shoe, and offline travel tool recommended on air by travel and
+          history podcasters—linked directly to the destination and exact timestamp where it was
+          discussed.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-2 mt-5 text-xs">
+          <span class="px-3 py-1 rounded-full bg-sky-50 text-sky-800 font-medium">
+            {gearItems.length} Gear Picks
+          </span>
+          <span class="px-3 py-1 rounded-full bg-stone-100 text-stone-700 font-medium">
+            {uniqueCities.length} Destinations
+          </span>
+          <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-900 font-medium">
+            {uniqueShows.length} Podcast Shows
+          </span>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {
+          gearItems.map((item) => (
+            <article class="p-5 rounded-2xl bg-white border border-stone-200/90 shadow-2xs flex flex-col justify-between gap-4">
+              <div class="space-y-2">
+                <div class="flex items-center justify-between gap-2 text-xs">
+                  <a
+                    href={`/city/${encodeURIComponent(item.cityId)}`}
+                    class="font-semibold text-sky-700 hover:underline"
+                  >
+                    {item.cityName}, {item.country}
+                  </a>
+                  <span class="font-mono text-stone-400">{formatTime(item.timestampSec)}</span>
+                </div>
+                <h2 class="font-serif text-lg font-semibold text-stone-900 leading-snug">
+                  {item.name}
+                </h2>
+                <p class="text-xs text-stone-600 leading-relaxed">{item.note}</p>
+                {item.show && item.showSlug && (
+                  <div class="text-[11px] text-stone-500">
+                    Mentioned on{' '}
+                    <a
+                      href={`/show/${encodeURIComponent(item.showSlug)}`}
+                      class="font-medium text-stone-700 hover:text-sky-700 underline"
+                    >
+                      {item.show}
+                    </a>
+                    {item.episodeTitle ? ` — ${item.episodeTitle}` : ''}
+                  </div>
+                )}
+              </div>
+
+              <div class="flex items-center gap-2 pt-2 border-t border-stone-100 text-xs">
+                <a
+                  href={buildAmazonUrl(item.name)}
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                  class="px-3.5 py-2 rounded-xl bg-stone-900 text-white hover:bg-sky-700 font-semibold transition"
+                >
+                  Check on Amazon ↗
+                </a>
+                <a
+                  href={`/city/${encodeURIComponent(item.cityId)}`}
+                  class="ml-auto px-3 py-2 rounded-xl bg-sky-50 text-sky-700 hover:bg-sky-100 font-semibold transition"
+                >
+                  Hear mention →
+                </a>
+              </div>
+            </article>
+          ))
+        }
+      </section>
+
+      <section class="space-y-4">
+        <h2 class="font-serif text-2xl font-semibold text-stone-900">
+          Frequently Asked Questions About Podcast Travel Gear
+        </h2>
+        <div class="space-y-2.5">
+          {
+            faqs.map((faq) => (
+              <details class="group rounded-2xl bg-white border border-stone-200/90 px-5 py-4">
+                <summary class="flex items-center justify-between gap-3 text-sm font-semibold text-stone-900 cursor-pointer list-none">
+                  <span>{faq.question}</span>
+                  <span
+                    class="text-stone-400 group-open:rotate-180 transition-transform shrink-0"
+                    aria-hidden="true"
+                  >
+                    ▾
+                  </span>
+                </summary>
+                <p class="text-sm text-stone-600 mt-2.5 leading-relaxed">{faq.answer}</p>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+    </main>
+  </div>
+</Layout>

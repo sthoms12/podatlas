@@ -193,7 +193,7 @@ jobs:
         continue-on-error: true
         run: |
           python3 - << 'EOF'
-          import json, pathlib, re, urllib.request
+          import json, pathlib, re, time, urllib.request
           import xml.etree.ElementTree as ET
 
           public_dir = pathlib.Path("web/public")
@@ -210,6 +210,24 @@ jobs:
           if not urls:
               print("No URLs in sitemap.xml — skipping IndexNow.")
               raise SystemExit(0)
+
+          # Wait up to 150s for Cloudflare Pages to deploy the new sitemap URLs
+          expected = set(urls)
+          deployed = False
+          for attempt in range(1, 11):
+              try:
+                  with urllib.request.urlopen("https://podatlas.app/sitemap.xml", timeout=15) as r:
+                      live_root = ET.fromstring(r.read())
+                      live_urls = {el.text.strip() for el in live_root.findall("s:url/s:loc", ns) if el.text}
+                      if expected.issubset(live_urls):
+                          print(f"Live sitemap reflects all {len(urls)} URLs (attempt {attempt}).")
+                          deployed = True
+                          break
+              except Exception as exc:
+                  print(f"Live sitemap poll attempt {attempt} failed: {exc}")
+              time.sleep(15)
+          if not deployed:
+              print("Timed out waiting for Cloudflare Pages deploy; proceeding with IndexNow ping.")
 
           payload = {
               "host": "podatlas.app",

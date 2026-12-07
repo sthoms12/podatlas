@@ -66,6 +66,24 @@ describe('SEO data integrity', () => {
     const sitemapPath = path.resolve(process.cwd(), 'public/sitemap.xml');
     const xml = fs.readFileSync(sitemapPath, 'utf-8');
     const locs = new Set(Array.from(xml.matchAll(/<loc>([^<]+)<\/loc>/g), (m) => m[1].trim()));
+    const lastmods = Array.from(xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g), (m) => m[1].trim());
+    expect(lastmods.length).toBe(locs.size);
+    for (const lm of lastmods) {
+      expect(lm).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    }
+
+    for (const core of [
+      'https://podatlas.app/',
+      'https://podatlas.app/history-podcasts',
+      'https://podatlas.app/travel-podcasts',
+      'https://podatlas.app/food-podcasts',
+      'https://podatlas.app/books',
+      'https://podatlas.app/road-trip-podcasts',
+      'https://podatlas.app/gear',
+      'https://podatlas.app/changelog',
+    ]) {
+      expect(locs.has(core), `Missing core hub in sitemap: ${core}`).toBe(true);
+    }
 
     for (const city of loadAllCitiesSync()) {
       expect(locs.has(`https://podatlas.app/city/${city.id}`), `Missing city in sitemap: ${city.id}`).toBe(true);
@@ -117,7 +135,7 @@ describe('SEO data integrity', () => {
     expect(broken, `Broken internal links found:\n${broken.join('\n')}`).toEqual([]);
   });
 
-  it('enforces noindex on 404, JSON-LD on hub pages, rel="sponsored" on affiliate links, and trailing slash on BreadcrumbList root', () => {
+  it('enforces noindex on 404, JSON-LD on hub pages, rel="sponsored" on affiliate links, non-thin show pages, and trailing slash on BreadcrumbList root', () => {
     const distDir = path.resolve(process.cwd(), 'dist');
     const htmlFiles = walkHtmlFiles(distDir);
     if (htmlFiles.length === 0) return;
@@ -126,13 +144,21 @@ describe('SEO data integrity', () => {
     expect(notFoundHtml).toContain('<meta name="robots" content="noindex, nofollow">');
     expect(notFoundHtml).not.toContain('<link rel="canonical"');
 
-    for (const hub of ['books.html', 'road-trip-podcasts.html']) {
+    for (const hub of [
+      'books.html',
+      'road-trip-podcasts.html',
+      'history-podcasts.html',
+      'travel-podcasts.html',
+      'food-podcasts.html',
+      'gear.html',
+    ]) {
       const html = fs.readFileSync(path.join(distDir, hub), 'utf-8');
       expect(html, `${hub} missing JSON-LD`).toContain('application/ld+json');
     }
 
     const missingSponsored: string[] = [];
     const badBreadcrumbRoot: string[] = [];
+    const thinShowPages: string[] = [];
     for (const file of htmlFiles) {
       const html = fs.readFileSync(file, 'utf-8');
       const rel = path.relative(distDir, file);
@@ -145,8 +171,21 @@ describe('SEO data integrity', () => {
       if (html.includes('"item":"https://podatlas.app"')) {
         badBreadcrumbRoot.push(rel);
       }
+      if (rel.startsWith('show' + path.sep)) {
+        const bodyMatch = html.match(/<main[^>]*>([\s\S]*?)<\/main>/i);
+        const text = (bodyMatch ? bodyMatch[1] : html)
+          .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+          .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+          .replace(/<svg[\s\S]*?<\/svg>/gi, ' ')
+          .replace(/<[^>]+>/g, ' ');
+        const wordCount = text.trim().split(/\s+/).filter(Boolean).length;
+        if (wordCount < 180) {
+          thinShowPages.push(`${rel} (${wordCount} words)`);
+        }
+      }
     }
     expect(missingSponsored, `Affiliate links missing rel="sponsored":\n${missingSponsored.slice(0, 5).join('\n')}`).toEqual([]);
     expect(badBreadcrumbRoot, `BreadcrumbList root missing trailing slash:\n${badBreadcrumbRoot.slice(0, 5).join('\n')}`).toEqual([]);
+    expect(thinShowPages, `Thin show pages (<180 words):\n${thinShowPages.join('\n')}`).toEqual([]);
   });
 });

@@ -64,6 +64,11 @@ def test_export_and_reload_static_site_data(tmp_path: Path):
 
     sitemap = (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
     assert "https://podatlas.example/city/kyoto-japan" in sitemap
+    assert "https://podatlas.example/history-podcasts" in sitemap
+    assert "https://podatlas.example/travel-podcasts" in sitemap
+    assert "https://podatlas.example/food-podcasts" in sitemap
+    assert "https://podatlas.example/gear" in sitemap
+    assert "<lastmod>2026-09-14</lastmod>" in sitemap
 
     reloaded = load_existing_cities(tmp_path)
     assert "kyoto-japan" in reloaded
