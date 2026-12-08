@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Melbourne, Australia Podcast Playlist</title>
+    <link>https://podatlas.app/city/melbourne-australia</link>
+    <atom:link href="https://podatlas.app/feeds/melbourne-australia.xml" rel="self" type="application/rss+xml" />
+    <description>Gold rush grandeur and forgotten archival histories</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Gold rush grandeur and forgotten archival histories</itunes:summary>
+    <item>
+      <title>Look History in the Eye, Melbourne — Names In The Margins: The Ghost Signs Guy Part 2</title>
+      <guid isPermaLink="false">podatlas:melbourne-australia:look-h-9d6f055dcf</guid>
+      <link>https://podatlas.app/city/melbourne-australia</link>
+      <pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
+      <description>Look History in the Eye, Melbourne: Archival researcher Sean Reynolds uncovers the hidden history of Melbourne through the criminal files and mugshots of three marginalized women from the 1840s to the 1940s. Listeners learn about the darker underside of Melbourne's gold rush wealth, historic prisons, and forgotten areas like the Dudley Flats shanty town.
+
+Mentioned:
+• [01:57] Public Record Office Victoria (place)
+• [09:00] Melbourne Hospital (place)
+• [14:16] Yarraville (place)
+• [14:16] Carlton North (place)
+• [14:16] Belgrave Coffee Palace (place)
+• [14:16] Pentridge Prison (place)
+• [14:16] West Footscray (place)
+• [14:16] Myer Emporium (place)
+• [14:17] Richmond (place)
+• [23:06] Dudley Flats (place)
+• [23:06] Docklands (place)</description>
+      <itunes:author>Look History in the Eye, Melbourne</itunes:author>
+      <itunes:duration>2027</itunes:duration>
+      <itunes:summary>Archival researcher Sean Reynolds uncovers the hidden history of Melbourne through the criminal files and mugshots of three marginalized women from the 1840s to the 1940s. Listeners learn about the darker underside of Melbourne's gold rush wealth, historic prisons, and forgotten areas like the Dudley Flats shanty town.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1930879/episodes/18943083-names-in-the-margins-the-ghost-signs-guy-part-2.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Melbourne, Australia</name>
+    <description>Gold rush grandeur and forgotten archival histories</description>
+    <Placemark>
+      <name>Carlton North</name>
+      <description>[Landmark] Melbourne neighborhood (referred to in 1928 newspapers as North Carlton) where Freda Kuno worked as a domestic servant. (Look History in the Eye, Melbourne @ 14:16)</description>
+      <Point>
+        <coordinates>144.97286,-37.78456,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Docklands</name>
+      <description>[Landmark] Melbourne waterfront district adjacent to the former site of the Dudley Flats shanty town. (Look History in the Eye, Melbourne @ 23:06)</description>
+      <Point>
+        <coordinates>144.93949,-37.81754,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Melbourne Hospital</name>
+      <description>[Landmark] Historic Melbourne hospital where Jane Vaughan died at age 70 in 1893. (Look History in the Eye, Melbourne @ 09:00)</description>
+      <Point>
+        <coordinates>144.95642,-37.79866,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pentridge Prison</name>
+      <description>[Landmark] Notorious Melbourne prison where Freda Kuno served sentences in 1928 and 1947. (Look History in the Eye, Melbourne @ 14:16)</description>
+      <Point>
+        <coordinates>144.96867,-37.73619,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Richmond</name>
+      <description>[Landmark] Melbourne neighborhood where a 16-year-old Freda Kuno was found wandering as a missing person in 1927. (Look History in the Eye, Melbourne @ 14:17)</description>
+      <Point>
+        <coordinates>144.99072,-37.80745,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>West Footscray</name>
+      <description>[Landmark] Melbourne suburb where Freda Kuno's mother lived and received divorce papers on her behalf in 1938. (Look History in the Eye, Melbourne @ 14:16)</description>
+      <Point>
+        <coordinates>144.88405,-37.80174,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Yarraville</name>
+      <description>[Landmark] Melbourne suburb where Freda Marie Kuno was born into a large working-class family around 1909. (Look History in the Eye, Melbourne @ 14:16)</description>
+      <Point>
+        <coordinates>144.88997,-37.81574,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

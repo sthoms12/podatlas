@@ -1,0 +1,351 @@
+{
+  "id": "melbourne-australia",
+  "name": "Melbourne",
+  "country": "Australia",
+  "lat": -37.814,
+  "lon": 144.9633,
+  "primaryCategory": "History",
+  "tagline": "Gold rush grandeur and forgotten archival histories",
+  "episodes": [
+    {
+      "id": "look-h-9d6f055dcf",
+      "show": "Look History in the Eye, Melbourne",
+      "title": "Names In The Margins: The Ghost Signs Guy Part 2",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1930879/episodes/18943083-names-in-the-margins-the-ghost-signs-guy-part-2.mp3",
+      "durationSec": 2027,
+      "publishedAt": "2026-04-08",
+      "summary": "Archival researcher Sean Reynolds uncovers the hidden history of Melbourne through the criminal files and mugshots of three marginalized women from the 1840s to the 1940s. Listeners learn about the darker underside of Melbourne's gold rush wealth, historic prisons, and forgotten areas like the Dudley Flats shanty town.",
+      "mentions": [
+        {
+          "sec": 117,
+          "type": "place",
+          "label": "Public Record Office Victoria"
+        },
+        {
+          "sec": 540,
+          "type": "place",
+          "label": "Melbourne Hospital"
+        },
+        {
+          "sec": 856,
+          "type": "place",
+          "label": "Yarraville"
+        },
+        {
+          "sec": 856,
+          "type": "place",
+          "label": "Carlton North"
+        },
+        {
+          "sec": 856,
+          "type": "place",
+          "label": "Belgrave Coffee Palace"
+        },
+        {
+          "sec": 856,
+          "type": "place",
+          "label": "Pentridge Prison"
+        },
+        {
+          "sec": 856,
+          "type": "place",
+          "label": "West Footscray"
+        },
+        {
+          "sec": 856,
+          "type": "place",
+          "label": "Myer Emporium"
+        },
+        {
+          "sec": 857,
+          "type": "place",
+          "label": "Richmond"
+        },
+        {
+          "sec": 1386,
+          "type": "place",
+          "label": "Dudley Flats"
+        },
+        {
+          "sec": 1386,
+          "type": "place",
+          "label": "Docklands"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "A Room Called Earth",
+      "author": "Madeleine Ryan",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Melbourne (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q126811394",
+      "source": "wikidata"
+    },
+    {
+      "title": "Black Rock White City",
+      "author": "A. S. Patrić",
+      "isbn": null,
+      "openLibraryKey": "/works/OL23397856W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Melbourne (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q26710837",
+      "source": "wikidata"
+    },
+    {
+      "title": "Summer of the Aliens",
+      "author": "Louis Nowra",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Melbourne (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q7637522",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Belgrave Coffee Palace",
+      "type": "Landmark",
+      "note": "Historic establishment where police caught up with Freda Kuno in 1928 under an alias.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 856,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Carlton North",
+      "type": "Landmark",
+      "note": "Melbourne neighborhood (referred to in 1928 newspapers as North Carlton) where Freda Kuno worked as a domestic servant.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 856,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.78456,
+      "lon": 144.97286,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Docklands",
+      "type": "Landmark",
+      "note": "Melbourne waterfront district adjacent to the former site of the Dudley Flats shanty town.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 1386,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.81754,
+      "lon": 144.93949,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Dudley Flats",
+      "type": "Landmark",
+      "note": "Former 1930s and 1940s shanty town built in the wetlands behind Docklands, where Elsie Williams spent her final days before it was demolished.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 1386,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Melbourne Hospital",
+      "type": "Landmark",
+      "note": "Historic Melbourne hospital where Jane Vaughan died at age 70 in 1893.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 540,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.79866,
+      "lon": 144.95642,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Myer Emporium",
+      "type": "Landmark",
+      "note": "Iconic Melbourne department store where Freda Kuno impersonated Lady E. O. Smyth to obtain a new wardrobe.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 856,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pentridge Prison",
+      "type": "Landmark",
+      "note": "Notorious Melbourne prison where Freda Kuno served sentences in 1928 and 1947.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 856,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.73619,
+      "lon": 144.96867,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Public Record Office Victoria",
+      "type": "Landmark",
+      "note": "Victoria's state archive preserving 100 kilometres of historical public records, including the court and police files featured in the talk.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 117,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Richmond",
+      "type": "Landmark",
+      "note": "Melbourne neighborhood where a 16-year-old Freda Kuno was found wandering as a missing person in 1927.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 857,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.80745,
+      "lon": 144.99072,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "West Footscray",
+      "type": "Landmark",
+      "note": "Melbourne suburb where Freda Kuno's mother lived and received divorce papers on her behalf in 1938.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 856,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.80174,
+      "lon": 144.88405,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Yarraville",
+      "type": "Landmark",
+      "note": "Melbourne suburb where Freda Marie Kuno was born into a large working-class family around 1909.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 856,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.81574,
+      "lon": 144.88997,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

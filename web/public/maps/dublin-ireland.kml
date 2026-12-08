@@ -4,6 +4,48 @@
     <name>PodAtlas Pins — Dublin, Ireland</name>
     <description>Ireland's capital through the lens of 1980s investigative journalism</description>
     <Placemark>
+      <name>Busáras</name>
+      <description>[Landmark] Landmark 1953 central bus station and the first post-WWII office building in Europe, praised for its quality tiling and underused civic spaces. (Three Castles Burning @ 19:48)</description>
+      <Point>
+        <coordinates>-6.25177,53.34982,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chancery House</name>
+      <description>[Landmark] 1930s social housing scheme by Herbert Simms praised for its park, kiosk, and dignified civic presence along the Luas line. (Three Castles Burning @ 11:35)</description>
+      <Point>
+        <coordinates>-6.27223,53.34626,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kincora Road, Clontarf</name>
+      <description>[Landmark] Row of 1930s flat-roofed, international-style coastal houses reminiscent of Miami or interwar European modernism. (Three Castles Burning @ 11:18)</description>
+      <Point>
+        <coordinates>-6.19702,53.36251,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Liberty Hall</name>
+      <description>[Landmark] 16-storey 1960s modernist tower by Desmond Rea O'Kelly, originally nicknamed the Crystal Tower before its glass was altered after a 1972 bombing. (Three Castles Burning @ 05:42)</description>
+      <Point>
+        <coordinates>-6.25535,53.34846,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>St. Fintan's Church, Sutton</name>
+      <description>[Landmark] Coastal modernist church designed by Andy Devane featuring distinctive sailor's rope-marked concrete on the exterior. (Three Castles Burning @ 16:11)</description>
+      <Point>
+        <coordinates>-6.09157,53.37773,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>St. Michael's Church, Dún Laoghaire</name>
+      <description>[Landmark] Notable for artist Imogen Stuart's Book of Kells-inspired doors and bronze relief depicting St. Michael. (Three Castles Burning @ 17:28)</description>
+      <Point>
+        <coordinates>-6.13596,53.29286,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Ballymun</name>
       <description>[Landmark] Dublin area and site of the Ballymun housing project, highlighted for Magill magazine's reporting on its failures. (Three Castles Burning @ 00:00)</description>
       <Point>

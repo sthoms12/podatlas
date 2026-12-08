@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Cape Town, South Africa Podcast Playlist</title>
+    <link>https://podatlas.app/city/cape-town-south-africa</link>
+    <atom:link href="https://podatlas.app/feeds/cape-town-south-africa.xml" rel="self" type="application/rss+xml" />
+    <description>Coastal city with intriguing ancient and local history</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Coastal city with intriguing ancient and local history</itunes:summary>
+    <item>
+      <title>Road Trip's Podcast: Travel in South Africa — Who was actually first in Cape Town?</title>
+      <guid isPermaLink="false">podatlas:cape-town-south-africa:road-t-b3ffb13736</guid>
+      <link>https://podatlas.app/city/cape-town-south-africa</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Road Trip's Podcast: Travel in South Africa: This episode explores local Cape Town and Southern African history, examining San rock art depicting ancient Phoenician or Egyptian boats and mythological references to early Roman or Phoenician artefacts.
+
+Mentioned:
+• [00:44] Indaba, my children (book)</description>
+      <itunes:author>Road Trip's Podcast: Travel in South Africa</itunes:author>
+      <itunes:duration>1799</itunes:duration>
+      <itunes:summary>This episode explores local Cape Town and Southern African history, examining San rock art depicting ancient Phoenician or Egyptian boats and mythological references to early Roman or Phoenician artefacts.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1860462/episodes/20173971-who-was-actually-first-in-cape-town.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

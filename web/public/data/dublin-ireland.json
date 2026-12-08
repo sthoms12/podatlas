@@ -24,9 +24,115 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "three--97a03bfe7b",
+      "show": "Three Castles Burning",
+      "title": "From Busáras to Liberty Hall: This Modern Love (with Emma Gilleece)",
+      "category": "History",
+      "audioUrl": "https://traffic.libsyn.com/secure/threecastlesburning/From-Liberty-Hall-to-Bus-ras--Celebrating-Modernism--with-Emma-Gilleece-.mp3?dest-id=1696553",
+      "durationSec": 1619,
+      "publishedAt": "2026-11-25",
+      "summary": "Listeners explore Dublin's often-overlooked 20th-century modernist architecture, from iconic civic landmarks like Busáras, Liberty Hall, and the Poolbeg Chimneys to Art Deco-style seaside homes and public art hidden on city streets. The episode highlights the history, controversies, and preservation battles surrounding these post-independence buildings.",
+      "mentions": [
+        {
+          "sec": 102,
+          "type": "book",
+          "label": "This Modern Love"
+        },
+        {
+          "sec": 1188,
+          "type": "place",
+          "label": "Busáras"
+        },
+        {
+          "sec": 1205,
+          "type": "place",
+          "label": "Eblana Theatre"
+        },
+        {
+          "sec": 342,
+          "type": "place",
+          "label": "Liberty Hall"
+        },
+        {
+          "sec": 1338,
+          "type": "place",
+          "label": "Poolbeg Chimneys"
+        },
+        {
+          "sec": 678,
+          "type": "place",
+          "label": "Kincora Road, Clontarf"
+        },
+        {
+          "sec": 695,
+          "type": "place",
+          "label": "Chancery House"
+        },
+        {
+          "sec": 1010,
+          "type": "place",
+          "label": "Department of Industry and Commerce (Kildare Street)"
+        },
+        {
+          "sec": 1048,
+          "type": "place",
+          "label": "St. Michael's Church, Dún Laoghaire"
+        },
+        {
+          "sec": 971,
+          "type": "place",
+          "label": "St. Fintan's Church, Sutton"
+        },
+        {
+          "sec": 929,
+          "type": "place",
+          "label": "Irish Life Centre & Chariot of Fire Fountain"
+        },
+        {
+          "sec": 952,
+          "type": "place",
+          "label": "Dublin Airport Church"
+        },
+        {
+          "sec": 635,
+          "type": "place",
+          "label": "Cork County Hall (Two Working Men sculpture)"
+        },
+        {
+          "sec": 261,
+          "type": "place",
+          "label": "Molyneux House (Bride Street)"
+        },
+        {
+          "sec": 162,
+          "type": "place",
+          "label": "Chapters Bookshop"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
+    {
+      "title": "This Modern Love",
+      "author": "Emma Gilleece",
+      "isbn": null,
+      "openLibraryKey": "/works/OL45623225W",
+      "episodeId": "three--97a03bfe7b",
+      "show": "Three Castles Burning",
+      "timestampSec": 102,
+      "quote": "A tribute to post-independence Irish modernist buildings that aims to record their stories and encourage adaptation over demolition.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
     {
       "title": "A Portrait of the Artist as a Young Man",
       "author": "James Joyce",
@@ -110,6 +216,226 @@
   ],
   "placesAndGear": [
     {
+      "name": "Busáras",
+      "type": "Landmark",
+      "note": "Landmark 1953 central bus station and the first post-WWII office building in Europe, praised for its quality tiling and underused civic spaces.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 1188,
+      "show": "Three Castles Burning",
+      "lat": 53.34982,
+      "lon": -6.25177,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chancery House",
+      "type": "Landmark",
+      "note": "1930s social housing scheme by Herbert Simms praised for its park, kiosk, and dignified civic presence along the Luas line.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 695,
+      "show": "Three Castles Burning",
+      "lat": 53.34626,
+      "lon": -6.27223,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cork County Hall (Two Working Men sculpture)",
+      "type": "Landmark",
+      "note": "Houses Oisín Kelly's playful sculpture of two men gazing upward, originally intended for outside Liberty Hall in Dublin.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 635,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Department of Industry and Commerce (Kildare Street)",
+      "type": "Landmark",
+      "note": "Features impressive carved reliefs by sculptor Gabrielle Hayes depicting Irish industry through the ages.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 1010,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Eblana Theatre",
+      "type": "Landmark",
+      "note": "Historic subterranean theatre inside Busáras that originally showed newsreels for waiting passengers before becoming an important Dublin venue.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 1205,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Irish Life Centre & Chariot of Fire Fountain",
+      "type": "Landmark",
+      "note": "Complex on Lower Abbey Street designed by Andy Devane, highlighted for Oisín Kelly's Chariot of Fire fountain.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 929,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kincora Road, Clontarf",
+      "type": "Landmark",
+      "note": "Row of 1930s flat-roofed, international-style coastal houses reminiscent of Miami or interwar European modernism.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 678,
+      "show": "Three Castles Burning",
+      "lat": 53.36251,
+      "lon": -6.19702,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Liberty Hall",
+      "type": "Landmark",
+      "note": "16-storey 1960s modernist tower by Desmond Rea O'Kelly, originally nicknamed the Crystal Tower before its glass was altered after a 1972 bombing.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 342,
+      "show": "Three Castles Burning",
+      "lat": 53.34846,
+      "lon": -6.25535,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Poolbeg Chimneys",
+      "type": "Landmark",
+      "note": "Iconic red-and-white striped industrial chimneys by the sea and the most popular entry in the Ireland in 100 Buildings series.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 1338,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St. Fintan's Church, Sutton",
+      "type": "Landmark",
+      "note": "Coastal modernist church designed by Andy Devane featuring distinctive sailor's rope-marked concrete on the exterior.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 971,
+      "show": "Three Castles Burning",
+      "lat": 53.37773,
+      "lon": -6.09157,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St. Michael's Church, Dún Laoghaire",
+      "type": "Landmark",
+      "note": "Notable for artist Imogen Stuart's Book of Kells-inspired doors and bronze relief depicting St. Michael.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 1048,
+      "show": "Three Castles Burning",
+      "lat": 53.29286,
+      "lon": -6.13596,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Ballymun",
       "type": "Landmark",
       "note": "Dublin area and site of the Ballymun housing project, highlighted for Magill magazine's reporting on its failures.",
@@ -118,6 +444,66 @@
       "show": "Three Castles Burning",
       "lat": 53.39486,
       "lon": -6.26519,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chapters Bookshop",
+      "type": "Landmark",
+      "note": "Dublin bookshop where the episode was recorded.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 162,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Dublin Airport Church",
+      "type": "Landmark",
+      "note": "Modernist church designed by Andy Devane where older generations famously got married just before departing on honeymoons.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 952,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Molyneux House (Bride Street)",
+      "type": "Landmark",
+      "note": "Converted former Huguenot church that housed Sam Stephenson and Arthur Gibney's offices before mostly being demolished for a hotel.",
+      "episodeId": "three--97a03bfe7b",
+      "timestampSec": 261,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

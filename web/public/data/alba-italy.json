@@ -1,0 +1,77 @@
+{
+  "id": "alba-italy",
+  "name": "Alba",
+  "country": "Italy",
+  "lat": 44.6999,
+  "lon": 8.0347,
+  "primaryCategory": "Food",
+  "tagline": "Piedmont's historic capital of the prized White Truffle",
+  "episodes": [
+    {
+      "id": "italia-14384f6043",
+      "show": "Italian Wine Podcast",
+      "title": "Ep. 2867 The Uniqueness, Terroir & Gastronomic Luxury of Alba White Truffles with Alessandro Bonino of Tartufi Morra | Wine, Food & Travel with Marc Millon",
+      "category": "Food",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/MJS5252767367.mp3",
+      "durationSec": 1399,
+      "publishedAt": "2026-12-08",
+      "summary": "Listeners learn about the terroir, quality characteristics, and culinary enjoyment of the White Truffle of Alba, as well as the local history of how Tartufi Morra and the 1929 truffle fair made the city a global gastronomic destination.",
+      "mentions": [
+        {
+          "sec": 226,
+          "type": "place",
+          "label": "Tartufi Morra"
+        },
+        {
+          "sec": 226,
+          "type": "place",
+          "label": "International Alba White Truffle Fair"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Tartufi Morra",
+      "type": "Food",
+      "note": "Historic family-run truffle business in Alba founded in 1930 by Giacomo Morra, specializing in fresh truffles and truffle-based products.",
+      "episodeId": "italia-14384f6043",
+      "timestampSec": 226,
+      "show": "Italian Wine Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Italian Wine Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "International Alba White Truffle Fair",
+      "type": "Landmark",
+      "note": "Established in 1929 with the help of Giacomo Morra, helping establish Alba as a premier destination for truffle lovers worldwide.",
+      "episodeId": "italia-14384f6043",
+      "timestampSec": 226,
+      "show": "Italian Wine Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Italian Wine Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

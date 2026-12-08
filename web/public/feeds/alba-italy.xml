@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Alba, Italy Podcast Playlist</title>
+    <link>https://podatlas.app/city/alba-italy</link>
+    <atom:link href="https://podatlas.app/feeds/alba-italy.xml" rel="self" type="application/rss+xml" />
+    <description>Piedmont's historic capital of the prized White Truffle</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Piedmont's historic capital of the prized White Truffle</itunes:summary>
+    <item>
+      <title>Italian Wine Podcast — Ep. 2867 The Uniqueness, Terroir &amp; Gastronomic Luxury of Alba White Truffles with Alessandro Bonino of Tartufi Morra | Wine, Food &amp; Travel with Marc Millon</title>
+      <guid isPermaLink="false">podatlas:alba-italy:italia-14384f6043</guid>
+      <link>https://podatlas.app/city/alba-italy</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Italian Wine Podcast: Listeners learn about the terroir, quality characteristics, and culinary enjoyment of the White Truffle of Alba, as well as the local history of how Tartufi Morra and the 1929 truffle fair made the city a global gastronomic destination.
+
+Mentioned:
+• [03:46] Tartufi Morra (place)
+• [03:46] International Alba White Truffle Fair (place)</description>
+      <itunes:author>Italian Wine Podcast</itunes:author>
+      <itunes:duration>1399</itunes:duration>
+      <itunes:summary>Listeners learn about the terroir, quality characteristics, and culinary enjoyment of the White Truffle of Alba, as well as the local history of how Tartufi Morra and the 1929 truffle fair made the city a global gastronomic destination.</itunes:summary>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/MJS5252767367.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

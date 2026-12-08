@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Cairo, Egypt Podcast Playlist</title>
+    <link>https://podatlas.app/city/cairo-egypt</link>
+    <atom:link href="https://podatlas.app/feeds/cairo-egypt.xml" rel="self" type="application/rss+xml" />
+    <description>Base for exploring ancient pyramid fields and the Grand Egyptian Museum</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Base for exploring ancient pyramid fields and the Grand Egyptian Museum</itunes:summary>
+    <item>
+      <title>The History of Egypt Podcast — Secrets of the Great Pyramid (Tour 2027 LAST CALL)</title>
+      <guid isPermaLink="false">podatlas:cairo-egypt:histor-15bc053f92</guid>
+      <link>https://podatlas.app/city/cairo-egypt</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The History of Egypt Podcast: Host Dominic announces remaining spots for a January 2027 tour based in Cairo covering the Grand Egyptian Museum and major pyramid fields. Travelers learn about exclusive tour highlights including after-hours access to all three chambers of the Great Pyramid of Khufu, the lost pyramid at Abu Rawash, and the Black Pyramid at Dahshur.
+
+Mentioned:
+• [00:00] Giza (place)
+• [00:00] Saqqara (place)
+• [00:00] Dahshur (place)
+• [00:00] Meidum (place)
+• [00:00] Grand Egyptian Museum (place)
+• [00:30] Great Pyramid of Khufu (place)
+• [00:30] Lost Pyramid at Abu Rawash (place)
+• [00:30] Black Pyramid at Dahshur (place)</description>
+      <itunes:author>The History of Egypt Podcast</itunes:author>
+      <itunes:duration>96</itunes:duration>
+      <itunes:summary>Host Dominic announces remaining spots for a January 2027 tour based in Cairo covering the Grand Egyptian Museum and major pyramid fields. Travelers learn about exclusive tour highlights including after-hours access to all three chambers of the Great Pyramid of Khufu, the lost pyramid at Abu Rawash, and the Black Pyramid at Dahshur.</itunes:summary>
+      <enclosure url="https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4822395787.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

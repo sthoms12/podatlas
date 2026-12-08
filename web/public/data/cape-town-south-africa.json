@@ -1,0 +1,130 @@
+{
+  "id": "cape-town-south-africa",
+  "name": "Cape Town",
+  "country": "South Africa",
+  "lat": -33.9258,
+  "lon": 18.4232,
+  "primaryCategory": "Travel",
+  "tagline": "Coastal city with intriguing ancient and local history",
+  "episodes": [
+    {
+      "id": "road-t-b3ffb13736",
+      "show": "Road Trip's Podcast: Travel in South Africa",
+      "title": "Who was actually first in Cape Town?",
+      "category": "Travel",
+      "audioUrl": "https://www.buzzsprout.com/1860462/episodes/20173971-who-was-actually-first-in-cape-town.mp3",
+      "durationSec": 1799,
+      "publishedAt": "2026-11-24",
+      "summary": "This episode explores local Cape Town and Southern African history, examining San rock art depicting ancient Phoenician or Egyptian boats and mythological references to early Roman or Phoenician artefacts.",
+      "mentions": [
+        {
+          "sec": 44,
+          "type": "book",
+          "label": "Indaba, my children"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Indaba, my children",
+      "author": "Vusamazulu Credo Mutwa",
+      "isbn": null,
+      "openLibraryKey": "/works/OL8398782W",
+      "episodeId": "road-t-b3ffb13736",
+      "show": "Road Trip's Podcast: Travel in South Africa",
+      "timestampSec": 44,
+      "quote": "Contains references to Roman and/or Phoenician artefacts scattered amongst some of the tribes in Southern Africa.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Road Trip's Podcast: Travel in South Africa"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Devil's Peak",
+      "author": "Deon Meyer",
+      "isbn": null,
+      "openLibraryKey": "/works/OL24279940W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Cape Town (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3225600",
+      "source": "wikidata"
+    },
+    {
+      "title": "Firewall",
+      "author": "David Alan Mack",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Cape Town (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q119457882",
+      "source": "wikidata"
+    },
+    {
+      "title": "Les voyages de Rolando",
+      "author": "Louis-François Jauffret",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Cape Town (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q123579646",
+      "source": "wikidata"
+    },
+    {
+      "title": "Moffie",
+      "author": "André Carl van der Merwe",
+      "isbn": null,
+      "openLibraryKey": "/works/OL11710259W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Cape Town (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3860055",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Letters of Amabed",
+      "author": "Voltaire",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Cape Town (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q41712151",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": []
+}

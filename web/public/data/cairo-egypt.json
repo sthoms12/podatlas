@@ -1,0 +1,308 @@
+{
+  "id": "cairo-egypt",
+  "name": "Cairo",
+  "country": "Egypt",
+  "lat": 30.0626,
+  "lon": 31.2497,
+  "primaryCategory": "History",
+  "tagline": "Base for exploring ancient pyramid fields and the Grand Egyptian Museum",
+  "episodes": [
+    {
+      "id": "histor-15bc053f92",
+      "show": "The History of Egypt Podcast",
+      "title": "Secrets of the Great Pyramid (Tour 2027 LAST CALL)",
+      "category": "History",
+      "audioUrl": "https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML4822395787.mp3",
+      "durationSec": 96,
+      "publishedAt": "2026-11-24",
+      "summary": "Host Dominic announces remaining spots for a January 2027 tour based in Cairo covering the Grand Egyptian Museum and major pyramid fields. Travelers learn about exclusive tour highlights including after-hours access to all three chambers of the Great Pyramid of Khufu, the lost pyramid at Abu Rawash, and the Black Pyramid at Dahshur.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Giza"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Saqqara"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Dahshur"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Meidum"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Grand Egyptian Museum"
+        },
+        {
+          "sec": 30,
+          "type": "place",
+          "label": "Great Pyramid of Khufu"
+        },
+        {
+          "sec": 30,
+          "type": "place",
+          "label": "Lost Pyramid at Abu Rawash"
+        },
+        {
+          "sec": 30,
+          "type": "place",
+          "label": "Black Pyramid at Dahshur"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Adrift on the Nile",
+      "author": "Naguib Mahfouz",
+      "isbn": null,
+      "openLibraryKey": "/works/OL8036090W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Cairo (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q16207487",
+      "source": "wikidata"
+    },
+    {
+      "title": "La Péri",
+      "author": "Unknown Author",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Cairo (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1158756",
+      "source": "wikidata"
+    },
+    {
+      "title": "Season of Migration to the North",
+      "author": "al-Tayyib Salih",
+      "isbn": null,
+      "openLibraryKey": "/works/OL2970107W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Cairo (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q921128",
+      "source": "wikidata"
+    },
+    {
+      "title": "Stories from Our Neighbourhood",
+      "author": "Naguib Mahfouz",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1599704W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Cairo (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3974453",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Merchant and the Alchemist's Gate",
+      "author": "Ted Chiang",
+      "isbn": null,
+      "openLibraryKey": "/works/OL6216048W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Cairo (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q467388",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Black Pyramid at Dahshur",
+      "type": "Landmark",
+      "note": "Described as 'a really cool visit' featuring twisting tunnels and multiple burial chambers.",
+      "episodeId": "histor-15bc053f92",
+      "timestampSec": 30,
+      "show": "The History of Egypt Podcast",
+      "lat": 29.97604,
+      "lon": 31.13041,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Egypt Podcast"
+      ],
+      "isUnesco": true,
+      "unescoId": "86",
+      "unescoName": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur",
+      "source": "podcast"
+    },
+    {
+      "name": "Great Pyramid of Khufu",
+      "type": "Landmark",
+      "note": "Exclusive tour offering with entry outside normal visiting hours and access to all three chambers, including those closed to the general public.",
+      "episodeId": "histor-15bc053f92",
+      "timestampSec": 30,
+      "show": "The History of Egypt Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Egypt Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lost Pyramid at Abu Rawash",
+      "type": "Landmark",
+      "note": "Exclusive tour visit focused on how pyramids were designed and constructed.",
+      "episodeId": "histor-15bc053f92",
+      "timestampSec": 30,
+      "show": "The History of Egypt Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Egypt Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Dahshur",
+      "type": "Landmark",
+      "note": "Pyramid field explored as part of the Cairo-based tour itinerary.",
+      "episodeId": "histor-15bc053f92",
+      "timestampSec": 0,
+      "show": "The History of Egypt Podcast",
+      "lat": 29.97604,
+      "lon": 31.13041,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Egypt Podcast"
+      ],
+      "isUnesco": true,
+      "unescoId": "86",
+      "unescoName": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur",
+      "source": "podcast"
+    },
+    {
+      "name": "Giza",
+      "type": "Landmark",
+      "note": "Pyramid field explored as part of the Cairo-based tour itinerary.",
+      "episodeId": "histor-15bc053f92",
+      "timestampSec": 0,
+      "show": "The History of Egypt Podcast",
+      "lat": 29.97604,
+      "lon": 31.13041,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Egypt Podcast"
+      ],
+      "isUnesco": true,
+      "unescoId": "86",
+      "unescoName": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur",
+      "source": "podcast"
+    },
+    {
+      "name": "Grand Egyptian Museum",
+      "type": "Landmark",
+      "note": "Full-day visit included on the tour.",
+      "episodeId": "histor-15bc053f92",
+      "timestampSec": 0,
+      "show": "The History of Egypt Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Egypt Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Meidum",
+      "type": "Landmark",
+      "note": "Pyramid field explored as part of the Cairo-based tour itinerary.",
+      "episodeId": "histor-15bc053f92",
+      "timestampSec": 0,
+      "show": "The History of Egypt Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Egypt Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Saqqara",
+      "type": "Landmark",
+      "note": "Pyramid field explored as part of the Cairo-based tour itinerary.",
+      "episodeId": "histor-15bc053f92",
+      "timestampSec": 0,
+      "show": "The History of Egypt Podcast",
+      "lat": 30.07223,
+      "lon": 31.01545,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Egypt Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

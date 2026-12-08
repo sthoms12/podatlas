@@ -53,6 +53,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -6.2489,
+          53.3331
+        ]
+      },
+      "properties": {
+        "id": "dublin-ireland",
+        "name": "Dublin",
+        "country": "Ireland",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 2,
+        "bookCount": 6,
+        "placeCount": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.1883,
           55.9533
         ]
@@ -168,6 +190,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -74.006,
+          40.7143
+        ]
+      },
+      "properties": {
+        "id": "new-york-city-usa",
+        "name": "New York City",
+        "country": "USA",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 2,
+        "bookCount": 5,
+        "placeCount": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -21.9426,
           64.1466
         ]
@@ -206,6 +250,28 @@
         "episodeCount": 2,
         "bookCount": 1,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.0347,
+          44.6999
+        ]
+      },
+      "properties": {
+        "id": "alba-italy",
+        "name": "Alba",
+        "country": "Italy",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 2
       }
     },
     {
@@ -257,6 +323,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.2497,
+          30.0626
+        ]
+      },
+      "properties": {
+        "id": "cairo-egypt",
+        "name": "Cairo",
+        "country": "Egypt",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4232,
+          -33.9258
+        ]
+      },
+      "properties": {
+        "id": "cape-town-south-africa",
+        "name": "Cape Town",
+        "country": "South Africa",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 6,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           145.3333,
           -38.1333
         ]
@@ -294,28 +404,6 @@
         "episodeCount": 1,
         "bookCount": 2,
         "placeCount": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.2489,
-          53.3331
-        ]
-      },
-      "properties": {
-        "id": "dublin-ireland",
-        "name": "Dublin",
-        "country": "Ireland",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 1,
-        "bookCount": 5,
-        "placeCount": 1
       }
     },
     {
@@ -609,6 +697,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          144.9633,
+          -37.814
+        ]
+      },
+      "properties": {
+        "id": "melbourne-australia",
+        "name": "Melbourne",
+        "country": "Australia",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 3,
+        "placeCount": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.5878,
           45.5088
         ]
@@ -624,28 +734,6 @@
         "episodeCount": 1,
         "bookCount": 5,
         "placeCount": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.006,
-          40.7143
-        ]
-      },
-      "properties": {
-        "id": "new-york-city-usa",
-        "name": "New York City",
-        "country": "USA",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 1,
-        "bookCount": 5,
-        "placeCount": 5
       }
     },
     {

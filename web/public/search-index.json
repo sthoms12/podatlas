@@ -293,7 +293,7 @@
   {
     "kind": "City",
     "title": "Dublin, Ireland",
-    "subtitle": "1 episodes · 5 books · 1 places",
+    "subtitle": "2 episodes · 6 books · 15 places",
     "cityId": "dublin-ireland",
     "tab": "episodes"
   },
@@ -304,6 +304,23 @@
     "cityId": "dublin-ireland",
     "tab": "episodes",
     "episodeId": "three--10af71d38d"
+  },
+  {
+    "kind": "Episode",
+    "title": "From Busáras to Liberty Hall: This Modern Love (with Emma Gilleece)",
+    "subtitle": "Three Castles Burning · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "episodes",
+    "episodeId": "three--97a03bfe7b"
+  },
+  {
+    "kind": "Book",
+    "title": "This Modern Love",
+    "subtitle": "Emma Gilleece · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "books",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 102
   },
   {
     "kind": "Book",
@@ -342,12 +359,138 @@
   },
   {
     "kind": "Landmark",
+    "title": "Busáras",
+    "subtitle": "Dublin · Landmark 1953 central bus station and the first post-WWII office",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 1188
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chancery House",
+    "subtitle": "Dublin · 1930s social housing scheme by Herbert Simms praised for its par",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 695
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cork County Hall (Two Working Men sculpture)",
+    "subtitle": "Dublin · Houses Oisín Kelly's playful sculpture of two men gazing upward,",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 635
+  },
+  {
+    "kind": "Landmark",
+    "title": "Department of Industry and Commerce (Kildare Street)",
+    "subtitle": "Dublin · Features impressive carved reliefs by sculptor Gabrielle Hayes d",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 1010
+  },
+  {
+    "kind": "Landmark",
+    "title": "Eblana Theatre",
+    "subtitle": "Dublin · Historic subterranean theatre inside Busáras that originally sho",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 1205
+  },
+  {
+    "kind": "Landmark",
+    "title": "Irish Life Centre & Chariot of Fire Fountain",
+    "subtitle": "Dublin · Complex on Lower Abbey Street designed by Andy Devane, highlight",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 929
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kincora Road, Clontarf",
+    "subtitle": "Dublin · Row of 1930s flat-roofed, international-style coastal houses rem",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 678
+  },
+  {
+    "kind": "Landmark",
+    "title": "Liberty Hall",
+    "subtitle": "Dublin · 16-storey 1960s modernist tower by Desmond Rea O'Kelly, original",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 342
+  },
+  {
+    "kind": "Landmark",
+    "title": "Poolbeg Chimneys",
+    "subtitle": "Dublin · Iconic red-and-white striped industrial chimneys by the sea and ",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 1338
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Fintan's Church, Sutton",
+    "subtitle": "Dublin · Coastal modernist church designed by Andy Devane featuring disti",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 971
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Michael's Church, Dún Laoghaire",
+    "subtitle": "Dublin · Notable for artist Imogen Stuart's Book of Kells-inspired doors ",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 1048
+  },
+  {
+    "kind": "Landmark",
     "title": "Ballymun",
     "subtitle": "Dublin · Dublin area and site of the Ballymun housing project, highlighte",
     "cityId": "dublin-ireland",
     "tab": "places",
     "episodeId": "three--10af71d38d",
     "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chapters Bookshop",
+    "subtitle": "Dublin · Dublin bookshop where the episode was recorded.",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 162
+  },
+  {
+    "kind": "Landmark",
+    "title": "Dublin Airport Church",
+    "subtitle": "Dublin · Modernist church designed by Andy Devane where older generations",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 952
+  },
+  {
+    "kind": "Landmark",
+    "title": "Molyneux House (Bride Street)",
+    "subtitle": "Dublin · Converted former Huguenot church that housed Sam Stephenson and ",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--97a03bfe7b",
+    "timestampSec": 261
   },
   {
     "kind": "City",
@@ -490,6 +633,48 @@
     "tab": "places",
     "episodeId": "portug-b9a33329b2",
     "timestampSec": 78
+  },
+  {
+    "kind": "City",
+    "title": "Flagstaff, USA",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "flagstaff-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "IMMERSION:The Wonders of Arizona Road Trip (part 4): Moon Landings, Giant Meteor Craters and the World's First Dark Sky City",
+    "subtitle": "Armchair Explorer · Flagstaff",
+    "cityId": "flagstaff-usa",
+    "tab": "episodes",
+    "episodeId": "armcha-b59f1f41fe"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Barringer Meteor Crater",
+    "subtitle": "Flagstaff · The best-preserved meteorite impact crater on Earth, measuring t",
+    "cityId": "flagstaff-usa",
+    "tab": "places",
+    "episodeId": "armcha-b59f1f41fe",
+    "timestampSec": 300
+  },
+  {
+    "kind": "Landmark",
+    "title": "Giovale Open Deck Observatory",
+    "subtitle": "Flagstaff · Located at Lowell Observatory, offering views of the sun's sunsp",
+    "cityId": "flagstaff-usa",
+    "tab": "places",
+    "episodeId": "armcha-b59f1f41fe",
+    "timestampSec": 490
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lowell Observatory",
+    "subtitle": "Flagstaff · Historic observatory famous for the discovery of Pluto and home ",
+    "cityId": "flagstaff-usa",
+    "tab": "places",
+    "episodeId": "armcha-b59f1f41fe",
+    "timestampSec": 572
   },
   {
     "kind": "City",
@@ -1191,6 +1376,149 @@
   },
   {
     "kind": "City",
+    "title": "Lubbock, USA",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "lubbock-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Exploring the Wines of the Texas High Plains with Kim McPherson of McPherson Cellars (Lubbock, TX)",
+    "subtitle": "The Southern Fork · Lubbock",
+    "cityId": "lubbock-usa",
+    "tab": "episodes",
+    "episodeId": "the-so-83f68b7a26"
+  },
+  {
+    "kind": "Food",
+    "title": "McPherson Cellars",
+    "subtitle": "Lubbock · Lubbock winery run by Kim McPherson, building on his father Doc ",
+    "cityId": "lubbock-usa",
+    "tab": "places",
+    "episodeId": "the-so-83f68b7a26",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
+    "title": "Lynn, USA",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "lynn-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Victorian Tonic Queen",
+    "subtitle": "The Atlas Obscura Podcast · Lynn",
+    "cityId": "lynn-usa",
+    "tab": "episodes",
+    "episodeId": "atlas--a9d3b7f03f"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lydia E. Pinkham House (285 Western Ave)",
+    "subtitle": "Lynn · A modest two-and-a-half-story white clapboard National Historic ",
+    "cityId": "lynn-usa",
+    "tab": "places",
+    "episodeId": "atlas--a9d3b7f03f",
+    "timestampSec": 147
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lydia Pinkham Laboratory Building (271 Western Ave)",
+    "subtitle": "Lynn · A four-story red brick factory with Lydia E. Pinkham's name stil",
+    "cityId": "lynn-usa",
+    "tab": "places",
+    "episodeId": "atlas--a9d3b7f03f",
+    "timestampSec": 32
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lydia E. Pinkham Memorial Clinic",
+    "subtitle": "Lynn · Opened in nearby Salem in 1922 by Lydia's daughter to provide sc",
+    "cityId": "lynn-usa",
+    "tab": "places",
+    "episodeId": "atlas--a9d3b7f03f",
+    "timestampSec": 755
+  },
+  {
+    "kind": "City",
+    "title": "Manchester, United Kingdom",
+    "subtitle": "1 episodes · 6 books · 2 places",
+    "cityId": "manchester-united-kingdom",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Join Us for a Bookish Weekend at a Manor House in Wales",
+    "subtitle": "Strong Sense of Place · Manchester",
+    "cityId": "manchester-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "strong-dd5e56b70d"
+  },
+  {
+    "kind": "Book",
+    "title": "North and South",
+    "subtitle": "Elizabeth Cleghorn Gaskell · Manchester",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books",
+    "episodeId": "strong-dd5e56b70d",
+    "timestampSec": 504
+  },
+  {
+    "kind": "Book",
+    "title": "Cordelia",
+    "subtitle": "Set in Manchester · Winston Graham",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Kalooki Nights",
+    "subtitle": "Set in Manchester · Howard Jacobson",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Marnie",
+    "subtitle": "Set in Manchester · Winston Graham",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Mary Barton",
+    "subtitle": "Set in Manchester · Elizabeth Gaskell",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Mighty Walzer",
+    "subtitle": "Set in Manchester · Howard Jacobson",
+    "cityId": "manchester-united-kingdom",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Elizabeth Gaskell’s House",
+    "subtitle": "Manchester · Victorian villa in Manchester where Elizabeth Gaskell wrote 'Nor",
+    "cityId": "manchester-united-kingdom",
+    "tab": "places",
+    "episodeId": "strong-dd5e56b70d",
+    "timestampSec": 504
+  },
+  {
+    "kind": "Landmark",
+    "title": "Trevor Hall",
+    "subtitle": "Manchester · Georgian manor house on a wooded hilltop in Llangollen with gard",
+    "cityId": "manchester-united-kingdom",
+    "tab": "places",
+    "episodeId": "strong-dd5e56b70d",
+    "timestampSec": 93
+  },
+  {
+    "kind": "City",
     "title": "Marrakech, Morocco",
     "subtitle": "1 episodes · 1 books · 2 places",
     "cityId": "marrakech-morocco",
@@ -1580,7 +1908,7 @@
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "1 episodes · 5 books · 5 places",
+    "subtitle": "2 episodes · 5 books · 10 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -1591,6 +1919,14 @@
     "cityId": "new-york-city-usa",
     "tab": "episodes",
     "episodeId": "the-bo-79f372f558"
+  },
+  {
+    "kind": "Episode",
+    "title": "#496 Cobble Hill and Carroll Gardens: A Tale of Old South Brooklyn",
+    "subtitle": "The Bowery Boys · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "the-bo-829d6af9c3"
   },
   {
     "kind": "Book",
@@ -1628,6 +1964,24 @@
     "tab": "books"
   },
   {
+    "kind": "Landmark",
+    "title": "Carroll Gardens",
+    "subtitle": "New York City · Historic Brooklyn neighborhood famed for its 19th-century browns",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-829d6af9c3",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Boerum Hill",
+    "subtitle": "New York City · Brooklyn neighborhood highlighted alongside Cobble Hill and Carr",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-829d6af9c3",
+    "timestampSec": 0
+  },
+  {
     "kind": "Food",
     "title": "Brooklyn Farmacy",
     "subtitle": "New York City · Restored historic pharmacy and dessert shop serving award-winnin",
@@ -1635,6 +1989,15 @@
     "tab": "places",
     "episodeId": "the-bo-79f372f558",
     "timestampSec": 3301
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cobble Hill",
+    "subtitle": "New York City · Picturesque Brooklyn neighborhood known for 19th-century rowhous",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-829d6af9c3",
+    "timestampSec": 0
   },
   {
     "kind": "Food",
@@ -1647,12 +2010,21 @@
   },
   {
     "kind": "Landmark",
-    "title": "Carroll Gardens",
-    "subtitle": "New York City · Brooklyn neighborhood visited for classic soda fountain treats.",
+    "title": "Atlantic Street",
+    "subtitle": "New York City · Historic northern boundary of Old South Brooklyn.",
     "cityId": "new-york-city-usa",
     "tab": "places",
-    "episodeId": "the-bo-79f372f558",
-    "timestampSec": 3301
+    "episodeId": "the-bo-829d6af9c3",
+    "timestampSec": 1076
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bay Ridge",
+    "subtitle": "New York City · Southern Brooklyn neighborhood referenced as outside the bounds ",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-829d6af9c3",
+    "timestampSec": 1076
   },
   {
     "kind": "Landmark",
@@ -1671,6 +2043,15 @@
     "tab": "places",
     "episodeId": "the-bo-79f372f558",
     "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "South Brooklyn",
+    "subtitle": "New York City · Historical name for the area south of Atlantic Street when Brook",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-829d6af9c3",
+    "timestampSec": 1076
   },
   {
     "kind": "City",
@@ -1817,6 +2198,49 @@
     "tab": "places",
     "episodeId": "taste--b7e5086c4d",
     "timestampSec": 1738
+  },
+  {
+    "kind": "City",
+    "title": "Providence, USA",
+    "subtitle": "1 episodes · 4 books · 0 places",
+    "cityId": "providence-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Providence, Rhode Island for the Win",
+    "subtitle": "The Frommer's Travel Show · Providence",
+    "cityId": "providence-usa",
+    "tab": "episodes",
+    "episodeId": "fromme-9abfa9608b"
+  },
+  {
+    "kind": "Book",
+    "title": "The Call of Cthulhu",
+    "subtitle": "Set in Providence · H. P. Lovecraft",
+    "cityId": "providence-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Haunter of the Dark",
+    "subtitle": "Set in Providence · H. P. Lovecraft",
+    "cityId": "providence-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Octette Bridge Club",
+    "subtitle": "Set in Providence · Unknown Author",
+    "cityId": "providence-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Shunned House",
+    "subtitle": "Set in Providence · H. P. Lovecraft",
+    "cityId": "providence-usa",
+    "tab": "books"
   },
   {
     "kind": "City",
@@ -2160,6 +2584,226 @@
     "cityId": "singapore-singapore",
     "tab": "episodes",
     "episodeId": "cbc-id-8ae294e4f8"
+  },
+  {
+    "kind": "City",
+    "title": "St. Petersburg, USA",
+    "subtitle": "1 episodes · 1 books · 22 places",
+    "cityId": "st-petersburg-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Where to Go in 2027: St. Petersburg, the Next Big Southern Food City",
+    "subtitle": "Unpacked by AFAR · St. Petersburg",
+    "cityId": "st-petersburg-usa",
+    "tab": "episodes",
+    "episodeId": "unpack-be84956086"
+  },
+  {
+    "kind": "Book",
+    "title": "The Way Station",
+    "subtitle": "Set in St. Petersburg · Unknown Author",
+    "cityId": "st-petersburg-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Food",
+    "title": "15th Street Farm",
+    "subtitle": "St. Petersburg · Highlighted on AFAR's Where to Go list as a place to eat.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 675
+  },
+  {
+    "kind": "Food",
+    "title": "86 Wine Bar",
+    "subtitle": "St. Petersburg · Recommended wine bar from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 705
+  },
+  {
+    "kind": "Food",
+    "title": "Café Clementine",
+    "subtitle": "St. Petersburg · Recommended cafe located at the Museum of Fine Arts.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 416
+  },
+  {
+    "kind": "Food",
+    "title": "Café Gala",
+    "subtitle": "St. Petersburg · Located at the Dalí Museum and described by Helen as delicious.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 393
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chihuly Collection",
+    "subtitle": "St. Petersburg · Recommended museum exhibition to include in a cultural itinerary",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 503
+  },
+  {
+    "kind": "Landmark",
+    "title": "FloridaRAMA",
+    "subtitle": "St. Petersburg · Quirky immersive art space located in the Warehouse Arts Distric",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 557
+  },
+  {
+    "kind": "Food",
+    "title": "Fortu",
+    "subtitle": "St. Petersburg · Recommended dining spot within walking distance of downtown arts",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 453
+  },
+  {
+    "kind": "Food",
+    "title": "Il Ritorno",
+    "subtitle": "St. Petersburg · Recommended restaurant within walking distance of downtown arts ",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 453
+  },
+  {
+    "kind": "Landmark",
+    "title": "Imagine Museum",
+    "subtitle": "St. Petersburg · Recommended museum option for visitors exploring the local art s",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 503
+  },
+  {
+    "kind": "Food",
+    "title": "In Between Days",
+    "subtitle": "St. Petersburg · Recommended spot for drinks from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 705
+  },
+  {
+    "kind": "Landmark",
+    "title": "Luce, St. Pete Beach",
+    "subtitle": "St. Petersburg · Recommended 200-room resort that opened in June 2026.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 725
+  },
+  {
+    "kind": "Food",
+    "title": "Mei",
+    "subtitle": "St. Petersburg · Featured dining recommendation from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 675
+  },
+  {
+    "kind": "Landmark",
+    "title": "Museum of Fine Arts",
+    "subtitle": "St. Petersburg · Featured art museum to explore in St. Petersburg.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 488
+  },
+  {
+    "kind": "Food",
+    "title": "Perry's Porch",
+    "subtitle": "St. Petersburg · Recommended spot by the St. Pete Pier for sunrise coffee.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 432
+  },
+  {
+    "kind": "Food",
+    "title": "Pho Social Club",
+    "subtitle": "St. Petersburg · Featured dining recommendation from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 675
+  },
+  {
+    "kind": "Landmark",
+    "title": "SHINE murals",
+    "subtitle": "St. Petersburg · Public street art murals found throughout St. Petersburg.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 542
+  },
+  {
+    "kind": "Food",
+    "title": "Slim Charmer",
+    "subtitle": "St. Petersburg · Recommended spot for drinks from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 705
+  },
+  {
+    "kind": "Food",
+    "title": "Ted Peters Famous Smoked Fish",
+    "subtitle": "St. Petersburg · Featured dining recommendation from AFAR's Where to Go list.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 675
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Dalí Museum",
+    "subtitle": "St. Petersburg · Key art museum highlighted in the St. Pete itinerary.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 488
+  },
+  {
+    "kind": "Landmark",
+    "title": "The James Museum",
+    "subtitle": "St. Petersburg · One of the city's notable museums; Helen suggests picking one or",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 503
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Pete Pier",
+    "subtitle": "St. Petersburg · Waterfront landmark near Perry's Porch.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 432
+  },
+  {
+    "kind": "Landmark",
+    "title": "Warehouse Arts District",
+    "subtitle": "St. Petersburg · Neighborhood home to FloridaRAMA.",
+    "cityId": "st-petersburg-usa",
+    "tab": "places",
+    "episodeId": "unpack-be84956086",
+    "timestampSec": 557
   },
   {
     "kind": "City",
@@ -2616,6 +3260,84 @@
   },
   {
     "kind": "City",
+    "title": "Turin, Italy",
+    "subtitle": "1 episodes · 0 books · 7 places",
+    "cityId": "turin-italy",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "352. Secrets of the Shroud of Turin: From Ancient Relic to Modern Icon",
+    "subtitle": "Untold Italy · Turin",
+    "cityId": "turin-italy",
+    "tab": "episodes",
+    "episodeId": "untold-e88fc1ef45"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chambéry Castle",
+    "subtitle": "Turin · Former seat of the Savoy family in France before they moved the ",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 740
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chapel of the Holy Shroud",
+    "subtitle": "Turin · A Baroque masterpiece by architect-priest Guarino Guarini connec",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1358
+  },
+  {
+    "kind": "Landmark",
+    "title": "Church of St. Lawrence (Piazza Castello)",
+    "subtitle": "Turin · Located on Turin's main square; its sacristy displays a real-siz",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1347
+  },
+  {
+    "kind": "Landmark",
+    "title": "Duomo of Torino (Turin Cathedral)",
+    "subtitle": "Turin · Located next to the Royal Palace, this cathedral houses the Shro",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1166
+  },
+  {
+    "kind": "Food",
+    "title": "Gianduiotto",
+    "subtitle": "Turin · Turin's signature hazelnut chocolate; praised by the host as the",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1879
+  },
+  {
+    "kind": "Landmark",
+    "title": "Shroud Museum (Museo della Sindone)",
+    "subtitle": "Turin · Located a few blocks from the cathedral; showcases scientific st",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1276
+  },
+  {
+    "kind": "Landmark",
+    "title": "Royal Palace of Turin",
+    "subtitle": "Turin · Former residence of the Savoy royal family, situated steps from ",
+    "cityId": "turin-italy",
+    "tab": "places",
+    "episodeId": "untold-e88fc1ef45",
+    "timestampSec": 1365
+  },
+  {
+    "kind": "City",
     "title": "Vico Equense, Italy",
     "subtitle": "1 episodes · 0 books · 12 places",
     "cityId": "vico-equense-italy",
@@ -2736,234 +3458,6 @@
     "tab": "places",
     "episodeId": "truly--c73e6f2388",
     "timestampSec": 1188
-  },
-  {
-    "kind": "City",
-    "title": "Flagstaff, USA",
-    "subtitle": "1 episodes · 0 books · 3 places",
-    "cityId": "flagstaff-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "IMMERSION:The Wonders of Arizona Road Trip (part 4): Moon Landings, Giant Meteor Craters and the World's First Dark Sky City",
-    "subtitle": "Armchair Explorer · Flagstaff",
-    "cityId": "flagstaff-usa",
-    "tab": "episodes",
-    "episodeId": "armcha-b59f1f41fe"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Barringer Meteor Crater",
-    "subtitle": "Flagstaff · The best-preserved meteorite impact crater on Earth, measuring t",
-    "cityId": "flagstaff-usa",
-    "tab": "places",
-    "episodeId": "armcha-b59f1f41fe",
-    "timestampSec": 300
-  },
-  {
-    "kind": "Landmark",
-    "title": "Giovale Open Deck Observatory",
-    "subtitle": "Flagstaff · Located at Lowell Observatory, offering views of the sun's sunsp",
-    "cityId": "flagstaff-usa",
-    "tab": "places",
-    "episodeId": "armcha-b59f1f41fe",
-    "timestampSec": 490
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lowell Observatory",
-    "subtitle": "Flagstaff · Historic observatory famous for the discovery of Pluto and home ",
-    "cityId": "flagstaff-usa",
-    "tab": "places",
-    "episodeId": "armcha-b59f1f41fe",
-    "timestampSec": 572
-  },
-  {
-    "kind": "City",
-    "title": "Lynn, USA",
-    "subtitle": "1 episodes · 0 books · 3 places",
-    "cityId": "lynn-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "The Victorian Tonic Queen",
-    "subtitle": "The Atlas Obscura Podcast · Lynn",
-    "cityId": "lynn-usa",
-    "tab": "episodes",
-    "episodeId": "atlas--a9d3b7f03f"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lydia E. Pinkham House (285 Western Ave)",
-    "subtitle": "Lynn · A modest two-and-a-half-story white clapboard National Historic ",
-    "cityId": "lynn-usa",
-    "tab": "places",
-    "episodeId": "atlas--a9d3b7f03f",
-    "timestampSec": 147
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lydia Pinkham Laboratory Building (271 Western Ave)",
-    "subtitle": "Lynn · A four-story red brick factory with Lydia E. Pinkham's name stil",
-    "cityId": "lynn-usa",
-    "tab": "places",
-    "episodeId": "atlas--a9d3b7f03f",
-    "timestampSec": 32
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lydia E. Pinkham Memorial Clinic",
-    "subtitle": "Lynn · Opened in nearby Salem in 1922 by Lydia's daughter to provide sc",
-    "cityId": "lynn-usa",
-    "tab": "places",
-    "episodeId": "atlas--a9d3b7f03f",
-    "timestampSec": 755
-  },
-  {
-    "kind": "City",
-    "title": "Providence, USA",
-    "subtitle": "1 episodes · 4 books · 0 places",
-    "cityId": "providence-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Providence, Rhode Island for the Win",
-    "subtitle": "The Frommer's Travel Show · Providence",
-    "cityId": "providence-usa",
-    "tab": "episodes",
-    "episodeId": "fromme-9abfa9608b"
-  },
-  {
-    "kind": "Book",
-    "title": "The Call of Cthulhu",
-    "subtitle": "Set in Providence · H. P. Lovecraft",
-    "cityId": "providence-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Haunter of the Dark",
-    "subtitle": "Set in Providence · H. P. Lovecraft",
-    "cityId": "providence-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Octette Bridge Club",
-    "subtitle": "Set in Providence · Unknown Author",
-    "cityId": "providence-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Shunned House",
-    "subtitle": "Set in Providence · H. P. Lovecraft",
-    "cityId": "providence-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "City",
-    "title": "Manchester, United Kingdom",
-    "subtitle": "1 episodes · 6 books · 2 places",
-    "cityId": "manchester-united-kingdom",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Join Us for a Bookish Weekend at a Manor House in Wales",
-    "subtitle": "Strong Sense of Place · Manchester",
-    "cityId": "manchester-united-kingdom",
-    "tab": "episodes",
-    "episodeId": "strong-dd5e56b70d"
-  },
-  {
-    "kind": "Book",
-    "title": "North and South",
-    "subtitle": "Elizabeth Cleghorn Gaskell · Manchester",
-    "cityId": "manchester-united-kingdom",
-    "tab": "books",
-    "episodeId": "strong-dd5e56b70d",
-    "timestampSec": 504
-  },
-  {
-    "kind": "Book",
-    "title": "Cordelia",
-    "subtitle": "Set in Manchester · Winston Graham",
-    "cityId": "manchester-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Kalooki Nights",
-    "subtitle": "Set in Manchester · Howard Jacobson",
-    "cityId": "manchester-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Marnie",
-    "subtitle": "Set in Manchester · Winston Graham",
-    "cityId": "manchester-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Mary Barton",
-    "subtitle": "Set in Manchester · Elizabeth Gaskell",
-    "cityId": "manchester-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Mighty Walzer",
-    "subtitle": "Set in Manchester · Howard Jacobson",
-    "cityId": "manchester-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Elizabeth Gaskell’s House",
-    "subtitle": "Manchester · Victorian villa in Manchester where Elizabeth Gaskell wrote 'Nor",
-    "cityId": "manchester-united-kingdom",
-    "tab": "places",
-    "episodeId": "strong-dd5e56b70d",
-    "timestampSec": 504
-  },
-  {
-    "kind": "Landmark",
-    "title": "Trevor Hall",
-    "subtitle": "Manchester · Georgian manor house on a wooded hilltop in Llangollen with gard",
-    "cityId": "manchester-united-kingdom",
-    "tab": "places",
-    "episodeId": "strong-dd5e56b70d",
-    "timestampSec": 93
-  },
-  {
-    "kind": "City",
-    "title": "Lubbock, USA",
-    "subtitle": "1 episodes · 0 books · 1 places",
-    "cityId": "lubbock-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Exploring the Wines of the Texas High Plains with Kim McPherson of McPherson Cellars (Lubbock, TX)",
-    "subtitle": "The Southern Fork · Lubbock",
-    "cityId": "lubbock-usa",
-    "tab": "episodes",
-    "episodeId": "the-so-83f68b7a26"
-  },
-  {
-    "kind": "Food",
-    "title": "McPherson Cellars",
-    "subtitle": "Lubbock · Lubbock winery run by Kim McPherson, building on his father Doc ",
-    "cityId": "lubbock-usa",
-    "tab": "places",
-    "episodeId": "the-so-83f68b7a26",
-    "timestampSec": 0
   },
   {
     "kind": "City",
@@ -3090,300 +3584,351 @@
   },
   {
     "kind": "City",
-    "title": "St. Petersburg, USA",
-    "subtitle": "1 episodes · 1 books · 22 places",
-    "cityId": "st-petersburg-usa",
+    "title": "Cairo, Egypt",
+    "subtitle": "1 episodes · 5 books · 8 places",
+    "cityId": "cairo-egypt",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Where to Go in 2027: St. Petersburg, the Next Big Southern Food City",
-    "subtitle": "Unpacked by AFAR · St. Petersburg",
-    "cityId": "st-petersburg-usa",
+    "title": "Secrets of the Great Pyramid (Tour 2027 LAST CALL)",
+    "subtitle": "The History of Egypt Podcast · Cairo",
+    "cityId": "cairo-egypt",
     "tab": "episodes",
-    "episodeId": "unpack-be84956086"
+    "episodeId": "histor-15bc053f92"
   },
   {
     "kind": "Book",
-    "title": "The Way Station",
-    "subtitle": "Set in St. Petersburg · Unknown Author",
-    "cityId": "st-petersburg-usa",
+    "title": "Adrift on the Nile",
+    "subtitle": "Set in Cairo · Naguib Mahfouz",
+    "cityId": "cairo-egypt",
     "tab": "books"
   },
   {
-    "kind": "Food",
-    "title": "15th Street Farm",
-    "subtitle": "St. Petersburg · Highlighted on AFAR's Where to Go list as a place to eat.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 675
+    "kind": "Book",
+    "title": "La Péri",
+    "subtitle": "Set in Cairo · Unknown Author",
+    "cityId": "cairo-egypt",
+    "tab": "books"
   },
   {
-    "kind": "Food",
-    "title": "86 Wine Bar",
-    "subtitle": "St. Petersburg · Recommended wine bar from AFAR's Where to Go list.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 705
+    "kind": "Book",
+    "title": "Season of Migration to the North",
+    "subtitle": "Set in Cairo · al-Tayyib Salih",
+    "cityId": "cairo-egypt",
+    "tab": "books"
   },
   {
-    "kind": "Food",
-    "title": "Café Clementine",
-    "subtitle": "St. Petersburg · Recommended cafe located at the Museum of Fine Arts.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 416
+    "kind": "Book",
+    "title": "Stories from Our Neighbourhood",
+    "subtitle": "Set in Cairo · Naguib Mahfouz",
+    "cityId": "cairo-egypt",
+    "tab": "books"
   },
   {
-    "kind": "Food",
-    "title": "Café Gala",
-    "subtitle": "St. Petersburg · Located at the Dalí Museum and described by Helen as delicious.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 393
+    "kind": "Book",
+    "title": "The Merchant and the Alchemist's Gate",
+    "subtitle": "Set in Cairo · Ted Chiang",
+    "cityId": "cairo-egypt",
+    "tab": "books"
   },
   {
     "kind": "Landmark",
-    "title": "Chihuly Collection",
-    "subtitle": "St. Petersburg · Recommended museum exhibition to include in a cultural itinerary",
-    "cityId": "st-petersburg-usa",
+    "title": "Black Pyramid at Dahshur",
+    "subtitle": "Cairo · Described as 'a really cool visit' featuring twisting tunnels an",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 503
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 30
   },
   {
     "kind": "Landmark",
-    "title": "FloridaRAMA",
-    "subtitle": "St. Petersburg · Quirky immersive art space located in the Warehouse Arts Distric",
-    "cityId": "st-petersburg-usa",
+    "title": "Great Pyramid of Khufu",
+    "subtitle": "Cairo · Exclusive tour offering with entry outside normal visiting hours",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 557
-  },
-  {
-    "kind": "Food",
-    "title": "Fortu",
-    "subtitle": "St. Petersburg · Recommended dining spot within walking distance of downtown arts",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 453
-  },
-  {
-    "kind": "Food",
-    "title": "Il Ritorno",
-    "subtitle": "St. Petersburg · Recommended restaurant within walking distance of downtown arts ",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 453
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 30
   },
   {
     "kind": "Landmark",
-    "title": "Imagine Museum",
-    "subtitle": "St. Petersburg · Recommended museum option for visitors exploring the local art s",
-    "cityId": "st-petersburg-usa",
+    "title": "Lost Pyramid at Abu Rawash",
+    "subtitle": "Cairo · Exclusive tour visit focused on how pyramids were designed and c",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 503
-  },
-  {
-    "kind": "Food",
-    "title": "In Between Days",
-    "subtitle": "St. Petersburg · Recommended spot for drinks from AFAR's Where to Go list.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 705
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 30
   },
   {
     "kind": "Landmark",
-    "title": "Luce, St. Pete Beach",
-    "subtitle": "St. Petersburg · Recommended 200-room resort that opened in June 2026.",
-    "cityId": "st-petersburg-usa",
+    "title": "Dahshur",
+    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 725
-  },
-  {
-    "kind": "Food",
-    "title": "Mei",
-    "subtitle": "St. Petersburg · Featured dining recommendation from AFAR's Where to Go list.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 675
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
-    "title": "Museum of Fine Arts",
-    "subtitle": "St. Petersburg · Featured art museum to explore in St. Petersburg.",
-    "cityId": "st-petersburg-usa",
+    "title": "Giza",
+    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 488
-  },
-  {
-    "kind": "Food",
-    "title": "Perry's Porch",
-    "subtitle": "St. Petersburg · Recommended spot by the St. Pete Pier for sunrise coffee.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 432
-  },
-  {
-    "kind": "Food",
-    "title": "Pho Social Club",
-    "subtitle": "St. Petersburg · Featured dining recommendation from AFAR's Where to Go list.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 675
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
-    "title": "SHINE murals",
-    "subtitle": "St. Petersburg · Public street art murals found throughout St. Petersburg.",
-    "cityId": "st-petersburg-usa",
+    "title": "Grand Egyptian Museum",
+    "subtitle": "Cairo · Full-day visit included on the tour.",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 542
-  },
-  {
-    "kind": "Food",
-    "title": "Slim Charmer",
-    "subtitle": "St. Petersburg · Recommended spot for drinks from AFAR's Where to Go list.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 705
-  },
-  {
-    "kind": "Food",
-    "title": "Ted Peters Famous Smoked Fish",
-    "subtitle": "St. Petersburg · Featured dining recommendation from AFAR's Where to Go list.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 675
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
-    "title": "The Dalí Museum",
-    "subtitle": "St. Petersburg · Key art museum highlighted in the St. Pete itinerary.",
-    "cityId": "st-petersburg-usa",
+    "title": "Meidum",
+    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 488
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
-    "title": "The James Museum",
-    "subtitle": "St. Petersburg · One of the city's notable museums; Helen suggests picking one or",
-    "cityId": "st-petersburg-usa",
+    "title": "Saqqara",
+    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 503
-  },
-  {
-    "kind": "Landmark",
-    "title": "St. Pete Pier",
-    "subtitle": "St. Petersburg · Waterfront landmark near Perry's Porch.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 432
-  },
-  {
-    "kind": "Landmark",
-    "title": "Warehouse Arts District",
-    "subtitle": "St. Petersburg · Neighborhood home to FloridaRAMA.",
-    "cityId": "st-petersburg-usa",
-    "tab": "places",
-    "episodeId": "unpack-be84956086",
-    "timestampSec": 557
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 0
   },
   {
     "kind": "City",
-    "title": "Turin, Italy",
-    "subtitle": "1 episodes · 0 books · 7 places",
-    "cityId": "turin-italy",
+    "title": "Alba, Italy",
+    "subtitle": "1 episodes · 0 books · 2 places",
+    "cityId": "alba-italy",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "352. Secrets of the Shroud of Turin: From Ancient Relic to Modern Icon",
-    "subtitle": "Untold Italy · Turin",
-    "cityId": "turin-italy",
+    "title": "Ep. 2867 The Uniqueness, Terroir & Gastronomic Luxury of Alba White Truffles with Alessandro Bonino of Tartufi Morra | Wine, Food & Travel with Marc Millon",
+    "subtitle": "Italian Wine Podcast · Alba",
+    "cityId": "alba-italy",
     "tab": "episodes",
-    "episodeId": "untold-e88fc1ef45"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Chambéry Castle",
-    "subtitle": "Turin · Former seat of the Savoy family in France before they moved the ",
-    "cityId": "turin-italy",
-    "tab": "places",
-    "episodeId": "untold-e88fc1ef45",
-    "timestampSec": 740
-  },
-  {
-    "kind": "Landmark",
-    "title": "Chapel of the Holy Shroud",
-    "subtitle": "Turin · A Baroque masterpiece by architect-priest Guarino Guarini connec",
-    "cityId": "turin-italy",
-    "tab": "places",
-    "episodeId": "untold-e88fc1ef45",
-    "timestampSec": 1358
-  },
-  {
-    "kind": "Landmark",
-    "title": "Church of St. Lawrence (Piazza Castello)",
-    "subtitle": "Turin · Located on Turin's main square; its sacristy displays a real-siz",
-    "cityId": "turin-italy",
-    "tab": "places",
-    "episodeId": "untold-e88fc1ef45",
-    "timestampSec": 1347
-  },
-  {
-    "kind": "Landmark",
-    "title": "Duomo of Torino (Turin Cathedral)",
-    "subtitle": "Turin · Located next to the Royal Palace, this cathedral houses the Shro",
-    "cityId": "turin-italy",
-    "tab": "places",
-    "episodeId": "untold-e88fc1ef45",
-    "timestampSec": 1166
+    "episodeId": "italia-14384f6043"
   },
   {
     "kind": "Food",
-    "title": "Gianduiotto",
-    "subtitle": "Turin · Turin's signature hazelnut chocolate; praised by the host as the",
-    "cityId": "turin-italy",
+    "title": "Tartufi Morra",
+    "subtitle": "Alba · Historic family-run truffle business in Alba founded in 1930 by ",
+    "cityId": "alba-italy",
     "tab": "places",
-    "episodeId": "untold-e88fc1ef45",
-    "timestampSec": 1879
+    "episodeId": "italia-14384f6043",
+    "timestampSec": 226
   },
   {
     "kind": "Landmark",
-    "title": "Shroud Museum (Museo della Sindone)",
-    "subtitle": "Turin · Located a few blocks from the cathedral; showcases scientific st",
-    "cityId": "turin-italy",
+    "title": "International Alba White Truffle Fair",
+    "subtitle": "Alba · Established in 1929 with the help of Giacomo Morra, helping esta",
+    "cityId": "alba-italy",
     "tab": "places",
-    "episodeId": "untold-e88fc1ef45",
-    "timestampSec": 1276
+    "episodeId": "italia-14384f6043",
+    "timestampSec": 226
+  },
+  {
+    "kind": "City",
+    "title": "Melbourne, Australia",
+    "subtitle": "1 episodes · 3 books · 11 places",
+    "cityId": "melbourne-australia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Names In The Margins: The Ghost Signs Guy Part 2",
+    "subtitle": "Look History in the Eye, Melbourne · Melbourne",
+    "cityId": "melbourne-australia",
+    "tab": "episodes",
+    "episodeId": "look-h-9d6f055dcf"
+  },
+  {
+    "kind": "Book",
+    "title": "A Room Called Earth",
+    "subtitle": "Set in Melbourne · Madeleine Ryan",
+    "cityId": "melbourne-australia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Black Rock White City",
+    "subtitle": "Set in Melbourne · A. S. Patrić",
+    "cityId": "melbourne-australia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Summer of the Aliens",
+    "subtitle": "Set in Melbourne · Louis Nowra",
+    "cityId": "melbourne-australia",
+    "tab": "books"
   },
   {
     "kind": "Landmark",
-    "title": "Royal Palace of Turin",
-    "subtitle": "Turin · Former residence of the Savoy royal family, situated steps from ",
-    "cityId": "turin-italy",
+    "title": "Belgrave Coffee Palace",
+    "subtitle": "Melbourne · Historic establishment where police caught up with Freda Kuno in",
+    "cityId": "melbourne-australia",
     "tab": "places",
-    "episodeId": "untold-e88fc1ef45",
-    "timestampSec": 1365
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Carlton North",
+    "subtitle": "Melbourne · Melbourne neighborhood (referred to in 1928 newspapers as North ",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Docklands",
+    "subtitle": "Melbourne · Melbourne waterfront district adjacent to the former site of the",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 1386
+  },
+  {
+    "kind": "Landmark",
+    "title": "Dudley Flats",
+    "subtitle": "Melbourne · Former 1930s and 1940s shanty town built in the wetlands behind ",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 1386
+  },
+  {
+    "kind": "Landmark",
+    "title": "Melbourne Hospital",
+    "subtitle": "Melbourne · Historic Melbourne hospital where Jane Vaughan died at age 70 in",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 540
+  },
+  {
+    "kind": "Landmark",
+    "title": "Myer Emporium",
+    "subtitle": "Melbourne · Iconic Melbourne department store where Freda Kuno impersonated ",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pentridge Prison",
+    "subtitle": "Melbourne · Notorious Melbourne prison where Freda Kuno served sentences in ",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Public Record Office Victoria",
+    "subtitle": "Melbourne · Victoria's state archive preserving 100 kilometres of historical",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 117
+  },
+  {
+    "kind": "Landmark",
+    "title": "Richmond",
+    "subtitle": "Melbourne · Melbourne neighborhood where a 16-year-old Freda Kuno was found ",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 857
+  },
+  {
+    "kind": "Landmark",
+    "title": "West Footscray",
+    "subtitle": "Melbourne · Melbourne suburb where Freda Kuno's mother lived and received di",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Yarraville",
+    "subtitle": "Melbourne · Melbourne suburb where Freda Marie Kuno was born into a large wo",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "City",
+    "title": "Cape Town, South Africa",
+    "subtitle": "1 episodes · 6 books · 0 places",
+    "cityId": "cape-town-south-africa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Who was actually first in Cape Town?",
+    "subtitle": "Road Trip's Podcast: Travel in South Africa · Cape Town",
+    "cityId": "cape-town-south-africa",
+    "tab": "episodes",
+    "episodeId": "road-t-b3ffb13736"
+  },
+  {
+    "kind": "Book",
+    "title": "Indaba, my children",
+    "subtitle": "Vusamazulu Credo Mutwa · Cape Town",
+    "cityId": "cape-town-south-africa",
+    "tab": "books",
+    "episodeId": "road-t-b3ffb13736",
+    "timestampSec": 44
+  },
+  {
+    "kind": "Book",
+    "title": "Devil's Peak",
+    "subtitle": "Set in Cape Town · Deon Meyer",
+    "cityId": "cape-town-south-africa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Firewall",
+    "subtitle": "Set in Cape Town · David Alan Mack",
+    "cityId": "cape-town-south-africa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Les voyages de Rolando",
+    "subtitle": "Set in Cape Town · Louis-François Jauffret",
+    "cityId": "cape-town-south-africa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Moffie",
+    "subtitle": "Set in Cape Town · André Carl van der Merwe",
+    "cityId": "cape-town-south-africa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Letters of Amabed",
+    "subtitle": "Set in Cape Town · Voltaire",
+    "cityId": "cape-town-south-africa",
+    "tab": "books"
   }
 ]

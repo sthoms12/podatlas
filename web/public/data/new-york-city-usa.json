@@ -44,6 +44,49 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-bo-829d6af9c3",
+      "show": "The Bowery Boys",
+      "title": "#496 Cobble Hill and Carroll Gardens: A Tale of Old South Brooklyn",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/82f9d31a-5fb8-4a20-a85d-506d150fc760/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=82f9d31a-5fb8-4a20-a85d-506d150fc760&feed=mkeh0Frc",
+      "durationSec": 3478,
+      "publishedAt": "2026-11-27",
+      "summary": "Explore the 19th-century rowhouses and brownstones of Brooklyn's Cobble Hill, Carroll Gardens, and Boerum Hill, and learn how these historic districts were rebranded in the 1960s. The episode also traces the area's past as Old South Brooklyn, the impact of Robert Moses' mid-20th-century highways, affordable housing experiments, a brush with Al Capone, and an elevated subway station.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Cobble Hill"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Carroll Gardens"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Boerum Hill"
+        },
+        {
+          "sec": 1076,
+          "type": "place",
+          "label": "South Brooklyn"
+        },
+        {
+          "sec": 1076,
+          "type": "place",
+          "label": "Atlantic Street"
+        },
+        {
+          "sec": 1076,
+          "type": "place",
+          "label": "Bay Ridge"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -130,6 +173,46 @@
   ],
   "placesAndGear": [
     {
+      "name": "Carroll Gardens",
+      "type": "Landmark",
+      "note": "Historic Brooklyn neighborhood famed for its 19th-century brownstones and time-travel-like streetscape.",
+      "episodeId": "the-bo-829d6af9c3",
+      "timestampSec": 0,
+      "show": "The Bowery Boys",
+      "lat": 40.67842,
+      "lon": -73.9948,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Boerum Hill",
+      "type": "Landmark",
+      "note": "Brooklyn neighborhood highlighted alongside Cobble Hill and Carroll Gardens for its 19th-century rowhouses and 1960s rebranding.",
+      "episodeId": "the-bo-829d6af9c3",
+      "timestampSec": 0,
+      "show": "The Bowery Boys",
+      "lat": 40.68563,
+      "lon": -73.98417,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Brooklyn Farmacy",
       "type": "Food",
       "note": "Restored historic pharmacy and dessert shop serving award-winning egg creams in tribute to New York's soda fountain past.",
@@ -138,6 +221,26 @@
       "show": "The Bowery Boys",
       "lat": 40.684,
       "lon": -73.99931,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cobble Hill",
+      "type": "Landmark",
+      "note": "Picturesque Brooklyn neighborhood known for 19th-century rowhouses and brownstones, rebranded in the 1960s.",
+      "episodeId": "the-bo-829d6af9c3",
+      "timestampSec": 0,
+      "show": "The Bowery Boys",
+      "lat": 40.68755,
+      "lon": -73.99734,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -170,14 +273,34 @@
       "source": "podcast"
     },
     {
-      "name": "Carroll Gardens",
+      "name": "Atlantic Street",
       "type": "Landmark",
-      "note": "Brooklyn neighborhood visited for classic soda fountain treats.",
-      "episodeId": "the-bo-79f372f558",
-      "timestampSec": 3301,
+      "note": "Historic northern boundary of Old South Brooklyn.",
+      "episodeId": "the-bo-829d6af9c3",
+      "timestampSec": 1076,
       "show": "The Bowery Boys",
-      "lat": 40.67842,
-      "lon": -73.9948,
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bay Ridge",
+      "type": "Landmark",
+      "note": "Southern Brooklyn neighborhood referenced as outside the bounds of the original City of Brooklyn.",
+      "episodeId": "the-bo-829d6af9c3",
+      "timestampSec": 1076,
+      "show": "The Bowery Boys",
+      "lat": 40.63201,
+      "lon": -74.02321,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -218,6 +341,26 @@
       "show": "The Bowery Boys",
       "lat": 40.71594,
       "lon": -73.98681,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "South Brooklyn",
+      "type": "Landmark",
+      "note": "Historical name for the area south of Atlantic Street when Brooklyn was an independent city.",
+      "episodeId": "the-bo-829d6af9c3",
+      "timestampSec": 1076,
+      "show": "The Bowery Boys",
+      "lat": 40.65987,
+      "lon": -73.99956,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

@@ -4,6 +4,20 @@
     <name>PodAtlas Pins — New York City, USA</name>
     <description>Historic hub of door-to-door seltzer delivery and classic soda fountain egg creams</description>
     <Placemark>
+      <name>Carroll Gardens</name>
+      <description>[Landmark] Historic Brooklyn neighborhood famed for its 19th-century brownstones and time-travel-like streetscape. (The Bowery Boys @ 00:00)</description>
+      <Point>
+        <coordinates>-73.9948,40.67842,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Boerum Hill</name>
+      <description>[Landmark] Brooklyn neighborhood highlighted alongside Cobble Hill and Carroll Gardens for its 19th-century rowhouses and 1960s rebranding. (The Bowery Boys @ 00:00)</description>
+      <Point>
+        <coordinates>-73.98417,40.68563,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Brooklyn Farmacy</name>
       <description>[Food] Restored historic pharmacy and dessert shop serving award-winning egg creams in tribute to New York's soda fountain past. (The Bowery Boys @ 55:01)</description>
       <Point>
@@ -11,10 +25,17 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Carroll Gardens</name>
-      <description>[Landmark] Brooklyn neighborhood visited for classic soda fountain treats. (The Bowery Boys @ 55:01)</description>
+      <name>Cobble Hill</name>
+      <description>[Landmark] Picturesque Brooklyn neighborhood known for 19th-century rowhouses and brownstones, rebranded in the 1960s. (The Bowery Boys @ 00:00)</description>
       <Point>
-        <coordinates>-73.9948,40.67842,0</coordinates>
+        <coordinates>-73.99734,40.68755,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bay Ridge</name>
+      <description>[Landmark] Southern Brooklyn neighborhood referenced as outside the bounds of the original City of Brooklyn. (The Bowery Boys @ 17:56)</description>
+      <Point>
+        <coordinates>-74.02321,40.63201,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -29,6 +50,13 @@
       <description>[Landmark] Historic neighborhood where seltzer delivery men once served the streets. (The Bowery Boys @ 00:00)</description>
       <Point>
         <coordinates>-73.98681,40.71594,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>South Brooklyn</name>
+      <description>[Landmark] Historical name for the area south of Atlantic Street when Brooklyn was an independent city. (The Bowery Boys @ 17:56)</description>
+      <Point>
+        <coordinates>-73.99956,40.65987,0</coordinates>
       </Point>
     </Placemark>
   </Document>

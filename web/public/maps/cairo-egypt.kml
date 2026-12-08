@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Cairo, Egypt</name>
+    <description>Base for exploring ancient pyramid fields and the Grand Egyptian Museum</description>
+    <Placemark>
+      <name>Black Pyramid at Dahshur</name>
+      <description>[Landmark] [UNESCO World Heritage] Described as 'a really cool visit' featuring twisting tunnels and multiple burial chambers. (The History of Egypt Podcast @ 00:30)</description>
+      <Point>
+        <coordinates>31.13041,29.97604,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dahshur</name>
+      <description>[Landmark] [UNESCO World Heritage] Pyramid field explored as part of the Cairo-based tour itinerary. (The History of Egypt Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>31.13041,29.97604,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Giza</name>
+      <description>[Landmark] [UNESCO World Heritage] Pyramid field explored as part of the Cairo-based tour itinerary. (The History of Egypt Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>31.13041,29.97604,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Saqqara</name>
+      <description>[Landmark] Pyramid field explored as part of the Cairo-based tour itinerary. (The History of Egypt Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>31.01545,30.07223,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-08",
+    "kind": "data",
+    "title": "Added Cairo, Egypt, Alba, Italy, Melbourne, Australia +1 more",
+    "summary": "Automated pipeline refresh added 4 new cities, 6 new episodes, 15 books, 40 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Cairo, Egypt",
+        "href": "/city/cairo-egypt"
+      },
+      {
+        "label": "Alba, Italy",
+        "href": "/city/alba-italy"
+      },
+      {
+        "label": "Melbourne, Australia",
+        "href": "/city/melbourne-australia"
+      },
+      {
+        "label": "Cape Town, South Africa",
+        "href": "/city/cape-town-south-africa"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "kind": "data",
     "title": "Added Flagstaff, USA, Lynn, USA, Providence, USA +5 more",
