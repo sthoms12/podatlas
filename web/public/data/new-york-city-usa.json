@@ -160,6 +160,54 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "this-i-5eb570133d",
+      "show": "This Is TASTE",
+      "title": "879: Inside the Exciting World of Claud, Penny, and Stars with Chase Sinzer",
+      "category": "Food",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b15cd4974e9ebcc86a65cb5/media.mp3",
+      "durationSec": 2835,
+      "publishedAt": "2026-12-07",
+      "summary": "Food and wine fans get an inside look at New York City's dining scene through Chase Sinzer, co-creator of Claud, Penny, and the 12-seat East Village wine bar Stars. The conversation also touches on his hospitality roots at Maialino, Momofuku Ko, and Brooklyn Fare, as well as what defines a true wine bar.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Claud"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Penny"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Stars"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "East Village"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Maialino"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Momofuku Ko"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Brooklyn Fare"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -306,6 +354,26 @@
       "source": "podcast"
     },
     {
+      "name": "Claud",
+      "type": "Food",
+      "note": "One of the most talked-about restaurants in New York, co-founded by Chase Sinzer and chef Joshua Pinsky.",
+      "episodeId": "this-i-5eb570133d",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 40.73087,
+      "lon": -73.98968,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Cobble Hill",
       "type": "Landmark",
       "note": "Picturesque Brooklyn neighborhood known for 19th-century rowhouses and brownstones, rebranded in the 1960s.",
@@ -406,6 +474,26 @@
       "source": "podcast"
     },
     {
+      "name": "Penny",
+      "type": "Food",
+      "note": "One of the most talked-about restaurants in New York, co-founded by Chase Sinzer and chef Joshua Pinsky.",
+      "episodeId": "this-i-5eb570133d",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 40.73082,
+      "lon": -73.98971,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Sawa",
       "type": "Landmark",
       "note": "A 50-meter-high residential block in Rotterdam built entirely of mass timber with expansive terraces, praised as an innovative low-carbon building.",
@@ -419,6 +507,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Stars",
+      "type": "Food",
+      "note": "12-seat, walk-in-only East Village wine bar featuring a 1,000-plus-bottle list with 88 bottles at $88 or less.",
+      "episodeId": "this-i-5eb570133d",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 40.73216,
+      "lon": -73.98836,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -506,6 +614,26 @@
       "source": "podcast"
     },
     {
+      "name": "Brooklyn Fare",
+      "type": "Food",
+      "note": "New York restaurant where Chase Sinzer came up in the hospitality industry.",
+      "episodeId": "this-i-5eb570133d",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 40.68883,
+      "lon": -73.98606,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Cypress Hills",
       "type": "Landmark",
       "note": "Brooklyn neighborhood home to The Brooklyn Seltzer Boys factory.",
@@ -519,6 +647,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "East Village",
+      "type": "Landmark",
+      "note": "New York City neighborhood home to the wine bar Stars.",
+      "episodeId": "this-i-5eb570133d",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 40.72927,
+      "lon": -73.98736,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -559,6 +707,46 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Maialino",
+      "type": "Food",
+      "note": "New York restaurant where Chase Sinzer came up in the hospitality industry.",
+      "episodeId": "this-i-5eb570133d",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 40.73842,
+      "lon": -73.98576,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Momofuku Ko",
+      "type": "Food",
+      "note": "New York restaurant where Chase Sinzer came up in the hospitality industry.",
+      "episodeId": "this-i-5eb570133d",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
       ],
       "isUnesco": false,
       "unescoId": null,

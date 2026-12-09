@@ -4,6 +4,41 @@
     <name>PodAtlas Pins — Paris, France</name>
     <description>Annual late-August culinary retreat</description>
     <Placemark>
+      <name>L’Arret</name>
+      <description>[Food] Paris eatery in the seventh arrondissement opened by Mashama Bailey and Johno Morisano, named after 'bus stop' as a nod to The Grey and serving accessible Southern dishes. (Gravy @ 10:00)</description>
+      <Point>
+        <coordinates>2.32885,48.85746,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Grey</name>
+      <description>[Food] Acclaimed restaurant in Savannah, Georgia, housed in a restored once-segregated bus station highlighting coastal Southern cuisine and Black culinary traditions. (Gravy @ 05:34)</description>
+      <Point>
+        <coordinates>2.32885,48.85746,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bon Marché department store</name>
+      <description>[Landmark] Department store mentioned during the episode. (The Earful Tower: Paris @ 10:44)</description>
+      <Point>
+        <coordinates>2.32439,48.85118,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Eiffel Tower</name>
+      <description>[Landmark] Famous Paris landmark located in the seventh arrondissement. (Gravy @ 10:00)</description>
+      <Point>
+        <coordinates>2.2945,48.85826,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Musée d’Orsay</name>
+      <description>[Landmark] Notable Paris museum located in the seventh arrondissement. (Gravy @ 10:00)</description>
+      <Point>
+        <coordinates>2.32658,48.85992,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Oda</name>
       <description>[Food] Restaurant visited by the hosts for dinner. (Taste of Prague Podcast @ 28:58)</description>
       <Point>

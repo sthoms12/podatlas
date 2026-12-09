@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Wādī Mūsá, Jordan Podcast Playlist</title>
+    <link>https://podatlas.app/city/wadi-musa-jordan</link>
+    <atom:link href="https://podatlas.app/feeds/wadi-musa-jordan.xml" rel="self" type="application/rss+xml" />
+    <description>Ancient rose-red rock-carved city accessed through the dramatic Siq canyon</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Ancient rose-red rock-carved city accessed through the dramatic Siq canyon</itunes:summary>
+    <item>
+      <title>Pure Life Podcast: Japan Travel &amp; Immersive Escapes — Petra, Jordan: Walking the Siq to the Treasury and Beyond | Thanksgiving Best Of</title>
+      <guid isPermaLink="false">podatlas:wadi-musa-jordan:pure-l-e7f5ceff29</guid>
+      <link>https://podatlas.app/city/wadi-musa-jordan</link>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Pure Life Podcast: Japan Travel &amp; Immersive Escapes: The hosts recount a full-day guided excursion from Eilat, Israel to Petra, Jordan, sharing practical border-crossing tips like carrying cash for visa and border taxes. Travelers learn about walking through the tectonically formed Siq canyon, marveling at the 2,000-year-old Treasury, and riding camels past the Street of Facades and Roman ruins.
+
+Mentioned:
+• [08:12] Hideaways (place)
+• [13:34] Petra Visitor's Center (place)
+• [15:51] The Siq (place)
+• [17:46] The Treasury (Al-Khazneh) (place)
+• [21:11] Petra Theater (place)
+• [23:08] Street of Facades (place)
+• [23:21] Colonnaded Street (place)
+• [24:33] Byzantine Church (place)
+• [29:31] The Monastery (Ad Deir) (place)</description>
+      <itunes:author>Pure Life Podcast: Japan Travel &amp; Immersive Escapes</itunes:author>
+      <itunes:duration>0</itunes:duration>
+      <itunes:summary>The hosts recount a full-day guided excursion from Eilat, Israel to Petra, Jordan, sharing practical border-crossing tips like carrying cash for visa and border taxes. Travelers learn about walking through the tectonically formed Siq canyon, marveling at the 2,000-year-old Treasury, and riding camels past the Street of Facades and Roman ruins.</itunes:summary>
+      <enclosure url="https://media.blubrry.com/pure_life_podcast/mc.blubrry.com/pure_life_podcast/PLPEP102_Best_of_Petra_Jordan.mp3?awCollectionId=708238&amp;aw_0_azn.pgenre=Society+%26+Culture&amp;aw_0_1st.ri=blubrry&amp;aw_0_azn.pcountry=US&amp;aw_0_azn.planguage=en-us&amp;cat_exclude=IAB1-8%2CIAB1-9%2CIAB2%2CIAB4%2CIAB5%2CIAB7-41%2CIAB8-5%2CIAB8-18%2CIAB10%2CIAB11%2CIAB12%2CIAB13%2CIAB14%2CIAB15%2CIAB17%2CIAB21%2CIAB22%2CIAB23%2CIAB24%2CIAB25%2CIAB26&amp;aw_0_cnt.rss=https%3A%2F%2Fpurelifepodcast.com%2Ffeed%2Fpodcast%2F" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

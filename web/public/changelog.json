@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-09",
+    "kind": "data",
+    "title": "Added Chicago, USA, Córdoba, Spain, Wādī Mūsá, Jordan",
+    "summary": "Automated pipeline refresh added 3 new cities, 7 new episodes, 5 books, 32 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Chicago, USA",
+        "href": "/city/chicago-usa"
+      },
+      {
+        "label": "Córdoba, Spain",
+        "href": "/city/cordoba-spain"
+      },
+      {
+        "label": "Wādī Mūsá, Jordan",
+        "href": "/city/wadi-musa-jordan"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "kind": "data",
     "title": "Added Cairo, Egypt, Alba, Italy, Melbourne, Australia +1 more",

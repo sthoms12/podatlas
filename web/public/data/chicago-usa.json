@@ -1,0 +1,258 @@
+{
+  "id": "chicago-usa",
+  "name": "Chicago",
+  "country": "USA",
+  "lat": 41.85,
+  "lon": -87.65,
+  "primaryCategory": "Culture",
+  "tagline": "Winding political wards and hidden unincorporated enclaves on the Southwest Side",
+  "episodes": [
+    {
+      "id": "curiou-5644113906",
+      "show": "Curious City (WBEZ)",
+      "title": "What’s that dead zone in the 19th Ward?",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/8017a882-a1d9-42bd-aaeb-320ca0190da9/CC_19th_Ward_PODCAST_FINAL.mp3",
+      "durationSec": 809,
+      "publishedAt": "2026-10-14",
+      "summary": "Listeners uncover why Mount Greenwood Cemetery sits as an unincorporated cutout inside Chicago's 19th Ward map. The story also explores the Southwest Side's historic 'Seven Holy Tombs' funeral culture, where sandy glacial ridges spawned major cemeteries and bustling 111th Street saloons.",
+      "mentions": [
+        {
+          "sec": 180,
+          "type": "place",
+          "label": "Mount Greenwood Cemetery"
+        },
+        {
+          "sec": 242,
+          "type": "place",
+          "label": "Mount Greenwood"
+        },
+        {
+          "sec": 347,
+          "type": "place",
+          "label": "Mount Olivet Cemetery"
+        },
+        {
+          "sec": 418,
+          "type": "place",
+          "label": "111th Street"
+        },
+        {
+          "sec": 677,
+          "type": "place",
+          "label": "Mount Hope Cemetery"
+        },
+        {
+          "sec": 727,
+          "type": "place",
+          "label": "Rose Hill Cemetery"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Divergent",
+      "author": "Veronica Roth",
+      "isbn": null,
+      "openLibraryKey": "/works/OL15719630W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Chicago (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q627192",
+      "source": "wikidata"
+    },
+    {
+      "title": "Pebble in the Sky",
+      "author": "Isaac Asimov",
+      "isbn": null,
+      "openLibraryKey": "/works/OL46402W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Chicago (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q382862",
+      "source": "wikidata"
+    },
+    {
+      "title": "Sister Carrie",
+      "author": "Theodore Dreiser",
+      "isbn": null,
+      "openLibraryKey": "/works/OL100203W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Chicago (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1286961",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Jungle",
+      "author": "Upton Sinclair",
+      "isbn": null,
+      "openLibraryKey": "/works/OL114967W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Chicago (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q260205",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Time Traveler's Wife",
+      "author": "Audrey Niffenegger",
+      "isbn": null,
+      "openLibraryKey": "/works/OL4720160W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Chicago (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1212645",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "111th Street",
+      "type": "Landmark",
+      "note": "Southwest Side corridor bordering Mount Greenwood Cemetery where Irish and German saloons once served all-day funeral train visitors.",
+      "episodeId": "curiou-5644113906",
+      "timestampSec": 418,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.69257,
+      "lon": -87.67055,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mount Greenwood",
+      "type": "Landmark",
+      "note": "Far Southwest Side neighborhood that grew as a 19th- and early 20th-century 'funeral town' with saloons and greyhound racing before joining Chicago in 1927.",
+      "episodeId": "curiou-5644113906",
+      "timestampSec": 242,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.69824,
+      "lon": -87.70541,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mount Greenwood Cemetery",
+      "type": "Landmark",
+      "note": "Opened in 1879, this unincorporated Cook County cemetery forms a rectangular hole inside Chicago's 19th Ward map.",
+      "episodeId": "curiou-5644113906",
+      "timestampSec": 180,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.69557,
+      "lon": -87.69354,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mount Hope Cemetery",
+      "type": "Landmark",
+      "note": "Unincorporated cemetery on the edge of the 19th Ward that was the focus of an unsuccessful 2020 Chicago annexation effort.",
+      "episodeId": "curiou-5644113906",
+      "timestampSec": 677,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.68197,
+      "lon": -87.69066,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mount Olivet Cemetery",
+      "type": "Landmark",
+      "note": "One of the historic cemeteries clustered along the Southwest Side's porous glacial sand ridges near Mount Greenwood.",
+      "episodeId": "curiou-5644113906",
+      "timestampSec": 347,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.68789,
+      "lon": -87.69299,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rose Hill Cemetery",
+      "type": "Landmark",
+      "note": "North Side cemetery incorporated within Chicago's 40th Ward, noted for city coordination and proposed commuter bike lanes.",
+      "episodeId": "curiou-5644113906",
+      "timestampSec": 727,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

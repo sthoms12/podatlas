@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Chicago, USA</name>
+    <description>Winding political wards and hidden unincorporated enclaves on the Southwest Side</description>
+    <Placemark>
+      <name>111th Street</name>
+      <description>[Landmark] Southwest Side corridor bordering Mount Greenwood Cemetery where Irish and German saloons once served all-day funeral train visitors. (Curious City (WBEZ) @ 06:58)</description>
+      <Point>
+        <coordinates>-87.67055,41.69257,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mount Greenwood</name>
+      <description>[Landmark] Far Southwest Side neighborhood that grew as a 19th- and early 20th-century 'funeral town' with saloons and greyhound racing before joining Chicago in 1927. (Curious City (WBEZ) @ 04:02)</description>
+      <Point>
+        <coordinates>-87.70541,41.69824,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mount Greenwood Cemetery</name>
+      <description>[Landmark] Opened in 1879, this unincorporated Cook County cemetery forms a rectangular hole inside Chicago's 19th Ward map. (Curious City (WBEZ) @ 03:00)</description>
+      <Point>
+        <coordinates>-87.69354,41.69557,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mount Hope Cemetery</name>
+      <description>[Landmark] Unincorporated cemetery on the edge of the 19th Ward that was the focus of an unsuccessful 2020 Chicago annexation effort. (Curious City (WBEZ) @ 11:17)</description>
+      <Point>
+        <coordinates>-87.69066,41.68197,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mount Olivet Cemetery</name>
+      <description>[Landmark] One of the historic cemeteries clustered along the Southwest Side's porous glacial sand ridges near Mount Greenwood. (Curious City (WBEZ) @ 05:47)</description>
+      <Point>
+        <coordinates>-87.69299,41.68789,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

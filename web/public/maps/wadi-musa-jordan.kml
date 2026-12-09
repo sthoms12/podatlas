@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Wādī Mūsá, Jordan</name>
+    <description>Ancient rose-red rock-carved city accessed through the dramatic Siq canyon</description>
+    <Placemark>
+      <name>The Siq</name>
+      <description>[Landmark] Surreal, colorful narrow canyon formed by tectonic plates, featuring ancient rainwater drainage channels and rock carvings leading to Petra. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 15:51)</description>
+      <Point>
+        <coordinates>35.45028,30.32302,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Treasury (Al-Khazneh)</name>
+      <description>[Landmark] Breathtaking 130-foot-tall rock-carved facade featured in Indiana Jones and the Last Crusade, with visible historic bullet holes near the top. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 17:46)</description>
+      <Point>
+        <coordinates>35.45153,30.32208,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Byzantine Church</name>
+      <description>[Landmark] Historic ruin passed along the camel ride route near the Roman ruins. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 24:33)</description>
+      <Point>
+        <coordinates>35.44437,30.33062,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Colonnaded Street</name>
+      <description>[Landmark] Pillared avenue among the old Roman ruins at the end of the main path. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 23:21)</description>
+      <Point>
+        <coordinates>35.44326,30.32912,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Street of Facades</name>
+      <description>[Landmark] Winding stretch lined with carved rock facades that the hosts traversed by camel. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 23:08)</description>
+      <Point>
+        <coordinates>35.44769,30.32398,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

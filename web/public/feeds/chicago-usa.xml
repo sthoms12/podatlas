@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Chicago, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/chicago-usa</link>
+    <atom:link href="https://podatlas.app/feeds/chicago-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Winding political wards and hidden unincorporated enclaves on the Southwest Side</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Winding political wards and hidden unincorporated enclaves on the Southwest Side</itunes:summary>
+    <item>
+      <title>Curious City (WBEZ) — What’s that dead zone in the 19th Ward?</title>
+      <guid isPermaLink="false">podatlas:chicago-usa:curiou-5644113906</guid>
+      <link>https://podatlas.app/city/chicago-usa</link>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Curious City (WBEZ): Listeners uncover why Mount Greenwood Cemetery sits as an unincorporated cutout inside Chicago's 19th Ward map. The story also explores the Southwest Side's historic 'Seven Holy Tombs' funeral culture, where sandy glacial ridges spawned major cemeteries and bustling 111th Street saloons.
+
+Mentioned:
+• [03:00] Mount Greenwood Cemetery (place)
+• [04:02] Mount Greenwood (place)
+• [05:47] Mount Olivet Cemetery (place)
+• [06:58] 111th Street (place)
+• [11:17] Mount Hope Cemetery (place)
+• [12:07] Rose Hill Cemetery (place)</description>
+      <itunes:author>Curious City (WBEZ)</itunes:author>
+      <itunes:duration>809</itunes:duration>
+      <itunes:summary>Listeners uncover why Mount Greenwood Cemetery sits as an unincorporated cutout inside Chicago's 19th Ward map. The story also explores the Southwest Side's historic 'Seven Holy Tombs' funeral culture, where sandy glacial ridges spawned major cemeteries and bustling 111th Street saloons.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/8017a882-a1d9-42bd-aaeb-320ca0190da9/CC_19th_Ward_PODCAST_FINAL.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

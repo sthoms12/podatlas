@@ -377,6 +377,84 @@
   },
   {
     "kind": "City",
+    "title": "Clyde, New Zealand",
+    "subtitle": "1 episodes · 0 books · 7 places",
+    "cityId": "clyde-new-zealand",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "2. Murder, Mayhem and Malcontents Part One",
+    "subtitle": "Digging up Central: History and Tales from Central Otago · Clyde",
+    "cityId": "clyde-new-zealand",
+    "tab": "episodes",
+    "episodeId": "diggin-a511d64f5b"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Clyde Museum",
+    "subtitle": "Clyde · Housed in the historic Vincent County Council building; displays",
+    "cityId": "clyde-new-zealand",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2011
+  },
+  {
+    "kind": "Landmark",
+    "title": "Clyde Police Camp Site",
+    "subtitle": "Clyde · Located next door to the Clyde Museum; historic site of the 1870",
+    "cityId": "clyde-new-zealand",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2021
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hundred Objects Exhibition",
+    "subtitle": "Clyde · Regional heritage exhibition hosted across five Central Otago mu",
+    "cityId": "clyde-new-zealand",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2154
+  },
+  {
+    "kind": "Landmark",
+    "title": "Old Bank of New Zealand Building (Sunderland Street)",
+    "subtitle": "Clyde · Historic main-street building in Clyde from which bank manager J",
+    "cityId": "clyde-new-zealand",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 1998
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bankers Rock",
+    "subtitle": "Clyde · Hilltop rock formation overlooking Clyde and roughly in line wit",
+    "cityId": "clyde-new-zealand",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 985
+  },
+  {
+    "kind": "Landmark",
+    "title": "Clyde Dam",
+    "subtitle": "Clyde · Major dam near Clyde whose construction history is featured in d",
+    "cityId": "clyde-new-zealand",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2093
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kawarau Gorge",
+    "subtitle": "Clyde · Gorge between Arrow and Cromwell historically haunted by goldfie",
+    "cityId": "clyde-new-zealand",
+    "tab": "places",
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 373
+  },
+  {
+    "kind": "City",
     "title": "Cusco, Peru",
     "subtitle": "1 episodes · 2 books · 2 places",
     "cityId": "cusco-peru",
@@ -1930,7 +2008,7 @@
   {
     "kind": "City",
     "title": "Mexico City, Mexico",
-    "subtitle": "2 episodes · 7 books · 2 places",
+    "subtitle": "3 episodes · 7 books · 2 places",
     "cityId": "mexico-city-mexico",
     "tab": "episodes"
   },
@@ -1949,6 +2027,14 @@
     "cityId": "mexico-city-mexico",
     "tab": "episodes",
     "episodeId": "mx-2"
+  },
+  {
+    "kind": "Episode",
+    "title": "Rulers of Tenochtitlan - The Final Aztec Rulers",
+    "subtitle": "Mexica: A History Podcast · Mexico City",
+    "cityId": "mexico-city-mexico",
+    "tab": "episodes",
+    "episodeId": "mexica-3fcf4896d6"
   },
   {
     "kind": "Book",
@@ -2179,7 +2265,7 @@
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "3 episodes · 5 books · 22 places",
+    "subtitle": "4 episodes · 5 books · 29 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -2206,6 +2292,14 @@
     "cityId": "new-york-city-usa",
     "tab": "episodes",
     "episodeId": "the-ur-b2758f411e"
+  },
+  {
+    "kind": "Episode",
+    "title": "879: Inside the Exciting World of Claud, Penny, and Stars with Chase Sinzer",
+    "subtitle": "This Is TASTE · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "this-i-5eb570133d"
   },
   {
     "kind": "Book",
@@ -2270,6 +2364,15 @@
     "timestampSec": 3301
   },
   {
+    "kind": "Food",
+    "title": "Claud",
+    "subtitle": "New York City · One of the most talked-about restaurants in New York, co-founded",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "this-i-5eb570133d",
+    "timestampSec": 0
+  },
+  {
     "kind": "Landmark",
     "title": "Cobble Hill",
     "subtitle": "New York City · Picturesque Brooklyn neighborhood known for 19th-century rowhous",
@@ -2315,6 +2418,15 @@
     "timestampSec": 195
   },
   {
+    "kind": "Food",
+    "title": "Penny",
+    "subtitle": "New York City · One of the most talked-about restaurants in New York, co-founded",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "this-i-5eb570133d",
+    "timestampSec": 0
+  },
+  {
     "kind": "Landmark",
     "title": "Sawa",
     "subtitle": "New York City · A 50-meter-high residential block in Rotterdam built entirely of",
@@ -2322,6 +2434,15 @@
     "tab": "places",
     "episodeId": "the-ur-b2758f411e",
     "timestampSec": 1070
+  },
+  {
+    "kind": "Food",
+    "title": "Stars",
+    "subtitle": "New York City · 12-seat, walk-in-only East Village wine bar featuring a 1,000-pl",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "this-i-5eb570133d",
+    "timestampSec": 0
   },
   {
     "kind": "Food",
@@ -2360,6 +2481,15 @@
     "timestampSec": 1076
   },
   {
+    "kind": "Food",
+    "title": "Brooklyn Fare",
+    "subtitle": "New York City · New York restaurant where Chase Sinzer came up in the hospitalit",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "this-i-5eb570133d",
+    "timestampSec": 0
+  },
+  {
     "kind": "Landmark",
     "title": "Cypress Hills",
     "subtitle": "New York City · Brooklyn neighborhood home to The Brooklyn Seltzer Boys factory.",
@@ -2367,6 +2497,15 @@
     "tab": "places",
     "episodeId": "the-bo-79f372f558",
     "timestampSec": 1852
+  },
+  {
+    "kind": "Landmark",
+    "title": "East Village",
+    "subtitle": "New York City · New York City neighborhood home to the wine bar Stars.",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "this-i-5eb570133d",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -2384,6 +2523,24 @@
     "cityId": "new-york-city-usa",
     "tab": "places",
     "episodeId": "the-bo-79f372f558",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Maialino",
+    "subtitle": "New York City · New York restaurant where Chase Sinzer came up in the hospitalit",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "this-i-5eb570133d",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Momofuku Ko",
+    "subtitle": "New York City · New York restaurant where Chase Sinzer came up in the hospitalit",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "this-i-5eb570133d",
     "timestampSec": 0
   },
   {
@@ -2512,7 +2669,7 @@
   {
     "kind": "City",
     "title": "Paris, France",
-    "subtitle": "1 episodes · 5 books · 3 places",
+    "subtitle": "3 episodes · 5 books · 13 places",
     "cityId": "paris-france",
     "tab": "episodes"
   },
@@ -2523,6 +2680,22 @@
     "cityId": "paris-france",
     "tab": "episodes",
     "episodeId": "taste--b7e5086c4d"
+  },
+  {
+    "kind": "Episode",
+    "title": "A Southerner in Paris",
+    "subtitle": "Gravy · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "gravy-e9fa92632a"
+  },
+  {
+    "kind": "Episode",
+    "title": "Christmas Markets: The inside word on the Tuileries Marché Noel",
+    "subtitle": "The Earful Tower: Paris · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "the-ea-c4131854b2"
   },
   {
     "kind": "Book",
@@ -2560,6 +2733,78 @@
     "tab": "books"
   },
   {
+    "kind": "Food",
+    "title": "L’Arret",
+    "subtitle": "Paris · Paris eatery in the seventh arrondissement opened by Mashama Bai",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "gravy-e9fa92632a",
+    "timestampSec": 600
+  },
+  {
+    "kind": "Landmark",
+    "title": "Seventh Arrondissement",
+    "subtitle": "Paris · Iconic and charming Paris neighborhood home to L’Arret, the Eiff",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "gravy-e9fa92632a",
+    "timestampSec": 600
+  },
+  {
+    "kind": "Food",
+    "title": "The Grey",
+    "subtitle": "Paris · Acclaimed restaurant in Savannah, Georgia, housed in a restored ",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "gravy-e9fa92632a",
+    "timestampSec": 334
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tuileries Gardens",
+    "subtitle": "Paris · Home to an iconic annual Christmas market (Marché de Noël) featu",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-c4131854b2",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Astier de Villatte ceramics",
+    "subtitle": "Paris · Ceramics shop mentioned during the episode.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-c4131854b2",
+    "timestampSec": 686
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bon Marché department store",
+    "subtitle": "Paris · Department store mentioned during the episode.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-c4131854b2",
+    "timestampSec": 644
+  },
+  {
+    "kind": "Landmark",
+    "title": "Eiffel Tower",
+    "subtitle": "Paris · Famous Paris landmark located in the seventh arrondissement.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "gravy-e9fa92632a",
+    "timestampSec": 600
+  },
+  {
+    "kind": "Landmark",
+    "title": "Galignani Bookshop",
+    "subtitle": "Paris · Bookshop mentioned during the episode.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-c4131854b2",
+    "timestampSec": 616
+  },
+  {
     "kind": "Landmark",
     "title": "Karlštejn",
     "subtitle": "Paris · Czech castle and town visited on a day trip.",
@@ -2578,6 +2823,15 @@
     "timestampSec": 1941
   },
   {
+    "kind": "Landmark",
+    "title": "Musée d’Orsay",
+    "subtitle": "Paris · Notable Paris museum located in the seventh arrondissement.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "gravy-e9fa92632a",
+    "timestampSec": 600
+  },
+  {
     "kind": "Food",
     "title": "Oda",
     "subtitle": "Paris · Restaurant visited by the hosts for dinner.",
@@ -2585,6 +2839,15 @@
     "tab": "places",
     "episodeId": "taste--b7e5086c4d",
     "timestampSec": 1738
+  },
+  {
+    "kind": "Landmark",
+    "title": "Smith and Son bookshop",
+    "subtitle": "Paris · Bookshop mentioned during the episode.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-c4131854b2",
+    "timestampSec": 581
   },
   {
     "kind": "City",
@@ -3848,80 +4111,217 @@
   },
   {
     "kind": "City",
-    "title": "Clyde, New Zealand",
-    "subtitle": "1 episodes · 0 books · 7 places",
-    "cityId": "clyde-new-zealand",
+    "title": "Chicago, USA",
+    "subtitle": "1 episodes · 5 books · 6 places",
+    "cityId": "chicago-usa",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "2. Murder, Mayhem and Malcontents Part One",
-    "subtitle": "Digging up Central: History and Tales from Central Otago · Clyde",
-    "cityId": "clyde-new-zealand",
+    "title": "What’s that dead zone in the 19th Ward?",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
     "tab": "episodes",
-    "episodeId": "diggin-a511d64f5b"
+    "episodeId": "curiou-5644113906"
+  },
+  {
+    "kind": "Book",
+    "title": "Divergent",
+    "subtitle": "Set in Chicago · Veronica Roth",
+    "cityId": "chicago-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Pebble in the Sky",
+    "subtitle": "Set in Chicago · Isaac Asimov",
+    "cityId": "chicago-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Sister Carrie",
+    "subtitle": "Set in Chicago · Theodore Dreiser",
+    "cityId": "chicago-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Jungle",
+    "subtitle": "Set in Chicago · Upton Sinclair",
+    "cityId": "chicago-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Time Traveler's Wife",
+    "subtitle": "Set in Chicago · Audrey Niffenegger",
+    "cityId": "chicago-usa",
+    "tab": "books"
   },
   {
     "kind": "Landmark",
-    "title": "Clyde Museum",
-    "subtitle": "Clyde · Housed in the historic Vincent County Council building; displays",
-    "cityId": "clyde-new-zealand",
+    "title": "111th Street",
+    "subtitle": "Chicago · Southwest Side corridor bordering Mount Greenwood Cemetery where",
+    "cityId": "chicago-usa",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2011
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 418
   },
   {
     "kind": "Landmark",
-    "title": "Clyde Police Camp Site",
-    "subtitle": "Clyde · Located next door to the Clyde Museum; historic site of the 1870",
-    "cityId": "clyde-new-zealand",
+    "title": "Mount Greenwood",
+    "subtitle": "Chicago · Far Southwest Side neighborhood that grew as a 19th- and early 2",
+    "cityId": "chicago-usa",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2021
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 242
   },
   {
     "kind": "Landmark",
-    "title": "Hundred Objects Exhibition",
-    "subtitle": "Clyde · Regional heritage exhibition hosted across five Central Otago mu",
-    "cityId": "clyde-new-zealand",
+    "title": "Mount Greenwood Cemetery",
+    "subtitle": "Chicago · Opened in 1879, this unincorporated Cook County cemetery forms a",
+    "cityId": "chicago-usa",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2154
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 180
   },
   {
     "kind": "Landmark",
-    "title": "Old Bank of New Zealand Building (Sunderland Street)",
-    "subtitle": "Clyde · Historic main-street building in Clyde from which bank manager J",
-    "cityId": "clyde-new-zealand",
+    "title": "Mount Hope Cemetery",
+    "subtitle": "Chicago · Unincorporated cemetery on the edge of the 19th Ward that was th",
+    "cityId": "chicago-usa",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 1998
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 677
   },
   {
     "kind": "Landmark",
-    "title": "Bankers Rock",
-    "subtitle": "Clyde · Hilltop rock formation overlooking Clyde and roughly in line wit",
-    "cityId": "clyde-new-zealand",
+    "title": "Mount Olivet Cemetery",
+    "subtitle": "Chicago · One of the historic cemeteries clustered along the Southwest Sid",
+    "cityId": "chicago-usa",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 985
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 347
   },
   {
     "kind": "Landmark",
-    "title": "Clyde Dam",
-    "subtitle": "Clyde · Major dam near Clyde whose construction history is featured in d",
-    "cityId": "clyde-new-zealand",
+    "title": "Rose Hill Cemetery",
+    "subtitle": "Chicago · North Side cemetery incorporated within Chicago's 40th Ward, not",
+    "cityId": "chicago-usa",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2093
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 727
+  },
+  {
+    "kind": "City",
+    "title": "Córdoba, Spain",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "cordoba-spain",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "50. The Fitna of the Caliphate of Córdoba: The Civil War That Destroyed Al-Andalus",
+    "subtitle": "New History of Spain · Córdoba",
+    "cityId": "cordoba-spain",
+    "tab": "episodes",
+    "episodeId": "new-hi-17ebdc5d04"
+  },
+  {
+    "kind": "City",
+    "title": "Wādī Mūsá, Jordan",
+    "subtitle": "1 episodes · 0 books · 9 places",
+    "cityId": "wadi-musa-jordan",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Petra, Jordan: Walking the Siq to the Treasury and Beyond | Thanksgiving Best Of",
+    "subtitle": "Pure Life Podcast: Japan Travel & Immersive Escapes · Wādī Mūsá",
+    "cityId": "wadi-musa-jordan",
+    "tab": "episodes",
+    "episodeId": "pure-l-e7f5ceff29"
   },
   {
     "kind": "Landmark",
-    "title": "Kawarau Gorge",
-    "subtitle": "Clyde · Gorge between Arrow and Cromwell historically haunted by goldfie",
-    "cityId": "clyde-new-zealand",
+    "title": "The Siq",
+    "subtitle": "Wādī Mūsá · Surreal, colorful narrow canyon formed by tectonic plates, featu",
+    "cityId": "wadi-musa-jordan",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 373
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 951
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Treasury (Al-Khazneh)",
+    "subtitle": "Wādī Mūsá · Breathtaking 130-foot-tall rock-carved facade featured in Indian",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1066
+  },
+  {
+    "kind": "Landmark",
+    "title": "Byzantine Church",
+    "subtitle": "Wādī Mūsá · Historic ruin passed along the camel ride route near the Roman r",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1473
+  },
+  {
+    "kind": "Landmark",
+    "title": "Colonnaded Street",
+    "subtitle": "Wādī Mūsá · Pillared avenue among the old Roman ruins at the end of the main",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1401
+  },
+  {
+    "kind": "Food",
+    "title": "Hideaways",
+    "subtitle": "Wādī Mūsá · Restaurant in Eilat where the hosts had dinner the night before ",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 492
+  },
+  {
+    "kind": "Landmark",
+    "title": "Petra Theater",
+    "subtitle": "Wādī Mūsá · Ancient theater opening onto a plaza with nearby caves and shops",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1271
+  },
+  {
+    "kind": "Landmark",
+    "title": "Petra Visitor's Center",
+    "subtitle": "Wādī Mūsá · Ultra-modern park entrance building where tickets are arranged b",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 814
+  },
+  {
+    "kind": "Landmark",
+    "title": "Street of Facades",
+    "subtitle": "Wādī Mūsá · Winding stretch lined with carved rock facades that the hosts tr",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1388
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Monastery (Ad Deir)",
+    "subtitle": "Wādī Mūsá · Hilltop monument in Petra recommended for visitors staying overn",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1771
   }
 ]

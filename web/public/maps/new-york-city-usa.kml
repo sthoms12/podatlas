@@ -25,6 +25,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Claud</name>
+      <description>[Food] One of the most talked-about restaurants in New York, co-founded by Chase Sinzer and chef Joshua Pinsky. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-73.98968,40.73087,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Cobble Hill</name>
       <description>[Landmark] Picturesque Brooklyn neighborhood known for 19th-century rowhouses and brownstones, rebranded in the 1960s. (The Bowery Boys @ 00:00)</description>
       <Point>
@@ -60,6 +67,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Penny</name>
+      <description>[Food] One of the most talked-about restaurants in New York, co-founded by Chase Sinzer and chef Joshua Pinsky. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-73.98971,40.73082,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Stars</name>
+      <description>[Food] 12-seat, walk-in-only East Village wine bar featuring a 1,000-plus-bottle list with 88 bottles at $88 or less. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-73.98836,40.73216,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Bay Ridge</name>
       <description>[Landmark] Southern Brooklyn neighborhood referenced as outside the bounds of the original City of Brooklyn. (The Bowery Boys @ 17:56)</description>
       <Point>
@@ -67,10 +88,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Brooklyn Fare</name>
+      <description>[Food] New York restaurant where Chase Sinzer came up in the hospitality industry. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-73.98606,40.68883,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Cypress Hills</name>
       <description>[Landmark] Brooklyn neighborhood home to The Brooklyn Seltzer Boys factory. (The Bowery Boys @ 30:52)</description>
       <Point>
         <coordinates>-73.89125,40.67705,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>East Village</name>
+      <description>[Landmark] New York City neighborhood home to the wine bar Stars. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-73.98736,40.72927,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -85,6 +120,13 @@
       <description>[Landmark] Historic neighborhood where seltzer delivery men once served the streets. (The Bowery Boys @ 00:00)</description>
       <Point>
         <coordinates>-73.98681,40.71594,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Maialino</name>
+      <description>[Food] New York restaurant where Chase Sinzer came up in the hospitality industry. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-73.98576,40.73842,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

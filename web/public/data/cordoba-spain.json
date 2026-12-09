@@ -1,0 +1,25 @@
+{
+  "id": "cordoba-spain",
+  "name": "Córdoba",
+  "country": "Spain",
+  "lat": 37.8916,
+  "lon": -4.7728,
+  "primaryCategory": "History",
+  "tagline": "Historic capital of the Umayyad Caliphate of al-Andalus",
+  "episodes": [
+    {
+      "id": "new-hi-17ebdc5d04",
+      "show": "New History of Spain",
+      "title": "50. The Fitna of the Caliphate of Córdoba: The Civil War That Destroyed Al-Andalus",
+      "category": "History",
+      "audioUrl": "https://anchor.fm/s/112fe2c6c/podcast/play/120515877/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-25%2F424853712-44100-2-bc1008e3deebf5b5.mp3",
+      "durationSec": 2765,
+      "publishedAt": "2026-05-22",
+      "summary": "This episode examines the Fitna of the Caliphate of Córdoba, the civil war that shattered the political and military dominance of al-Andalus. History fans learn about the revolutionary atmosphere in Córdoba, the multi-year siege and ruin of the capital, and the resulting fragmentation into taifa kingdoms.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": []
+}

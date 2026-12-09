@@ -36,5 +36,16 @@ Mentioned:
       <itunes:duration>2280</itunes:duration>
       <itunes:summary>Why Mexico City’s palaces tilt sideways and how engineers battle geology every day.</itunes:summary>
     </item>
+    <item>
+      <title>Mexica: A History Podcast — Rulers of Tenochtitlan - The Final Aztec Rulers</title>
+      <guid isPermaLink="false">podatlas:mexico-city-mexico:mexica-3fcf4896d6</guid>
+      <link>https://podatlas.app/city/mexico-city-mexico</link>
+      <pubDate>Mon, 19 Jan 2026 00:00:00 +0000</pubDate>
+      <description>Mexica: A History Podcast: History fans learn about the final tlatoque (rulers) of Tenochtitlan during and after the fall of the Aztec capital, from Moctezuma II and Cuitlahuac to Cuauhtémoc and the last indigenous leaders.</description>
+      <itunes:author>Mexica: A History Podcast</itunes:author>
+      <itunes:duration>1542</itunes:duration>
+      <itunes:summary>History fans learn about the final tlatoque (rulers) of Tenochtitlan during and after the fall of the Aztec capital, from Moctezuma II and Cuitlahuac to Cuauhtémoc and the last indigenous leaders.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1910364/episodes/18146576-rulers-of-tenochtitlan-the-final-aztec-rulers.mp3" length="0" type="audio/mpeg" />
+    </item>
   </channel>
 </rss>

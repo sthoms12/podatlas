@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Córdoba, Spain Podcast Playlist</title>
+    <link>https://podatlas.app/city/cordoba-spain</link>
+    <atom:link href="https://podatlas.app/feeds/cordoba-spain.xml" rel="self" type="application/rss+xml" />
+    <description>Historic capital of the Umayyad Caliphate of al-Andalus</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic capital of the Umayyad Caliphate of al-Andalus</itunes:summary>
+    <item>
+      <title>New History of Spain — 50. The Fitna of the Caliphate of Córdoba: The Civil War That Destroyed Al-Andalus</title>
+      <guid isPermaLink="false">podatlas:cordoba-spain:new-hi-17ebdc5d04</guid>
+      <link>https://podatlas.app/city/cordoba-spain</link>
+      <pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
+      <description>New History of Spain: This episode examines the Fitna of the Caliphate of Córdoba, the civil war that shattered the political and military dominance of al-Andalus. History fans learn about the revolutionary atmosphere in Córdoba, the multi-year siege and ruin of the capital, and the resulting fragmentation into taifa kingdoms.</description>
+      <itunes:author>New History of Spain</itunes:author>
+      <itunes:duration>2765</itunes:duration>
+      <itunes:summary>This episode examines the Fitna of the Caliphate of Córdoba, the civil war that shattered the political and military dominance of al-Andalus. History fans learn about the revolutionary atmosphere in Córdoba, the multi-year siege and ruin of the capital, and the resulting fragmentation into taifa kingdoms.</itunes:summary>
+      <enclosure url="https://anchor.fm/s/112fe2c6c/podcast/play/120515877/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-25%2F424853712-44100-2-bc1008e3deebf5b5.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

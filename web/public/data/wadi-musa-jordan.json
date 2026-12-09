@@ -1,0 +1,252 @@
+{
+  "id": "wadi-musa-jordan",
+  "name": "Wādī Mūsá",
+  "country": "Jordan",
+  "lat": 30.321,
+  "lon": 35.4789,
+  "primaryCategory": "Travel",
+  "tagline": "Ancient rose-red rock-carved city accessed through the dramatic Siq canyon",
+  "episodes": [
+    {
+      "id": "pure-l-e7f5ceff29",
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "title": "Petra, Jordan: Walking the Siq to the Treasury and Beyond | Thanksgiving Best Of",
+      "category": "Travel",
+      "audioUrl": "https://media.blubrry.com/pure_life_podcast/mc.blubrry.com/pure_life_podcast/PLPEP102_Best_of_Petra_Jordan.mp3?awCollectionId=708238&aw_0_azn.pgenre=Society+%26+Culture&aw_0_1st.ri=blubrry&aw_0_azn.pcountry=US&aw_0_azn.planguage=en-us&cat_exclude=IAB1-8%2CIAB1-9%2CIAB2%2CIAB4%2CIAB5%2CIAB7-41%2CIAB8-5%2CIAB8-18%2CIAB10%2CIAB11%2CIAB12%2CIAB13%2CIAB14%2CIAB15%2CIAB17%2CIAB21%2CIAB22%2CIAB23%2CIAB24%2CIAB25%2CIAB26&aw_0_cnt.rss=https%3A%2F%2Fpurelifepodcast.com%2Ffeed%2Fpodcast%2F",
+      "durationSec": 0,
+      "publishedAt": "2026-11-24",
+      "summary": "The hosts recount a full-day guided excursion from Eilat, Israel to Petra, Jordan, sharing practical border-crossing tips like carrying cash for visa and border taxes. Travelers learn about walking through the tectonically formed Siq canyon, marveling at the 2,000-year-old Treasury, and riding camels past the Street of Facades and Roman ruins.",
+      "mentions": [
+        {
+          "sec": 492,
+          "type": "place",
+          "label": "Hideaways"
+        },
+        {
+          "sec": 814,
+          "type": "place",
+          "label": "Petra Visitor's Center"
+        },
+        {
+          "sec": 951,
+          "type": "place",
+          "label": "The Siq"
+        },
+        {
+          "sec": 1066,
+          "type": "place",
+          "label": "The Treasury (Al-Khazneh)"
+        },
+        {
+          "sec": 1271,
+          "type": "place",
+          "label": "Petra Theater"
+        },
+        {
+          "sec": 1388,
+          "type": "place",
+          "label": "Street of Facades"
+        },
+        {
+          "sec": 1401,
+          "type": "place",
+          "label": "Colonnaded Street"
+        },
+        {
+          "sec": 1473,
+          "type": "place",
+          "label": "Byzantine Church"
+        },
+        {
+          "sec": 1771,
+          "type": "place",
+          "label": "The Monastery (Ad Deir)"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "The Siq",
+      "type": "Landmark",
+      "note": "Surreal, colorful narrow canyon formed by tectonic plates, featuring ancient rainwater drainage channels and rock carvings leading to Petra.",
+      "episodeId": "pure-l-e7f5ceff29",
+      "timestampSec": 951,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 30.32302,
+      "lon": 35.45028,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Treasury (Al-Khazneh)",
+      "type": "Landmark",
+      "note": "Breathtaking 130-foot-tall rock-carved facade featured in Indiana Jones and the Last Crusade, with visible historic bullet holes near the top.",
+      "episodeId": "pure-l-e7f5ceff29",
+      "timestampSec": 1066,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 30.32208,
+      "lon": 35.45153,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Byzantine Church",
+      "type": "Landmark",
+      "note": "Historic ruin passed along the camel ride route near the Roman ruins.",
+      "episodeId": "pure-l-e7f5ceff29",
+      "timestampSec": 1473,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 30.33062,
+      "lon": 35.44437,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Colonnaded Street",
+      "type": "Landmark",
+      "note": "Pillared avenue among the old Roman ruins at the end of the main path.",
+      "episodeId": "pure-l-e7f5ceff29",
+      "timestampSec": 1401,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 30.32912,
+      "lon": 35.44326,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hideaways",
+      "type": "Food",
+      "note": "Restaurant in Eilat where the hosts had dinner the night before heading to Jordan.",
+      "episodeId": "pure-l-e7f5ceff29",
+      "timestampSec": 492,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Petra Theater",
+      "type": "Landmark",
+      "note": "Ancient theater opening onto a plaza with nearby caves and shops past the Treasury.",
+      "episodeId": "pure-l-e7f5ceff29",
+      "timestampSec": 1271,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Petra Visitor's Center",
+      "type": "Landmark",
+      "note": "Ultra-modern park entrance building where tickets are arranged before walking down the dirt road toward the Siq.",
+      "episodeId": "pure-l-e7f5ceff29",
+      "timestampSec": 814,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Street of Facades",
+      "type": "Landmark",
+      "note": "Winding stretch lined with carved rock facades that the hosts traversed by camel.",
+      "episodeId": "pure-l-e7f5ceff29",
+      "timestampSec": 1388,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 30.32398,
+      "lon": 35.44769,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Monastery (Ad Deir)",
+      "type": "Landmark",
+      "note": "Hilltop monument in Petra recommended for visitors staying overnight who have extra time to trek.",
+      "episodeId": "pure-l-e7f5ceff29",
+      "timestampSec": 1771,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

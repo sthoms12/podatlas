@@ -52,6 +52,18 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "mexica-3fcf4896d6",
+      "show": "Mexica: A History Podcast",
+      "title": "Rulers of Tenochtitlan - The Final Aztec Rulers",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1910364/episodes/18146576-rulers-of-tenochtitlan-the-final-aztec-rulers.mp3",
+      "durationSec": 1542,
+      "publishedAt": "2026-01-19",
+      "summary": "History fans learn about the final tlatoque (rulers) of Tenochtitlan during and after the fall of the Aztec capital, from Moctezuma II and Cuitlahuac to Cuauhtémoc and the last indigenous leaders.",
+      "mentions": [],
+      "source": "podcast"
     }
   ],
   "books": [

@@ -6,6 +6,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -74.006,
+          40.7143
+        ]
+      },
+      "properties": {
+        "id": "new-york-city-usa",
+        "name": "New York City",
+        "country": "USA",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Culture",
+          "Food"
+        ],
+        "episodeCount": 4,
+        "bookCount": 5,
+        "placeCount": 29
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           135.7681,
           35.0116
         ]
@@ -30,22 +54,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.006,
-          40.7143
+          -99.1332,
+          19.4326
         ]
       },
       "properties": {
-        "id": "new-york-city-usa",
-        "name": "New York City",
-        "country": "USA",
-        "primaryCategory": "History",
+        "id": "mexico-city-mexico",
+        "name": "Mexico City",
+        "country": "Mexico",
+        "primaryCategory": "Food",
         "categories": [
-          "History",
-          "Culture"
+          "Food",
+          "Culture",
+          "History"
+        ],
+        "episodeCount": 3,
+        "bookCount": 7,
+        "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3488,
+          48.8534
+        ]
+      },
+      "properties": {
+        "id": "paris-france",
+        "name": "Paris",
+        "country": "France",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food",
+          "Travel"
         ],
         "episodeCount": 3,
         "bookCount": 5,
-        "placeCount": 22
+        "placeCount": 13
       }
     },
     {
@@ -160,29 +208,6 @@
         "episodeCount": 2,
         "bookCount": 7,
         "placeCount": 4
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.1332,
-          19.4326
-        ]
-      },
-      "properties": {
-        "id": "mexico-city-mexico",
-        "name": "Mexico City",
-        "country": "Mexico",
-        "primaryCategory": "Food",
-        "categories": [
-          "Food",
-          "Culture"
-        ],
-        "episodeCount": 2,
-        "bookCount": 7,
-        "placeCount": 2
       }
     },
     {
@@ -368,6 +393,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -87.65,
+          41.85
+        ]
+      },
+      "properties": {
+        "id": "chicago-usa",
+        "name": "Chicago",
+        "country": "USA",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           169.3272,
           -45.1906
         ]
@@ -405,6 +452,28 @@
         "episodeCount": 1,
         "bookCount": 2,
         "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7728,
+          37.8916
+        ]
+      },
+      "properties": {
+        "id": "cordoba-spain",
+        "name": "Córdoba",
+        "country": "Spain",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 0
       }
     },
     {
@@ -764,28 +833,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3488,
-          48.8534
-        ]
-      },
-      "properties": {
-        "id": "paris-france",
-        "name": "Paris",
-        "country": "France",
-        "primaryCategory": "Food",
-        "categories": [
-          "Food"
-        ],
-        "episodeCount": 1,
-        "bookCount": 5,
-        "placeCount": 3
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -71.4128,
           41.824
         ]
@@ -955,6 +1002,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4789,
+          30.321
+        ]
+      },
+      "properties": {
+        "id": "wadi-musa-jordan",
+        "name": "Wādī Mūsá",
+        "country": "Jordan",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 9
       }
     }
   ]

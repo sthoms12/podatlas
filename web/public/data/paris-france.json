@@ -34,6 +34,82 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "gravy-e9fa92632a",
+      "show": "Gravy",
+      "title": "A Southerner in Paris",
+      "category": "Food",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG4483208982.mp3",
+      "durationSec": 1763,
+      "publishedAt": "2026-12-09",
+      "summary": "Listeners learn about the lineage of Black American immigrants and Southern food in Paris through chef Mashama Bailey's experience opening L’Arret in the seventh arrondissement. The episode traces how Bailey adapts coastal Southern cuisine from her acclaimed Savannah restaurant, The Grey, for Parisian and tourist diners.",
+      "mentions": [
+        {
+          "sec": 334,
+          "type": "place",
+          "label": "The Grey"
+        },
+        {
+          "sec": 600,
+          "type": "place",
+          "label": "Seventh Arrondissement"
+        },
+        {
+          "sec": 600,
+          "type": "place",
+          "label": "Eiffel Tower"
+        },
+        {
+          "sec": 600,
+          "type": "place",
+          "label": "Musée d’Orsay"
+        },
+        {
+          "sec": 600,
+          "type": "place",
+          "label": "L’Arret"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-ea-c4131854b2",
+      "show": "The Earful Tower: Paris",
+      "title": "Christmas Markets: The inside word on the Tuileries Marché Noel",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/xmas_hybrid.mp3?dest-id=505794",
+      "durationSec": 1430,
+      "publishedAt": "2026-11-30",
+      "summary": "This episode explores Paris's Christmas Markets, spotlighting the iconic annual Marché de Noël at the Tuileries Gardens alongside several notable local bookshops and shops.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Tuileries Gardens"
+        },
+        {
+          "sec": 581,
+          "type": "place",
+          "label": "Smith and Son bookshop"
+        },
+        {
+          "sec": 616,
+          "type": "place",
+          "label": "Galignani Bookshop"
+        },
+        {
+          "sec": 644,
+          "type": "place",
+          "label": "Bon Marché department store"
+        },
+        {
+          "sec": 686,
+          "type": "place",
+          "label": "Astier de Villatte ceramics"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -120,6 +196,166 @@
   ],
   "placesAndGear": [
     {
+      "name": "L’Arret",
+      "type": "Food",
+      "note": "Paris eatery in the seventh arrondissement opened by Mashama Bailey and Johno Morisano, named after 'bus stop' as a nod to The Grey and serving accessible Southern dishes.",
+      "episodeId": "gravy-e9fa92632a",
+      "timestampSec": 600,
+      "show": "Gravy",
+      "lat": 48.85746,
+      "lon": 2.32885,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Seventh Arrondissement",
+      "type": "Landmark",
+      "note": "Iconic and charming Paris neighborhood home to L’Arret, the Eiffel Tower, and the Musée d’Orsay.",
+      "episodeId": "gravy-e9fa92632a",
+      "timestampSec": 600,
+      "show": "Gravy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Grey",
+      "type": "Food",
+      "note": "Acclaimed restaurant in Savannah, Georgia, housed in a restored once-segregated bus station highlighting coastal Southern cuisine and Black culinary traditions.",
+      "episodeId": "gravy-e9fa92632a",
+      "timestampSec": 334,
+      "show": "Gravy",
+      "lat": 48.85746,
+      "lon": 2.32885,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tuileries Gardens",
+      "type": "Landmark",
+      "note": "Home to an iconic annual Christmas market (Marché de Noël) featured as the episode's main focus.",
+      "episodeId": "the-ea-c4131854b2",
+      "timestampSec": 0,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Astier de Villatte ceramics",
+      "type": "Landmark",
+      "note": "Ceramics shop mentioned during the episode.",
+      "episodeId": "the-ea-c4131854b2",
+      "timestampSec": 686,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bon Marché department store",
+      "type": "Landmark",
+      "note": "Department store mentioned during the episode.",
+      "episodeId": "the-ea-c4131854b2",
+      "timestampSec": 644,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.85118,
+      "lon": 2.32439,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Eiffel Tower",
+      "type": "Landmark",
+      "note": "Famous Paris landmark located in the seventh arrondissement.",
+      "episodeId": "gravy-e9fa92632a",
+      "timestampSec": 600,
+      "show": "Gravy",
+      "lat": 48.85826,
+      "lon": 2.2945,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Galignani Bookshop",
+      "type": "Landmark",
+      "note": "Bookshop mentioned during the episode.",
+      "episodeId": "the-ea-c4131854b2",
+      "timestampSec": 616,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Karlštejn",
       "type": "Landmark",
       "note": "Czech castle and town visited on a day trip.",
@@ -160,6 +396,26 @@
       "source": "podcast"
     },
     {
+      "name": "Musée d’Orsay",
+      "type": "Landmark",
+      "note": "Notable Paris museum located in the seventh arrondissement.",
+      "episodeId": "gravy-e9fa92632a",
+      "timestampSec": 600,
+      "show": "Gravy",
+      "lat": 48.85992,
+      "lon": 2.32658,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Oda",
       "type": "Food",
       "note": "Restaurant visited by the hosts for dinner.",
@@ -173,6 +429,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Smith and Son bookshop",
+      "type": "Landmark",
+      "note": "Bookshop mentioned during the episode.",
+      "episodeId": "the-ea-c4131854b2",
+      "timestampSec": 581,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
       ],
       "isUnesco": false,
       "unescoId": null,
