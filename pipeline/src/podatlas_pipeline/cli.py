@@ -39,7 +39,7 @@ from .podcast_index import (
     load_shows_csv,
     parse_content_encoded_to_segments,
 )
-from .transcribe import WhisperTranscriber, build_transcriber
+from .transcribe import QuotaExhaustedError, WhisperTranscriber, build_transcriber
 from .unesco import UnescoIndex
 from .verify_books import OpenLibraryVerifier
 from .wikidata_books import (
@@ -295,6 +295,7 @@ def run_transcribe_pass(
     max_episodes: int | None = None,
     max_audio_minutes: float | None = None,
     audio_destination_only: bool = True,
+    max_consecutive_audio_errors_per_show: int = 2,
 ) -> dict[str, int]:
     """Pass 1: Fetch RSS feeds, skip trailers, check <podcast:transcript>, or run configured transcriber."""
     settings = PipelineSettings()
@@ -309,6 +310,7 @@ def run_transcribe_pass(
     next_rr_index = start_rr_index
     max_audio_sec = max_audio_minutes * 60.0 if max_audio_minutes is not None else None
     audio_sec_used = 0.0
+    audio_quota_exhausted = False
 
     stats = {
         "cachedFromRss": 0,
@@ -320,6 +322,7 @@ def run_transcribe_pass(
         "skippedAudioNoTranscriber": 0,
         "skippedAudioNonDestination": 0,
         "skippedAudioBudget": 0,
+        "skippedAudioQuota": 0,
         "transcribeErrors": 0,
         "feedErrors": 0,
         "roundRobinStartIndex": start_rr_index,
@@ -361,6 +364,7 @@ def run_transcribe_pass(
             raw_episodes = fetched_episodes[show.slug]
             idx = cursors[show.slug]
             cached_for_show = False
+            consecutive_audio_errors = 0
 
             while idx < len(raw_episodes):
                 raw_ep = raw_episodes[idx]
@@ -392,6 +396,9 @@ def run_transcribe_pass(
                         if transcriber is None:
                             stats["skippedAudioNoTranscriber"] += 1
                             continue
+                        if audio_quota_exhausted:
+                            stats["skippedAudioQuota"] += 1
+                            continue
                         if audio_destination_only and not is_audio_transcription_candidate(raw_ep):
                             stats["skippedAudioNonDestination"] += 1
                             continue
@@ -405,10 +412,33 @@ def run_transcribe_pass(
                         except Exception as exc:
                             print(f"[warn] Audio transcription failed for {raw_ep.show_slug} | {raw_ep.title[:60]}: {exc}")
                             stats["transcribeErrors"] += 1
+                            status_code = getattr(getattr(exc, "response", None), "status_code", None)
+                            if isinstance(exc, QuotaExhaustedError) or status_code == 429:
+                                print(
+                                    "[warn] Audio transcription quota exhausted (HTTP 429) — "
+                                    "disabling Whisper for remainder of run."
+                                )
+                                audio_quota_exhausted = True
+                                break
+                            consecutive_audio_errors += 1
+                            if consecutive_audio_errors >= max_consecutive_audio_errors_per_show:
+                                print(
+                                    f"[warn] Skipping remaining audio episodes for {show.slug} after "
+                                    f"{consecutive_audio_errors} consecutive transcription errors."
+                                )
+                                break
                             continue
                         if not segments:
                             stats["transcribeErrors"] += 1
+                            consecutive_audio_errors += 1
+                            if consecutive_audio_errors >= max_consecutive_audio_errors_per_show:
+                                print(
+                                    f"[warn] Skipping remaining audio episodes for {show.slug} after "
+                                    f"{consecutive_audio_errors} consecutive empty transcriptions."
+                                )
+                                break
                             continue
+                        consecutive_audio_errors = 0
                         actual_sec = max((seg.end for seg in segments), default=0.0)
                         audio_sec_used += actual_sec if actual_sec > 0 else est_duration_sec
                         source = audio_source

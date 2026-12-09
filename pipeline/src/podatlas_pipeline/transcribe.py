@@ -19,6 +19,10 @@ if TYPE_CHECKING:
     from .config import PipelineSettings
 
 
+class QuotaExhaustedError(RuntimeError):
+    """Raised when a hosted transcription API returns HTTP 429 after retries (e.g. daily Neurons exhausted)."""
+
+
 class AudioTranscriber(Protocol):
     def transcribe_audio_url(self, audio_url: str, timeout: float = 120.0) -> list[TranscriptSegment]: ...
 
@@ -51,9 +55,20 @@ def download_audio_file(audio_url: str, dest_path: Path, timeout: float = 120.0)
     with httpx.Client(timeout=timeout, follow_redirects=True) as client:
         with client.stream("GET", audio_url, headers={"User-Agent": "PodAtlas/0.1"}) as resp:
             resp.raise_for_status()
+            content_type = (resp.headers.get("content-type") or "").split(";", 1)[0].strip().lower()
+            if content_type.startswith("text/") or content_type in {
+                "application/json",
+                "application/xml",
+                "application/xhtml+xml",
+            }:
+                raise ValueError(f"Non-audio content-type '{content_type}' from {audio_url}")
+            bytes_written = 0
             with dest_path.open("wb") as out:
                 for chunk in resp.iter_bytes(chunk_size=65536):
                     out.write(chunk)
+                    bytes_written += len(chunk)
+    if bytes_written == 0:
+        raise ValueError(f"Empty audio download (0 bytes) from {audio_url}")
     return dest_path
 
 
@@ -84,7 +99,16 @@ def transcode_audio_chunks(
         "1",
         out_pattern,
     ]
-    subprocess.run(cmd, capture_output=True, check=True)
+    try:
+        subprocess.run(cmd, capture_output=True, check=True)
+    except subprocess.CalledProcessError as exc:
+        stderr_lines = [
+            line.strip()
+            for line in (exc.stderr or b"").decode("utf-8", errors="replace").splitlines()
+            if line.strip()
+        ]
+        detail = " | ".join(stderr_lines[-2:]) if stderr_lines else f"exit status {exc.returncode}"
+        raise RuntimeError(f"ffmpeg failed (exit {exc.returncode}): {detail}") from exc
     chunks = sorted(out_dir.glob("chunk_*.mp3"))
     return [(path, float(idx * chunk_sec)) for idx, path in enumerate(chunks)]
 
@@ -197,6 +221,8 @@ class GroqWhisperTranscriber:
                     delay = float(retry_after) if retry_after and retry_after.isdigit() else 2.0 ** (attempt + 1)
                     time.sleep(min(delay, 30.0))
                     continue
+                if resp.status_code == 429:
+                    raise QuotaExhaustedError(f"Groq Whisper rate limit / quota exhausted (HTTP 429) for {url}")
                 resp.raise_for_status()
                 payload = resp.json()
                 return _parse_whisper_segments(payload, offset_sec=offset_sec)
@@ -261,6 +287,10 @@ class CloudflareWhisperTranscriber:
                 if resp.status_code in {429, 500, 502, 503, 504} and attempt < self.max_retries - 1:
                     time.sleep(2.0 ** (attempt + 1))
                     continue
+                if resp.status_code == 429:
+                    raise QuotaExhaustedError(
+                        f"Cloudflare Workers AI quota / rate limit exhausted (HTTP 429) for {self.model}"
+                    )
                 resp.raise_for_status()
                 body = resp.json()
                 result = body.get("result") if isinstance(body, dict) else {}

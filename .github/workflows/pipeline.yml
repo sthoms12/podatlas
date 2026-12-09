@@ -65,12 +65,12 @@ jobs:
           fi
 
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: "pip"
@@ -122,7 +122,7 @@ jobs:
 
       - name: Restore PodAtlas pipeline cache (GitHub Actions fallback)
         if: steps.r2.outputs.enabled != 'true'
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: pipeline/cache
           key: podatlas-cache-${{ github.run_id }}
@@ -193,7 +193,7 @@ jobs:
         continue-on-error: true
         run: |
           python3 - << 'EOF'
-          import json, pathlib, re, time, urllib.request
+          import json, pathlib, re, time, urllib.error, urllib.request
           import xml.etree.ElementTree as ET
 
           public_dir = pathlib.Path("web/public")
@@ -214,19 +214,36 @@ jobs:
           # Wait up to 150s for Cloudflare Pages to deploy the new sitemap URLs
           expected = set(urls)
           deployed = False
+          forbidden_streak = 0
+          sitemap_headers = {
+              "User-Agent": "Mozilla/5.0 (compatible; PodAtlas-CI/1.0; +https://podatlas.app)",
+              "Accept": "application/xml,text/xml;q=0.9,*/*;q=0.8",
+          }
           for attempt in range(1, 11):
               try:
-                  with urllib.request.urlopen("https://podatlas.app/sitemap.xml", timeout=15) as r:
+                  sitemap_req = urllib.request.Request(
+                      "https://podatlas.app/sitemap.xml",
+                      headers=sitemap_headers,
+                  )
+                  with urllib.request.urlopen(sitemap_req, timeout=15) as r:
                       live_root = ET.fromstring(r.read())
                       live_urls = {el.text.strip() for el in live_root.findall("s:url/s:loc", ns) if el.text}
                       if expected.issubset(live_urls):
                           print(f"Live sitemap reflects all {len(urls)} URLs (attempt {attempt}).")
                           deployed = True
                           break
+              except urllib.error.HTTPError as exc:
+                  print(f"Live sitemap poll attempt {attempt} failed: {exc}")
+                  if exc.code == 403:
+                      forbidden_streak += 1
+                      if forbidden_streak >= 2:
+                          print("Live sitemap poll blocked with HTTP 403; waiting 45s for Pages deploy then proceeding.")
+                          time.sleep(45)
+                          break
               except Exception as exc:
                   print(f"Live sitemap poll attempt {attempt} failed: {exc}")
               time.sleep(15)
-          if not deployed:
+          if not deployed and forbidden_streak < 2:
               print("Timed out waiting for Cloudflare Pages deploy; proceeding with IndexNow ping.")
 
           payload = {

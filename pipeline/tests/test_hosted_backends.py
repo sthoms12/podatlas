@@ -392,4 +392,162 @@ def test_run_transcribe_pass_reserves_whisper_for_destination_shows(tmp_path: Pa
     assert slugs == ["general-culture", "the-urbanist", "travel-diaries"]
 
 
+def test_run_transcribe_pass_circuit_breaks_on_429_quota_exhaustion(tmp_path: Path, monkeypatch):
+    from podatlas_pipeline import cli
+    from podatlas_pipeline.podcast_index import RawEpisode
+    from podatlas_pipeline.transcribe import QuotaExhaustedError
+
+    shows_csv = tmp_path / "shows.csv"
+    shows_csv.write_text(
+        "slug,title,category,rss_url,podcast_index_id,max_episodes\n"
+        "audio-a,Audio A,Travel,https://example.com/a.rss,,10\n"
+        "audio-b,Audio B,Travel,https://example.com/b.rss,,10\n"
+        "rss-c,RSS C,Travel,https://example.com/c.rss,,10\n",
+        encoding="utf-8",
+    )
+    cache_dir = tmp_path / "cache"
+    monkeypatch.setenv("PODATLAS_SHOWS_CSV", str(shows_csv))
+    monkeypatch.setenv("PODATLAS_CACHE_DIR", str(cache_dir))
+
+    class _QuotaFailTranscriber:
+        def __init__(self):
+            self.calls = 0
+
+        def transcribe_audio_url(self, audio_url: str, timeout: float = 120.0):
+            self.calls += 1
+            raise QuotaExhaustedError("HTTP 429 quota exhausted")
+
+    fake = _QuotaFailTranscriber()
+    monkeypatch.setattr(cli, "build_transcriber", lambda settings, local_cls=None: (fake, "cloudflare_whisper"))
+
+    def _fake_fetch(show):
+        return [
+            RawEpisode(
+                id=f"{show.slug}-ep{i}",
+                guid=f"guid-{show.slug}-{i}",
+                show_slug=show.slug,
+                show_title=show.title,
+                category=show.category,
+                title=f"{show.title} Ep {i}",
+                audio_url=f"https://example.com/{show.slug}-{i}.mp3",
+                duration_sec=1200,
+                published_at="2026-10-01",
+                description="",
+                transcript_url=f"https://example.com/{show.slug}-{i}.vtt" if show.slug == "rss-c" else None,
+                content_encoded="",
+            )
+            for i in range(1, 5)
+        ]
+
+    monkeypatch.setattr(cli, "fetch_rss_episodes", _fake_fetch)
+    monkeypatch.setattr(
+        cli,
+        "fetch_transcript_if_available",
+        lambda url: [TranscriptSegment(start=0.0, end=10.0, text="RSS transcript.")] if url else None,
+    )
+
+    stats = cli.run_transcribe_pass(max_episodes=10, max_audio_minutes=180)
+    # Only 1 Whisper call attempted before circuit-breaker trips; free RSS episodes still cached
+    assert fake.calls == 1
+    assert stats["transcribeErrors"] == 1
+    assert stats["skippedAudioQuota"] >= 4
+    assert stats["cachedFromRss"] == 4
+
+
+def test_run_transcribe_pass_caps_consecutive_audio_errors_per_show(tmp_path: Path, monkeypatch):
+    from podatlas_pipeline import cli
+    from podatlas_pipeline.podcast_index import RawEpisode
+
+    shows_csv = tmp_path / "shows.csv"
+    shows_csv.write_text(
+        "slug,title,category,rss_url,podcast_index_id,max_episodes\n"
+        "broken-show,Broken Show,Travel,https://example.com/broken.rss,,10\n"
+        "healthy-show,Healthy Show,Travel,https://example.com/healthy.rss,,10\n",
+        encoding="utf-8",
+    )
+    cache_dir = tmp_path / "cache"
+    monkeypatch.setenv("PODATLAS_SHOWS_CSV", str(shows_csv))
+    monkeypatch.setenv("PODATLAS_CACHE_DIR", str(cache_dir))
+
+    calls: list[str] = []
+
+    class _SelectiveTranscriber:
+        def transcribe_audio_url(self, audio_url: str, timeout: float = 120.0):
+            calls.append(audio_url)
+            if "broken-show" in audio_url:
+                raise RuntimeError("ffmpeg failed (exit 69): Invalid data found when processing input")
+            return [TranscriptSegment(start=0.0, end=600.0, text="Healthy audio.")]
+
+    monkeypatch.setattr(
+        cli, "build_transcriber", lambda settings, local_cls=None: (_SelectiveTranscriber(), "cloudflare_whisper")
+    )
+
+    def _fake_fetch(show):
+        return [
+            RawEpisode(
+                id=f"{show.slug}-ep{i}",
+                guid=f"guid-{show.slug}-{i}",
+                show_slug=show.slug,
+                show_title=show.title,
+                category=show.category,
+                title=f"{show.title} Ep {i}",
+                audio_url=f"https://example.com/{show.slug}-{i}.mp3",
+                duration_sec=600,
+                published_at="2026-10-01",
+                description="",
+                transcript_url=None,
+                content_encoded="",
+            )
+            for i in range(1, 8)
+        ]
+
+    monkeypatch.setattr(cli, "fetch_rss_episodes", _fake_fetch)
+    monkeypatch.setattr(cli, "fetch_transcript_if_available", lambda url: None)
+
+    stats = cli.run_transcribe_pass(max_episodes=2, max_audio_minutes=180)
+    broken_calls = [u for u in calls if "broken-show" in u]
+    # Stops after 2 consecutive failures instead of hammering all 7 episodes
+    assert len(broken_calls) == 2
+    assert stats["transcribeErrors"] == 2
+    assert stats["transcribedWithWhisper"] == 2
+
+
+def test_download_audio_file_rejects_html_response(tmp_path: Path):
+    import pytest
+    from podatlas_pipeline.transcribe import download_audio_file
+
+    class _FakeStreamResp:
+        headers = {"content-type": "text/html; charset=utf-8"}
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+        def raise_for_status(self):
+            return None
+
+        def iter_bytes(self, chunk_size=65536):
+            yield b"<html>Access Denied</html>"
+
+    class _FakeClient:
+        def __init__(self, *args, **kwargs):
+            pass
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+        def stream(self, *args, **kwargs):
+            return _FakeStreamResp()
+
+    with patch("podatlas_pipeline.transcribe.httpx.Client", _FakeClient):
+        with pytest.raises(ValueError, match="Non-audio content-type"):
+            download_audio_file("https://example.com/ep.mp3", tmp_path / "ep.mp3")
+
+
+
 
