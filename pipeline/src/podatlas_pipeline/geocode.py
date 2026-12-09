@@ -290,12 +290,64 @@ class GeoCity:
     geonames_id: str = ""
 
 
+# Small destination towns (<5,000 pop) omitted from GeoNames cities5000.txt
+CUSTOM_CITIES: tuple[GeoCity, ...] = (
+    GeoCity(
+        id="clyde-new-zealand",
+        name="Clyde",
+        country="New Zealand",
+        country_code="NZ",
+        lat=-45.1906,
+        lon=169.3272,
+        population=1200,
+        geonames_id="2192252",
+    ),
+)
+
+CUSTOM_CITIES_BY_ID: dict[str, GeoCity] = {city.id: city for city in CUSTOM_CITIES}
+
+# City slugs that must never be recreated by automated geocoding
+BLOCKED_CITY_IDS: frozenset[str] = frozenset(
+    {
+        "york-usa",
+        "clyde-australia",
+    }
+)
+
+# Explicit episode ID -> canonical city ID overrides for previously mis-geocoded episodes
+EPISODE_CITY_OVERRIDES: dict[str, str] = {
+    "the-ur-b2758f411e": "new-york-city-usa",
+    "diggin-a511d64f5b": "clyde-new-zealand",
+}
+
+# Default country hints for strongly regional shows whose towns collide with larger cities abroad
+SHOW_COUNTRY_HINTS: dict[str, str] = {
+    "digging-up-central-otago": "New Zealand",
+}
+
+_KNOWN_COUNTRY_KEYS: frozenset[str] = frozenset(
+    {
+        *(normalize_key(name) for name in COUNTRY_NAMES.values()),
+        *(code.lower() for code in COUNTRY_NAMES),
+        "uk",
+        "scotland",
+        "england",
+        "wales",
+        "united states",
+        "us",
+        "usa",
+    }
+)
+
+
 class GeoNamesIndex:
     """Offline population-weighted city lookup built from GeoNames cities5000.txt."""
 
     def __init__(self, cities: list[GeoCity], aliases: dict[str, list[GeoCity]] | None = None) -> None:
         self._by_key: dict[str, list[GeoCity]] = {}
+        self._by_id: dict[str, GeoCity] = {}
         for city in cities:
+            self._by_id.setdefault(city.id, city)
             for key in {normalize_key(city.name)}:
                 if key:
                     self._by_key.setdefault(key, []).append(city)
@@ -308,6 +360,7 @@ class GeoNamesIndex:
     @classmethod
     def from_geonames_file(cls, txt_path: Path) -> "GeoNamesIndex":
         cities: list[GeoCity] = []
+        seen_ids: set[str] = set()
         aliases: dict[str, list[GeoCity]] = {}
         with txt_path.open("r", encoding="utf-8") as handle:
             for line in handle:
@@ -333,10 +386,15 @@ class GeoNamesIndex:
                     geonames_id=parts[0].strip(),
                 )
                 cities.append(city)
+                seen_ids.add(city.id)
                 for alt in filter(None, [asciiname, *alternatenames.split(",")[:8]]):
                     k = normalize_key(alt)
                     if k and k != normalize_key(name):
                         aliases.setdefault(k, []).append(city)
+        for custom in CUSTOM_CITIES:
+            if custom.id not in seen_ids:
+                cities.append(custom)
+                seen_ids.add(custom.id)
         return cls(cities, aliases)
 
     @classmethod
@@ -350,6 +408,9 @@ class GeoNamesIndex:
             with zipfile.ZipFile(io.BytesIO(resp.content)) as zf:
                 txt_path.write_bytes(zf.read("cities5000.txt"))
         return cls.from_geonames_file(txt_path)
+
+    def lookup_by_id(self, city_id: str) -> GeoCity | None:
+        return self._by_id.get(city_id) or CUSTOM_CITIES_BY_ID.get(city_id)
 
     def lookup(self, city_name: str, country_hint: str = "") -> GeoCity | None:
         key = normalize_key(city_name)
@@ -368,7 +429,34 @@ class GeoNamesIndex:
                 or (hint_norm in {"united states", "us", "usa"} and cand.country_code == "US")
             ):
                 return cand
+        if hint_norm in _KNOWN_COUNTRY_KEYS:
+            return None
         return candidates[0]
+
+
+def resolve_city(
+    geonames: GeoNamesIndex,
+    city_name: str,
+    country_hint: str = "",
+    *,
+    episode_id: str = "",
+    show_slug: str = "",
+) -> GeoCity | None:
+    """Resolve an extracted city reference with episode overrides, show hints, and blocklist checks."""
+    override_id = EPISODE_CITY_OVERRIDES.get(episode_id)
+    if override_id:
+        return geonames.lookup_by_id(override_id)
+
+    show_country = SHOW_COUNTRY_HINTS.get(show_slug, "")
+    effective_country = country_hint.strip() or show_country
+    geo = geonames.lookup(city_name, effective_country)
+
+    if (geo is None or geo.id in BLOCKED_CITY_IDS) and show_country and effective_country != show_country:
+        geo = geonames.lookup(city_name, show_country)
+
+    if geo is None or geo.id in BLOCKED_CITY_IDS:
+        return None
+    return geo
 
 
 def haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:

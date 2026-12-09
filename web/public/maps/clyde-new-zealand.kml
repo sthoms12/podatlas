@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Clyde, New Zealand</name>
+    <description>Historic Central Otago gold rush town with preserved heritage buildings and museum artifacts</description>
+    <Placemark>
+      <name>Clyde Museum</name>
+      <description>[Landmark] Housed in the historic Vincent County Council building; displays gold rush artifacts, Vincent Pike's cabinet of curiosities, the original prisoner's dock, leg irons, and Clyde Dam history. Open late October to early May, 1–4 p.m. (closed Mondays). (Digging up Central: History and Tales from Central Otago @ 33:31)</description>
+      <Point>
+        <coordinates>169.31744,-45.18961,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Clyde Police Camp Site</name>
+      <description>[Landmark] Located next door to the Clyde Museum; historic site of the 1870 gold escort lockup heist. (Digging up Central: History and Tales from Central Otago @ 33:41)</description>
+      <Point>
+        <coordinates>169.31927,-45.19073,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Old Bank of New Zealand Building (Sunderland Street)</name>
+      <description>[Landmark] Historic main-street building in Clyde from which bank manager Joseph Skinner departed before the 1863 armed robbery. (Digging up Central: History and Tales from Central Otago @ 33:18)</description>
+      <Point>
+        <coordinates>169.33523,-45.19782,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Clyde Dam</name>
+      <description>[Landmark] Major dam near Clyde whose construction history is featured in displays at the Clyde Museum. (Digging up Central: History and Tales from Central Otago @ 34:53)</description>
+      <Point>
+        <coordinates>169.30602,-45.17958,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kawarau Gorge</name>
+      <description>[Landmark] Gorge between Arrow and Cromwell historically haunted by goldfields bandits and home to a ruined lookout hut along the river track. (Digging up Central: History and Tales from Central Otago @ 06:13)</description>
+      <Point>
+        <coordinates>169.10071,-45.02682,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

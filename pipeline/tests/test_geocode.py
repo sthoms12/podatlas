@@ -1,6 +1,12 @@
 from pathlib import Path
 
-from podatlas_pipeline.geocode import GeoCity, GeoNamesIndex, slugify_city
+from podatlas_pipeline.geocode import (
+    CUSTOM_CITIES,
+    GeoCity,
+    GeoNamesIndex,
+    resolve_city,
+    slugify_city,
+)
 
 
 def test_slugify_city_handles_diacritics():
@@ -22,6 +28,16 @@ def test_geonames_lookup_disambiguates_by_country_and_population():
     assert idx.lookup("Atlantis") is None
 
 
+def test_geonames_lookup_does_not_fallback_across_known_countries():
+    idx = GeoNamesIndex(
+        [
+            GeoCity("clyde-australia", "Clyde", "Australia", "AU", -38.1333, 145.3333, 12000),
+        ]
+    )
+    assert idx.lookup("Clyde", "New Zealand") is None
+    assert idx.lookup("Clyde", "Australia").id == "clyde-australia"
+
+
 def test_from_geonames_file(tmp_path: Path):
     sample = "\n".join(
         [
@@ -35,3 +51,49 @@ def test_from_geonames_file(tmp_path: Path):
     idx = GeoNamesIndex.from_geonames_file(txt)
     assert idx.lookup("Lisboa", "Portugal").id == "lisbon-portugal"
     assert idx.lookup("Kyoto").country == "Japan"
+    # Custom small-town entries like Clyde, New Zealand are registered automatically
+    clyde_nz = idx.lookup("Clyde", "New Zealand")
+    assert clyde_nz is not None
+    assert clyde_nz.id == "clyde-new-zealand"
+    assert clyde_nz.country_code == "NZ"
+
+
+def test_resolve_city_overrides_and_blocklist():
+    idx = GeoNamesIndex(
+        [
+            GeoCity("new-york-city-usa", "New York City", "USA", "US", 40.7143, -74.006, 8804190),
+            GeoCity("york-usa", "York", "USA", "US", 40.8681, -97.592, 8000),
+            GeoCity("clyde-australia", "Clyde", "Australia", "AU", -38.1333, 145.3333, 12000),
+            *CUSTOM_CITIES,
+        ]
+    )
+
+    # F16: Penn Station Urbanist episode always resolves to NYC, never York, USA
+    nyc = resolve_city(idx, "York", "USA", episode_id="the-ur-b2758f411e", show_slug="the-urbanist")
+    assert nyc is not None
+    assert nyc.id == "new-york-city-usa"
+
+    # Blocked cities are never created by arbitrary episodes
+    assert resolve_city(idx, "York", "USA", episode_id="some-other-ep") is None
+    assert resolve_city(idx, "Clyde", "Australia", episode_id="some-other-ep") is None
+
+    # F17: Digging up Central episode & show resolve Clyde to New Zealand
+    clyde_ep = resolve_city(
+        idx,
+        "Clyde",
+        "Australia",
+        episode_id="diggin-a511d64f5b",
+        show_slug="digging-up-central-otago",
+    )
+    assert clyde_ep is not None
+    assert clyde_ep.id == "clyde-new-zealand"
+
+    clyde_show = resolve_city(
+        idx,
+        "Clyde",
+        "",
+        episode_id="diggin-future-ep",
+        show_slug="digging-up-central-otago",
+    )
+    assert clyde_show is not None
+    assert clyde_show.id == "clyde-new-zealand"

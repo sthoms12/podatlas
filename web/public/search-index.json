@@ -1,6 +1,39 @@
 [
   {
     "kind": "City",
+    "title": "Alba, Italy",
+    "subtitle": "1 episodes · 0 books · 2 places",
+    "cityId": "alba-italy",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Ep. 2867 The Uniqueness, Terroir & Gastronomic Luxury of Alba White Truffles with Alessandro Bonino of Tartufi Morra | Wine, Food & Travel with Marc Millon",
+    "subtitle": "Italian Wine Podcast · Alba",
+    "cityId": "alba-italy",
+    "tab": "episodes",
+    "episodeId": "italia-14384f6043"
+  },
+  {
+    "kind": "Food",
+    "title": "Tartufi Morra",
+    "subtitle": "Alba · Historic family-run truffle business in Alba founded in 1930 by ",
+    "cityId": "alba-italy",
+    "tab": "places",
+    "episodeId": "italia-14384f6043",
+    "timestampSec": 226
+  },
+  {
+    "kind": "Landmark",
+    "title": "International Alba White Truffle Fair",
+    "subtitle": "Alba · Established in 1929 with the help of Giacomo Morra, helping esta",
+    "cityId": "alba-italy",
+    "tab": "places",
+    "episodeId": "italia-14384f6043",
+    "timestampSec": 226
+  },
+  {
+    "kind": "City",
     "title": "Athens, Greece",
     "subtitle": "1 episodes · 5 books · 10 places",
     "cityId": "athens-greece",
@@ -163,81 +196,184 @@
   },
   {
     "kind": "City",
-    "title": "Clyde, Australia",
-    "subtitle": "1 episodes · 0 books · 7 places",
-    "cityId": "clyde-australia",
+    "title": "Cairo, Egypt",
+    "subtitle": "1 episodes · 5 books · 8 places",
+    "cityId": "cairo-egypt",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "2. Murder, Mayhem and Malcontents Part One",
-    "subtitle": "Digging up Central: History and Tales from Central Otago · Clyde",
-    "cityId": "clyde-australia",
+    "title": "Secrets of the Great Pyramid (Tour 2027 LAST CALL)",
+    "subtitle": "The History of Egypt Podcast · Cairo",
+    "cityId": "cairo-egypt",
     "tab": "episodes",
-    "episodeId": "diggin-a511d64f5b"
+    "episodeId": "histor-15bc053f92"
+  },
+  {
+    "kind": "Book",
+    "title": "Adrift on the Nile",
+    "subtitle": "Set in Cairo · Naguib Mahfouz",
+    "cityId": "cairo-egypt",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "La Péri",
+    "subtitle": "Set in Cairo · Unknown Author",
+    "cityId": "cairo-egypt",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Season of Migration to the North",
+    "subtitle": "Set in Cairo · al-Tayyib Salih",
+    "cityId": "cairo-egypt",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Stories from Our Neighbourhood",
+    "subtitle": "Set in Cairo · Naguib Mahfouz",
+    "cityId": "cairo-egypt",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Merchant and the Alchemist's Gate",
+    "subtitle": "Set in Cairo · Ted Chiang",
+    "cityId": "cairo-egypt",
+    "tab": "books"
   },
   {
     "kind": "Landmark",
-    "title": "Clyde Museum",
-    "subtitle": "Clyde · Housed in the historic Vincent County Council building; displays",
-    "cityId": "clyde-australia",
+    "title": "Black Pyramid at Dahshur",
+    "subtitle": "Cairo · Described as 'a really cool visit' featuring twisting tunnels an",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2011
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 30
   },
   {
     "kind": "Landmark",
-    "title": "Clyde Police Camp Site",
-    "subtitle": "Clyde · Located next door to the Clyde Museum; historic site of the 1870",
-    "cityId": "clyde-australia",
+    "title": "Great Pyramid of Khufu",
+    "subtitle": "Cairo · Exclusive tour offering with entry outside normal visiting hours",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2021
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 30
   },
   {
     "kind": "Landmark",
-    "title": "Hundred Objects Exhibition",
-    "subtitle": "Clyde · Regional heritage exhibition hosted across five Central Otago mu",
-    "cityId": "clyde-australia",
+    "title": "Lost Pyramid at Abu Rawash",
+    "subtitle": "Cairo · Exclusive tour visit focused on how pyramids were designed and c",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2154
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 30
   },
   {
     "kind": "Landmark",
-    "title": "Old Bank of New Zealand Building (Sunderland Street)",
-    "subtitle": "Clyde · Historic main-street building in Clyde from which bank manager J",
-    "cityId": "clyde-australia",
+    "title": "Dahshur",
+    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 1998
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
-    "title": "Bankers Rock",
-    "subtitle": "Clyde · Hilltop rock formation overlooking Clyde and roughly in line wit",
-    "cityId": "clyde-australia",
+    "title": "Giza",
+    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 985
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
-    "title": "Clyde Dam",
-    "subtitle": "Clyde · Major dam near Clyde whose construction history is featured in d",
-    "cityId": "clyde-australia",
+    "title": "Grand Egyptian Museum",
+    "subtitle": "Cairo · Full-day visit included on the tour.",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 2093
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
-    "title": "Kawarau Gorge",
-    "subtitle": "Clyde · Gorge between Arrow and Cromwell historically haunted by goldfie",
-    "cityId": "clyde-australia",
+    "title": "Meidum",
+    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
+    "cityId": "cairo-egypt",
     "tab": "places",
-    "episodeId": "diggin-a511d64f5b",
-    "timestampSec": 373
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Saqqara",
+    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
+    "cityId": "cairo-egypt",
+    "tab": "places",
+    "episodeId": "histor-15bc053f92",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
+    "title": "Cape Town, South Africa",
+    "subtitle": "1 episodes · 6 books · 0 places",
+    "cityId": "cape-town-south-africa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Who was actually first in Cape Town?",
+    "subtitle": "Road Trip's Podcast: Travel in South Africa · Cape Town",
+    "cityId": "cape-town-south-africa",
+    "tab": "episodes",
+    "episodeId": "road-t-b3ffb13736"
+  },
+  {
+    "kind": "Book",
+    "title": "Indaba, my children",
+    "subtitle": "Vusamazulu Credo Mutwa · Cape Town",
+    "cityId": "cape-town-south-africa",
+    "tab": "books",
+    "episodeId": "road-t-b3ffb13736",
+    "timestampSec": 44
+  },
+  {
+    "kind": "Book",
+    "title": "Devil's Peak",
+    "subtitle": "Set in Cape Town · Deon Meyer",
+    "cityId": "cape-town-south-africa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Firewall",
+    "subtitle": "Set in Cape Town · David Alan Mack",
+    "cityId": "cape-town-south-africa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Les voyages de Rolando",
+    "subtitle": "Set in Cape Town · Louis-François Jauffret",
+    "cityId": "cape-town-south-africa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Moffie",
+    "subtitle": "Set in Cape Town · André Carl van der Merwe",
+    "cityId": "cape-town-south-africa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Letters of Amabed",
+    "subtitle": "Set in Cape Town · Voltaire",
+    "cityId": "cape-town-south-africa",
+    "tab": "books"
   },
   {
     "kind": "City",
@@ -1658,6 +1794,141 @@
   },
   {
     "kind": "City",
+    "title": "Melbourne, Australia",
+    "subtitle": "1 episodes · 3 books · 11 places",
+    "cityId": "melbourne-australia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Names In The Margins: The Ghost Signs Guy Part 2",
+    "subtitle": "Look History in the Eye, Melbourne · Melbourne",
+    "cityId": "melbourne-australia",
+    "tab": "episodes",
+    "episodeId": "look-h-9d6f055dcf"
+  },
+  {
+    "kind": "Book",
+    "title": "A Room Called Earth",
+    "subtitle": "Set in Melbourne · Madeleine Ryan",
+    "cityId": "melbourne-australia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Black Rock White City",
+    "subtitle": "Set in Melbourne · A. S. Patrić",
+    "cityId": "melbourne-australia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Summer of the Aliens",
+    "subtitle": "Set in Melbourne · Louis Nowra",
+    "cityId": "melbourne-australia",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Belgrave Coffee Palace",
+    "subtitle": "Melbourne · Historic establishment where police caught up with Freda Kuno in",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Carlton North",
+    "subtitle": "Melbourne · Melbourne neighborhood (referred to in 1928 newspapers as North ",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Docklands",
+    "subtitle": "Melbourne · Melbourne waterfront district adjacent to the former site of the",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 1386
+  },
+  {
+    "kind": "Landmark",
+    "title": "Dudley Flats",
+    "subtitle": "Melbourne · Former 1930s and 1940s shanty town built in the wetlands behind ",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 1386
+  },
+  {
+    "kind": "Landmark",
+    "title": "Melbourne Hospital",
+    "subtitle": "Melbourne · Historic Melbourne hospital where Jane Vaughan died at age 70 in",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 540
+  },
+  {
+    "kind": "Landmark",
+    "title": "Myer Emporium",
+    "subtitle": "Melbourne · Iconic Melbourne department store where Freda Kuno impersonated ",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pentridge Prison",
+    "subtitle": "Melbourne · Notorious Melbourne prison where Freda Kuno served sentences in ",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Public Record Office Victoria",
+    "subtitle": "Melbourne · Victoria's state archive preserving 100 kilometres of historical",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 117
+  },
+  {
+    "kind": "Landmark",
+    "title": "Richmond",
+    "subtitle": "Melbourne · Melbourne neighborhood where a 16-year-old Freda Kuno was found ",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 857
+  },
+  {
+    "kind": "Landmark",
+    "title": "West Footscray",
+    "subtitle": "Melbourne · Melbourne suburb where Freda Kuno's mother lived and received di",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "Landmark",
+    "title": "Yarraville",
+    "subtitle": "Melbourne · Melbourne suburb where Freda Marie Kuno was born into a large wo",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 856
+  },
+  {
+    "kind": "City",
     "title": "Mexico City, Mexico",
     "subtitle": "2 episodes · 7 books · 2 places",
     "cityId": "mexico-city-mexico",
@@ -1908,7 +2179,7 @@
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "2 episodes · 5 books · 10 places",
+    "subtitle": "3 episodes · 5 books · 22 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -1927,6 +2198,14 @@
     "cityId": "new-york-city-usa",
     "tab": "episodes",
     "episodeId": "the-bo-829d6af9c3"
+  },
+  {
+    "kind": "Episode",
+    "title": "Can you renovate Penn Station while preserving its character and keeping New Yorkers happy?",
+    "subtitle": "The Urbanist (Monocle) · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "the-ur-b2758f411e"
   },
   {
     "kind": "Book",
@@ -2000,6 +2279,51 @@
     "timestampSec": 0
   },
   {
+    "kind": "Landmark",
+    "title": "Domino Sugar Refinery",
+    "subtitle": "New York City · Completed adaptive-reuse landmark in New York designed by Practi",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 646
+  },
+  {
+    "kind": "Landmark",
+    "title": "Grand Central Station",
+    "subtitle": "New York City · Historic New York train station saved from demolition in the 196",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 295
+  },
+  {
+    "kind": "Landmark",
+    "title": "LaGuardia Airport",
+    "subtitle": "New York City · New York airport noted for transforming from one of the world's ",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 824
+  },
+  {
+    "kind": "Landmark",
+    "title": "Madison Square Garden",
+    "subtitle": "New York City · New York's 20,000-seat circular arena sitting above Penn Station",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 195
+  },
+  {
+    "kind": "Landmark",
+    "title": "Sawa",
+    "subtitle": "New York City · A 50-meter-high residential block in Rotterdam built entirely of",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 1070
+  },
+  {
     "kind": "Food",
     "title": "The Brooklyn Seltzer Boys",
     "subtitle": "New York City · Legacy seltzer business dating back to the 1950s that bottles Ne",
@@ -2016,6 +2340,15 @@
     "tab": "places",
     "episodeId": "the-bo-829d6af9c3",
     "timestampSec": 1076
+  },
+  {
+    "kind": "Landmark",
+    "title": "Baths of Caracalla",
+    "subtitle": "New York City · Ancient Roman landmark that inspired Charles McKim's original 19",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 402
   },
   {
     "kind": "Landmark",
@@ -2037,6 +2370,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Farley Building (Moynihan Station)",
+    "subtitle": "New York City · Historic McKim, Mead & White stone building across from Penn Sta",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 705
+  },
+  {
+    "kind": "Landmark",
     "title": "Lower East Side",
     "subtitle": "New York City · Historic neighborhood where seltzer delivery men once served the",
     "cityId": "new-york-city-usa",
@@ -2046,12 +2388,57 @@
   },
   {
     "kind": "Landmark",
+    "title": "Pennsylvania Station (Penn Station)",
+    "subtitle": "New York City · The Western Hemisphere's busiest transit hub in New York; origin",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 168
+  },
+  {
+    "kind": "Landmark",
+    "title": "Rock and Roll Hall of Fame",
+    "subtitle": "New York City · I.M. Pei-designed museum in Cleveland undergoing a metal, glass,",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 554
+  },
+  {
+    "kind": "Landmark",
     "title": "South Brooklyn",
     "subtitle": "New York City · Historical name for the area south of Atlantic Street when Brook",
     "cityId": "new-york-city-usa",
     "tab": "places",
     "episodeId": "the-bo-829d6af9c3",
     "timestampSec": 1076
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Pancras and King's Cross",
+    "subtitle": "New York City · Adjacent London rail stations cited as a rare comparison to the ",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 727
+  },
+  {
+    "kind": "Landmark",
+    "title": "Stockholm Library",
+    "subtitle": "New York City · Famous Stockholm building cited as an architectural precedent fo",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 600
+  },
+  {
+    "kind": "Landmark",
+    "title": "The High Line",
+    "subtitle": "New York City · Elevated linear park in New York designed by Liz Diller, mention",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-ur-b2758f411e",
+    "timestampSec": 1006
   },
   {
     "kind": "City",
@@ -3461,474 +3848,80 @@
   },
   {
     "kind": "City",
-    "title": "York, USA",
-    "subtitle": "1 episodes · 0 books · 12 places",
-    "cityId": "york-usa",
+    "title": "Clyde, New Zealand",
+    "subtitle": "1 episodes · 0 books · 7 places",
+    "cityId": "clyde-new-zealand",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Can you renovate Penn Station while preserving its character and keeping New Yorkers happy?",
-    "subtitle": "The Urbanist (Monocle) · York",
-    "cityId": "york-usa",
+    "title": "2. Murder, Mayhem and Malcontents Part One",
+    "subtitle": "Digging up Central: History and Tales from Central Otago · Clyde",
+    "cityId": "clyde-new-zealand",
     "tab": "episodes",
-    "episodeId": "the-ur-b2758f411e"
+    "episodeId": "diggin-a511d64f5b"
   },
   {
     "kind": "Landmark",
-    "title": "Domino Sugar Refinery",
-    "subtitle": "York · Completed adaptive-reuse landmark in New York designed by Practi",
-    "cityId": "york-usa",
+    "title": "Clyde Museum",
+    "subtitle": "Clyde · Housed in the historic Vincent County Council building; displays",
+    "cityId": "clyde-new-zealand",
     "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 646
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2011
   },
   {
     "kind": "Landmark",
-    "title": "Grand Central Station",
-    "subtitle": "York · Historic New York train station saved from demolition in the 196",
-    "cityId": "york-usa",
+    "title": "Clyde Police Camp Site",
+    "subtitle": "Clyde · Located next door to the Clyde Museum; historic site of the 1870",
+    "cityId": "clyde-new-zealand",
     "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 295
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2021
   },
   {
     "kind": "Landmark",
-    "title": "LaGuardia Airport",
-    "subtitle": "York · New York airport noted for transforming from one of the world's ",
-    "cityId": "york-usa",
+    "title": "Hundred Objects Exhibition",
+    "subtitle": "Clyde · Regional heritage exhibition hosted across five Central Otago mu",
+    "cityId": "clyde-new-zealand",
     "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 824
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2154
   },
   {
     "kind": "Landmark",
-    "title": "Madison Square Garden",
-    "subtitle": "York · New York's 20,000-seat circular arena sitting above Penn Station",
-    "cityId": "york-usa",
+    "title": "Old Bank of New Zealand Building (Sunderland Street)",
+    "subtitle": "Clyde · Historic main-street building in Clyde from which bank manager J",
+    "cityId": "clyde-new-zealand",
     "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 195
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 1998
   },
   {
     "kind": "Landmark",
-    "title": "Sawa",
-    "subtitle": "York · A 50-meter-high residential block in Rotterdam built entirely of",
-    "cityId": "york-usa",
+    "title": "Bankers Rock",
+    "subtitle": "Clyde · Hilltop rock formation overlooking Clyde and roughly in line wit",
+    "cityId": "clyde-new-zealand",
     "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 1070
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 985
   },
   {
     "kind": "Landmark",
-    "title": "Baths of Caracalla",
-    "subtitle": "York · Ancient Roman landmark that inspired Charles McKim's original 19",
-    "cityId": "york-usa",
+    "title": "Clyde Dam",
+    "subtitle": "Clyde · Major dam near Clyde whose construction history is featured in d",
+    "cityId": "clyde-new-zealand",
     "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 402
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 2093
   },
   {
     "kind": "Landmark",
-    "title": "Farley Building (Moynihan Station)",
-    "subtitle": "York · Historic McKim, Mead & White stone building across from Penn Sta",
-    "cityId": "york-usa",
+    "title": "Kawarau Gorge",
+    "subtitle": "Clyde · Gorge between Arrow and Cromwell historically haunted by goldfie",
+    "cityId": "clyde-new-zealand",
     "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 705
-  },
-  {
-    "kind": "Landmark",
-    "title": "Pennsylvania Station (Penn Station)",
-    "subtitle": "York · The Western Hemisphere's busiest transit hub in New York; origin",
-    "cityId": "york-usa",
-    "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 168
-  },
-  {
-    "kind": "Landmark",
-    "title": "Rock and Roll Hall of Fame",
-    "subtitle": "York · I.M. Pei-designed museum in Cleveland undergoing a metal, glass,",
-    "cityId": "york-usa",
-    "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 554
-  },
-  {
-    "kind": "Landmark",
-    "title": "St. Pancras and King's Cross",
-    "subtitle": "York · Adjacent London rail stations cited as a rare comparison to the ",
-    "cityId": "york-usa",
-    "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 727
-  },
-  {
-    "kind": "Landmark",
-    "title": "Stockholm Library",
-    "subtitle": "York · Famous Stockholm building cited as an architectural precedent fo",
-    "cityId": "york-usa",
-    "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 600
-  },
-  {
-    "kind": "Landmark",
-    "title": "The High Line",
-    "subtitle": "York · Elevated linear park in New York designed by Liz Diller, mention",
-    "cityId": "york-usa",
-    "tab": "places",
-    "episodeId": "the-ur-b2758f411e",
-    "timestampSec": 1006
-  },
-  {
-    "kind": "City",
-    "title": "Cairo, Egypt",
-    "subtitle": "1 episodes · 5 books · 8 places",
-    "cityId": "cairo-egypt",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Secrets of the Great Pyramid (Tour 2027 LAST CALL)",
-    "subtitle": "The History of Egypt Podcast · Cairo",
-    "cityId": "cairo-egypt",
-    "tab": "episodes",
-    "episodeId": "histor-15bc053f92"
-  },
-  {
-    "kind": "Book",
-    "title": "Adrift on the Nile",
-    "subtitle": "Set in Cairo · Naguib Mahfouz",
-    "cityId": "cairo-egypt",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "La Péri",
-    "subtitle": "Set in Cairo · Unknown Author",
-    "cityId": "cairo-egypt",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Season of Migration to the North",
-    "subtitle": "Set in Cairo · al-Tayyib Salih",
-    "cityId": "cairo-egypt",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Stories from Our Neighbourhood",
-    "subtitle": "Set in Cairo · Naguib Mahfouz",
-    "cityId": "cairo-egypt",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Merchant and the Alchemist's Gate",
-    "subtitle": "Set in Cairo · Ted Chiang",
-    "cityId": "cairo-egypt",
-    "tab": "books"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Black Pyramid at Dahshur",
-    "subtitle": "Cairo · Described as 'a really cool visit' featuring twisting tunnels an",
-    "cityId": "cairo-egypt",
-    "tab": "places",
-    "episodeId": "histor-15bc053f92",
-    "timestampSec": 30
-  },
-  {
-    "kind": "Landmark",
-    "title": "Great Pyramid of Khufu",
-    "subtitle": "Cairo · Exclusive tour offering with entry outside normal visiting hours",
-    "cityId": "cairo-egypt",
-    "tab": "places",
-    "episodeId": "histor-15bc053f92",
-    "timestampSec": 30
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lost Pyramid at Abu Rawash",
-    "subtitle": "Cairo · Exclusive tour visit focused on how pyramids were designed and c",
-    "cityId": "cairo-egypt",
-    "tab": "places",
-    "episodeId": "histor-15bc053f92",
-    "timestampSec": 30
-  },
-  {
-    "kind": "Landmark",
-    "title": "Dahshur",
-    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
-    "cityId": "cairo-egypt",
-    "tab": "places",
-    "episodeId": "histor-15bc053f92",
-    "timestampSec": 0
-  },
-  {
-    "kind": "Landmark",
-    "title": "Giza",
-    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
-    "cityId": "cairo-egypt",
-    "tab": "places",
-    "episodeId": "histor-15bc053f92",
-    "timestampSec": 0
-  },
-  {
-    "kind": "Landmark",
-    "title": "Grand Egyptian Museum",
-    "subtitle": "Cairo · Full-day visit included on the tour.",
-    "cityId": "cairo-egypt",
-    "tab": "places",
-    "episodeId": "histor-15bc053f92",
-    "timestampSec": 0
-  },
-  {
-    "kind": "Landmark",
-    "title": "Meidum",
-    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
-    "cityId": "cairo-egypt",
-    "tab": "places",
-    "episodeId": "histor-15bc053f92",
-    "timestampSec": 0
-  },
-  {
-    "kind": "Landmark",
-    "title": "Saqqara",
-    "subtitle": "Cairo · Pyramid field explored as part of the Cairo-based tour itinerary",
-    "cityId": "cairo-egypt",
-    "tab": "places",
-    "episodeId": "histor-15bc053f92",
-    "timestampSec": 0
-  },
-  {
-    "kind": "City",
-    "title": "Alba, Italy",
-    "subtitle": "1 episodes · 0 books · 2 places",
-    "cityId": "alba-italy",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Ep. 2867 The Uniqueness, Terroir & Gastronomic Luxury of Alba White Truffles with Alessandro Bonino of Tartufi Morra | Wine, Food & Travel with Marc Millon",
-    "subtitle": "Italian Wine Podcast · Alba",
-    "cityId": "alba-italy",
-    "tab": "episodes",
-    "episodeId": "italia-14384f6043"
-  },
-  {
-    "kind": "Food",
-    "title": "Tartufi Morra",
-    "subtitle": "Alba · Historic family-run truffle business in Alba founded in 1930 by ",
-    "cityId": "alba-italy",
-    "tab": "places",
-    "episodeId": "italia-14384f6043",
-    "timestampSec": 226
-  },
-  {
-    "kind": "Landmark",
-    "title": "International Alba White Truffle Fair",
-    "subtitle": "Alba · Established in 1929 with the help of Giacomo Morra, helping esta",
-    "cityId": "alba-italy",
-    "tab": "places",
-    "episodeId": "italia-14384f6043",
-    "timestampSec": 226
-  },
-  {
-    "kind": "City",
-    "title": "Melbourne, Australia",
-    "subtitle": "1 episodes · 3 books · 11 places",
-    "cityId": "melbourne-australia",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Names In The Margins: The Ghost Signs Guy Part 2",
-    "subtitle": "Look History in the Eye, Melbourne · Melbourne",
-    "cityId": "melbourne-australia",
-    "tab": "episodes",
-    "episodeId": "look-h-9d6f055dcf"
-  },
-  {
-    "kind": "Book",
-    "title": "A Room Called Earth",
-    "subtitle": "Set in Melbourne · Madeleine Ryan",
-    "cityId": "melbourne-australia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Black Rock White City",
-    "subtitle": "Set in Melbourne · A. S. Patrić",
-    "cityId": "melbourne-australia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Summer of the Aliens",
-    "subtitle": "Set in Melbourne · Louis Nowra",
-    "cityId": "melbourne-australia",
-    "tab": "books"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Belgrave Coffee Palace",
-    "subtitle": "Melbourne · Historic establishment where police caught up with Freda Kuno in",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 856
-  },
-  {
-    "kind": "Landmark",
-    "title": "Carlton North",
-    "subtitle": "Melbourne · Melbourne neighborhood (referred to in 1928 newspapers as North ",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 856
-  },
-  {
-    "kind": "Landmark",
-    "title": "Docklands",
-    "subtitle": "Melbourne · Melbourne waterfront district adjacent to the former site of the",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 1386
-  },
-  {
-    "kind": "Landmark",
-    "title": "Dudley Flats",
-    "subtitle": "Melbourne · Former 1930s and 1940s shanty town built in the wetlands behind ",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 1386
-  },
-  {
-    "kind": "Landmark",
-    "title": "Melbourne Hospital",
-    "subtitle": "Melbourne · Historic Melbourne hospital where Jane Vaughan died at age 70 in",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 540
-  },
-  {
-    "kind": "Landmark",
-    "title": "Myer Emporium",
-    "subtitle": "Melbourne · Iconic Melbourne department store where Freda Kuno impersonated ",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 856
-  },
-  {
-    "kind": "Landmark",
-    "title": "Pentridge Prison",
-    "subtitle": "Melbourne · Notorious Melbourne prison where Freda Kuno served sentences in ",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 856
-  },
-  {
-    "kind": "Landmark",
-    "title": "Public Record Office Victoria",
-    "subtitle": "Melbourne · Victoria's state archive preserving 100 kilometres of historical",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 117
-  },
-  {
-    "kind": "Landmark",
-    "title": "Richmond",
-    "subtitle": "Melbourne · Melbourne neighborhood where a 16-year-old Freda Kuno was found ",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 857
-  },
-  {
-    "kind": "Landmark",
-    "title": "West Footscray",
-    "subtitle": "Melbourne · Melbourne suburb where Freda Kuno's mother lived and received di",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 856
-  },
-  {
-    "kind": "Landmark",
-    "title": "Yarraville",
-    "subtitle": "Melbourne · Melbourne suburb where Freda Marie Kuno was born into a large wo",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 856
-  },
-  {
-    "kind": "City",
-    "title": "Cape Town, South Africa",
-    "subtitle": "1 episodes · 6 books · 0 places",
-    "cityId": "cape-town-south-africa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Who was actually first in Cape Town?",
-    "subtitle": "Road Trip's Podcast: Travel in South Africa · Cape Town",
-    "cityId": "cape-town-south-africa",
-    "tab": "episodes",
-    "episodeId": "road-t-b3ffb13736"
-  },
-  {
-    "kind": "Book",
-    "title": "Indaba, my children",
-    "subtitle": "Vusamazulu Credo Mutwa · Cape Town",
-    "cityId": "cape-town-south-africa",
-    "tab": "books",
-    "episodeId": "road-t-b3ffb13736",
-    "timestampSec": 44
-  },
-  {
-    "kind": "Book",
-    "title": "Devil's Peak",
-    "subtitle": "Set in Cape Town · Deon Meyer",
-    "cityId": "cape-town-south-africa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Firewall",
-    "subtitle": "Set in Cape Town · David Alan Mack",
-    "cityId": "cape-town-south-africa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Les voyages de Rolando",
-    "subtitle": "Set in Cape Town · Louis-François Jauffret",
-    "cityId": "cape-town-south-africa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Moffie",
-    "subtitle": "Set in Cape Town · André Carl van der Merwe",
-    "cityId": "cape-town-south-africa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Letters of Amabed",
-    "subtitle": "Set in Cape Town · Voltaire",
-    "cityId": "cape-town-south-africa",
-    "tab": "books"
+    "episodeId": "diggin-a511d64f5b",
+    "timestampSec": 373
   }
 ]

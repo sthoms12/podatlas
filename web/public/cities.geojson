@@ -30,6 +30,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -74.006,
+          40.7143
+        ]
+      },
+      "properties": {
+        "id": "new-york-city-usa",
+        "name": "New York City",
+        "country": "USA",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Culture"
+        ],
+        "episodeCount": 3,
+        "bookCount": 5,
+        "placeCount": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.4964,
           41.9028
         ]
@@ -183,28 +206,6 @@
         "episodeCount": 2,
         "bookCount": 6,
         "placeCount": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.006,
-          40.7143
-        ]
-      },
-      "properties": {
-        "id": "new-york-city-usa",
-        "name": "New York City",
-        "country": "USA",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 2,
-        "bookCount": 5,
-        "placeCount": 10
       }
     },
     {
@@ -367,14 +368,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.3333,
-          -38.1333
+          169.3272,
+          -45.1906
         ]
       },
       "properties": {
-        "id": "clyde-australia",
+        "id": "clyde-new-zealand",
         "name": "Clyde",
-        "country": "Australia",
+        "country": "New Zealand",
         "primaryCategory": "History",
         "categories": [
           "History"
@@ -950,28 +951,6 @@
         "primaryCategory": "Travel",
         "categories": [
           "Travel"
-        ],
-        "episodeCount": 1,
-        "bookCount": 0,
-        "placeCount": 12
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.592,
-          40.8681
-        ]
-      },
-      "properties": {
-        "id": "york-usa",
-        "name": "York",
-        "country": "USA",
-        "primaryCategory": "Culture",
-        "categories": [
-          "Culture"
         ],
         "episodeCount": 1,
         "bookCount": 0,

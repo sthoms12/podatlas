@@ -32,6 +32,34 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Domino Sugar Refinery</name>
+      <description>[Landmark] Completed adaptive-reuse landmark in New York designed by Practice for Architecture and Urbanism that retains historical memory. (The Urbanist (Monocle) @ 10:46)</description>
+      <Point>
+        <coordinates>-73.96827,40.71411,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Grand Central Station</name>
+      <description>[Landmark] Historic New York train station saved from demolition in the 1960s and praised as a premier civic space and urban destination. (The Urbanist (Monocle) @ 04:55)</description>
+      <Point>
+        <coordinates>-73.97725,40.75269,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>LaGuardia Airport</name>
+      <description>[Landmark] New York airport noted for transforming from one of the world's worst airports into one of the best in the U.S. without shutting down. (The Urbanist (Monocle) @ 13:44)</description>
+      <Point>
+        <coordinates>-73.87336,40.77571,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Madison Square Garden</name>
+      <description>[Landmark] New York's 20,000-seat circular arena sitting above Penn Station, praised for its distinctive round form and cultural significance. (The Urbanist (Monocle) @ 03:15)</description>
+      <Point>
+        <coordinates>-73.99352,40.75051,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Bay Ridge</name>
       <description>[Landmark] Southern Brooklyn neighborhood referenced as outside the bounds of the original City of Brooklyn. (The Bowery Boys @ 17:56)</description>
       <Point>
@@ -46,6 +74,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Farley Building (Moynihan Station)</name>
+      <description>[Landmark] Historic McKim, Mead &amp; White stone building across from Penn Station that houses Moynihan Station. (The Urbanist (Monocle) @ 11:45)</description>
+      <Point>
+        <coordinates>-73.99533,40.75131,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Lower East Side</name>
       <description>[Landmark] Historic neighborhood where seltzer delivery men once served the streets. (The Bowery Boys @ 00:00)</description>
       <Point>
@@ -53,10 +88,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Pennsylvania Station (Penn Station)</name>
+      <description>[Landmark] The Western Hemisphere's busiest transit hub in New York; originally a 1910 McKim, Mead &amp; White Beaux-Arts masterpiece demolished in the 1960s, now slated for a major overhaul. (The Urbanist (Monocle) @ 02:48)</description>
+      <Point>
+        <coordinates>-73.99281,40.75024,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>South Brooklyn</name>
       <description>[Landmark] Historical name for the area south of Atlantic Street when Brooklyn was an independent city. (The Bowery Boys @ 17:56)</description>
       <Point>
         <coordinates>-73.99956,40.65987,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The High Line</name>
+      <description>[Landmark] Elevated linear park in New York designed by Liz Diller, mentioned as a touchstone for adaptive infrastructure reuse. (The Urbanist (Monocle) @ 16:46)</description>
+      <Point>
+        <coordinates>-74.00489,40.7477,0</coordinates>
       </Point>
     </Placemark>
   </Document>

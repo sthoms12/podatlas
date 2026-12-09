@@ -10,7 +10,7 @@ from pathlib import Path
 from .config import PipelineSettings
 from .export_static import export_static_site_data, load_existing_cities
 from .extract import LLMExtractor
-from .geocode import GeoNamesIndex, PlaceGeocoder, normalize_key
+from .geocode import GeoNamesIndex, PlaceGeocoder, normalize_key, resolve_city
 from .models import (
     BookRecord,
     CachedEpisodeTranscript,
@@ -124,10 +124,18 @@ def merge_extraction_into_cities(
         return 0
 
     updated = 0
+    seen_city_ids: set[str] = set()
     for city_ref in extraction.primaryCities:
-        geo = geonames.lookup(city_ref.city, city_ref.country)
-        if not geo:
+        geo = resolve_city(
+            geonames,
+            city_ref.city,
+            city_ref.country,
+            episode_id=cached_ep.id,
+            show_slug=cached_ep.showSlug,
+        )
+        if not geo or geo.id in seen_city_ids:
             continue
+        seen_city_ids.add(geo.id)
 
         city = cities_by_id.get(geo.id)
         if not city:
