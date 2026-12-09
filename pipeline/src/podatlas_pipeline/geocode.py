@@ -387,9 +387,12 @@ class GeoNamesIndex:
                 )
                 cities.append(city)
                 seen_ids.add(city.id)
-                for alt in filter(None, [asciiname, *alternatenames.split(",")[:8]]):
+                name_key = normalize_key(name)
+                seen_alts: set[str] = {name_key} if name_key else set()
+                for alt in filter(None, [asciiname, *alternatenames.split(",")]):
                     k = normalize_key(alt)
-                    if k and k != normalize_key(name):
+                    if k and k not in seen_alts:
+                        seen_alts.add(k)
                         aliases.setdefault(k, []).append(city)
         for custom in CUSTOM_CITIES:
             if custom.id not in seen_ids:

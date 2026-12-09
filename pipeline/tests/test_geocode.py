@@ -97,3 +97,22 @@ def test_resolve_city_overrides_and_blocklist():
     )
     assert clyde_show is not None
     assert clyde_show.id == "clyde-new-zealand"
+
+
+def test_from_geonames_file_indexes_alternatenames_beyond_eight(tmp_path: Path):
+    nyc_alts = ",".join(
+        ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "New York", "NYC"]
+    )
+    sample = "\n".join(
+        [
+            f"5128581\tNew York City\tNew York City\t{nyc_alts}\t40.71427\t-74.00597\tP\tPPL\tUS\t\tNY\t\t\t\t8804190",
+            "5082339\tYork\tYork\tNew York,York NE\t40.86807\t-97.59200\tP\tPPLA2\tUS\t\tNE\t\t\t\t8066",
+        ]
+    )
+    txt = tmp_path / "cities5000.txt"
+    txt.write_text(sample, encoding="utf-8")
+
+    idx = GeoNamesIndex.from_geonames_file(txt)
+    assert idx.lookup("New York", "United States").id == "new-york-city-usa"
+    assert idx.lookup("New York").id == "new-york-city-usa"
+
