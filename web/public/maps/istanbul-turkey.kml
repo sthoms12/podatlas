@@ -11,10 +11,31 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Tersane-i Âmire</name>
+      <description>[Landmark] The Ottoman Imperial Naval Arsenal in Istanbul, which became a major 19th-century industrial center for naval reform and labor. (Ottoman History Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>28.96893,41.02722,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Çiya Sofrası</name>
       <description>[Food] Anatolian regional dishes rescued from forgotten village recipes on the Asian side. (Culinary Backstreets Audio @ 15:00)</description>
       <Point>
         <coordinates>29.0246,40.9891,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hasköy</name>
+      <description>[Landmark] Istanbul neighborhood whose social and spatial fabric changed alongside the arsenal's evolving labor regime. (Ottoman History Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>28.9539,41.04309,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kasımpaşa</name>
+      <description>[Landmark] Istanbul neighborhood whose social and spatial fabric was reshaped by migration and workers at the Imperial Arsenal. (Ottoman History Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>28.96508,41.03504,0</coordinates>
       </Point>
     </Placemark>
   </Document>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Milwaukee, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/milwaukee-usa</link>
+    <atom:link href="https://podatlas.app/feeds/milwaukee-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Midwestern enclave known as Cream City, featuring beer heritage, art, and historic architecture</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Midwestern enclave known as Cream City, featuring beer heritage, art, and historic architecture</itunes:summary>
+    <item>
+      <title>Out Of Office: A Travel Podcast — First Trip to Milwaukee</title>
+      <guid isPermaLink="false">podatlas:milwaukee-usa:out-of-ab8bef1758</guid>
+      <link>https://podatlas.app/city/milwaukee-usa</link>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Out Of Office: A Travel Podcast: Kiernan and his family explore Milwaukee's food, art, and surprisingly rich Catholic and architectural heritage. Highlights include historic breweries, frozen custard, Frank Lloyd Wright's Burnham Block, the Milwaukee Museum of Art, and local churches.
+
+Mentioned:
+• [10:12] Pabst Mansion (place)
+• [11:43] Bavarian Bierhaus (place)
+• [13:37] Sprecher Beer &amp; Soda tour (place)
+• [18:31] Basilica of St Josephat (place)
+• [20:12] Joan of Arc Chapel (place)
+• [24:57] Mitchell Park Domes (place)
+• [27:54] Frank Lloyd Wright Houses on Burnham Block (place)
+• [32:02] Milwaukee Museum of Art (place)
+• [34:20] Theodore Roosevelt shooting site (place)</description>
+      <itunes:author>Out Of Office: A Travel Podcast</itunes:author>
+      <itunes:duration>2505</itunes:duration>
+      <itunes:summary>Kiernan and his family explore Milwaukee's food, art, and surprisingly rich Catholic and architectural heritage. Highlights include historic breweries, frozen custard, Frank Lloyd Wright's Burnham Block, the Milwaukee Museum of Art, and local churches.</itunes:summary>
+      <enclosure url="https://traffic.libsyn.com/secure/outofofficepod/Out_of_Office_Episode_237.mp3?dest-id=782160" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

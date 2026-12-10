@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-10",
+    "kind": "data",
+    "title": "Added Lagos, Nigeria, Bogotá, Colombia, Chichibu, Japan +2 more",
+    "summary": "Automated pipeline refresh added 5 new cities, 10 new episodes, 21 books, 65 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Lagos, Nigeria",
+        "href": "/city/lagos-nigeria"
+      },
+      {
+        "label": "Bogotá, Colombia",
+        "href": "/city/bogota-colombia"
+      },
+      {
+        "label": "Chichibu, Japan",
+        "href": "/city/chichibu-japan"
+      },
+      {
+        "label": "Milwaukee, USA",
+        "href": "/city/milwaukee-usa"
+      },
+      {
+        "label": "Prague, Czechia",
+        "href": "/city/prague-czechia"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "kind": "data",
     "title": "Added Chicago, USA, Córdoba, Spain, Wādī Mūsá, Jordan",

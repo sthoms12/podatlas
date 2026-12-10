@@ -47,6 +47,34 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "ottoma-a50c8e3657",
+      "show": "Ottoman History Podcast",
+      "title": "Tersane-i Âmire: İşçiler, Göç ve İstanbul’un Dönüşümü",
+      "category": "History",
+      "audioUrl": "https://feeds.soundcloud.com/stream/2453502039-ottoman-history-podcast-tersane-i-mire-iler-g-ve.mp3",
+      "durationSec": 0,
+      "publishedAt": "2026-12-09",
+      "summary": "History fans learn how the 19th-century modernization of the Imperial Arsenal (Tersane-i Âmire) transformed Istanbul's industrial labor, migration patterns, and the social and spatial fabric of neighborhoods like Kasımpaşa and Hasköy.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Tersane-i Âmire"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Kasımpaşa"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Hasköy"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -189,6 +217,26 @@
       "source": "podcast"
     },
     {
+      "name": "Tersane-i Âmire",
+      "type": "Landmark",
+      "note": "The Ottoman Imperial Naval Arsenal in Istanbul, which became a major 19th-century industrial center for naval reform and labor.",
+      "episodeId": "ottoma-a50c8e3657",
+      "timestampSec": 0,
+      "show": "Ottoman History Podcast",
+      "lat": 41.02722,
+      "lon": 28.96893,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Ottoman History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Çiya Sofrası",
       "type": "Food",
       "note": "Anatolian regional dishes rescued from forgotten village recipes on the Asian side.",
@@ -202,6 +250,46 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Culinary Backstreets Audio"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hasköy",
+      "type": "Landmark",
+      "note": "Istanbul neighborhood whose social and spatial fabric changed alongside the arsenal's evolving labor regime.",
+      "episodeId": "ottoma-a50c8e3657",
+      "timestampSec": 0,
+      "show": "Ottoman History Podcast",
+      "lat": 41.04309,
+      "lon": 28.9539,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Ottoman History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kasımpaşa",
+      "type": "Landmark",
+      "note": "Istanbul neighborhood whose social and spatial fabric was reshaped by migration and workers at the Imperial Arsenal.",
+      "episodeId": "ottoma-a50c8e3657",
+      "timestampSec": 0,
+      "show": "Ottoman History Podcast",
+      "lat": 41.03504,
+      "lon": 28.96508,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Ottoman History Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,

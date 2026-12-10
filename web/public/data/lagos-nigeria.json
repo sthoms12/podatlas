@@ -1,0 +1,133 @@
+{
+  "id": "lagos-nigeria",
+  "name": "Lagos",
+  "country": "Nigeria",
+  "lat": 6.4541,
+  "lon": 3.3947,
+  "primaryCategory": "Culture",
+  "tagline": "Grassroots urban resilience and community-led infrastructure",
+  "episodes": [
+    {
+      "id": "africa-e55b08c638",
+      "show": "African Cities",
+      "title": "Building community-driven WASH solutions in Lagos",
+      "category": "Culture",
+      "audioUrl": "https://www.buzzsprout.com/1949126/episodes/19091199-building-community-driven-wash-solutions-in-lagos.mp3",
+      "durationSec": 2533,
+      "publishedAt": "2026-05-08",
+      "summary": "This episode explores grassroots urban development in Lagos, focusing on how women-led structures in the Okerube informal settlement are building sustainable water, sanitation, and hygiene (WASH) solutions. Listeners gain insight into local advocacy, collaborative planning, and challenges facing underserved neighborhoods across the city.",
+      "mentions": [
+        {
+          "sec": 92,
+          "type": "place",
+          "label": "Okerube"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "The Beatification of the Area Boy",
+      "author": "Wole Soyinka",
+      "isbn": null,
+      "openLibraryKey": "/books/OL17627553M",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lagos (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q125965944",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Parlour Wife",
+      "author": "Unknown Author",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lagos (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q141286140",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Poet Of Witness",
+      "author": "John Chizoba Vincent",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lagos (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q136709530",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Tiny Things Are Heavier",
+      "author": "Esther Ifesinachi Okonkwo",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lagos (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q136595204",
+      "source": "wikidata"
+    },
+    {
+      "title": "Yoruba Girl Dancing",
+      "author": "Simi Bedford",
+      "isbn": null,
+      "openLibraryKey": "/works/OL4321548W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lagos (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q8055859",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Okerube",
+      "type": "Landmark",
+      "note": "An informal settlement in Lagos highlighted for its community-driven, women-led water and sanitation social enterprise project.",
+      "episodeId": "africa-e55b08c638",
+      "timestampSec": 92,
+      "show": "African Cities",
+      "lat": 6.52842,
+      "lon": 3.23879,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "African Cities"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

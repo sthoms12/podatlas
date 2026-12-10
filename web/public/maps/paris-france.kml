@@ -18,6 +18,27 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Arc de Triomphe</name>
+      <description>[Landmark] Monument at the top of the Champs-Élysées where Piaf was busking in late 1935 when she was discovered by club owner Louis Leplée. (The French Culture Podcast (by Paris Unlocked) @ 42:05)</description>
+      <Point>
+        <coordinates>2.29504,48.87378,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Belleville</name>
+      <description>[Landmark] Historically working-class East Paris neighborhood with revolutionary roots, bals musettes dance halls, and Piaf's early childhood and street-singing origins. (The French Culture Podcast (by Paris Unlocked) @ 02:33)</description>
+      <Point>
+        <coordinates>2.38509,48.87173,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bobino</name>
+      <description>[Landmark] Prestigious music hall in Montparnasse where Piaf snagged a headlining spot in 1937. (The French Culture Podcast (by Paris Unlocked) @ 59:19)</description>
+      <Point>
+        <coordinates>2.32316,48.83995,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Bon Marché department store</name>
       <description>[Landmark] Department store mentioned during the episode. (The Earful Tower: Paris @ 10:44)</description>
       <Point>
@@ -32,6 +53,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>La Java</name>
+      <description>[Landmark] Belleville cabaret and café near where Piaf grew up and sang early in her career. (The French Culture Podcast (by Paris Unlocked) @ 22:56)</description>
+      <Point>
+        <coordinates>2.37362,48.87131,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Montmartre</name>
+      <description>[Landmark] Parisian neighborhood whose cabaret scene Piaf entered around 1933. (The French Culture Podcast (by Paris Unlocked) @ 39:07)</description>
+      <Point>
+        <coordinates>2.33915,48.88546,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Musée d’Orsay</name>
       <description>[Landmark] Notable Paris museum located in the seventh arrondissement. (Gravy @ 10:00)</description>
       <Point>
@@ -39,10 +74,38 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>No. 72 rue de Belleville</name>
+      <description>[Landmark] Building in East Paris featuring a plaque commemorating the popular myth that Piaf was born on its doorstep. (The French Culture Podcast (by Paris Unlocked) @ 22:15)</description>
+      <Point>
+        <coordinates>2.37981,48.87284,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Oda</name>
       <description>[Food] Restaurant visited by the hosts for dinner. (Taste of Prague Podcast @ 28:58)</description>
       <Point>
         <coordinates>2.33837,48.87465,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Olympia</name>
+      <description>[Landmark] Prestigious Parisian music hall where Piaf delivered some of her most memorable performances, later owned by her friend Bruno Coquatrix. (The French Culture Podcast (by Paris Unlocked) @ 02:16)</description>
+      <Point>
+        <coordinates>2.32836,48.87024,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pigalle</name>
+      <description>[Landmark] Parisian district once notorious for its seedy cabarets and vibrant LGBTQ+ nightlife where Piaf built her early chanson réaliste repertoire. (The French Culture Podcast (by Paris Unlocked) @ 03:13)</description>
+      <Point>
+        <coordinates>2.33809,48.8823,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Père Lachaise Cemetery</name>
+      <description>[Landmark] Famous Parisian cemetery where Piaf is buried; her grave is one of the most visited sites there. (The French Culture Podcast (by Paris Unlocked) @ 23:02)</description>
+      <Point>
+        <coordinates>2.39401,48.86113,0</coordinates>
       </Point>
     </Placemark>
   </Document>

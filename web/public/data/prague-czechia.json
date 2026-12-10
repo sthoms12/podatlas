@@ -1,0 +1,606 @@
+{
+  "id": "prague-czechia",
+  "name": "Prague",
+  "country": "Czechia",
+  "lat": 50.088,
+  "lon": 14.4208,
+  "primaryCategory": "Food",
+  "tagline": "A surging Central European dining destination boasting nine Michelin stars and a new wave of casual Bib Gourmand spots",
+  "episodes": [
+    {
+      "id": "taste--7bea60c527",
+      "show": "Taste of Prague Podcast",
+      "title": "Taste of Prague Podcast, Ep. 121, o nových michelinských hvězdách a o našem výletu do Číny",
+      "category": "Food",
+      "audioUrl": "https://media.transistor.fm/b2cfe5f2/54e08300.mp3",
+      "durationSec": 5005,
+      "publishedAt": "2026-11-21",
+      "summary": "The hosts break down Prague's new Michelin Guide results—celebrating four new starred restaurants and several accessible Bib Gourmand winners—before sharing practical lessons and cultural impressions from a family trip across Beijing, Lanzhou, Hangzhou, and Shanghai.",
+      "mentions": [
+        {
+          "sec": 1597,
+          "type": "book",
+          "label": "Making China Modern"
+        },
+        {
+          "sec": 125,
+          "type": "place",
+          "label": "Taro"
+        },
+        {
+          "sec": 239,
+          "type": "place",
+          "label": "Dian"
+        },
+        {
+          "sec": 245,
+          "type": "place",
+          "label": "Salabka"
+        },
+        {
+          "sec": 345,
+          "type": "place",
+          "label": "Zlatá Praha"
+        },
+        {
+          "sec": 367,
+          "type": "place",
+          "label": "Reason"
+        },
+        {
+          "sec": 440,
+          "type": "place",
+          "label": "Papilio"
+        },
+        {
+          "sec": 451,
+          "type": "place",
+          "label": "Štangl"
+        },
+        {
+          "sec": 507,
+          "type": "place",
+          "label": "Phởsťo (Fosto)"
+        },
+        {
+          "sec": 582,
+          "type": "place",
+          "label": "Sklo"
+        },
+        {
+          "sec": 655,
+          "type": "place",
+          "label": "Biskup"
+        },
+        {
+          "sec": 716,
+          "type": "place",
+          "label": "Sugo Pasta Bar"
+        },
+        {
+          "sec": 795,
+          "type": "place",
+          "label": "El Camino"
+        },
+        {
+          "sec": 814,
+          "type": "place",
+          "label": "Výčep"
+        },
+        {
+          "sec": 819,
+          "type": "place",
+          "label": "Perk"
+        },
+        {
+          "sec": 2685,
+          "type": "place",
+          "label": "Beijing Hutongs"
+        },
+        {
+          "sec": 2990,
+          "type": "place",
+          "label": "Great Wall of China"
+        },
+        {
+          "sec": 3785,
+          "type": "gear",
+          "label": "Alipay, WeChat, and Amap"
+        },
+        {
+          "sec": 4216,
+          "type": "gear",
+          "label": "Trip.com eSIM (Singapore/Hong Kong routed)"
+        },
+        {
+          "sec": 4605,
+          "type": "place",
+          "label": "Flavor Museum"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Making China Modern",
+      "author": "Klaus Mühlhahn",
+      "isbn": null,
+      "openLibraryKey": "/works/OL20859680W",
+      "episodeId": "taste--7bea60c527",
+      "show": "Taste of Prague Podcast",
+      "timestampSec": 1597,
+      "quote": "Ordered after returning from China because 'every generation has its book on China' and he wants to learn more about its complex history.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "The Golem",
+      "author": "Gustav Meyrink",
+      "isbn": null,
+      "openLibraryKey": "/works/OL41540013W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Prague (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q673861",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Good Soldier Švejk",
+      "author": "Jaroslav Hašek",
+      "isbn": null,
+      "openLibraryKey": "/works/OL835204W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Prague (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q208622",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Makropulos Affair",
+      "author": "Karel Čapek",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Prague (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1142221",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Secret of Secrets",
+      "author": "Dan Brown",
+      "isbn": null,
+      "openLibraryKey": "/works/OL44031808W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Prague (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q133734573",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Tragedy of Man",
+      "author": "Imre Madách",
+      "isbn": null,
+      "openLibraryKey": "/works/OL3384628W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Prague (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q369393",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Alipay, WeChat, and Amap",
+      "type": "Gear",
+      "note": "Essential travel apps to set up before visiting China for cashless payments, QR-code restaurant ordering, ride-hailing (DiDi), and navigation where Western cards and Google Maps do not work.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 3785,
+      "show": "Taste of Prague Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Biskup",
+      "type": "Food",
+      "note": "Simple, open-kitchen Prague spot the hosts visit often; surprised some by winning a Bib Gourmand and praised as a personal favorite.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 655,
+      "show": "Taste of Prague Podcast",
+      "lat": 50.03041,
+      "lon": 14.33123,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Flavor Museum",
+      "type": "Food",
+      "note": "Specialty coffee shop in China that served filter coffee with a spot thermometer showing real-time temperature and shifting flavor descriptors.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 4605,
+      "show": "Taste of Prague Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Phởsťo (Fosto)",
+      "type": "Food",
+      "note": "Kiosk-order pho spot by the Taro brothers that earned a Bib Gourmand; the hosts say it is exceptional for Prague and the only place they go for pho.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 507,
+      "show": "Taste of Prague Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Reason",
+      "type": "Food",
+      "note": "Newly Michelin-starred Prague restaurant with a young team; the hosts raved about its bread cavatelli as one of the best dishes of the year, despite disliking the interior.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 367,
+      "show": "Taste of Prague Podcast",
+      "lat": 50.08848,
+      "lon": 14.43434,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Salabka",
+      "type": "Food",
+      "note": "Awarded a Michelin star; uses local ingredients and offers tourists a scenic, worthwhile look at Prague outside the historic center.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 245,
+      "show": "Taste of Prague Podcast",
+      "lat": 50.12077,
+      "lon": 14.41032,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sklo",
+      "type": "Food",
+      "note": "Young Prague restaurant awarded a Bib Gourmand; hosts praised its recent visit for great food, restructured menu, and warm hospitality.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 582,
+      "show": "Taste of Prague Podcast",
+      "lat": 50.08205,
+      "lon": 14.52252,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Taro",
+      "type": "Food",
+      "note": "One of the hosts' favorite Prague restaurants; earned a new Michelin star, praised as a unique, chef-driven operation built without massive outside capital.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 125,
+      "show": "Taste of Prague Podcast",
+      "lat": 50.08154,
+      "lon": 14.41673,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Trip.com eSIM (Singapore/Hong Kong routed)",
+      "type": "Gear",
+      "note": "Recommended mobile data setup for China because routing through Singapore or Hong Kong bypasses the Great Firewall without needing a separate VPN.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 4216,
+      "show": "Taste of Prague Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Zlatá Praha",
+      "type": "Food",
+      "note": "Classic fine-dining Prague restaurant that earned a well-deserved Michelin star.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 345,
+      "show": "Taste of Prague Podcast",
+      "lat": 50.09148,
+      "lon": 14.41848,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Štangl",
+      "type": "Food",
+      "note": "Recommended Prague restaurant where the host prefers spending money thanks to its comfortable, appealing interior.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 451,
+      "show": "Taste of Prague Podcast",
+      "lat": 50.09134,
+      "lon": 14.45424,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Beijing Hutongs",
+      "type": "Landmark",
+      "note": "Traditional alley neighborhoods visited in Beijing for cafes; note that most cafes lack private restrooms so visitors rely on shared public toilets.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 2685,
+      "show": "Taste of Prague Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Dian",
+      "type": "Food",
+      "note": "Prague restaurant by the Taro team that earned inclusion in the Michelin Guide.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 239,
+      "show": "Taste of Prague Podcast",
+      "lat": 50.04745,
+      "lon": 14.45594,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "El Camino",
+      "type": "Food",
+      "note": "Prague restaurant included in the new Czech Michelin Guide.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 795,
+      "show": "Taste of Prague Podcast",
+      "lat": 50.07932,
+      "lon": 14.45275,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Great Wall of China",
+      "type": "Landmark",
+      "note": "Visited via cable car; noted that surveillance cameras are present right at the top.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 2990,
+      "show": "Taste of Prague Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Papilio",
+      "type": "Food",
+      "note": "Mentioned in passing as another fine-dining spot whose interior design does not appeal to the host.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 440,
+      "show": "Taste of Prague Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Perk",
+      "type": "Food",
+      "note": "Lost its Bib Gourmand after moving up into a higher price bracket in the guide.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 819,
+      "show": "Taste of Prague Podcast",
+      "lat": 50.04758,
+      "lon": 14.45511,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sugo Pasta Bar",
+      "type": "Food",
+      "note": "Casual, wear-jeans-friendly Prague pasta bar that unexpectedly won a Bib Gourmand on the same day owner Andrea opened Sugo Pizza Bar.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 716,
+      "show": "Taste of Prague Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Výčep",
+      "type": "Food",
+      "note": "Noted as a sad omission after losing its Bib Gourmand in the latest guide.",
+      "episodeId": "taste--7bea60c527",
+      "timestampSec": 814,
+      "show": "Taste of Prague Podcast",
+      "lat": 50.07526,
+      "lon": 14.45363,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Prague, Czechia Podcast Playlist</title>
+    <link>https://podatlas.app/city/prague-czechia</link>
+    <atom:link href="https://podatlas.app/feeds/prague-czechia.xml" rel="self" type="application/rss+xml" />
+    <description>A surging Central European dining destination boasting nine Michelin stars and a new wave of casual Bib Gourmand spots</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>A surging Central European dining destination boasting nine Michelin stars and a new wave of casual Bib Gourmand spots</itunes:summary>
+    <item>
+      <title>Taste of Prague Podcast — Taste of Prague Podcast, Ep. 121, o nových michelinských hvězdách a o našem výletu do Číny</title>
+      <guid isPermaLink="false">podatlas:prague-czechia:taste--7bea60c527</guid>
+      <link>https://podatlas.app/city/prague-czechia</link>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Taste of Prague Podcast: The hosts break down Prague's new Michelin Guide results—celebrating four new starred restaurants and several accessible Bib Gourmand winners—before sharing practical lessons and cultural impressions from a family trip across Beijing, Lanzhou, Hangzhou, and Shanghai.
+
+Mentioned:
+• [26:37] Making China Modern (book)
+• [02:05] Taro (place)
+• [03:59] Dian (place)
+• [04:05] Salabka (place)
+• [05:45] Zlatá Praha (place)
+• [06:07] Reason (place)
+• [07:20] Papilio (place)
+• [07:31] Štangl (place)
+• [08:27] Phởsťo (Fosto) (place)
+• [09:42] Sklo (place)
+• [10:55] Biskup (place)
+• [11:56] Sugo Pasta Bar (place)
+• [13:15] El Camino (place)
+• [13:34] Výčep (place)
+• [13:39] Perk (place)
+• [44:45] Beijing Hutongs (place)
+• [49:50] Great Wall of China (place)
+• [63:05] Alipay, WeChat, and Amap (gear)
+• [70:16] Trip.com eSIM (Singapore/Hong Kong routed) (gear)
+• [76:45] Flavor Museum (place)</description>
+      <itunes:author>Taste of Prague Podcast</itunes:author>
+      <itunes:duration>5005</itunes:duration>
+      <itunes:summary>The hosts break down Prague's new Michelin Guide results—celebrating four new starred restaurants and several accessible Bib Gourmand winners—before sharing practical lessons and cultural impressions from a family trip across Beijing, Lanzhou, Hangzhou, and Shanghai.</itunes:summary>
+      <enclosure url="https://media.transistor.fm/b2cfe5f2/54e08300.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

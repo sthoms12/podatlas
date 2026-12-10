@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Lagos, Nigeria</name>
+    <description>Grassroots urban resilience and community-led infrastructure</description>
+    <Placemark>
+      <name>Okerube</name>
+      <description>[Landmark] An informal settlement in Lagos highlighted for its community-driven, women-led water and sanitation social enterprise project. (African Cities @ 01:32)</description>
+      <Point>
+        <coordinates>3.23879,6.52842,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -35,5 +35,21 @@ Mentioned:
       <itunes:duration>2460</itunes:duration>
       <itunes:summary>Why the 20-minute commuter ferry to the Asian side unlocks Istanbul’s best street food.</itunes:summary>
     </item>
+    <item>
+      <title>Ottoman History Podcast — Tersane-i Âmire: İşçiler, Göç ve İstanbul’un Dönüşümü</title>
+      <guid isPermaLink="false">podatlas:istanbul-turkey:ottoma-a50c8e3657</guid>
+      <link>https://podatlas.app/city/istanbul-turkey</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Ottoman History Podcast: History fans learn how the 19th-century modernization of the Imperial Arsenal (Tersane-i Âmire) transformed Istanbul's industrial labor, migration patterns, and the social and spatial fabric of neighborhoods like Kasımpaşa and Hasköy.
+
+Mentioned:
+• [00:00] Tersane-i Âmire (place)
+• [00:00] Kasımpaşa (place)
+• [00:00] Hasköy (place)</description>
+      <itunes:author>Ottoman History Podcast</itunes:author>
+      <itunes:duration>0</itunes:duration>
+      <itunes:summary>History fans learn how the 19th-century modernization of the Imperial Arsenal (Tersane-i Âmire) transformed Istanbul's industrial labor, migration patterns, and the social and spatial fabric of neighborhoods like Kasımpaşa and Hasköy.</itunes:summary>
+      <enclosure url="https://feeds.soundcloud.com/stream/2453502039-ottoman-history-podcast-tersane-i-mire-iler-g-ve.mp3" length="0" type="audio/mpeg" />
+    </item>
   </channel>
 </rss>

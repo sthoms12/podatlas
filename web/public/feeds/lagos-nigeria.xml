@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Lagos, Nigeria Podcast Playlist</title>
+    <link>https://podatlas.app/city/lagos-nigeria</link>
+    <atom:link href="https://podatlas.app/feeds/lagos-nigeria.xml" rel="self" type="application/rss+xml" />
+    <description>Grassroots urban resilience and community-led infrastructure</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Grassroots urban resilience and community-led infrastructure</itunes:summary>
+    <item>
+      <title>African Cities — Building community-driven WASH solutions in Lagos</title>
+      <guid isPermaLink="false">podatlas:lagos-nigeria:africa-e55b08c638</guid>
+      <link>https://podatlas.app/city/lagos-nigeria</link>
+      <pubDate>Fri, 08 May 2026 00:00:00 +0000</pubDate>
+      <description>African Cities: This episode explores grassroots urban development in Lagos, focusing on how women-led structures in the Okerube informal settlement are building sustainable water, sanitation, and hygiene (WASH) solutions. Listeners gain insight into local advocacy, collaborative planning, and challenges facing underserved neighborhoods across the city.
+
+Mentioned:
+• [01:32] Okerube (place)</description>
+      <itunes:author>African Cities</itunes:author>
+      <itunes:duration>2533</itunes:duration>
+      <itunes:summary>This episode explores grassroots urban development in Lagos, focusing on how women-led structures in the Okerube informal settlement are building sustainable water, sanitation, and hygiene (WASH) solutions. Listeners gain insight into local advocacy, collaborative planning, and challenges facing underserved neighborhoods across the city.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1949126/episodes/19091199-building-community-driven-wash-solutions-in-lagos.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

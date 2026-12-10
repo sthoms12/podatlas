@@ -112,6 +112,104 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "three--b0e410e69e",
+      "show": "Three Castles Burning",
+      "title": "A Liberties Man: Jack Roche",
+      "category": "History",
+      "audioUrl": "https://traffic.libsyn.com/secure/threecastlesburning/Jack-Roche.mp3?dest-id=1696553",
+      "durationSec": 1870,
+      "publishedAt": "2026-11-14",
+      "summary": "Longtime Meath Street greengrocer Jack Roche shares oral histories of Dublin's Liberties, from dawn produce auctions at the 1892 Fruit and Vegetable Market to community mainstays like Fusco's chipper and St. Catherine's Church. Listeners also learn about the neighborhood's 17th-century roots, legendary street characters like Bang Bang and Jonathan Swift, and ongoing challenges around gentrification.",
+      "mentions": [
+        {
+          "sec": 63,
+          "type": "book",
+          "label": "Finnegans Wake"
+        },
+        {
+          "sec": 1392,
+          "type": "book",
+          "label": "Gulliver's Travels"
+        },
+        {
+          "sec": 165,
+          "type": "place",
+          "label": "The Liberties"
+        },
+        {
+          "sec": 459,
+          "type": "place",
+          "label": "Meath Street"
+        },
+        {
+          "sec": 527,
+          "type": "place",
+          "label": "Dudleys (formerly Baker's Public House)"
+        },
+        {
+          "sec": 573,
+          "type": "place",
+          "label": "The Coombe"
+        },
+        {
+          "sec": 601,
+          "type": "place",
+          "label": "Francis Street"
+        },
+        {
+          "sec": 656,
+          "type": "place",
+          "label": "Michael Mallin Park"
+        },
+        {
+          "sec": 811,
+          "type": "place",
+          "label": "Dublin Fruit and Vegetable Market"
+        },
+        {
+          "sec": 1008,
+          "type": "place",
+          "label": "Fusco's Chipper"
+        },
+        {
+          "sec": 1033,
+          "type": "place",
+          "label": "Noel's Shop"
+        },
+        {
+          "sec": 1106,
+          "type": "place",
+          "label": "St. Catherine's Church"
+        },
+        {
+          "sec": 1190,
+          "type": "place",
+          "label": "Coombe Lying-in Hospital Portico"
+        },
+        {
+          "sec": 1404,
+          "type": "place",
+          "label": "Swift"
+        },
+        {
+          "sec": 1444,
+          "type": "place",
+          "label": "St. Patrick's Cathedral"
+        },
+        {
+          "sec": 1580,
+          "type": "place",
+          "label": "Arthur's Pub"
+        },
+        {
+          "sec": 1655,
+          "type": "place",
+          "label": "The Lark Inn"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -125,6 +223,42 @@
       "timestampSec": 102,
       "quote": "A tribute to post-independence Irish modernist buildings that aims to record their stories and encourage adaptation over demolition.",
       "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Finnegans Wake",
+      "author": "James Joyce",
+      "isbn": null,
+      "openLibraryKey": "/works/OL86319W",
+      "episodeId": "three--b0e410e69e",
+      "show": "Three Castles Burning",
+      "timestampSec": 63,
+      "quote": "Jack joked to the Irish Times that in retirement he would try to read Finnegans Wake backwards.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Gulliver's Travels",
+      "author": "Jonathan Swift",
+      "isbn": null,
+      "openLibraryKey": "/works/OL20600W",
+      "episodeId": "three--b0e410e69e",
+      "show": "Three Castles Burning",
+      "timestampSec": 1392,
+      "quote": "Mentioned when discussing the endless well of Liberties folklore about Dean Jonathan Swift.",
+      "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
@@ -256,6 +390,26 @@
       "source": "podcast"
     },
     {
+      "name": "Coombe Lying-in Hospital Portico",
+      "type": "Landmark",
+      "note": "Surviving historic hospital entrance portico on the Coombe, bearing the names of famous Dublin street characters like Bang Bang on the back.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 1190,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Cork County Hall (Two Working Men sculpture)",
       "type": "Landmark",
       "note": "Houses Oisín Kelly's playful sculpture of two men gazing upward, originally intended for outside Liberty Hall in Dublin.",
@@ -296,11 +450,51 @@
       "source": "podcast"
     },
     {
+      "name": "Dublin Fruit and Vegetable Market",
+      "type": "Landmark",
+      "note": "Stunning 1892 wholesale market building across the Liffey; the host recommends going to have a look at it.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 811,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Eblana Theatre",
       "type": "Landmark",
       "note": "Historic subterranean theatre inside Busáras that originally showed newsreels for waiting passengers before becoming an important Dublin venue.",
       "episodeId": "three--97a03bfe7b",
       "timestampSec": 1205,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fusco's Chipper",
+      "type": "Food",
+      "note": "Beloved Meath Street fish and chip shop opened in July 1963 that also served as a community hub with an upstairs boxing and kickboxing club.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 1008,
       "show": "Three Castles Burning",
       "lat": null,
       "lon": null,
@@ -376,6 +570,26 @@
       "source": "podcast"
     },
     {
+      "name": "Meath Street",
+      "type": "Landmark",
+      "note": "Laid out in 1680 linking Thomas Street and the Coombe; a bustling market street and home to Jack Roche's longtime greengrocers.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 459,
+      "show": "Three Castles Burning",
+      "lat": 53.34054,
+      "lon": -6.27823,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Poolbeg Chimneys",
       "type": "Landmark",
       "note": "Iconic red-and-white striped industrial chimneys by the sea and the most popular entry in the Ireland in 100 Buildings series.",
@@ -384,6 +598,26 @@
       "show": "Three Castles Burning",
       "lat": null,
       "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St. Catherine's Church",
+      "type": "Landmark",
+      "note": "Meath Street church worth dropping into to see the bust of St. Kevin modeled after Irish republican Kevin Barry.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 1106,
+      "show": "Three Castles Burning",
+      "lat": 53.34293,
+      "lon": -6.28119,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -425,6 +659,46 @@
       "lat": 53.29286,
       "lon": -6.13596,
       "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Liberties",
+      "type": "Landmark",
+      "note": "Historic Dublin 8 neighborhood celebrated in the episode for its tight-knit community, street markets, and local lore.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 165,
+      "show": "Three Castles Burning",
+      "lat": 53.33999,
+      "lon": -6.2779,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Arthur's Pub",
+      "type": "Food",
+      "note": "Liberties pub on Thomas Street where Jack and Richie Power connected during the Liberties Festival.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 1580,
+      "show": "Three Castles Burning",
+      "lat": 53.34313,
+      "lon": -6.2817,
+      "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
@@ -496,6 +770,66 @@
       "source": "podcast"
     },
     {
+      "name": "Dudleys (formerly Baker's Public House)",
+      "type": "Food",
+      "note": "Notable corner pub at the junction of Thomas Street and Meath Street.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 527,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Francis Street",
+      "type": "Landmark",
+      "note": "Known today as Dublin's antique quarter, running parallel to Meath Street.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 601,
+      "show": "Three Castles Burning",
+      "lat": 53.34247,
+      "lon": -6.27562,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Michael Mallin Park",
+      "type": "Landmark",
+      "note": "Neighborhood park along the walk between Francis Street and Meath Street, featuring a mural of silk weaver and Irish Citizen Army leader Michael Mallin.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 656,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Molyneux House (Bride Street)",
       "type": "Landmark",
       "note": "Converted former Huguenot church that housed Sam Stephenson and Arthur Gibney's offices before mostly being demolished for a hotel.",
@@ -504,6 +838,106 @@
       "show": "Three Castles Burning",
       "lat": null,
       "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Noel's Shop",
+      "type": "Landmark",
+      "note": "Meath Street shop a few doors from Fusco's whose windows act as a shrine to past local characters.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 1033,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St. Patrick's Cathedral",
+      "type": "Landmark",
+      "note": "Historic cathedral where Jonathan Swift served as dean and setting for local Liberties anecdotes.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 1444,
+      "show": "Three Castles Burning",
+      "lat": 53.33956,
+      "lon": -6.27148,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Swift",
+      "type": "Food",
+      "note": "Pub on Thomas Street named in commemoration of Dean Jonathan Swift.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 1404,
+      "show": "Three Castles Burning",
+      "lat": 53.3433,
+      "lon": -6.28108,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Coombe",
+      "type": "Landmark",
+      "note": "Historic street and valley area at the southern slope of Meath Street.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 573,
+      "show": "Three Castles Burning",
+      "lat": 53.33974,
+      "lon": -6.27903,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Lark Inn",
+      "type": "Food",
+      "note": "Meath Street pub where Jack still meets friends at least once a week.",
+      "episodeId": "three--b0e410e69e",
+      "timestampSec": 1655,
+      "show": "Three Castles Burning",
+      "lat": 53.34168,
+      "lon": -6.27867,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

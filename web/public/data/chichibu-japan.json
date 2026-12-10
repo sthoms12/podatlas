@@ -1,0 +1,102 @@
+{
+  "id": "chichibu-japan",
+  "name": "Chichibu",
+  "country": "Japan",
+  "lat": 35.9903,
+  "lon": 139.0764,
+  "primaryCategory": "Travel",
+  "tagline": "Scenic Saitama Prefecture town home to the 34 Kannon temple circuit",
+  "episodes": [
+    {
+      "id": "japan--cd86f8c75a",
+      "show": "Japan Station",
+      "title": "The Japanese Pilgrimage You Should Add to Your BUCKET LIST!",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/japanstation/JS_243_-_The_Chichibu_34_Temple_Pilgrimage_GR.mp3?dest-id=837902",
+      "durationSec": 2801,
+      "publishedAt": "2026-12-03",
+      "summary": "Travelers learn the practical details of walking the Chichibu 34 Kannon Pilgrimage in Saitama Prefecture, including how to reach Seibu Chichibu Station, where to stay, beginner-friendly hiking tips, and temple stampbook (nōkyō) costs. The episode also covers the cultural significance of the Year of the Horse Grand Unveiling and compares Chichibu to Japan's Saigoku and Bandō Kannon circuits.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Chichibu 34 Kannon Sanctuary"
+        },
+        {
+          "sec": 703,
+          "type": "place",
+          "label": "Seibu Chichibu Station"
+        },
+        {
+          "sec": 1043,
+          "type": "gear",
+          "label": "Nōkyō (Pilgrimage Stampbook)"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Chichibu 34 Kannon Sanctuary",
+      "type": "Landmark",
+      "note": "A 34-temple Buddhist pilgrimage circuit in Chichibu highlighted as a bucket-list route accessible even for beginner hikers and walkers.",
+      "episodeId": "japan--cd86f8c75a",
+      "timestampSec": 0,
+      "show": "Japan Station",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Nōkyō (Pilgrimage Stampbook)",
+      "type": "Gear",
+      "note": "Traditional stampbook used to collect temple stamps along the 34-temple circuit, with details on the acquisition process and stamp costs.",
+      "episodeId": "japan--cd86f8c75a",
+      "timestampSec": 1043,
+      "show": "Japan Station",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Seibu Chichibu Station",
+      "type": "Landmark",
+      "note": "Main railway access point discussed for reaching the Chichibu pilgrimage route.",
+      "episodeId": "japan--cd86f8c75a",
+      "timestampSec": 703,
+      "show": "Japan Station",
+      "lat": 35.99021,
+      "lon": 139.08312,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

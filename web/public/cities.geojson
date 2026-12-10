@@ -20,9 +20,101 @@
           "Culture",
           "Food"
         ],
-        "episodeCount": 4,
+        "episodeCount": 5,
         "bookCount": 5,
-        "placeCount": 29
+        "placeCount": 31
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3488,
+          48.8534
+        ]
+      },
+      "properties": {
+        "id": "paris-france",
+        "name": "Paris",
+        "country": "France",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food",
+          "Travel",
+          "Culture"
+        ],
+        "episodeCount": 4,
+        "bookCount": 6,
+        "placeCount": 25
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      },
+      "properties": {
+        "id": "rome-italy",
+        "name": "Rome",
+        "country": "Italy",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Food"
+        ],
+        "episodeCount": 4,
+        "bookCount": 8,
+        "placeCount": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2489,
+          53.3331
+        ]
+      },
+      "properties": {
+        "id": "dublin-ireland",
+        "name": "Dublin",
+        "country": "Ireland",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 3,
+        "bookCount": 8,
+        "placeCount": 30
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9784,
+          41.0082
+        ]
+      },
+      "properties": {
+        "id": "istanbul-turkey",
+        "name": "Istanbul",
+        "country": "Turkey",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Food"
+        ],
+        "episodeCount": 3,
+        "bookCount": 7,
+        "placeCount": 5
       }
     },
     {
@@ -78,74 +170,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.3488,
-          48.8534
-        ]
-      },
-      "properties": {
-        "id": "paris-france",
-        "name": "Paris",
-        "country": "France",
-        "primaryCategory": "Food",
-        "categories": [
-          "Food",
-          "Travel"
-        ],
-        "episodeCount": 3,
-        "bookCount": 5,
-        "placeCount": 13
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.4964,
-          41.9028
-        ]
-      },
-      "properties": {
-        "id": "rome-italy",
-        "name": "Rome",
-        "country": "Italy",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Food"
-        ],
-        "episodeCount": 3,
-        "bookCount": 8,
-        "placeCount": 8
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.2489,
-          53.3331
-        ]
-      },
-      "properties": {
-        "id": "dublin-ireland",
-        "name": "Dublin",
-        "country": "Ireland",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 2,
-        "bookCount": 6,
-        "placeCount": 15
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -3.1883,
           55.9533
         ]
@@ -158,29 +182,6 @@
         "categories": [
           "History",
           "Travel"
-        ],
-        "episodeCount": 2,
-        "bookCount": 7,
-        "placeCount": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.9784,
-          41.0082
-        ]
-      },
-      "properties": {
-        "id": "istanbul-turkey",
-        "name": "Istanbul",
-        "country": "Turkey",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Food"
         ],
         "episodeCount": 2,
         "bookCount": 7,
@@ -349,6 +350,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -74.0817,
+          4.6097
+        ]
+      },
+      "properties": {
+        "id": "bogota-colombia",
+        "name": "Bogotá",
+        "country": "Colombia",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 4,
+        "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           31.2497,
           30.0626
         ]
@@ -408,6 +431,28 @@
         "episodeCount": 1,
         "bookCount": 5,
         "placeCount": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0764,
+          35.9903
+        ]
+      },
+      "properties": {
+        "id": "chichibu-japan",
+        "name": "Chichibu",
+        "country": "Japan",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 3
       }
     },
     {
@@ -584,6 +629,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3947,
+          6.4541
+        ]
+      },
+      "properties": {
+        "id": "lagos-nigeria",
+        "name": "Lagos",
+        "country": "Nigeria",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 1
       }
     },
     {
@@ -789,6 +856,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -87.9065,
+          43.0389
+        ]
+      },
+      "properties": {
+        "id": "milwaukee-usa",
+        "name": "Milwaukee",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 3,
+        "placeCount": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -73.5878,
           45.5088
         ]
@@ -826,6 +915,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4208,
+          50.088
+        ]
+      },
+      "properties": {
+        "id": "prague-czechia",
+        "name": "Prague",
+        "country": "Czechia",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 1,
+        "bookCount": 6,
+        "placeCount": 19
       }
     },
     {

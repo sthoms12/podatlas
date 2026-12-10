@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Bogotá, Colombia Podcast Playlist</title>
+    <link>https://podatlas.app/city/bogota-colombia</link>
+    <atom:link href="https://podatlas.app/feeds/bogota-colombia.xml" rel="self" type="application/rss+xml" />
+    <description>Historic Andean capital rich with cross-continental heritage</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic Andean capital rich with cross-continental heritage</itunes:summary>
+    <item>
+      <title>Colombia Calling — 643: Exploring the Stories of Bogotá's British Cemetery</title>
+      <guid isPermaLink="false">podatlas:bogota-colombia:colomb-1c17633ce8</guid>
+      <link>https://podatlas.app/city/bogota-colombia</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Colombia Calling: Hosts Emily and Richard walk through Bogotá's serene British Cemetery, uncovering the history and personal legacies of foreigners who made a life in Colombia.
+
+Mentioned:
+• [55:59] The British Cemetery at Aleppo (book)
+• [00:00] British Cemetery (place)</description>
+      <itunes:author>Colombia Calling</itunes:author>
+      <itunes:duration>4035</itunes:duration>
+      <itunes:summary>Hosts Emily and Richard walk through Bogotá's serene British Cemetery, uncovering the history and personal legacies of foreigners who made a life in Colombia.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/colombiacalling/RCC_643.mp3?dest-id=144277" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

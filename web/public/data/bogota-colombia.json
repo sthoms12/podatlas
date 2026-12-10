@@ -1,0 +1,124 @@
+{
+  "id": "bogota-colombia",
+  "name": "Bogotá",
+  "country": "Colombia",
+  "lat": 4.6097,
+  "lon": -74.0817,
+  "primaryCategory": "Travel",
+  "tagline": "Historic Andean capital rich with cross-continental heritage",
+  "episodes": [
+    {
+      "id": "colomb-1c17633ce8",
+      "show": "Colombia Calling",
+      "title": "643: Exploring the Stories of Bogotá's British Cemetery",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/colombiacalling/RCC_643.mp3?dest-id=144277",
+      "durationSec": 4035,
+      "publishedAt": "2026-12-08",
+      "summary": "Hosts Emily and Richard walk through Bogotá's serene British Cemetery, uncovering the history and personal legacies of foreigners who made a life in Colombia.",
+      "mentions": [
+        {
+          "sec": 3359,
+          "type": "book",
+          "label": "The British Cemetery at Aleppo"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "British Cemetery"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "The British Cemetery at Aleppo",
+      "author": "Stephen Gaselee",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "colomb-1c17633ce8",
+      "show": "Colombia Calling",
+      "timestampSec": 3359,
+      "quote": "Can be found in independent bookshops in Bogota.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Colombia Calling"
+      ],
+      "wikidataId": "Q129663875",
+      "source": "podcast"
+    },
+    {
+      "title": "Dick's Kiss",
+      "author": "Fernando Molano Vargas",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Bogotá (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q117733247",
+      "source": "wikidata"
+    },
+    {
+      "title": "Pan Samochodzik i człowiek z UFO",
+      "author": "Zbigniew Nienacki",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Bogotá (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q11802553",
+      "source": "wikidata"
+    },
+    {
+      "title": "Satan",
+      "author": "Mario Mendoza",
+      "isbn": null,
+      "openLibraryKey": "/books/OL22490069M",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Bogotá (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q5850407",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "British Cemetery",
+      "type": "Landmark",
+      "note": "A serene, historic resting place in Bogotá marked by a yellow gate and tombstones sharing stories of lives lived across continents.",
+      "episodeId": "colomb-1c17633ce8",
+      "timestampSec": 0,
+      "show": "Colombia Calling",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Colombia Calling"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

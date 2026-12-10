@@ -32,6 +32,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Meath Street</name>
+      <description>[Landmark] Laid out in 1680 linking Thomas Street and the Coombe; a bustling market street and home to Jack Roche's longtime greengrocers. (Three Castles Burning @ 07:39)</description>
+      <Point>
+        <coordinates>-6.27823,53.34054,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>St. Catherine's Church</name>
+      <description>[Landmark] Meath Street church worth dropping into to see the bust of St. Kevin modeled after Irish republican Kevin Barry. (Three Castles Burning @ 18:26)</description>
+      <Point>
+        <coordinates>-6.28119,53.34293,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>St. Fintan's Church, Sutton</name>
       <description>[Landmark] Coastal modernist church designed by Andy Devane featuring distinctive sailor's rope-marked concrete on the exterior. (Three Castles Burning @ 16:11)</description>
       <Point>
@@ -46,10 +60,59 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>The Liberties</name>
+      <description>[Landmark] Historic Dublin 8 neighborhood celebrated in the episode for its tight-knit community, street markets, and local lore. (Three Castles Burning @ 02:45)</description>
+      <Point>
+        <coordinates>-6.2779,53.33999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Arthur's Pub</name>
+      <description>[Food] Liberties pub on Thomas Street where Jack and Richie Power connected during the Liberties Festival. (Three Castles Burning @ 26:20)</description>
+      <Point>
+        <coordinates>-6.2817,53.34313,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Ballymun</name>
       <description>[Landmark] Dublin area and site of the Ballymun housing project, highlighted for Magill magazine's reporting on its failures. (Three Castles Burning @ 00:00)</description>
       <Point>
         <coordinates>-6.26519,53.39486,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Francis Street</name>
+      <description>[Landmark] Known today as Dublin's antique quarter, running parallel to Meath Street. (Three Castles Burning @ 10:01)</description>
+      <Point>
+        <coordinates>-6.27562,53.34247,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>St. Patrick's Cathedral</name>
+      <description>[Landmark] Historic cathedral where Jonathan Swift served as dean and setting for local Liberties anecdotes. (Three Castles Burning @ 24:04)</description>
+      <Point>
+        <coordinates>-6.27148,53.33956,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Swift</name>
+      <description>[Food] Pub on Thomas Street named in commemoration of Dean Jonathan Swift. (Three Castles Burning @ 23:24)</description>
+      <Point>
+        <coordinates>-6.28108,53.3433,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Coombe</name>
+      <description>[Landmark] Historic street and valley area at the southern slope of Meath Street. (Three Castles Burning @ 09:33)</description>
+      <Point>
+        <coordinates>-6.27903,53.33974,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Lark Inn</name>
+      <description>[Food] Meath Street pub where Jack still meets friends at least once a week. (Three Castles Burning @ 27:35)</description>
+      <Point>
+        <coordinates>-6.27867,53.34168,0</coordinates>
       </Point>
     </Placemark>
   </Document>

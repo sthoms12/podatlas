@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Chichibu, Japan Podcast Playlist</title>
+    <link>https://podatlas.app/city/chichibu-japan</link>
+    <atom:link href="https://podatlas.app/feeds/chichibu-japan.xml" rel="self" type="application/rss+xml" />
+    <description>Scenic Saitama Prefecture town home to the 34 Kannon temple circuit</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Scenic Saitama Prefecture town home to the 34 Kannon temple circuit</itunes:summary>
+    <item>
+      <title>Japan Station — The Japanese Pilgrimage You Should Add to Your BUCKET LIST!</title>
+      <guid isPermaLink="false">podatlas:chichibu-japan:japan--cd86f8c75a</guid>
+      <link>https://podatlas.app/city/chichibu-japan</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Japan Station: Travelers learn the practical details of walking the Chichibu 34 Kannon Pilgrimage in Saitama Prefecture, including how to reach Seibu Chichibu Station, where to stay, beginner-friendly hiking tips, and temple stampbook (nōkyō) costs. The episode also covers the cultural significance of the Year of the Horse Grand Unveiling and compares Chichibu to Japan's Saigoku and Bandō Kannon circuits.
+
+Mentioned:
+• [00:00] Chichibu 34 Kannon Sanctuary (place)
+• [11:43] Seibu Chichibu Station (place)
+• [17:23] Nōkyō (Pilgrimage Stampbook) (gear)</description>
+      <itunes:author>Japan Station</itunes:author>
+      <itunes:duration>2801</itunes:duration>
+      <itunes:summary>Travelers learn the practical details of walking the Chichibu 34 Kannon Pilgrimage in Saitama Prefecture, including how to reach Seibu Chichibu Station, where to stay, beginner-friendly hiking tips, and temple stampbook (nōkyō) costs. The episode also covers the cultural significance of the Year of the Horse Grand Unveiling and compares Chichibu to Japan's Saigoku and Bandō Kannon circuits.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/japanstation/JS_243_-_The_Chichibu_34_Temple_Pilgrimage_GR.mp3?dest-id=837902" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

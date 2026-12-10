@@ -1,0 +1,301 @@
+{
+  "id": "milwaukee-usa",
+  "name": "Milwaukee",
+  "country": "USA",
+  "lat": 43.0389,
+  "lon": -87.9065,
+  "primaryCategory": "Travel",
+  "tagline": "Midwestern enclave known as Cream City, featuring beer heritage, art, and historic architecture",
+  "episodes": [
+    {
+      "id": "out-of-ab8bef1758",
+      "show": "Out Of Office: A Travel Podcast",
+      "title": "First Trip to Milwaukee",
+      "category": "Travel",
+      "audioUrl": "https://traffic.libsyn.com/secure/outofofficepod/Out_of_Office_Episode_237.mp3?dest-id=782160",
+      "durationSec": 2505,
+      "publishedAt": "2026-11-03",
+      "summary": "Kiernan and his family explore Milwaukee's food, art, and surprisingly rich Catholic and architectural heritage. Highlights include historic breweries, frozen custard, Frank Lloyd Wright's Burnham Block, the Milwaukee Museum of Art, and local churches.",
+      "mentions": [
+        {
+          "sec": 612,
+          "type": "place",
+          "label": "Pabst Mansion"
+        },
+        {
+          "sec": 703,
+          "type": "place",
+          "label": "Bavarian Bierhaus"
+        },
+        {
+          "sec": 817,
+          "type": "place",
+          "label": "Sprecher Beer & Soda tour"
+        },
+        {
+          "sec": 1111,
+          "type": "place",
+          "label": "Basilica of St Josephat"
+        },
+        {
+          "sec": 1212,
+          "type": "place",
+          "label": "Joan of Arc Chapel"
+        },
+        {
+          "sec": 1497,
+          "type": "place",
+          "label": "Mitchell Park Domes"
+        },
+        {
+          "sec": 1674,
+          "type": "place",
+          "label": "Frank Lloyd Wright Houses on Burnham Block"
+        },
+        {
+          "sec": 1922,
+          "type": "place",
+          "label": "Milwaukee Museum of Art"
+        },
+        {
+          "sec": 2060,
+          "type": "place",
+          "label": "Theodore Roosevelt shooting site"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Shadow Ticket",
+      "author": "Thomas Pynchon",
+      "isbn": null,
+      "openLibraryKey": "/works/OL44220096W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Milwaukee (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q136389082",
+      "source": "wikidata"
+    },
+    {
+      "title": "That '70s Pilot",
+      "author": "Unknown Author",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Milwaukee (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q7711132",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Process Is a Process All Its Own",
+      "author": "Peter Straub",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Milwaukee (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q107438736",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Basilica of St Josephat",
+      "type": "Landmark",
+      "note": "Notable Catholic basilica in Milwaukee.",
+      "episodeId": "out-of-ab8bef1758",
+      "timestampSec": 1111,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bavarian Bierhaus",
+      "type": "Food",
+      "note": "Bavarian restaurant and beer hall visited or discussed.",
+      "episodeId": "out-of-ab8bef1758",
+      "timestampSec": 703,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Frank Lloyd Wright Houses on Burnham Block",
+      "type": "Landmark",
+      "note": "Historic residential architecture along the Frank Lloyd Wright Trail.",
+      "episodeId": "out-of-ab8bef1758",
+      "timestampSec": 1674,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Joan of Arc Chapel",
+      "type": "Landmark",
+      "note": "Historic chapel located at Marquette University.",
+      "episodeId": "out-of-ab8bef1758",
+      "timestampSec": 1212,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Milwaukee Museum of Art",
+      "type": "Landmark",
+      "note": "Art museum noted alongside its Burke Brise Soleil feature.",
+      "episodeId": "out-of-ab8bef1758",
+      "timestampSec": 1922,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 43.03981,
+      "lon": -87.89706,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mitchell Park Domes",
+      "type": "Landmark",
+      "note": "Conservatory domes in Milwaukee County Parks.",
+      "episodeId": "out-of-ab8bef1758",
+      "timestampSec": 1497,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 43.02638,
+      "lon": -87.94541,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pabst Mansion",
+      "type": "Landmark",
+      "note": "Historic mansion discussed during the Milwaukee trip.",
+      "episodeId": "out-of-ab8bef1758",
+      "timestampSec": 612,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 43.03926,
+      "lon": -87.93795,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sprecher Beer & Soda tour",
+      "type": "Food",
+      "note": "Brewery tour featuring craft beer and soda.",
+      "episodeId": "out-of-ab8bef1758",
+      "timestampSec": 817,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Theodore Roosevelt shooting site",
+      "type": "Landmark",
+      "note": "Historic site in Milwaukee where Theodore Roosevelt was shot.",
+      "episodeId": "out-of-ab8bef1758",
+      "timestampSec": 2060,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

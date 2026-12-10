@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Milwaukee, USA</name>
+    <description>Midwestern enclave known as Cream City, featuring beer heritage, art, and historic architecture</description>
+    <Placemark>
+      <name>Milwaukee Museum of Art</name>
+      <description>[Landmark] Art museum noted alongside its Burke Brise Soleil feature. (Out Of Office: A Travel Podcast @ 32:02)</description>
+      <Point>
+        <coordinates>-87.89706,43.03981,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mitchell Park Domes</name>
+      <description>[Landmark] Conservatory domes in Milwaukee County Parks. (Out Of Office: A Travel Podcast @ 24:57)</description>
+      <Point>
+        <coordinates>-87.94541,43.02638,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pabst Mansion</name>
+      <description>[Landmark] Historic mansion discussed during the Milwaukee trip. (Out Of Office: A Travel Podcast @ 10:12)</description>
+      <Point>
+        <coordinates>-87.93795,43.03926,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

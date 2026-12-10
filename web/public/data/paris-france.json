@@ -110,9 +110,105 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-fr-26e50b658e",
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "title": "Edith Piaf Part 1: Early Life & The Making of a Star (Great French Icons of the 20th Century, Part 2)",
+      "category": "Culture",
+      "audioUrl": "https://content.rss.com/episodes/387893/2862354/the-french-culture-podcast/2026_05_27_10_09_27_f4aad5d3-1755-4da3-966c-bd7996835324.mp3",
+      "durationSec": 3731,
+      "publishedAt": "2026-06-02",
+      "summary": "This episode traces Edith Piaf's early life and rise to stardom from the working-class bals musettes of Paris's Belleville and Pigalle neighborhoods to prestigious venues like the ABC Music Hall and the Olympia. Travelers and history fans also learn about enduring Parisian landmarks tied to her legacy, including the plaque at 72 rue de Belleville, Square Edith Piaf, and her grave at Père Lachaise Cemetery.",
+      "mentions": [
+        {
+          "sec": 226,
+          "type": "book",
+          "label": "The wheel of fortune"
+        },
+        {
+          "sec": 136,
+          "type": "place",
+          "label": "Olympia"
+        },
+        {
+          "sec": 153,
+          "type": "place",
+          "label": "Belleville"
+        },
+        {
+          "sec": 193,
+          "type": "place",
+          "label": "Pigalle"
+        },
+        {
+          "sec": 1335,
+          "type": "place",
+          "label": "No. 72 rue de Belleville"
+        },
+        {
+          "sec": 1376,
+          "type": "place",
+          "label": "La Java"
+        },
+        {
+          "sec": 1382,
+          "type": "place",
+          "label": "Père Lachaise Cemetery"
+        },
+        {
+          "sec": 1394,
+          "type": "place",
+          "label": "Square Edith Piaf"
+        },
+        {
+          "sec": 1935,
+          "type": "place",
+          "label": "Folies Bergères"
+        },
+        {
+          "sec": 2347,
+          "type": "place",
+          "label": "Montmartre"
+        },
+        {
+          "sec": 2525,
+          "type": "place",
+          "label": "Arc de Triomphe"
+        },
+        {
+          "sec": 3346,
+          "type": "place",
+          "label": "ABC Music Hall"
+        },
+        {
+          "sec": 3559,
+          "type": "place",
+          "label": "Bobino"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
+    {
+      "title": "The wheel of fortune",
+      "author": "Édith Piaf",
+      "isbn": null,
+      "openLibraryKey": "/works/OL15799469W",
+      "episodeId": "the-fr-26e50b658e",
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "timestampSec": 226,
+      "quote": "Cited for Jean Cocteau's 1958 introduction comparing Piaf's voice and stage presence to a soaring nightingale.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
     {
       "title": "Les Misérables",
       "author": "Victor Hugo",
@@ -276,6 +372,46 @@
       "source": "podcast"
     },
     {
+      "name": "ABC Music Hall",
+      "type": "Landmark",
+      "note": "Now-defunct 1,200-seat Paris music hall in the Grands Boulevards district where Piaf's 1937 performances marked her major breakthrough.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 3346,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Arc de Triomphe",
+      "type": "Landmark",
+      "note": "Monument at the top of the Champs-Élysées where Piaf was busking in late 1935 when she was discovered by club owner Louis Leplée.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 2525,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": 48.87378,
+      "lon": 2.29504,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Astier de Villatte ceramics",
       "type": "Landmark",
       "note": "Ceramics shop mentioned during the episode.",
@@ -289,6 +425,46 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Belleville",
+      "type": "Landmark",
+      "note": "Historically working-class East Paris neighborhood with revolutionary roots, bals musettes dance halls, and Piaf's early childhood and street-singing origins.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 153,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": 48.87173,
+      "lon": 2.38509,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bobino",
+      "type": "Landmark",
+      "note": "Prestigious music hall in Montparnasse where Piaf snagged a headlining spot in 1937.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 3559,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": 48.83995,
+      "lon": 2.32316,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -336,6 +512,26 @@
       "source": "podcast"
     },
     {
+      "name": "Folies Bergères",
+      "type": "Landmark",
+      "note": "Historic Parisian commercial music hall known for glitzy revues featuring performers like Josephine Baker and Maurice Chevalier in the 1920s and 1930s.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 1935,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Galignani Bookshop",
       "type": "Landmark",
       "note": "Bookshop mentioned during the episode.",
@@ -376,6 +572,26 @@
       "source": "podcast"
     },
     {
+      "name": "La Java",
+      "type": "Landmark",
+      "note": "Belleville cabaret and café near where Piaf grew up and sang early in her career.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 1376,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": 48.87131,
+      "lon": 2.37362,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Lami",
       "type": "Food",
       "note": "Restaurant visited by the hosts for lunch.",
@@ -389,6 +605,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Montmartre",
+      "type": "Landmark",
+      "note": "Parisian neighborhood whose cabaret scene Piaf entered around 1933.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 2347,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": 48.88546,
+      "lon": 2.33915,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -416,6 +652,26 @@
       "source": "podcast"
     },
     {
+      "name": "No. 72 rue de Belleville",
+      "type": "Landmark",
+      "note": "Building in East Paris featuring a plaque commemorating the popular myth that Piaf was born on its doorstep.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 1335,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": 48.87284,
+      "lon": 2.37981,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Oda",
       "type": "Food",
       "note": "Restaurant visited by the hosts for dinner.",
@@ -436,6 +692,66 @@
       "source": "podcast"
     },
     {
+      "name": "Olympia",
+      "type": "Landmark",
+      "note": "Prestigious Parisian music hall where Piaf delivered some of her most memorable performances, later owned by her friend Bruno Coquatrix.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 136,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": 48.87024,
+      "lon": 2.32836,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pigalle",
+      "type": "Landmark",
+      "note": "Parisian district once notorious for its seedy cabarets and vibrant LGBTQ+ nightlife where Piaf built her early chanson réaliste repertoire.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 193,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": 48.8823,
+      "lon": 2.33809,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Père Lachaise Cemetery",
+      "type": "Landmark",
+      "note": "Famous Parisian cemetery where Piaf is buried; her grave is one of the most visited sites there.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 1382,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": 48.86113,
+      "lon": 2.39401,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Smith and Son bookshop",
       "type": "Landmark",
       "note": "Bookshop mentioned during the episode.",
@@ -449,6 +765,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Square Edith Piaf",
+      "type": "Landmark",
+      "note": "Square near the Bagnolet metro station featuring a 2003 bronze statue of Piaf by sculptor Lisbeth Delisle and a nearby bar named after her.",
+      "episodeId": "the-fr-26e50b658e",
+      "timestampSec": 1394,
+      "show": "The French Culture Podcast (by Paris Unlocked)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)"
       ],
       "isUnesco": false,
       "unescoId": null,

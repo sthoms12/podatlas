@@ -377,6 +377,110 @@
   },
   {
     "kind": "City",
+    "title": "Chicago, USA",
+    "subtitle": "1 episodes · 5 books · 6 places",
+    "cityId": "chicago-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "What’s that dead zone in the 19th Ward?",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-5644113906"
+  },
+  {
+    "kind": "Book",
+    "title": "Divergent",
+    "subtitle": "Set in Chicago · Veronica Roth",
+    "cityId": "chicago-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Pebble in the Sky",
+    "subtitle": "Set in Chicago · Isaac Asimov",
+    "cityId": "chicago-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Sister Carrie",
+    "subtitle": "Set in Chicago · Theodore Dreiser",
+    "cityId": "chicago-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Jungle",
+    "subtitle": "Set in Chicago · Upton Sinclair",
+    "cityId": "chicago-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Time Traveler's Wife",
+    "subtitle": "Set in Chicago · Audrey Niffenegger",
+    "cityId": "chicago-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "111th Street",
+    "subtitle": "Chicago · Southwest Side corridor bordering Mount Greenwood Cemetery where",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 418
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mount Greenwood",
+    "subtitle": "Chicago · Far Southwest Side neighborhood that grew as a 19th- and early 2",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 242
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mount Greenwood Cemetery",
+    "subtitle": "Chicago · Opened in 1879, this unincorporated Cook County cemetery forms a",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 180
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mount Hope Cemetery",
+    "subtitle": "Chicago · Unincorporated cemetery on the edge of the 19th Ward that was th",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 677
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mount Olivet Cemetery",
+    "subtitle": "Chicago · One of the historic cemeteries clustered along the Southwest Sid",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 347
+  },
+  {
+    "kind": "Landmark",
+    "title": "Rose Hill Cemetery",
+    "subtitle": "Chicago · North Side cemetery incorporated within Chicago's 40th Ward, not",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-5644113906",
+    "timestampSec": 727
+  },
+  {
+    "kind": "City",
     "title": "Clyde, New Zealand",
     "subtitle": "1 episodes · 0 books · 7 places",
     "cityId": "clyde-new-zealand",
@@ -455,6 +559,21 @@
   },
   {
     "kind": "City",
+    "title": "Córdoba, Spain",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "cordoba-spain",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "50. The Fitna of the Caliphate of Córdoba: The Civil War That Destroyed Al-Andalus",
+    "subtitle": "New History of Spain · Córdoba",
+    "cityId": "cordoba-spain",
+    "tab": "episodes",
+    "episodeId": "new-hi-17ebdc5d04"
+  },
+  {
+    "kind": "City",
     "title": "Cusco, Peru",
     "subtitle": "1 episodes · 2 books · 2 places",
     "cityId": "cusco-peru",
@@ -507,7 +626,7 @@
   {
     "kind": "City",
     "title": "Dublin, Ireland",
-    "subtitle": "2 episodes · 6 books · 15 places",
+    "subtitle": "3 episodes · 8 books · 30 places",
     "cityId": "dublin-ireland",
     "tab": "episodes"
   },
@@ -528,6 +647,14 @@
     "episodeId": "three--97a03bfe7b"
   },
   {
+    "kind": "Episode",
+    "title": "A Liberties Man: Jack Roche",
+    "subtitle": "Three Castles Burning · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "episodes",
+    "episodeId": "three--b0e410e69e"
+  },
+  {
     "kind": "Book",
     "title": "This Modern Love",
     "subtitle": "Emma Gilleece · Dublin",
@@ -535,6 +662,24 @@
     "tab": "books",
     "episodeId": "three--97a03bfe7b",
     "timestampSec": 102
+  },
+  {
+    "kind": "Book",
+    "title": "Finnegans Wake",
+    "subtitle": "James Joyce · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "books",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 63
+  },
+  {
+    "kind": "Book",
+    "title": "Gulliver's Travels",
+    "subtitle": "Jonathan Swift · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "books",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 1392
   },
   {
     "kind": "Book",
@@ -591,6 +736,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Coombe Lying-in Hospital Portico",
+    "subtitle": "Dublin · Surviving historic hospital entrance portico on the Coombe, bear",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 1190
+  },
+  {
+    "kind": "Landmark",
     "title": "Cork County Hall (Two Working Men sculpture)",
     "subtitle": "Dublin · Houses Oisín Kelly's playful sculpture of two men gazing upward,",
     "cityId": "dublin-ireland",
@@ -609,12 +763,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Dublin Fruit and Vegetable Market",
+    "subtitle": "Dublin · Stunning 1892 wholesale market building across the Liffey; the h",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 811
+  },
+  {
+    "kind": "Landmark",
     "title": "Eblana Theatre",
     "subtitle": "Dublin · Historic subterranean theatre inside Busáras that originally sho",
     "cityId": "dublin-ireland",
     "tab": "places",
     "episodeId": "three--97a03bfe7b",
     "timestampSec": 1205
+  },
+  {
+    "kind": "Food",
+    "title": "Fusco's Chipper",
+    "subtitle": "Dublin · Beloved Meath Street fish and chip shop opened in July 1963 that",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 1008
   },
   {
     "kind": "Landmark",
@@ -645,12 +817,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Meath Street",
+    "subtitle": "Dublin · Laid out in 1680 linking Thomas Street and the Coombe; a bustlin",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 459
+  },
+  {
+    "kind": "Landmark",
     "title": "Poolbeg Chimneys",
     "subtitle": "Dublin · Iconic red-and-white striped industrial chimneys by the sea and ",
     "cityId": "dublin-ireland",
     "tab": "places",
     "episodeId": "three--97a03bfe7b",
     "timestampSec": 1338
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Catherine's Church",
+    "subtitle": "Dublin · Meath Street church worth dropping into to see the bust of St. K",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 1106
   },
   {
     "kind": "Landmark",
@@ -669,6 +859,24 @@
     "tab": "places",
     "episodeId": "three--97a03bfe7b",
     "timestampSec": 1048
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Liberties",
+    "subtitle": "Dublin · Historic Dublin 8 neighborhood celebrated in the episode for its",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 165
+  },
+  {
+    "kind": "Food",
+    "title": "Arthur's Pub",
+    "subtitle": "Dublin · Liberties pub on Thomas Street where Jack and Richie Power conne",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 1580
   },
   {
     "kind": "Landmark",
@@ -698,6 +906,33 @@
     "timestampSec": 952
   },
   {
+    "kind": "Food",
+    "title": "Dudleys (formerly Baker's Public House)",
+    "subtitle": "Dublin · Notable corner pub at the junction of Thomas Street and Meath St",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 527
+  },
+  {
+    "kind": "Landmark",
+    "title": "Francis Street",
+    "subtitle": "Dublin · Known today as Dublin's antique quarter, running parallel to Mea",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 601
+  },
+  {
+    "kind": "Landmark",
+    "title": "Michael Mallin Park",
+    "subtitle": "Dublin · Neighborhood park along the walk between Francis Street and Meat",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 656
+  },
+  {
     "kind": "Landmark",
     "title": "Molyneux House (Bride Street)",
     "subtitle": "Dublin · Converted former Huguenot church that housed Sam Stephenson and ",
@@ -705,6 +940,51 @@
     "tab": "places",
     "episodeId": "three--97a03bfe7b",
     "timestampSec": 261
+  },
+  {
+    "kind": "Landmark",
+    "title": "Noel's Shop",
+    "subtitle": "Dublin · Meath Street shop a few doors from Fusco's whose windows act as ",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 1033
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Patrick's Cathedral",
+    "subtitle": "Dublin · Historic cathedral where Jonathan Swift served as dean and setti",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 1444
+  },
+  {
+    "kind": "Food",
+    "title": "Swift",
+    "subtitle": "Dublin · Pub on Thomas Street named in commemoration of Dean Jonathan Swi",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 1404
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Coombe",
+    "subtitle": "Dublin · Historic street and valley area at the southern slope of Meath S",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 573
+  },
+  {
+    "kind": "Food",
+    "title": "The Lark Inn",
+    "subtitle": "Dublin · Meath Street pub where Jack still meets friends at least once a ",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--b0e410e69e",
+    "timestampSec": 1655
   },
   {
     "kind": "City",
@@ -1016,7 +1296,7 @@
   {
     "kind": "City",
     "title": "Istanbul, Turkey",
-    "subtitle": "2 episodes · 7 books · 2 places",
+    "subtitle": "3 episodes · 7 books · 5 places",
     "cityId": "istanbul-turkey",
     "tab": "episodes"
   },
@@ -1035,6 +1315,14 @@
     "cityId": "istanbul-turkey",
     "tab": "episodes",
     "episodeId": "is-2"
+  },
+  {
+    "kind": "Episode",
+    "title": "Tersane-i Âmire: İşçiler, Göç ve İstanbul’un Dönüşümü",
+    "subtitle": "Ottoman History Podcast · Istanbul",
+    "cityId": "istanbul-turkey",
+    "tab": "episodes",
+    "episodeId": "ottoma-a50c8e3657"
   },
   {
     "kind": "Book",
@@ -1099,6 +1387,15 @@
     "timestampSec": 2700
   },
   {
+    "kind": "Landmark",
+    "title": "Tersane-i Âmire",
+    "subtitle": "Istanbul · The Ottoman Imperial Naval Arsenal in Istanbul, which became a m",
+    "cityId": "istanbul-turkey",
+    "tab": "places",
+    "episodeId": "ottoma-a50c8e3657",
+    "timestampSec": 0
+  },
+  {
     "kind": "Food",
     "title": "Çiya Sofrası",
     "subtitle": "Istanbul · Anatolian regional dishes rescued from forgotten village recipes",
@@ -1106,6 +1403,24 @@
     "tab": "places",
     "episodeId": "is-2",
     "timestampSec": 900
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hasköy",
+    "subtitle": "Istanbul · Istanbul neighborhood whose social and spatial fabric changed al",
+    "cityId": "istanbul-turkey",
+    "tab": "places",
+    "episodeId": "ottoma-a50c8e3657",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kasımpaşa",
+    "subtitle": "Istanbul · Istanbul neighborhood whose social and spatial fabric was reshap",
+    "cityId": "istanbul-turkey",
+    "tab": "places",
+    "episodeId": "ottoma-a50c8e3657",
+    "timestampSec": 0
   },
   {
     "kind": "City",
@@ -2265,7 +2580,7 @@
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "4 episodes · 5 books · 29 places",
+    "subtitle": "5 episodes · 5 books · 31 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -2300,6 +2615,14 @@
     "cityId": "new-york-city-usa",
     "tab": "episodes",
     "episodeId": "this-i-5eb570133d"
+  },
+  {
+    "kind": "Episode",
+    "title": "Macy’s Thanksgiving Day Parade: 100 Years of Cheer (Rewind)",
+    "subtitle": "The Bowery Boys · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "the-bo-758062ae94"
   },
   {
     "kind": "Book",
@@ -2526,12 +2849,30 @@
     "timestampSec": 0
   },
   {
+    "kind": "Landmark",
+    "title": "Macy’s Department Store",
+    "subtitle": "New York City · The historic department store in Manhattan where the Thanksgivin",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-758062ae94",
+    "timestampSec": 807
+  },
+  {
     "kind": "Food",
     "title": "Maialino",
     "subtitle": "New York City · New York restaurant where Chase Sinzer came up in the hospitalit",
     "cityId": "new-york-city-usa",
     "tab": "places",
     "episodeId": "this-i-5eb570133d",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Manhattan",
+    "subtitle": "New York City · The New York City borough whose streets host the annual Macy's T",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-758062ae94",
     "timestampSec": 0
   },
   {
@@ -2669,7 +3010,7 @@
   {
     "kind": "City",
     "title": "Paris, France",
-    "subtitle": "3 episodes · 5 books · 13 places",
+    "subtitle": "4 episodes · 6 books · 25 places",
     "cityId": "paris-france",
     "tab": "episodes"
   },
@@ -2696,6 +3037,23 @@
     "cityId": "paris-france",
     "tab": "episodes",
     "episodeId": "the-ea-c4131854b2"
+  },
+  {
+    "kind": "Episode",
+    "title": "Edith Piaf Part 1: Early Life & The Making of a Star (Great French Icons of the 20th Century, Part 2)",
+    "subtitle": "The French Culture Podcast (by Paris Unlocked) · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "the-fr-26e50b658e"
+  },
+  {
+    "kind": "Book",
+    "title": "The wheel of fortune",
+    "subtitle": "Édith Piaf · Paris",
+    "cityId": "paris-france",
+    "tab": "books",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 226
   },
   {
     "kind": "Book",
@@ -2770,12 +3128,48 @@
   },
   {
     "kind": "Landmark",
+    "title": "ABC Music Hall",
+    "subtitle": "Paris · Now-defunct 1,200-seat Paris music hall in the Grands Boulevards",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 3346
+  },
+  {
+    "kind": "Landmark",
+    "title": "Arc de Triomphe",
+    "subtitle": "Paris · Monument at the top of the Champs-Élysées where Piaf was busking",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 2525
+  },
+  {
+    "kind": "Landmark",
     "title": "Astier de Villatte ceramics",
     "subtitle": "Paris · Ceramics shop mentioned during the episode.",
     "cityId": "paris-france",
     "tab": "places",
     "episodeId": "the-ea-c4131854b2",
     "timestampSec": 686
+  },
+  {
+    "kind": "Landmark",
+    "title": "Belleville",
+    "subtitle": "Paris · Historically working-class East Paris neighborhood with revoluti",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 153
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bobino",
+    "subtitle": "Paris · Prestigious music hall in Montparnasse where Piaf snagged a head",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 3559
   },
   {
     "kind": "Landmark",
@@ -2797,6 +3191,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Folies Bergères",
+    "subtitle": "Paris · Historic Parisian commercial music hall known for glitzy revues ",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 1935
+  },
+  {
+    "kind": "Landmark",
     "title": "Galignani Bookshop",
     "subtitle": "Paris · Bookshop mentioned during the episode.",
     "cityId": "paris-france",
@@ -2814,6 +3217,15 @@
     "timestampSec": 2716
   },
   {
+    "kind": "Landmark",
+    "title": "La Java",
+    "subtitle": "Paris · Belleville cabaret and café near where Piaf grew up and sang ear",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 1376
+  },
+  {
     "kind": "Food",
     "title": "Lami",
     "subtitle": "Paris · Restaurant visited by the hosts for lunch.",
@@ -2824,12 +3236,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Montmartre",
+    "subtitle": "Paris · Parisian neighborhood whose cabaret scene Piaf entered around 19",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 2347
+  },
+  {
+    "kind": "Landmark",
     "title": "Musée d’Orsay",
     "subtitle": "Paris · Notable Paris museum located in the seventh arrondissement.",
     "cityId": "paris-france",
     "tab": "places",
     "episodeId": "gravy-e9fa92632a",
     "timestampSec": 600
+  },
+  {
+    "kind": "Landmark",
+    "title": "No. 72 rue de Belleville",
+    "subtitle": "Paris · Building in East Paris featuring a plaque commemorating the popu",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 1335
   },
   {
     "kind": "Food",
@@ -2842,12 +3272,48 @@
   },
   {
     "kind": "Landmark",
+    "title": "Olympia",
+    "subtitle": "Paris · Prestigious Parisian music hall where Piaf delivered some of her",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 136
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pigalle",
+    "subtitle": "Paris · Parisian district once notorious for its seedy cabarets and vibr",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 193
+  },
+  {
+    "kind": "Landmark",
+    "title": "Père Lachaise Cemetery",
+    "subtitle": "Paris · Famous Parisian cemetery where Piaf is buried; her grave is one ",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 1382
+  },
+  {
+    "kind": "Landmark",
     "title": "Smith and Son bookshop",
     "subtitle": "Paris · Bookshop mentioned during the episode.",
     "cityId": "paris-france",
     "tab": "places",
     "episodeId": "the-ea-c4131854b2",
     "timestampSec": 581
+  },
+  {
+    "kind": "Landmark",
+    "title": "Square Edith Piaf",
+    "subtitle": "Paris · Square near the Bagnolet metro station featuring a 2003 bronze s",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-fr-26e50b658e",
+    "timestampSec": 1394
   },
   {
     "kind": "City",
@@ -3058,7 +3524,7 @@
   {
     "kind": "City",
     "title": "Rome, Italy",
-    "subtitle": "3 episodes · 8 books · 8 places",
+    "subtitle": "4 episodes · 8 books · 8 places",
     "cityId": "rome-italy",
     "tab": "episodes"
   },
@@ -3085,6 +3551,14 @@
     "cityId": "rome-italy",
     "tab": "episodes",
     "episodeId": "histor-4c9c9a48df"
+  },
+  {
+    "kind": "Episode",
+    "title": "Katie Parla on Roman Food Culture",
+    "subtitle": "A Taste of the Past · Rome",
+    "cityId": "rome-italy",
+    "tab": "episodes",
+    "episodeId": "a-tast-45d195b726"
   },
   {
     "kind": "Book",
@@ -4111,125 +4585,6 @@
   },
   {
     "kind": "City",
-    "title": "Chicago, USA",
-    "subtitle": "1 episodes · 5 books · 6 places",
-    "cityId": "chicago-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "What’s that dead zone in the 19th Ward?",
-    "subtitle": "Curious City (WBEZ) · Chicago",
-    "cityId": "chicago-usa",
-    "tab": "episodes",
-    "episodeId": "curiou-5644113906"
-  },
-  {
-    "kind": "Book",
-    "title": "Divergent",
-    "subtitle": "Set in Chicago · Veronica Roth",
-    "cityId": "chicago-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Pebble in the Sky",
-    "subtitle": "Set in Chicago · Isaac Asimov",
-    "cityId": "chicago-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Sister Carrie",
-    "subtitle": "Set in Chicago · Theodore Dreiser",
-    "cityId": "chicago-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Jungle",
-    "subtitle": "Set in Chicago · Upton Sinclair",
-    "cityId": "chicago-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Time Traveler's Wife",
-    "subtitle": "Set in Chicago · Audrey Niffenegger",
-    "cityId": "chicago-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Landmark",
-    "title": "111th Street",
-    "subtitle": "Chicago · Southwest Side corridor bordering Mount Greenwood Cemetery where",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "curiou-5644113906",
-    "timestampSec": 418
-  },
-  {
-    "kind": "Landmark",
-    "title": "Mount Greenwood",
-    "subtitle": "Chicago · Far Southwest Side neighborhood that grew as a 19th- and early 2",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "curiou-5644113906",
-    "timestampSec": 242
-  },
-  {
-    "kind": "Landmark",
-    "title": "Mount Greenwood Cemetery",
-    "subtitle": "Chicago · Opened in 1879, this unincorporated Cook County cemetery forms a",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "curiou-5644113906",
-    "timestampSec": 180
-  },
-  {
-    "kind": "Landmark",
-    "title": "Mount Hope Cemetery",
-    "subtitle": "Chicago · Unincorporated cemetery on the edge of the 19th Ward that was th",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "curiou-5644113906",
-    "timestampSec": 677
-  },
-  {
-    "kind": "Landmark",
-    "title": "Mount Olivet Cemetery",
-    "subtitle": "Chicago · One of the historic cemeteries clustered along the Southwest Sid",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "curiou-5644113906",
-    "timestampSec": 347
-  },
-  {
-    "kind": "Landmark",
-    "title": "Rose Hill Cemetery",
-    "subtitle": "Chicago · North Side cemetery incorporated within Chicago's 40th Ward, not",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "curiou-5644113906",
-    "timestampSec": 727
-  },
-  {
-    "kind": "City",
-    "title": "Córdoba, Spain",
-    "subtitle": "1 episodes · 0 books · 0 places",
-    "cityId": "cordoba-spain",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "50. The Fitna of the Caliphate of Córdoba: The Civil War That Destroyed Al-Andalus",
-    "subtitle": "New History of Spain · Córdoba",
-    "cityId": "cordoba-spain",
-    "tab": "episodes",
-    "episodeId": "new-hi-17ebdc5d04"
-  },
-  {
-    "kind": "City",
     "title": "Wādī Mūsá, Jordan",
     "subtitle": "1 episodes · 0 books · 9 places",
     "cityId": "wadi-musa-jordan",
@@ -4323,5 +4678,507 @@
     "tab": "places",
     "episodeId": "pure-l-e7f5ceff29",
     "timestampSec": 1771
+  },
+  {
+    "kind": "City",
+    "title": "Lagos, Nigeria",
+    "subtitle": "1 episodes · 5 books · 1 places",
+    "cityId": "lagos-nigeria",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Building community-driven WASH solutions in Lagos",
+    "subtitle": "African Cities · Lagos",
+    "cityId": "lagos-nigeria",
+    "tab": "episodes",
+    "episodeId": "africa-e55b08c638"
+  },
+  {
+    "kind": "Book",
+    "title": "The Beatification of the Area Boy",
+    "subtitle": "Set in Lagos · Wole Soyinka",
+    "cityId": "lagos-nigeria",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Parlour Wife",
+    "subtitle": "Set in Lagos · Unknown Author",
+    "cityId": "lagos-nigeria",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Poet Of Witness",
+    "subtitle": "Set in Lagos · John Chizoba Vincent",
+    "cityId": "lagos-nigeria",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Tiny Things Are Heavier",
+    "subtitle": "Set in Lagos · Esther Ifesinachi Okonkwo",
+    "cityId": "lagos-nigeria",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Yoruba Girl Dancing",
+    "subtitle": "Set in Lagos · Simi Bedford",
+    "cityId": "lagos-nigeria",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Okerube",
+    "subtitle": "Lagos · An informal settlement in Lagos highlighted for its community-dr",
+    "cityId": "lagos-nigeria",
+    "tab": "places",
+    "episodeId": "africa-e55b08c638",
+    "timestampSec": 92
+  },
+  {
+    "kind": "City",
+    "title": "Bogotá, Colombia",
+    "subtitle": "1 episodes · 4 books · 1 places",
+    "cityId": "bogota-colombia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "643: Exploring the Stories of Bogotá's British Cemetery",
+    "subtitle": "Colombia Calling · Bogotá",
+    "cityId": "bogota-colombia",
+    "tab": "episodes",
+    "episodeId": "colomb-1c17633ce8"
+  },
+  {
+    "kind": "Book",
+    "title": "The British Cemetery at Aleppo",
+    "subtitle": "Stephen Gaselee · Bogotá",
+    "cityId": "bogota-colombia",
+    "tab": "books",
+    "episodeId": "colomb-1c17633ce8",
+    "timestampSec": 3359
+  },
+  {
+    "kind": "Book",
+    "title": "Dick's Kiss",
+    "subtitle": "Set in Bogotá · Fernando Molano Vargas",
+    "cityId": "bogota-colombia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Pan Samochodzik i człowiek z UFO",
+    "subtitle": "Set in Bogotá · Zbigniew Nienacki",
+    "cityId": "bogota-colombia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Satan",
+    "subtitle": "Set in Bogotá · Mario Mendoza",
+    "cityId": "bogota-colombia",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "British Cemetery",
+    "subtitle": "Bogotá · A serene, historic resting place in Bogotá marked by a yellow ga",
+    "cityId": "bogota-colombia",
+    "tab": "places",
+    "episodeId": "colomb-1c17633ce8",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
+    "title": "Chichibu, Japan",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "chichibu-japan",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Japanese Pilgrimage You Should Add to Your BUCKET LIST!",
+    "subtitle": "Japan Station · Chichibu",
+    "cityId": "chichibu-japan",
+    "tab": "episodes",
+    "episodeId": "japan--cd86f8c75a"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chichibu 34 Kannon Sanctuary",
+    "subtitle": "Chichibu · A 34-temple Buddhist pilgrimage circuit in Chichibu highlighted ",
+    "cityId": "chichibu-japan",
+    "tab": "places",
+    "episodeId": "japan--cd86f8c75a",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Gear",
+    "title": "Nōkyō (Pilgrimage Stampbook)",
+    "subtitle": "Chichibu · Traditional stampbook used to collect temple stamps along the 34",
+    "cityId": "chichibu-japan",
+    "tab": "places",
+    "episodeId": "japan--cd86f8c75a",
+    "timestampSec": 1043
+  },
+  {
+    "kind": "Landmark",
+    "title": "Seibu Chichibu Station",
+    "subtitle": "Chichibu · Main railway access point discussed for reaching the Chichibu pi",
+    "cityId": "chichibu-japan",
+    "tab": "places",
+    "episodeId": "japan--cd86f8c75a",
+    "timestampSec": 703
+  },
+  {
+    "kind": "City",
+    "title": "Milwaukee, USA",
+    "subtitle": "1 episodes · 3 books · 9 places",
+    "cityId": "milwaukee-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "First Trip to Milwaukee",
+    "subtitle": "Out Of Office: A Travel Podcast · Milwaukee",
+    "cityId": "milwaukee-usa",
+    "tab": "episodes",
+    "episodeId": "out-of-ab8bef1758"
+  },
+  {
+    "kind": "Book",
+    "title": "Shadow Ticket",
+    "subtitle": "Set in Milwaukee · Thomas Pynchon",
+    "cityId": "milwaukee-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "That '70s Pilot",
+    "subtitle": "Set in Milwaukee · Unknown Author",
+    "cityId": "milwaukee-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Process Is a Process All Its Own",
+    "subtitle": "Set in Milwaukee · Peter Straub",
+    "cityId": "milwaukee-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Basilica of St Josephat",
+    "subtitle": "Milwaukee · Notable Catholic basilica in Milwaukee.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 1111
+  },
+  {
+    "kind": "Food",
+    "title": "Bavarian Bierhaus",
+    "subtitle": "Milwaukee · Bavarian restaurant and beer hall visited or discussed.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 703
+  },
+  {
+    "kind": "Landmark",
+    "title": "Frank Lloyd Wright Houses on Burnham Block",
+    "subtitle": "Milwaukee · Historic residential architecture along the Frank Lloyd Wright T",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 1674
+  },
+  {
+    "kind": "Landmark",
+    "title": "Joan of Arc Chapel",
+    "subtitle": "Milwaukee · Historic chapel located at Marquette University.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 1212
+  },
+  {
+    "kind": "Landmark",
+    "title": "Milwaukee Museum of Art",
+    "subtitle": "Milwaukee · Art museum noted alongside its Burke Brise Soleil feature.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 1922
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mitchell Park Domes",
+    "subtitle": "Milwaukee · Conservatory domes in Milwaukee County Parks.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 1497
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pabst Mansion",
+    "subtitle": "Milwaukee · Historic mansion discussed during the Milwaukee trip.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 612
+  },
+  {
+    "kind": "Food",
+    "title": "Sprecher Beer & Soda tour",
+    "subtitle": "Milwaukee · Brewery tour featuring craft beer and soda.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 817
+  },
+  {
+    "kind": "Landmark",
+    "title": "Theodore Roosevelt shooting site",
+    "subtitle": "Milwaukee · Historic site in Milwaukee where Theodore Roosevelt was shot.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 2060
+  },
+  {
+    "kind": "City",
+    "title": "Prague, Czechia",
+    "subtitle": "1 episodes · 6 books · 19 places",
+    "cityId": "prague-czechia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Taste of Prague Podcast, Ep. 121, o nových michelinských hvězdách a o našem výletu do Číny",
+    "subtitle": "Taste of Prague Podcast · Prague",
+    "cityId": "prague-czechia",
+    "tab": "episodes",
+    "episodeId": "taste--7bea60c527"
+  },
+  {
+    "kind": "Book",
+    "title": "Making China Modern",
+    "subtitle": "Klaus Mühlhahn · Prague",
+    "cityId": "prague-czechia",
+    "tab": "books",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 1597
+  },
+  {
+    "kind": "Book",
+    "title": "The Golem",
+    "subtitle": "Set in Prague · Gustav Meyrink",
+    "cityId": "prague-czechia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Good Soldier Švejk",
+    "subtitle": "Set in Prague · Jaroslav Hašek",
+    "cityId": "prague-czechia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Makropulos Affair",
+    "subtitle": "Set in Prague · Karel Čapek",
+    "cityId": "prague-czechia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Secret of Secrets",
+    "subtitle": "Set in Prague · Dan Brown",
+    "cityId": "prague-czechia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Tragedy of Man",
+    "subtitle": "Set in Prague · Imre Madách",
+    "cityId": "prague-czechia",
+    "tab": "books"
+  },
+  {
+    "kind": "Gear",
+    "title": "Alipay, WeChat, and Amap",
+    "subtitle": "Prague · Essential travel apps to set up before visiting China for cashle",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 3785
+  },
+  {
+    "kind": "Food",
+    "title": "Biskup",
+    "subtitle": "Prague · Simple, open-kitchen Prague spot the hosts visit often; surprise",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 655
+  },
+  {
+    "kind": "Food",
+    "title": "Flavor Museum",
+    "subtitle": "Prague · Specialty coffee shop in China that served filter coffee with a ",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 4605
+  },
+  {
+    "kind": "Food",
+    "title": "Phởsťo (Fosto)",
+    "subtitle": "Prague · Kiosk-order pho spot by the Taro brothers that earned a Bib Gour",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 507
+  },
+  {
+    "kind": "Food",
+    "title": "Reason",
+    "subtitle": "Prague · Newly Michelin-starred Prague restaurant with a young team; the ",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 367
+  },
+  {
+    "kind": "Food",
+    "title": "Salabka",
+    "subtitle": "Prague · Awarded a Michelin star; uses local ingredients and offers touri",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 245
+  },
+  {
+    "kind": "Food",
+    "title": "Sklo",
+    "subtitle": "Prague · Young Prague restaurant awarded a Bib Gourmand; hosts praised it",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 582
+  },
+  {
+    "kind": "Food",
+    "title": "Taro",
+    "subtitle": "Prague · One of the hosts' favorite Prague restaurants; earned a new Mich",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 125
+  },
+  {
+    "kind": "Gear",
+    "title": "Trip.com eSIM (Singapore/Hong Kong routed)",
+    "subtitle": "Prague · Recommended mobile data setup for China because routing through ",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 4216
+  },
+  {
+    "kind": "Food",
+    "title": "Zlatá Praha",
+    "subtitle": "Prague · Classic fine-dining Prague restaurant that earned a well-deserve",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 345
+  },
+  {
+    "kind": "Food",
+    "title": "Štangl",
+    "subtitle": "Prague · Recommended Prague restaurant where the host prefers spending mo",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 451
+  },
+  {
+    "kind": "Landmark",
+    "title": "Beijing Hutongs",
+    "subtitle": "Prague · Traditional alley neighborhoods visited in Beijing for cafes; no",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 2685
+  },
+  {
+    "kind": "Food",
+    "title": "Dian",
+    "subtitle": "Prague · Prague restaurant by the Taro team that earned inclusion in the ",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 239
+  },
+  {
+    "kind": "Food",
+    "title": "El Camino",
+    "subtitle": "Prague · Prague restaurant included in the new Czech Michelin Guide.",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 795
+  },
+  {
+    "kind": "Landmark",
+    "title": "Great Wall of China",
+    "subtitle": "Prague · Visited via cable car; noted that surveillance cameras are prese",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 2990
+  },
+  {
+    "kind": "Food",
+    "title": "Papilio",
+    "subtitle": "Prague · Mentioned in passing as another fine-dining spot whose interior ",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 440
+  },
+  {
+    "kind": "Food",
+    "title": "Perk",
+    "subtitle": "Prague · Lost its Bib Gourmand after moving up into a higher price bracke",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 819
+  },
+  {
+    "kind": "Food",
+    "title": "Sugo Pasta Bar",
+    "subtitle": "Prague · Casual, wear-jeans-friendly Prague pasta bar that unexpectedly w",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 716
+  },
+  {
+    "kind": "Food",
+    "title": "Výčep",
+    "subtitle": "Prague · Noted as a sad omission after losing its Bib Gourmand in the lat",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 814
   }
 ]

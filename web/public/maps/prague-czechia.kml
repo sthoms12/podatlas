@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Prague, Czechia</name>
+    <description>A surging Central European dining destination boasting nine Michelin stars and a new wave of casual Bib Gourmand spots</description>
+    <Placemark>
+      <name>Biskup</name>
+      <description>[Food] Simple, open-kitchen Prague spot the hosts visit often; surprised some by winning a Bib Gourmand and praised as a personal favorite. (Taste of Prague Podcast @ 10:55)</description>
+      <Point>
+        <coordinates>14.33123,50.03041,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Reason</name>
+      <description>[Food] Newly Michelin-starred Prague restaurant with a young team; the hosts raved about its bread cavatelli as one of the best dishes of the year, despite disliking the interior. (Taste of Prague Podcast @ 06:07)</description>
+      <Point>
+        <coordinates>14.43434,50.08848,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Salabka</name>
+      <description>[Food] Awarded a Michelin star; uses local ingredients and offers tourists a scenic, worthwhile look at Prague outside the historic center. (Taste of Prague Podcast @ 04:05)</description>
+      <Point>
+        <coordinates>14.41032,50.12077,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sklo</name>
+      <description>[Food] Young Prague restaurant awarded a Bib Gourmand; hosts praised its recent visit for great food, restructured menu, and warm hospitality. (Taste of Prague Podcast @ 09:42)</description>
+      <Point>
+        <coordinates>14.52252,50.08205,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Taro</name>
+      <description>[Food] One of the hosts' favorite Prague restaurants; earned a new Michelin star, praised as a unique, chef-driven operation built without massive outside capital. (Taste of Prague Podcast @ 02:05)</description>
+      <Point>
+        <coordinates>14.41673,50.08154,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Zlatá Praha</name>
+      <description>[Food] Classic fine-dining Prague restaurant that earned a well-deserved Michelin star. (Taste of Prague Podcast @ 05:45)</description>
+      <Point>
+        <coordinates>14.41848,50.09148,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Štangl</name>
+      <description>[Food] Recommended Prague restaurant where the host prefers spending money thanks to its comfortable, appealing interior. (Taste of Prague Podcast @ 07:31)</description>
+      <Point>
+        <coordinates>14.45424,50.09134,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dian</name>
+      <description>[Food] Prague restaurant by the Taro team that earned inclusion in the Michelin Guide. (Taste of Prague Podcast @ 03:59)</description>
+      <Point>
+        <coordinates>14.45594,50.04745,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Camino</name>
+      <description>[Food] Prague restaurant included in the new Czech Michelin Guide. (Taste of Prague Podcast @ 13:15)</description>
+      <Point>
+        <coordinates>14.45275,50.07932,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Perk</name>
+      <description>[Food] Lost its Bib Gourmand after moving up into a higher price bracket in the guide. (Taste of Prague Podcast @ 13:39)</description>
+      <Point>
+        <coordinates>14.45511,50.04758,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Výčep</name>
+      <description>[Food] Noted as a sad omission after losing its Bib Gourmand in the latest guide. (Taste of Prague Podcast @ 13:34)</description>
+      <Point>
+        <coordinates>14.45363,50.07526,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

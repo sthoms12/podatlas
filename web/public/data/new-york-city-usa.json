@@ -208,6 +208,29 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-bo-758062ae94",
+      "show": "The Bowery Boys",
+      "title": "Macy’s Thanksgiving Day Parade: 100 Years of Cheer (Rewind)",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/341c6eef-d8c5-43b9-a23b-f919496d914e/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=341c6eef-d8c5-43b9-a23b-f919496d914e&feed=mkeh0Frc",
+      "durationSec": 4574,
+      "publishedAt": "2026-11-20",
+      "summary": "Explore the 100-year history of New York City's Macy’s Thanksgiving Day Parade, from its 1924 beginnings in Manhattan to its evolution into a televised holiday spectacle filled with giant balloons and commercial kitsch.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Manhattan"
+        },
+        {
+          "sec": 807,
+          "type": "place",
+          "label": "Macy’s Department Store"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -714,6 +737,26 @@
       "source": "podcast"
     },
     {
+      "name": "Macy’s Department Store",
+      "type": "Landmark",
+      "note": "The historic department store in Manhattan where the Thanksgiving Day Parade traditionally terminates.",
+      "episodeId": "the-bo-758062ae94",
+      "timestampSec": 807,
+      "show": "The Bowery Boys",
+      "lat": 40.75089,
+      "lon": -73.98926,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Maialino",
       "type": "Food",
       "note": "New York restaurant where Chase Sinzer came up in the hospitality industry.",
@@ -727,6 +770,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Manhattan",
+      "type": "Landmark",
+      "note": "The New York City borough whose streets host the annual Macy's Thanksgiving Day Parade route.",
+      "episodeId": "the-bo-758062ae94",
+      "timestampSec": 0,
+      "show": "The Bowery Boys",
+      "lat": 40.75796,
+      "lon": -73.98553,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
       ],
       "isUnesco": false,
       "unescoId": null,

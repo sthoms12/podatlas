@@ -123,10 +123,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Macy’s Department Store</name>
+      <description>[Landmark] The historic department store in Manhattan where the Thanksgiving Day Parade traditionally terminates. (The Bowery Boys @ 13:27)</description>
+      <Point>
+        <coordinates>-73.98926,40.75089,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Maialino</name>
       <description>[Food] New York restaurant where Chase Sinzer came up in the hospitality industry. (This Is TASTE @ 00:00)</description>
       <Point>
         <coordinates>-73.98576,40.73842,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Manhattan</name>
+      <description>[Landmark] The New York City borough whose streets host the annual Macy's Thanksgiving Day Parade route. (The Bowery Boys @ 00:00)</description>
+      <Point>
+        <coordinates>-73.98553,40.75796,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
