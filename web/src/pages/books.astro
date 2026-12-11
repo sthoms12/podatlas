@@ -161,7 +161,7 @@ const jsonLd: Record<string, unknown>[] = [
                         src={coverUrl}
                         alt={`Cover of ${book.title}`}
                         loading="lazy"
-                        onerror="this.style.display='none'"
+                        data-hide-on-error
                         class="w-14 h-[84px] rounded-lg object-cover bg-stone-100 border border-stone-200 shrink-0 shadow-2xs"
                       />
                     )}
