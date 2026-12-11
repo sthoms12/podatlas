@@ -25,6 +25,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>North Melbourne</name>
+      <description>[Landmark] Neighborhood explored for the vibrant history embedded in its historic ghost signs. (Look History in the Eye, Melbourne @ 00:00)</description>
+      <Point>
+        <coordinates>144.94235,-37.80761,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Pentridge Prison</name>
       <description>[Landmark] Notorious Melbourne prison where Freda Kuno served sentences in 1928 and 1947. (Look History in the Eye, Melbourne @ 14:16)</description>
       <Point>

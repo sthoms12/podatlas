@@ -74,6 +74,29 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "look-h-f07c9090d9",
+      "show": "Look History in the Eye, Melbourne",
+      "title": "Melbourne's ghost signs: Stories of entrepreneurs and automobiles",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1930879/episodes/16219246-melbourne-s-ghost-signs-stories-of-entrepreneurs-and-automobiles.mp3",
+      "durationSec": 1224,
+      "publishedAt": "2025-06-17",
+      "summary": "History fans explore Melbourne's historic ghost signs in North Melbourne with Sean Reynolds, uncovering stories behind spots like the Maison Marnay Brandy sign and automotive pioneer Sidney Albert Cheney.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "North Melbourne"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Maison Marnay Brandy sign"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -127,6 +150,26 @@
     }
   ],
   "placesAndGear": [
+    {
+      "name": "Maison Marnay Brandy sign",
+      "type": "Landmark",
+      "note": "Highlighted as an enchanting historic ghost sign spot in Melbourne.",
+      "episodeId": "look-h-f07c9090d9",
+      "timestampSec": 0,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
     {
       "name": "Belgrave Coffee Palace",
       "type": "Landmark",
@@ -236,6 +279,26 @@
       "show": "Look History in the Eye, Melbourne",
       "lat": null,
       "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "North Melbourne",
+      "type": "Landmark",
+      "note": "Neighborhood explored for the vibrant history embedded in its historic ghost signs.",
+      "episodeId": "look-h-f07c9090d9",
+      "timestampSec": 0,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.80761,
+      "lon": 144.94235,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

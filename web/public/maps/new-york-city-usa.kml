@@ -88,6 +88,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Broadway</name>
+      <description>[Landmark] Noted for enjoying a star-studded theater season. (The Frommer's Travel Show @ 00:00)</description>
+      <Point>
+        <coordinates>-73.94274,40.83682,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Brooklyn Fare</name>
       <description>[Food] New York restaurant where Chase Sinzer came up in the hospitality industry. (This Is TASTE @ 00:00)</description>
       <Point>

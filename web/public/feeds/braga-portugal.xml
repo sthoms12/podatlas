@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Braga, Portugal Podcast Playlist</title>
+    <link>https://podatlas.app/city/braga-portugal</link>
+    <atom:link href="https://podatlas.app/feeds/braga-portugal.xml" rel="self" type="application/rss+xml" />
+    <description>Northern cultural hub hosting pop-up kiosk art and neighborhood events</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Northern cultural hub hosting pop-up kiosk art and neighborhood events</itunes:summary>
+    <item>
+      <title>The Portugal Chronicle Podcast — Uncover: a festival dedicated to the power of image—and (hopefully) here to stay</title>
+      <guid isPermaLink="false">podatlas:braga-portugal:portug-f9ff94951d</guid>
+      <link>https://podatlas.app/city/braga-portugal</link>
+      <pubDate>Wed, 26 Mar 2025 00:00:00 +0000</pubDate>
+      <description>The Portugal Chronicle Podcast: Discover the thriving cultural scene of Guimarães and nearby Braga, highlighting how these northern Portuguese cities host boundary-pushing festivals like Gerador's Uncover and the Westway Lab music residency. Travelers and arts fans learn about Guimarães's proactive creative community and Braga's grassroots initiatives bringing exhibitions into abandoned street kiosks and rural parishes.
+
+Mentioned:
+• [10:10] Candoso (place)</description>
+      <itunes:author>The Portugal Chronicle Podcast</itunes:author>
+      <itunes:duration>937</itunes:duration>
+      <itunes:summary>Discover the thriving cultural scene of Guimarães and nearby Braga, highlighting how these northern Portuguese cities host boundary-pushing festivals like Gerador's Uncover and the Westway Lab music residency. Travelers and arts fans learn about Guimarães's proactive creative community and Braga's grassroots initiatives bringing exhibitions into abandoned street kiosks and rural parishes.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/2461673/episodes/16865360-uncover-a-festival-dedicated-to-the-power-of-image-and-hopefully-here-to-stay.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

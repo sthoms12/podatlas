@@ -1,0 +1,25 @@
+{
+  "id": "san-miguel-tenochtitlan-mexico",
+  "name": "San Miguel Tenochtitlán",
+  "country": "Mexico",
+  "lat": 19.7603,
+  "lon": -99.9225,
+  "primaryCategory": "History",
+  "tagline": "Ancient Aztec capital and dominant city-state of the Triple Alliance",
+  "episodes": [
+    {
+      "id": "mexica-2dfb9bfe8f",
+      "show": "Mexica: A History Podcast",
+      "title": "Rulers of Tenochtitlan - Empire of the Sun",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1910364/episodes/17764549-rulers-of-tenochtitlan-empire-of-the-sun.mp3",
+      "durationSec": 1172,
+      "publishedAt": "2025-08-31",
+      "summary": "History fans learn about the traditional rulers (tlatoque) of Tenochtitlan, from Acamapichtli to Cuauhtémoc, and how leaders like Tizoc, Ahuitzotl, and Moctezuma Xocoyotzin expanded the city-state's empire from the Pacific Coast to the Gulf of Mexico before the arrival of Spanish ships.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": []
+}

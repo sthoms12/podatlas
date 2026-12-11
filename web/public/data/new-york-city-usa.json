@@ -231,6 +231,24 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "fromme-4d37d73348",
+      "show": "The Frommer's Travel Show",
+      "title": "The Bizarre & The Brilliant: New York City Vacations Today",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/b6c087d4-b239-4c16-bc79-8083d545183b.mp3",
+      "durationSec": 2287,
+      "publishedAt": "2026-12-10",
+      "summary": "Host Pauline Frommer and guest Jason Cochran cover modern New York City travel trends, including dining reservation strategies, how to find affordable lodging, brand-new attractions alongside ones to skip, and the current Broadway season.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Broadway"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -630,6 +648,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Broadway",
+      "type": "Landmark",
+      "note": "Noted for enjoying a star-studded theater season.",
+      "episodeId": "fromme-4d37d73348",
+      "timestampSec": 0,
+      "show": "The Frommer's Travel Show",
+      "lat": 40.83682,
+      "lon": -73.94274,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Frommer's Travel Show"
       ],
       "isUnesco": false,
       "unescoId": null,

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: San Miguel Tenochtitlán, Mexico Podcast Playlist</title>
+    <link>https://podatlas.app/city/san-miguel-tenochtitlan-mexico</link>
+    <atom:link href="https://podatlas.app/feeds/san-miguel-tenochtitlan-mexico.xml" rel="self" type="application/rss+xml" />
+    <description>Ancient Aztec capital and dominant city-state of the Triple Alliance</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Ancient Aztec capital and dominant city-state of the Triple Alliance</itunes:summary>
+    <item>
+      <title>Mexica: A History Podcast — Rulers of Tenochtitlan - Empire of the Sun</title>
+      <guid isPermaLink="false">podatlas:san-miguel-tenochtitlan-mexico:mexica-2dfb9bfe8f</guid>
+      <link>https://podatlas.app/city/san-miguel-tenochtitlan-mexico</link>
+      <pubDate>Sun, 31 Aug 2025 00:00:00 +0000</pubDate>
+      <description>Mexica: A History Podcast: History fans learn about the traditional rulers (tlatoque) of Tenochtitlan, from Acamapichtli to Cuauhtémoc, and how leaders like Tizoc, Ahuitzotl, and Moctezuma Xocoyotzin expanded the city-state's empire from the Pacific Coast to the Gulf of Mexico before the arrival of Spanish ships.</description>
+      <itunes:author>Mexica: A History Podcast</itunes:author>
+      <itunes:duration>1172</itunes:duration>
+      <itunes:summary>History fans learn about the traditional rulers (tlatoque) of Tenochtitlan, from Acamapichtli to Cuauhtémoc, and how leaders like Tizoc, Ahuitzotl, and Moctezuma Xocoyotzin expanded the city-state's empire from the Pacific Coast to the Gulf of Mexico before the arrival of Spanish ships.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1910364/episodes/17764549-rulers-of-tenochtitlan-empire-of-the-sun.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

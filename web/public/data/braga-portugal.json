@@ -1,0 +1,52 @@
+{
+  "id": "braga-portugal",
+  "name": "Braga",
+  "country": "Portugal",
+  "lat": 41.5514,
+  "lon": -8.4231,
+  "primaryCategory": "History",
+  "tagline": "Northern cultural hub hosting pop-up kiosk art and neighborhood events",
+  "episodes": [
+    {
+      "id": "portug-f9ff94951d",
+      "show": "The Portugal Chronicle Podcast",
+      "title": "Uncover: a festival dedicated to the power of image—and (hopefully) here to stay",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/2461673/episodes/16865360-uncover-a-festival-dedicated-to-the-power-of-image-and-hopefully-here-to-stay.mp3",
+      "durationSec": 937,
+      "publishedAt": "2025-03-26",
+      "summary": "Discover the thriving cultural scene of Guimarães and nearby Braga, highlighting how these northern Portuguese cities host boundary-pushing festivals like Gerador's Uncover and the Westway Lab music residency. Travelers and arts fans learn about Guimarães's proactive creative community and Braga's grassroots initiatives bringing exhibitions into abandoned street kiosks and rural parishes.",
+      "mentions": [
+        {
+          "sec": 610,
+          "type": "place",
+          "label": "Candoso"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Candoso",
+      "type": "Landmark",
+      "note": "Parish in Guimarães where artists gather for the week-long Westway Lab music residency.",
+      "episodeId": "portug-f9ff94951d",
+      "timestampSec": 610,
+      "show": "The Portugal Chronicle Podcast",
+      "lat": 41.42613,
+      "lon": -8.33533,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Portugal Chronicle Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

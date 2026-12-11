@@ -1,0 +1,25 @@
+{
+  "id": "cognac-france",
+  "name": "Cognac",
+  "country": "France",
+  "lat": 45.6958,
+  "lon": -0.3287,
+  "primaryCategory": "Travel",
+  "tagline": "Centuries-old home of cognac production",
+  "episodes": [
+    {
+      "id": "amateu-79d610d0df",
+      "show": "Amateur Traveler",
+      "title": "B#001 - Travel to Normandy and Nouvelle-Aquitaine, France: Bordeaux, Dordogne, Cognac",
+      "category": "Travel",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/pscrb.fm/rss/p/mgln.ai/e/485/traffic.megaphone.fm/GLSS2727977517.mp3",
+      "durationSec": 3665,
+      "publishedAt": "2026-10-14",
+      "summary": "Chris Christensen recounts two half-week itineraries through Normandy and Nouvelle-Aquitaine, highlighting William the Conqueror, the Allied invasion, prehistoric cave paintings, Bordeaux's wine culture, and cognac production.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": []
+}

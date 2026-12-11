@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Bordeaux, France Podcast Playlist</title>
+    <link>https://podatlas.app/city/bordeaux-france</link>
+    <atom:link href="https://podatlas.app/feeds/bordeaux-france.xml" rel="self" type="application/rss+xml" />
+    <description>Renowned wine culture in Nouvelle-Aquitaine</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Renowned wine culture in Nouvelle-Aquitaine</itunes:summary>
+    <item>
+      <title>Amateur Traveler — B#001 - Travel to Normandy and Nouvelle-Aquitaine, France: Bordeaux, Dordogne, Cognac</title>
+      <guid isPermaLink="false">podatlas:bordeaux-france:amateu-79d610d0df</guid>
+      <link>https://podatlas.app/city/bordeaux-france</link>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Amateur Traveler: Chris Christensen recounts two half-week itineraries through Normandy and Nouvelle-Aquitaine, highlighting William the Conqueror, the Allied invasion, prehistoric cave paintings, Bordeaux's wine culture, and cognac production.</description>
+      <itunes:author>Amateur Traveler</itunes:author>
+      <itunes:duration>3665</itunes:duration>
+      <itunes:summary>Chris Christensen recounts two half-week itineraries through Normandy and Nouvelle-Aquitaine, highlighting William the Conqueror, the Allied invasion, prehistoric cave paintings, Bordeaux's wine culture, and cognac production.</itunes:summary>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/pscrb.fm/rss/p/mgln.ai/e/485/traffic.megaphone.fm/GLSS2727977517.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

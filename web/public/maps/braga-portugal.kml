@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Braga, Portugal</name>
+    <description>Northern cultural hub hosting pop-up kiosk art and neighborhood events</description>
+    <Placemark>
+      <name>Candoso</name>
+      <description>[Landmark] Parish in Guimarães where artists gather for the week-long Westway Lab music residency. (The Portugal Chronicle Podcast @ 10:10)</description>
+      <Point>
+        <coordinates>-8.33533,41.42613,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -196,6 +196,60 @@
   },
   {
     "kind": "City",
+    "title": "Bogotá, Colombia",
+    "subtitle": "1 episodes · 4 books · 1 places",
+    "cityId": "bogota-colombia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "643: Exploring the Stories of Bogotá's British Cemetery",
+    "subtitle": "Colombia Calling · Bogotá",
+    "cityId": "bogota-colombia",
+    "tab": "episodes",
+    "episodeId": "colomb-1c17633ce8"
+  },
+  {
+    "kind": "Book",
+    "title": "The British Cemetery at Aleppo",
+    "subtitle": "Stephen Gaselee · Bogotá",
+    "cityId": "bogota-colombia",
+    "tab": "books",
+    "episodeId": "colomb-1c17633ce8",
+    "timestampSec": 3359
+  },
+  {
+    "kind": "Book",
+    "title": "Dick's Kiss",
+    "subtitle": "Set in Bogotá · Fernando Molano Vargas",
+    "cityId": "bogota-colombia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Pan Samochodzik i człowiek z UFO",
+    "subtitle": "Set in Bogotá · Zbigniew Nienacki",
+    "cityId": "bogota-colombia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Satan",
+    "subtitle": "Set in Bogotá · Mario Mendoza",
+    "cityId": "bogota-colombia",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "British Cemetery",
+    "subtitle": "Bogotá · A serene, historic resting place in Bogotá marked by a yellow ga",
+    "cityId": "bogota-colombia",
+    "tab": "places",
+    "episodeId": "colomb-1c17633ce8",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
     "title": "Cairo, Egypt",
     "subtitle": "1 episodes · 5 books · 8 places",
     "cityId": "cairo-egypt",
@@ -478,6 +532,48 @@
     "tab": "places",
     "episodeId": "curiou-5644113906",
     "timestampSec": 727
+  },
+  {
+    "kind": "City",
+    "title": "Chichibu, Japan",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "chichibu-japan",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Japanese Pilgrimage You Should Add to Your BUCKET LIST!",
+    "subtitle": "Japan Station · Chichibu",
+    "cityId": "chichibu-japan",
+    "tab": "episodes",
+    "episodeId": "japan--cd86f8c75a"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chichibu 34 Kannon Sanctuary",
+    "subtitle": "Chichibu · A 34-temple Buddhist pilgrimage circuit in Chichibu highlighted ",
+    "cityId": "chichibu-japan",
+    "tab": "places",
+    "episodeId": "japan--cd86f8c75a",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Gear",
+    "title": "Nōkyō (Pilgrimage Stampbook)",
+    "subtitle": "Chichibu · Traditional stampbook used to collect temple stamps along the 34",
+    "cityId": "chichibu-japan",
+    "tab": "places",
+    "episodeId": "japan--cd86f8c75a",
+    "timestampSec": 1043
+  },
+  {
+    "kind": "Landmark",
+    "title": "Seibu Chichibu Station",
+    "subtitle": "Chichibu · Main railway access point discussed for reaching the Chichibu pi",
+    "cityId": "chichibu-japan",
+    "tab": "places",
+    "episodeId": "japan--cd86f8c75a",
+    "timestampSec": 703
   },
   {
     "kind": "City",
@@ -1569,6 +1665,65 @@
   },
   {
     "kind": "City",
+    "title": "Lagos, Nigeria",
+    "subtitle": "1 episodes · 5 books · 1 places",
+    "cityId": "lagos-nigeria",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Building community-driven WASH solutions in Lagos",
+    "subtitle": "African Cities · Lagos",
+    "cityId": "lagos-nigeria",
+    "tab": "episodes",
+    "episodeId": "africa-e55b08c638"
+  },
+  {
+    "kind": "Book",
+    "title": "The Beatification of the Area Boy",
+    "subtitle": "Set in Lagos · Wole Soyinka",
+    "cityId": "lagos-nigeria",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Parlour Wife",
+    "subtitle": "Set in Lagos · Unknown Author",
+    "cityId": "lagos-nigeria",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Poet Of Witness",
+    "subtitle": "Set in Lagos · John Chizoba Vincent",
+    "cityId": "lagos-nigeria",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Tiny Things Are Heavier",
+    "subtitle": "Set in Lagos · Esther Ifesinachi Okonkwo",
+    "cityId": "lagos-nigeria",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Yoruba Girl Dancing",
+    "subtitle": "Set in Lagos · Simi Bedford",
+    "cityId": "lagos-nigeria",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Okerube",
+    "subtitle": "Lagos · An informal settlement in Lagos highlighted for its community-dr",
+    "cityId": "lagos-nigeria",
+    "tab": "places",
+    "episodeId": "africa-e55b08c638",
+    "timestampSec": 92
+  },
+  {
+    "kind": "City",
     "title": "Las Vegas, USA",
     "subtitle": "1 episodes · 6 books · 6 places",
     "cityId": "las-vegas-usa",
@@ -2188,7 +2343,7 @@
   {
     "kind": "City",
     "title": "Melbourne, Australia",
-    "subtitle": "1 episodes · 3 books · 11 places",
+    "subtitle": "2 episodes · 3 books · 13 places",
     "cityId": "melbourne-australia",
     "tab": "episodes"
   },
@@ -2199,6 +2354,14 @@
     "cityId": "melbourne-australia",
     "tab": "episodes",
     "episodeId": "look-h-9d6f055dcf"
+  },
+  {
+    "kind": "Episode",
+    "title": "Melbourne's ghost signs: Stories of entrepreneurs and automobiles",
+    "subtitle": "Look History in the Eye, Melbourne · Melbourne",
+    "cityId": "melbourne-australia",
+    "tab": "episodes",
+    "episodeId": "look-h-f07c9090d9"
   },
   {
     "kind": "Book",
@@ -2220,6 +2383,15 @@
     "subtitle": "Set in Melbourne · Louis Nowra",
     "cityId": "melbourne-australia",
     "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Maison Marnay Brandy sign",
+    "subtitle": "Melbourne · Highlighted as an enchanting historic ghost sign spot in Melbour",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-f07c9090d9",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -2274,6 +2446,15 @@
     "tab": "places",
     "episodeId": "look-h-9d6f055dcf",
     "timestampSec": 856
+  },
+  {
+    "kind": "Landmark",
+    "title": "North Melbourne",
+    "subtitle": "Melbourne · Neighborhood explored for the vibrant history embedded in its hi",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-f07c9090d9",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -2421,6 +2602,123 @@
     "tab": "places",
     "episodeId": "mx-2",
     "timestampSec": 1020
+  },
+  {
+    "kind": "City",
+    "title": "Milwaukee, USA",
+    "subtitle": "1 episodes · 3 books · 9 places",
+    "cityId": "milwaukee-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "First Trip to Milwaukee",
+    "subtitle": "Out Of Office: A Travel Podcast · Milwaukee",
+    "cityId": "milwaukee-usa",
+    "tab": "episodes",
+    "episodeId": "out-of-ab8bef1758"
+  },
+  {
+    "kind": "Book",
+    "title": "Shadow Ticket",
+    "subtitle": "Set in Milwaukee · Thomas Pynchon",
+    "cityId": "milwaukee-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "That '70s Pilot",
+    "subtitle": "Set in Milwaukee · Unknown Author",
+    "cityId": "milwaukee-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Process Is a Process All Its Own",
+    "subtitle": "Set in Milwaukee · Peter Straub",
+    "cityId": "milwaukee-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Basilica of St Josephat",
+    "subtitle": "Milwaukee · Notable Catholic basilica in Milwaukee.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 1111
+  },
+  {
+    "kind": "Food",
+    "title": "Bavarian Bierhaus",
+    "subtitle": "Milwaukee · Bavarian restaurant and beer hall visited or discussed.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 703
+  },
+  {
+    "kind": "Landmark",
+    "title": "Frank Lloyd Wright Houses on Burnham Block",
+    "subtitle": "Milwaukee · Historic residential architecture along the Frank Lloyd Wright T",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 1674
+  },
+  {
+    "kind": "Landmark",
+    "title": "Joan of Arc Chapel",
+    "subtitle": "Milwaukee · Historic chapel located at Marquette University.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 1212
+  },
+  {
+    "kind": "Landmark",
+    "title": "Milwaukee Museum of Art",
+    "subtitle": "Milwaukee · Art museum noted alongside its Burke Brise Soleil feature.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 1922
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mitchell Park Domes",
+    "subtitle": "Milwaukee · Conservatory domes in Milwaukee County Parks.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 1497
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pabst Mansion",
+    "subtitle": "Milwaukee · Historic mansion discussed during the Milwaukee trip.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 612
+  },
+  {
+    "kind": "Food",
+    "title": "Sprecher Beer & Soda tour",
+    "subtitle": "Milwaukee · Brewery tour featuring craft beer and soda.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 817
+  },
+  {
+    "kind": "Landmark",
+    "title": "Theodore Roosevelt shooting site",
+    "subtitle": "Milwaukee · Historic site in Milwaukee where Theodore Roosevelt was shot.",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "out-of-ab8bef1758",
+    "timestampSec": 2060
   },
   {
     "kind": "City",
@@ -2580,7 +2878,7 @@
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "5 episodes · 5 books · 31 places",
+    "subtitle": "6 episodes · 5 books · 32 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -2623,6 +2921,14 @@
     "cityId": "new-york-city-usa",
     "tab": "episodes",
     "episodeId": "the-bo-758062ae94"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Bizarre & The Brilliant: New York City Vacations Today",
+    "subtitle": "The Frommer's Travel Show · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "fromme-4d37d73348"
   },
   {
     "kind": "Book",
@@ -2802,6 +3108,15 @@
     "tab": "places",
     "episodeId": "the-bo-829d6af9c3",
     "timestampSec": 1076
+  },
+  {
+    "kind": "Landmark",
+    "title": "Broadway",
+    "subtitle": "New York City · Noted for enjoying a star-studded theater season.",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "fromme-4d37d73348",
+    "timestampSec": 0
   },
   {
     "kind": "Food",
@@ -3314,6 +3629,236 @@
     "tab": "places",
     "episodeId": "the-fr-26e50b658e",
     "timestampSec": 1394
+  },
+  {
+    "kind": "City",
+    "title": "Prague, Czechia",
+    "subtitle": "1 episodes · 6 books · 19 places",
+    "cityId": "prague-czechia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Taste of Prague Podcast, Ep. 121, o nových michelinských hvězdách a o našem výletu do Číny",
+    "subtitle": "Taste of Prague Podcast · Prague",
+    "cityId": "prague-czechia",
+    "tab": "episodes",
+    "episodeId": "taste--7bea60c527"
+  },
+  {
+    "kind": "Book",
+    "title": "Making China Modern",
+    "subtitle": "Klaus Mühlhahn · Prague",
+    "cityId": "prague-czechia",
+    "tab": "books",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 1597
+  },
+  {
+    "kind": "Book",
+    "title": "The Golem",
+    "subtitle": "Set in Prague · Gustav Meyrink",
+    "cityId": "prague-czechia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Good Soldier Švejk",
+    "subtitle": "Set in Prague · Jaroslav Hašek",
+    "cityId": "prague-czechia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Makropulos Affair",
+    "subtitle": "Set in Prague · Karel Čapek",
+    "cityId": "prague-czechia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Secret of Secrets",
+    "subtitle": "Set in Prague · Dan Brown",
+    "cityId": "prague-czechia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Tragedy of Man",
+    "subtitle": "Set in Prague · Imre Madách",
+    "cityId": "prague-czechia",
+    "tab": "books"
+  },
+  {
+    "kind": "Gear",
+    "title": "Alipay, WeChat, and Amap",
+    "subtitle": "Prague · Essential travel apps to set up before visiting China for cashle",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 3785
+  },
+  {
+    "kind": "Food",
+    "title": "Biskup",
+    "subtitle": "Prague · Simple, open-kitchen Prague spot the hosts visit often; surprise",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 655
+  },
+  {
+    "kind": "Food",
+    "title": "Flavor Museum",
+    "subtitle": "Prague · Specialty coffee shop in China that served filter coffee with a ",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 4605
+  },
+  {
+    "kind": "Food",
+    "title": "Phởsťo (Fosto)",
+    "subtitle": "Prague · Kiosk-order pho spot by the Taro brothers that earned a Bib Gour",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 507
+  },
+  {
+    "kind": "Food",
+    "title": "Reason",
+    "subtitle": "Prague · Newly Michelin-starred Prague restaurant with a young team; the ",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 367
+  },
+  {
+    "kind": "Food",
+    "title": "Salabka",
+    "subtitle": "Prague · Awarded a Michelin star; uses local ingredients and offers touri",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 245
+  },
+  {
+    "kind": "Food",
+    "title": "Sklo",
+    "subtitle": "Prague · Young Prague restaurant awarded a Bib Gourmand; hosts praised it",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 582
+  },
+  {
+    "kind": "Food",
+    "title": "Taro",
+    "subtitle": "Prague · One of the hosts' favorite Prague restaurants; earned a new Mich",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 125
+  },
+  {
+    "kind": "Gear",
+    "title": "Trip.com eSIM (Singapore/Hong Kong routed)",
+    "subtitle": "Prague · Recommended mobile data setup for China because routing through ",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 4216
+  },
+  {
+    "kind": "Food",
+    "title": "Zlatá Praha",
+    "subtitle": "Prague · Classic fine-dining Prague restaurant that earned a well-deserve",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 345
+  },
+  {
+    "kind": "Food",
+    "title": "Štangl",
+    "subtitle": "Prague · Recommended Prague restaurant where the host prefers spending mo",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 451
+  },
+  {
+    "kind": "Landmark",
+    "title": "Beijing Hutongs",
+    "subtitle": "Prague · Traditional alley neighborhoods visited in Beijing for cafes; no",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 2685
+  },
+  {
+    "kind": "Food",
+    "title": "Dian",
+    "subtitle": "Prague · Prague restaurant by the Taro team that earned inclusion in the ",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 239
+  },
+  {
+    "kind": "Food",
+    "title": "El Camino",
+    "subtitle": "Prague · Prague restaurant included in the new Czech Michelin Guide.",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 795
+  },
+  {
+    "kind": "Landmark",
+    "title": "Great Wall of China",
+    "subtitle": "Prague · Visited via cable car; noted that surveillance cameras are prese",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 2990
+  },
+  {
+    "kind": "Food",
+    "title": "Papilio",
+    "subtitle": "Prague · Mentioned in passing as another fine-dining spot whose interior ",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 440
+  },
+  {
+    "kind": "Food",
+    "title": "Perk",
+    "subtitle": "Prague · Lost its Bib Gourmand after moving up into a higher price bracke",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 819
+  },
+  {
+    "kind": "Food",
+    "title": "Sugo Pasta Bar",
+    "subtitle": "Prague · Casual, wear-jeans-friendly Prague pasta bar that unexpectedly w",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 716
+  },
+  {
+    "kind": "Food",
+    "title": "Výčep",
+    "subtitle": "Prague · Noted as a sad omission after losing its Bib Gourmand in the lat",
+    "cityId": "prague-czechia",
+    "tab": "places",
+    "episodeId": "taste--7bea60c527",
+    "timestampSec": 814
   },
   {
     "kind": "City",
@@ -4681,504 +5226,130 @@
   },
   {
     "kind": "City",
-    "title": "Lagos, Nigeria",
-    "subtitle": "1 episodes · 5 books · 1 places",
-    "cityId": "lagos-nigeria",
+    "title": "Bordeaux, France",
+    "subtitle": "1 episodes · 5 books · 0 places",
+    "cityId": "bordeaux-france",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Building community-driven WASH solutions in Lagos",
-    "subtitle": "African Cities · Lagos",
-    "cityId": "lagos-nigeria",
+    "title": "B#001 - Travel to Normandy and Nouvelle-Aquitaine, France: Bordeaux, Dordogne, Cognac",
+    "subtitle": "Amateur Traveler · Bordeaux",
+    "cityId": "bordeaux-france",
     "tab": "episodes",
-    "episodeId": "africa-e55b08c638"
+    "episodeId": "amateu-79d610d0df"
   },
   {
     "kind": "Book",
-    "title": "The Beatification of the Area Boy",
-    "subtitle": "Set in Lagos · Wole Soyinka",
-    "cityId": "lagos-nigeria",
+    "title": "La nouvelle Clarice",
+    "subtitle": "Set in Bordeaux · Jeanne Marie Leprince de Beaumont",
+    "cityId": "bordeaux-france",
     "tab": "books"
   },
   {
     "kind": "Book",
-    "title": "The Parlour Wife",
-    "subtitle": "Set in Lagos · Unknown Author",
-    "cityId": "lagos-nigeria",
+    "title": "Lettres de madame de G***",
+    "subtitle": "Set in Bordeaux · Unknown Author",
+    "cityId": "bordeaux-france",
     "tab": "books"
   },
   {
     "kind": "Book",
-    "title": "The Poet Of Witness",
-    "subtitle": "Set in Lagos · John Chizoba Vincent",
-    "cityId": "lagos-nigeria",
+    "title": "Mémoires d'un touriste",
+    "subtitle": "Set in Bordeaux · Stendhal",
+    "cityId": "bordeaux-france",
     "tab": "books"
   },
   {
     "kind": "Book",
-    "title": "The Tiny Things Are Heavier",
-    "subtitle": "Set in Lagos · Esther Ifesinachi Okonkwo",
-    "cityId": "lagos-nigeria",
+    "title": "Mémoires de monsieur de Berval",
+    "subtitle": "Set in Bordeaux · Jean-Philippe Fyot de La Marche",
+    "cityId": "bordeaux-france",
     "tab": "books"
   },
   {
     "kind": "Book",
-    "title": "Yoruba Girl Dancing",
-    "subtitle": "Set in Lagos · Simi Bedford",
-    "cityId": "lagos-nigeria",
+    "title": "Sans Famille",
+    "subtitle": "Set in Bordeaux · Hector Malot",
+    "cityId": "bordeaux-france",
     "tab": "books"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Okerube",
-    "subtitle": "Lagos · An informal settlement in Lagos highlighted for its community-dr",
-    "cityId": "lagos-nigeria",
-    "tab": "places",
-    "episodeId": "africa-e55b08c638",
-    "timestampSec": 92
   },
   {
     "kind": "City",
-    "title": "Bogotá, Colombia",
-    "subtitle": "1 episodes · 4 books · 1 places",
-    "cityId": "bogota-colombia",
+    "title": "Cognac, France",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "cognac-france",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "643: Exploring the Stories of Bogotá's British Cemetery",
-    "subtitle": "Colombia Calling · Bogotá",
-    "cityId": "bogota-colombia",
+    "title": "B#001 - Travel to Normandy and Nouvelle-Aquitaine, France: Bordeaux, Dordogne, Cognac",
+    "subtitle": "Amateur Traveler · Cognac",
+    "cityId": "cognac-france",
     "tab": "episodes",
-    "episodeId": "colomb-1c17633ce8"
-  },
-  {
-    "kind": "Book",
-    "title": "The British Cemetery at Aleppo",
-    "subtitle": "Stephen Gaselee · Bogotá",
-    "cityId": "bogota-colombia",
-    "tab": "books",
-    "episodeId": "colomb-1c17633ce8",
-    "timestampSec": 3359
-  },
-  {
-    "kind": "Book",
-    "title": "Dick's Kiss",
-    "subtitle": "Set in Bogotá · Fernando Molano Vargas",
-    "cityId": "bogota-colombia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Pan Samochodzik i człowiek z UFO",
-    "subtitle": "Set in Bogotá · Zbigniew Nienacki",
-    "cityId": "bogota-colombia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Satan",
-    "subtitle": "Set in Bogotá · Mario Mendoza",
-    "cityId": "bogota-colombia",
-    "tab": "books"
-  },
-  {
-    "kind": "Landmark",
-    "title": "British Cemetery",
-    "subtitle": "Bogotá · A serene, historic resting place in Bogotá marked by a yellow ga",
-    "cityId": "bogota-colombia",
-    "tab": "places",
-    "episodeId": "colomb-1c17633ce8",
-    "timestampSec": 0
+    "episodeId": "amateu-79d610d0df"
   },
   {
     "kind": "City",
-    "title": "Chichibu, Japan",
-    "subtitle": "1 episodes · 0 books · 3 places",
-    "cityId": "chichibu-japan",
+    "title": "San Miguel Tenochtitlán, Mexico",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "san-miguel-tenochtitlan-mexico",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "The Japanese Pilgrimage You Should Add to Your BUCKET LIST!",
-    "subtitle": "Japan Station · Chichibu",
-    "cityId": "chichibu-japan",
+    "title": "Rulers of Tenochtitlan - Empire of the Sun",
+    "subtitle": "Mexica: A History Podcast · San Miguel Tenochtitlán",
+    "cityId": "san-miguel-tenochtitlan-mexico",
     "tab": "episodes",
-    "episodeId": "japan--cd86f8c75a"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Chichibu 34 Kannon Sanctuary",
-    "subtitle": "Chichibu · A 34-temple Buddhist pilgrimage circuit in Chichibu highlighted ",
-    "cityId": "chichibu-japan",
-    "tab": "places",
-    "episodeId": "japan--cd86f8c75a",
-    "timestampSec": 0
-  },
-  {
-    "kind": "Gear",
-    "title": "Nōkyō (Pilgrimage Stampbook)",
-    "subtitle": "Chichibu · Traditional stampbook used to collect temple stamps along the 34",
-    "cityId": "chichibu-japan",
-    "tab": "places",
-    "episodeId": "japan--cd86f8c75a",
-    "timestampSec": 1043
-  },
-  {
-    "kind": "Landmark",
-    "title": "Seibu Chichibu Station",
-    "subtitle": "Chichibu · Main railway access point discussed for reaching the Chichibu pi",
-    "cityId": "chichibu-japan",
-    "tab": "places",
-    "episodeId": "japan--cd86f8c75a",
-    "timestampSec": 703
+    "episodeId": "mexica-2dfb9bfe8f"
   },
   {
     "kind": "City",
-    "title": "Milwaukee, USA",
-    "subtitle": "1 episodes · 3 books · 9 places",
-    "cityId": "milwaukee-usa",
+    "title": "Guimarães, Portugal",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "guimaraes-portugal",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "First Trip to Milwaukee",
-    "subtitle": "Out Of Office: A Travel Podcast · Milwaukee",
-    "cityId": "milwaukee-usa",
+    "title": "Uncover: a festival dedicated to the power of image—and (hopefully) here to stay",
+    "subtitle": "The Portugal Chronicle Podcast · Guimarães",
+    "cityId": "guimaraes-portugal",
     "tab": "episodes",
-    "episodeId": "out-of-ab8bef1758"
-  },
-  {
-    "kind": "Book",
-    "title": "Shadow Ticket",
-    "subtitle": "Set in Milwaukee · Thomas Pynchon",
-    "cityId": "milwaukee-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "That '70s Pilot",
-    "subtitle": "Set in Milwaukee · Unknown Author",
-    "cityId": "milwaukee-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Process Is a Process All Its Own",
-    "subtitle": "Set in Milwaukee · Peter Straub",
-    "cityId": "milwaukee-usa",
-    "tab": "books"
+    "episodeId": "portug-f9ff94951d"
   },
   {
     "kind": "Landmark",
-    "title": "Basilica of St Josephat",
-    "subtitle": "Milwaukee · Notable Catholic basilica in Milwaukee.",
-    "cityId": "milwaukee-usa",
+    "title": "Candoso",
+    "subtitle": "Guimarães · Parish in Guimarães where artists gather for the week-long Westw",
+    "cityId": "guimaraes-portugal",
     "tab": "places",
-    "episodeId": "out-of-ab8bef1758",
-    "timestampSec": 1111
-  },
-  {
-    "kind": "Food",
-    "title": "Bavarian Bierhaus",
-    "subtitle": "Milwaukee · Bavarian restaurant and beer hall visited or discussed.",
-    "cityId": "milwaukee-usa",
-    "tab": "places",
-    "episodeId": "out-of-ab8bef1758",
-    "timestampSec": 703
-  },
-  {
-    "kind": "Landmark",
-    "title": "Frank Lloyd Wright Houses on Burnham Block",
-    "subtitle": "Milwaukee · Historic residential architecture along the Frank Lloyd Wright T",
-    "cityId": "milwaukee-usa",
-    "tab": "places",
-    "episodeId": "out-of-ab8bef1758",
-    "timestampSec": 1674
-  },
-  {
-    "kind": "Landmark",
-    "title": "Joan of Arc Chapel",
-    "subtitle": "Milwaukee · Historic chapel located at Marquette University.",
-    "cityId": "milwaukee-usa",
-    "tab": "places",
-    "episodeId": "out-of-ab8bef1758",
-    "timestampSec": 1212
-  },
-  {
-    "kind": "Landmark",
-    "title": "Milwaukee Museum of Art",
-    "subtitle": "Milwaukee · Art museum noted alongside its Burke Brise Soleil feature.",
-    "cityId": "milwaukee-usa",
-    "tab": "places",
-    "episodeId": "out-of-ab8bef1758",
-    "timestampSec": 1922
-  },
-  {
-    "kind": "Landmark",
-    "title": "Mitchell Park Domes",
-    "subtitle": "Milwaukee · Conservatory domes in Milwaukee County Parks.",
-    "cityId": "milwaukee-usa",
-    "tab": "places",
-    "episodeId": "out-of-ab8bef1758",
-    "timestampSec": 1497
-  },
-  {
-    "kind": "Landmark",
-    "title": "Pabst Mansion",
-    "subtitle": "Milwaukee · Historic mansion discussed during the Milwaukee trip.",
-    "cityId": "milwaukee-usa",
-    "tab": "places",
-    "episodeId": "out-of-ab8bef1758",
-    "timestampSec": 612
-  },
-  {
-    "kind": "Food",
-    "title": "Sprecher Beer & Soda tour",
-    "subtitle": "Milwaukee · Brewery tour featuring craft beer and soda.",
-    "cityId": "milwaukee-usa",
-    "tab": "places",
-    "episodeId": "out-of-ab8bef1758",
-    "timestampSec": 817
-  },
-  {
-    "kind": "Landmark",
-    "title": "Theodore Roosevelt shooting site",
-    "subtitle": "Milwaukee · Historic site in Milwaukee where Theodore Roosevelt was shot.",
-    "cityId": "milwaukee-usa",
-    "tab": "places",
-    "episodeId": "out-of-ab8bef1758",
-    "timestampSec": 2060
+    "episodeId": "portug-f9ff94951d",
+    "timestampSec": 610
   },
   {
     "kind": "City",
-    "title": "Prague, Czechia",
-    "subtitle": "1 episodes · 6 books · 19 places",
-    "cityId": "prague-czechia",
+    "title": "Braga, Portugal",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "braga-portugal",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Taste of Prague Podcast, Ep. 121, o nových michelinských hvězdách a o našem výletu do Číny",
-    "subtitle": "Taste of Prague Podcast · Prague",
-    "cityId": "prague-czechia",
+    "title": "Uncover: a festival dedicated to the power of image—and (hopefully) here to stay",
+    "subtitle": "The Portugal Chronicle Podcast · Braga",
+    "cityId": "braga-portugal",
     "tab": "episodes",
-    "episodeId": "taste--7bea60c527"
-  },
-  {
-    "kind": "Book",
-    "title": "Making China Modern",
-    "subtitle": "Klaus Mühlhahn · Prague",
-    "cityId": "prague-czechia",
-    "tab": "books",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 1597
-  },
-  {
-    "kind": "Book",
-    "title": "The Golem",
-    "subtitle": "Set in Prague · Gustav Meyrink",
-    "cityId": "prague-czechia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Good Soldier Švejk",
-    "subtitle": "Set in Prague · Jaroslav Hašek",
-    "cityId": "prague-czechia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Makropulos Affair",
-    "subtitle": "Set in Prague · Karel Čapek",
-    "cityId": "prague-czechia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Secret of Secrets",
-    "subtitle": "Set in Prague · Dan Brown",
-    "cityId": "prague-czechia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Tragedy of Man",
-    "subtitle": "Set in Prague · Imre Madách",
-    "cityId": "prague-czechia",
-    "tab": "books"
-  },
-  {
-    "kind": "Gear",
-    "title": "Alipay, WeChat, and Amap",
-    "subtitle": "Prague · Essential travel apps to set up before visiting China for cashle",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 3785
-  },
-  {
-    "kind": "Food",
-    "title": "Biskup",
-    "subtitle": "Prague · Simple, open-kitchen Prague spot the hosts visit often; surprise",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 655
-  },
-  {
-    "kind": "Food",
-    "title": "Flavor Museum",
-    "subtitle": "Prague · Specialty coffee shop in China that served filter coffee with a ",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 4605
-  },
-  {
-    "kind": "Food",
-    "title": "Phởsťo (Fosto)",
-    "subtitle": "Prague · Kiosk-order pho spot by the Taro brothers that earned a Bib Gour",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 507
-  },
-  {
-    "kind": "Food",
-    "title": "Reason",
-    "subtitle": "Prague · Newly Michelin-starred Prague restaurant with a young team; the ",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 367
-  },
-  {
-    "kind": "Food",
-    "title": "Salabka",
-    "subtitle": "Prague · Awarded a Michelin star; uses local ingredients and offers touri",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 245
-  },
-  {
-    "kind": "Food",
-    "title": "Sklo",
-    "subtitle": "Prague · Young Prague restaurant awarded a Bib Gourmand; hosts praised it",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 582
-  },
-  {
-    "kind": "Food",
-    "title": "Taro",
-    "subtitle": "Prague · One of the hosts' favorite Prague restaurants; earned a new Mich",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 125
-  },
-  {
-    "kind": "Gear",
-    "title": "Trip.com eSIM (Singapore/Hong Kong routed)",
-    "subtitle": "Prague · Recommended mobile data setup for China because routing through ",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 4216
-  },
-  {
-    "kind": "Food",
-    "title": "Zlatá Praha",
-    "subtitle": "Prague · Classic fine-dining Prague restaurant that earned a well-deserve",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 345
-  },
-  {
-    "kind": "Food",
-    "title": "Štangl",
-    "subtitle": "Prague · Recommended Prague restaurant where the host prefers spending mo",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 451
+    "episodeId": "portug-f9ff94951d"
   },
   {
     "kind": "Landmark",
-    "title": "Beijing Hutongs",
-    "subtitle": "Prague · Traditional alley neighborhoods visited in Beijing for cafes; no",
-    "cityId": "prague-czechia",
+    "title": "Candoso",
+    "subtitle": "Braga · Parish in Guimarães where artists gather for the week-long Westw",
+    "cityId": "braga-portugal",
     "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 2685
-  },
-  {
-    "kind": "Food",
-    "title": "Dian",
-    "subtitle": "Prague · Prague restaurant by the Taro team that earned inclusion in the ",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 239
-  },
-  {
-    "kind": "Food",
-    "title": "El Camino",
-    "subtitle": "Prague · Prague restaurant included in the new Czech Michelin Guide.",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 795
-  },
-  {
-    "kind": "Landmark",
-    "title": "Great Wall of China",
-    "subtitle": "Prague · Visited via cable car; noted that surveillance cameras are prese",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 2990
-  },
-  {
-    "kind": "Food",
-    "title": "Papilio",
-    "subtitle": "Prague · Mentioned in passing as another fine-dining spot whose interior ",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 440
-  },
-  {
-    "kind": "Food",
-    "title": "Perk",
-    "subtitle": "Prague · Lost its Bib Gourmand after moving up into a higher price bracke",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 819
-  },
-  {
-    "kind": "Food",
-    "title": "Sugo Pasta Bar",
-    "subtitle": "Prague · Casual, wear-jeans-friendly Prague pasta bar that unexpectedly w",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 716
-  },
-  {
-    "kind": "Food",
-    "title": "Výčep",
-    "subtitle": "Prague · Noted as a sad omission after losing its Bib Gourmand in the lat",
-    "cityId": "prague-czechia",
-    "tab": "places",
-    "episodeId": "taste--7bea60c527",
-    "timestampSec": 814
+    "episodeId": "portug-f9ff94951d",
+    "timestampSec": 610
   }
 ]

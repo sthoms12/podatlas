@@ -18,11 +18,12 @@
         "categories": [
           "History",
           "Culture",
-          "Food"
+          "Food",
+          "Travel"
         ],
-        "episodeCount": 5,
+        "episodeCount": 6,
         "bookCount": 5,
-        "placeCount": 31
+        "placeCount": 32
       }
     },
     {
@@ -216,6 +217,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          144.9633,
+          -37.814
+        ]
+      },
+      "properties": {
+        "id": "melbourne-australia",
+        "name": "Melbourne",
+        "country": "Australia",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 2,
+        "bookCount": 3,
+        "placeCount": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -90.0715,
           29.9511
         ]
@@ -372,6 +395,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.5805,
+          44.8412
+        ]
+      },
+      "properties": {
+        "id": "bordeaux-france",
+        "name": "Bordeaux",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.4231,
+          41.5514
+        ]
+      },
+      "properties": {
+        "id": "braga-portugal",
+        "name": "Braga",
+        "country": "Portugal",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           31.2497,
           30.0626
         ]
@@ -482,6 +549,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.3287,
+          45.6958
+        ]
+      },
+      "properties": {
+        "id": "cognac-france",
+        "name": "Cognac",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.9675,
           -13.5319
         ]
@@ -585,6 +674,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2962,
+          41.4444
+        ]
+      },
+      "properties": {
+        "id": "guimaraes-portugal",
+        "name": "Guimarães",
+        "country": "Portugal",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 1
       }
     },
     {
@@ -834,28 +945,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          144.9633,
-          -37.814
-        ]
-      },
-      "properties": {
-        "id": "melbourne-australia",
-        "name": "Melbourne",
-        "country": "Australia",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 1,
-        "bookCount": 3,
-        "placeCount": 11
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -87.9065,
           43.0389
         ]
@@ -981,6 +1070,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.9225,
+          19.7603
+        ]
+      },
+      "properties": {
+        "id": "san-miguel-tenochtitlan-mexico",
+        "name": "San Miguel Tenochtitlán",
+        "country": "Mexico",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 0
       }
     },
     {

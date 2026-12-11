@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-11",
+    "kind": "data",
+    "title": "Added Bordeaux, France, Cognac, France, San Miguel Tenochtitlán, Mexico +2 more",
+    "summary": "Automated pipeline refresh added 5 new cities, 7 new episodes, 5 books, 5 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Bordeaux, France",
+        "href": "/city/bordeaux-france"
+      },
+      {
+        "label": "Cognac, France",
+        "href": "/city/cognac-france"
+      },
+      {
+        "label": "San Miguel Tenochtitlán, Mexico",
+        "href": "/city/san-miguel-tenochtitlan-mexico"
+      },
+      {
+        "label": "Guimarães, Portugal",
+        "href": "/city/guimaraes-portugal"
+      },
+      {
+        "label": "Braga, Portugal",
+        "href": "/city/braga-portugal"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "kind": "data",
     "title": "Added Lagos, Nigeria, Bogotá, Colombia, Chichibu, Japan +2 more",
