@@ -130,7 +130,7 @@ const jsonLd: Record<string, unknown>[] = [
       </section>
 
       <section class="space-y-2.5">
-        <h2 class="text-xs font-semibold uppercase tracking-wider text-stone-400">
+        <h2 class="text-xs font-semibold uppercase tracking-wider text-stone-500">
           Browse by Country
         </h2>
         <div class="flex flex-wrap gap-1.5">
@@ -141,7 +141,7 @@ const jsonLd: Record<string, unknown>[] = [
                 class="px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-stone-200 text-stone-700 hover:border-stone-900 hover:text-stone-900 transition"
               >
                 {country.name}{' '}
-                <span class="text-stone-400 ml-0.5">{country.books.length}</span>
+                <span class="text-stone-500 ml-0.5">{country.books.length}</span>
               </a>
             ))
           }
@@ -167,7 +167,7 @@ const jsonLd: Record<string, unknown>[] = [
                     )}
                     <div class="min-w-0 flex-1">
                       <div class="flex items-center gap-1.5 flex-wrap mb-1">
-                        <span class="text-[11px] font-mono font-semibold text-stone-400">
+                        <span class="text-[11px] font-mono font-semibold text-stone-500">
                           #{idx + 1}
                         </span>
                         {book.uniqueShowCount >= 2 ? (
@@ -252,7 +252,7 @@ const jsonLd: Record<string, unknown>[] = [
       </section>
 
       <section class="pt-4 border-t border-stone-200 space-y-3">
-        <h2 class="text-xs font-semibold uppercase tracking-wider text-stone-400">
+        <h2 class="text-xs font-semibold uppercase tracking-wider text-stone-500">
           Browse Reading Lists by Podcast Show
         </h2>
         <div class="flex flex-wrap gap-2">
@@ -263,7 +263,7 @@ const jsonLd: Record<string, unknown>[] = [
                 class="px-3 py-1.5 rounded-xl text-xs font-medium bg-white border border-stone-200 text-stone-700 hover:border-stone-900 hover:text-stone-900 transition"
               >
                 {show.name}{' '}
-                <span class="text-stone-400 ml-0.5">({show.episodes.length})</span>
+                <span class="text-stone-500 ml-0.5">({show.episodes.length})</span>
               </a>
             ))
           }
@@ -280,7 +280,7 @@ const jsonLd: Record<string, unknown>[] = [
                 <summary class="flex items-center justify-between gap-3 text-sm font-semibold text-stone-900 cursor-pointer list-none">
                   <span>{faq.question}</span>
                   <span
-                    class="text-stone-400 group-open:rotate-180 transition-transform shrink-0"
+                    class="text-stone-500 group-open:rotate-180 transition-transform shrink-0"
                     aria-hidden="true"
                   >
                     ▾

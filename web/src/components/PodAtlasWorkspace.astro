@@ -192,14 +192,22 @@ const jsonLd: Record<string, unknown>[] = isWelcome
       </button>
     </div>
 
-    <div class="flex-1 flex flex-col md:flex-row min-h-0 overflow-hidden">
+    <div
+      id="podatlas-webgl-banner"
+      role="status"
+      class="hidden md:hidden shrink-0 px-3.5 py-2 bg-amber-50 border-b border-amber-200/80 text-xs text-amber-900"
+    >
+      Your browser can't show the 3D globe. Browse the list instead.
+    </div>
+
+    <main class="flex-1 flex flex-col md:flex-row min-h-0 overflow-hidden">
       <WorldMap
         geoJson={geoJson}
         selectedCityId={isWelcome ? '' : city.id}
         hideOnMobileDefault={true}
       />
       {isWelcome ? <WelcomeDrawer geoJson={geoJson} demoCity={city} /> : <CityDrawer city={city} />}
-    </div>
+    </main>
 
     <AudioPlayer />
   </div>

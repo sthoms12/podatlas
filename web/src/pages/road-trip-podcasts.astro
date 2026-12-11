@@ -128,7 +128,7 @@ const jsonLd: Record<string, unknown>[] = [
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <!-- Duration Picker -->
           <div class="space-y-1.5">
-            <div class="text-[11px] font-semibold uppercase tracking-wider text-stone-400">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-stone-500">
               Drive / Flight Length
             </div>
             <div id="rt-duration-bar" class="flex flex-wrap gap-1.5">
@@ -152,7 +152,7 @@ const jsonLd: Record<string, unknown>[] = [
 
           <!-- Category Filter -->
           <div class="space-y-1.5">
-            <div class="text-[11px] font-semibold uppercase tracking-wider text-stone-400">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-stone-500">
               Vibe / Topic
             </div>
             <div id="rt-category-bar" class="flex flex-wrap gap-1.5">
@@ -229,7 +229,7 @@ const jsonLd: Record<string, unknown>[] = [
               <article class="p-4 rounded-2xl bg-white border border-stone-200/90 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div class="space-y-1.5 min-w-0">
                   <div class="flex items-center gap-2 flex-wrap text-xs">
-                    <span class="font-mono font-semibold text-stone-400">#{idx + 1}</span>
+                    <span class="font-mono font-semibold text-stone-500">#{idx + 1}</span>
                     <a
                       href={`/show/${slugify(episode.show)}`}
                       class="font-semibold text-stone-800 hover:text-sky-700 hover:underline"
@@ -250,7 +250,7 @@ const jsonLd: Record<string, unknown>[] = [
                     >
                       {cityName}, {country}
                     </a>
-                    <span class="font-mono text-stone-400">{formatTime(episode.durationSec)}</span>
+                    <span class="font-mono text-stone-500">{formatTime(episode.durationSec)}</span>
                   </div>
                   <h2 class="text-[15px] font-semibold text-stone-900 leading-snug">
                     {episode.title}
@@ -346,14 +346,14 @@ const jsonLd: Record<string, unknown>[] = [
         article.innerHTML = `
           <div class="space-y-1.5 min-w-0">
             <div class="flex items-center gap-2 flex-wrap text-xs">
-              <span class="font-mono font-semibold text-stone-400">#${idx + 1}</span>
+              <span class="font-mono font-semibold text-stone-500">#${idx + 1}</span>
               <a href="/show/${encodeURIComponent(slugifyClient(episode.show))}" class="rt-show font-semibold text-stone-800 hover:text-sky-700 hover:underline"></a>
               <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stone-100 text-stone-600 text-[11px] font-medium">
                 <span class="w-1.5 h-1.5 rounded-full" style="background-color:${catColor}" aria-hidden="true"></span>
                 <span class="rt-cat"></span>
               </span>
               <a href="/city/${encodeURIComponent(cityId)}" class="rt-city font-medium text-sky-700 hover:underline"></a>
-              <span class="font-mono text-stone-400">${formatTime(episode.durationSec)}</span>
+              <span class="font-mono text-stone-500">${formatTime(episode.durationSec)}</span>
             </div>
             <h2 class="rt-title text-[15px] font-semibold text-stone-900 leading-snug"></h2>
             <p class="rt-summary-text text-[13px] text-stone-600 leading-relaxed"></p>

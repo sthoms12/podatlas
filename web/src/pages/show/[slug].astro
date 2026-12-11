@@ -122,7 +122,7 @@ const jsonLd: Record<string, unknown>[] = [
 
     <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-10">
       <section class="bg-white rounded-3xl border border-stone-200/90 p-6 sm:p-8 shadow-2xs">
-        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-xs text-stone-400 mb-2">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-xs text-stone-500 mb-2">
           <a href="/" class="hover:text-stone-800 transition">PodAtlas</a>
           <span aria-hidden="true">/</span>
           <span class="font-medium text-stone-600">{show.name}</span>
@@ -169,7 +169,7 @@ const jsonLd: Record<string, unknown>[] = [
                 class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white border border-stone-200 hover:border-sky-500 hover:text-sky-700 text-sm font-medium transition"
               >
                 <span>{c.name}</span>
-                <span class="text-xs text-stone-400">{c.country}</span>
+                <span class="text-xs text-stone-500">{c.country}</span>
               </a>
             ))
           }
@@ -251,7 +251,7 @@ const jsonLd: Record<string, unknown>[] = [
                     >
                       Amazon
                     </a>
-                    <span class="ml-auto font-mono text-stone-400">{formatTime(book.timestampSec)}</span>
+                    <span class="ml-auto font-mono text-stone-500">{formatTime(book.timestampSec)}</span>
                   </div>
                 </article>
               ))}
@@ -271,7 +271,7 @@ const jsonLd: Record<string, unknown>[] = [
               {show.placesAndGear.map(({ cityName, place }) => (
                 <div class="p-4 rounded-2xl bg-white border border-stone-200/90 flex flex-col justify-between gap-2">
                   <div>
-                    <div class="text-[10px] font-semibold uppercase tracking-wider text-stone-400">
+                    <div class="text-[10px] font-semibold uppercase tracking-wider text-stone-500">
                       {place.type} · {cityName}
                     </div>
                     <h3 class="font-semibold text-sm text-stone-900 mt-0.5">{place.name}</h3>
@@ -344,7 +344,7 @@ const jsonLd: Record<string, unknown>[] = [
                 <summary class="flex items-center justify-between gap-3 text-sm font-semibold text-stone-900 cursor-pointer list-none">
                   <span>{faq.question}</span>
                   <span
-                    class="text-stone-400 group-open:rotate-180 transition-transform shrink-0"
+                    class="text-stone-500 group-open:rotate-180 transition-transform shrink-0"
                     aria-hidden="true"
                   >
                     ▾

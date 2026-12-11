@@ -131,10 +131,10 @@ const demoMention = demoEpisode?.mentions[0];
     <!-- Curated Destinations List -->
     <div class="space-y-2">
       <div class="flex items-center justify-between px-0.5">
-        <h2 class="text-[11px] font-semibold uppercase tracking-wider text-stone-400">
+        <h2 class="text-[11px] font-semibold uppercase tracking-wider text-stone-500">
           Start Exploring ({features.length} Cities)
         </h2>
-        <span class="text-[11px] text-stone-400">
+        <span class="text-[11px] text-stone-500">
           {totalEps} eps · {totalBooks} books · {totalPlaces} spots
         </span>
       </div>
@@ -160,9 +160,9 @@ const demoMention = demoEpisode?.mentions[0];
                     <span class="font-serif text-[16px] font-semibold text-stone-900 truncate">
                       {p.name}
                     </span>
-                    <span class="text-xs text-stone-400 truncate">{p.country}</span>
+                    <span class="text-xs text-stone-500 truncate">{p.country}</span>
                   </div>
-                  <span class="text-xs font-medium text-stone-400 group-hover:text-sky-700 group-hover:translate-x-0.5 transition shrink-0">
+                  <span class="text-xs font-medium text-stone-500 group-hover:text-sky-700 group-hover:translate-x-0.5 transition shrink-0">
                     Explore →
                   </span>
                 </div>
@@ -183,7 +183,7 @@ const demoMention = demoEpisode?.mentions[0];
     <!-- Browse by Country & Show (Internal SEO Links) -->
     <div class="pt-2 border-t border-stone-200/80 space-y-3">
       <div>
-        <h2 class="text-[11px] font-semibold uppercase tracking-wider text-stone-400 px-0.5 mb-1.5">
+        <h2 class="text-[11px] font-semibold uppercase tracking-wider text-stone-500 px-0.5 mb-1.5">
           Browse by Country ({countries.length})
         </h2>
         <div class="flex flex-wrap gap-1.5">
@@ -201,7 +201,7 @@ const demoMention = demoEpisode?.mentions[0];
       </div>
 
       <div>
-        <h2 class="text-[11px] font-semibold uppercase tracking-wider text-stone-400 px-0.5 mb-1.5">
+        <h2 class="text-[11px] font-semibold uppercase tracking-wider text-stone-500 px-0.5 mb-1.5">
           Indexed Shows ({shows.length})
         </h2>
         <div class="flex flex-wrap gap-1.5">
@@ -218,19 +218,19 @@ const demoMention = demoEpisode?.mentions[0];
         </div>
       </div>
 
-      <div class="pt-2 border-t border-stone-200/60 space-y-2 text-[11px] text-stone-500">
-        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-          <a href="/history-podcasts" class="hover:text-sky-700 font-medium transition">History Podcasts</a>
-          <a href="/travel-podcasts" class="hover:text-sky-700 font-medium transition">Travel Podcasts</a>
-          <a href="/food-podcasts" class="hover:text-sky-700 font-medium transition">Food Podcasts</a>
-          <a href="/gear" class="hover:text-sky-700 font-medium transition">Travel Gear</a>
+      <div class="pt-2 border-t border-stone-200/60 space-y-1 text-[11px] text-stone-600">
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-0.5">
+          <a href="/history-podcasts" class="inline-flex items-center min-h-[24px] py-1 hover:text-sky-700 font-medium transition">History Podcasts</a>
+          <a href="/travel-podcasts" class="inline-flex items-center min-h-[24px] py-1 hover:text-sky-700 font-medium transition">Travel Podcasts</a>
+          <a href="/food-podcasts" class="inline-flex items-center min-h-[24px] py-1 hover:text-sky-700 font-medium transition">Food Podcasts</a>
+          <a href="/gear" class="inline-flex items-center min-h-[24px] py-1 hover:text-sky-700 font-medium transition">Travel Gear</a>
         </div>
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex items-center gap-3">
-            <a href="/books" class="hover:text-sky-700 font-medium transition">Books Leaderboard</a>
-            <a href="/road-trip-podcasts" class="hover:text-sky-700 font-medium transition">Road Trips</a>
+            <a href="/books" class="inline-flex items-center min-h-[24px] py-1 hover:text-sky-700 font-medium transition">Books Leaderboard</a>
+            <a href="/road-trip-podcasts" class="inline-flex items-center min-h-[24px] py-1 hover:text-sky-700 font-medium transition">Road Trips</a>
           </div>
-          <a href="/changelog" class="hover:text-sky-700 font-medium transition">
+          <a href="/changelog" class="inline-flex items-center min-h-[24px] py-1 hover:text-sky-700 font-medium transition">
             Changelog →
           </a>
         </div>

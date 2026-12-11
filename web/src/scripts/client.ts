@@ -42,6 +42,7 @@ interface ClientRuntime {
   mapInitPromise: Promise<void> | null;
   map: maplibregl.Map | null;
   mapReady: boolean;
+  webglUnavailable: boolean;
   isGlobe: boolean;
   autoSpinEnabled: boolean;
   spinRafId: number | null;
@@ -51,7 +52,7 @@ interface ClientRuntime {
   pendingTab: DrawerTab | null;
   pendingMobileView: 'map' | 'drawer' | null;
   fuse: Fuse<SearchIndexItem> | null;
-  searchLoaded: boolean;
+  searchLoadPromise: Promise<void> | null;
   currentCity: CityData | null;
   // Story Map state
   storyPlaces: PlaceOrGearRecord[];
@@ -75,6 +76,7 @@ const runtime: ClientRuntime = {
   mapInitPromise: null,
   map: null,
   mapReady: false,
+  webglUnavailable: false,
   isGlobe: true,
   autoSpinEnabled: true,
   spinRafId: null,
@@ -84,7 +86,7 @@ const runtime: ClientRuntime = {
   pendingTab: null,
   pendingMobileView: null,
   fuse: null,
-  searchLoaded: false,
+  searchLoadPromise: null,
   currentCity: null,
   storyPlaces: [],
   storyActiveName: null,
@@ -282,6 +284,48 @@ function flyToRandomCity(): void {
   navigate(`/city/${encodeURIComponent(pick.properties.id)}`);
 }
 
+function hasWebGL(): boolean {
+  try {
+    const canvas = document.createElement('canvas');
+    const gl =
+      canvas.getContext('webgl2') ||
+      canvas.getContext('webgl') ||
+      canvas.getContext('experimental-webgl');
+    return Boolean(gl);
+  } catch {
+    return false;
+  }
+}
+
+const WEBGL_FALLBACK_MESSAGE = "Your browser can't show the 3D globe. Browse the list instead.";
+
+function showGlobeFallback(message = WEBGL_FALLBACK_MESSAGE): void {
+  runtime.webglUnavailable = true;
+  stopAutoSpin();
+
+  const mapPane = document.getElementById('podatlas-map-pane');
+  const fallback = document.getElementById('podatlas-map-fallback');
+  const fallbackText = document.getElementById('podatlas-map-fallback-text');
+  const banner = document.getElementById('podatlas-webgl-banner');
+
+  if (fallbackText) fallbackText.textContent = message;
+  if (banner) {
+    banner.textContent = message;
+    banner.classList.remove('hidden');
+  }
+
+  mapPane?.querySelectorAll<HTMLElement>('[data-map-chrome]').forEach((el) => {
+    el.classList.add('hidden');
+  });
+  document.getElementById('podatlas-flight-toast')?.classList.add('hidden');
+  fallback?.classList.remove('hidden');
+
+  const isDesktop = window.matchMedia('(min-width: 768px)').matches;
+  if (!isDesktop) {
+    setMobileView('drawer');
+  }
+}
+
 function isMapVisible(): boolean {
   const mapPane = document.getElementById('podatlas-map-pane');
   if (!mapPane) return false;
@@ -291,49 +335,68 @@ function isMapVisible(): boolean {
 async function initMapOnce(): Promise<void> {
   const container = document.getElementById('podatlas-map-canvas');
   if (!container || runtime.map) return;
+  if (runtime.webglUnavailable) {
+    showGlobeFallback();
+    return;
+  }
+  if (!hasWebGL()) {
+    showGlobeFallback();
+    return;
+  }
   if (runtime.mapInitPromise) return runtime.mapInitPromise;
 
   runtime.mapInitPromise = (async () => {
-    const [maplibreMod] = await Promise.all([
-      import('maplibre-gl'),
-      import('maplibre-gl/dist/maplibre-gl.css'),
-      (async () => {
-        if (runtime.geoJson) return;
-        try {
-          const res = await fetch('/cities.geojson');
-          if (res.ok) {
-            runtime.geoJson = (await res.json()) as CitiesGeoJSON;
+    let maplibreLib: typeof maplibregl;
+    try {
+      const [maplibreMod] = await Promise.all([
+        import('maplibre-gl'),
+        import('maplibre-gl/dist/maplibre-gl.css'),
+        (async () => {
+          if (runtime.geoJson) return;
+          try {
+            const res = await fetch('/cities.geojson');
+            if (res.ok) {
+              runtime.geoJson = (await res.json()) as CitiesGeoJSON;
+            }
+          } catch (err) {
+            console.error('Failed to load cities.geojson', err);
           }
-        } catch (err) {
-          console.error('Failed to load cities.geojson', err);
-        }
-      })(),
-    ]);
-
-    const maplibregl = maplibreMod.default;
-    runtime.maplibre = maplibregl;
+        })(),
+      ]);
+      maplibreLib = maplibreMod.default;
+      runtime.maplibre = maplibreLib;
+    } catch {
+      showGlobeFallback();
+      return;
+    }
 
     // Re-check container after async load (e.g. if user navigated away mid-load)
     const liveContainer = document.getElementById('podatlas-map-canvas');
     if (!liveContainer || runtime.map) return;
 
-    const map = new maplibregl.Map({
-      container: liveContainer,
-      style: OPENFREEMAP_STYLE,
-      center: [12, 22],
-      zoom: 1.25,
-      minZoom: 0.75,
-      maxZoom: 16,
-      attributionControl: { compact: true },
-    });
+    let map: maplibregl.Map;
+    try {
+      map = new maplibreLib.Map({
+        container: liveContainer,
+        style: OPENFREEMAP_STYLE,
+        center: [12, 22],
+        zoom: 1.25,
+        minZoom: 0.75,
+        maxZoom: 16,
+        attributionControl: { compact: true },
+      });
+    } catch {
+      showGlobeFallback();
+      return;
+    }
 
-    const popup = new maplibregl.Popup({
+    const popup = new maplibreLib.Popup({
       closeButton: false,
       closeOnClick: false,
       offset: 14,
     });
 
-    const storyPopup = new maplibregl.Popup({
+    const storyPopup = new maplibreLib.Popup({
       closeButton: true,
       closeOnClick: true,
       offset: 16,
@@ -341,6 +404,18 @@ async function initMapOnce(): Promise<void> {
     });
 
     runtime.map = map;
+
+    map.on('error', (evt) => {
+      const msg = String((evt as { error?: { message?: string } })?.error?.message || '');
+      if (/webgl/i.test(msg)) {
+        showGlobeFallback();
+      }
+    });
+
+    map.getCanvas().addEventListener('webglcontextlost', (evt) => {
+      evt.preventDefault();
+      showGlobeFallback();
+    });
 
   // Pause auto-spin immediately on any user map interaction
   map.on('mousedown', stopAutoSpin);
@@ -390,7 +465,11 @@ async function initMapOnce(): Promise<void> {
       type: 'symbol',
       source: 'podatlas-cities',
       filter: ['has', 'point_count'],
-      layout: { 'text-field': '{point_count_abbreviated}', 'text-size': 12 },
+      layout: {
+        'text-field': '{point_count_abbreviated}',
+        'text-font': ['Noto Sans Bold'],
+        'text-size': 12,
+      },
       paint: { 'text-color': '#ffffff' },
     });
 
@@ -440,6 +519,7 @@ async function initMapOnce(): Promise<void> {
       filter: ['!', ['has', 'point_count']],
       layout: {
         'text-field': ['get', 'name'],
+        'text-font': ['Noto Sans Regular'],
         'text-size': 12,
         'text-offset': [0, 1.4],
         'text-anchor': 'top',
@@ -509,6 +589,7 @@ async function initMapOnce(): Promise<void> {
       source: 'podatlas-story-places',
       layout: {
         'text-field': ['to-string', ['get', 'index']],
+        'text-font': ['Noto Sans Bold'],
         'text-size': 11,
         'text-allow-overlap': true,
       },
@@ -523,6 +604,7 @@ async function initMapOnce(): Promise<void> {
       source: 'podatlas-story-places',
       layout: {
         'text-field': ['get', 'name'],
+        'text-font': ['Noto Sans Regular'],
         'text-size': 12,
         'text-offset': [0, 1.5],
         'text-anchor': 'top',
@@ -1263,24 +1345,31 @@ function initPersistedControlsOnce(): void {
   const searchBox = document.getElementById('podatlas-search-box');
 
   async function ensureSearchIndex(): Promise<void> {
-    if (runtime.searchLoaded) return;
-    runtime.searchLoaded = true;
-    try {
-      const res = await fetch('/search-index.json');
-      if (!res.ok) return;
-      const items = (await res.json()) as SearchIndexItem[];
-      runtime.fuse = new Fuse(items, {
-        keys: [
-          { name: 'title', weight: 0.65 },
-          { name: 'subtitle', weight: 0.3 },
-          { name: 'kind', weight: 0.05 },
-        ],
-        threshold: 0.35,
-        ignoreLocation: true,
-      });
-    } catch (err) {
-      console.error('Failed to load search-index.json', err);
-    }
+    if (runtime.fuse) return;
+    if (runtime.searchLoadPromise) return runtime.searchLoadPromise;
+    runtime.searchLoadPromise = (async () => {
+      try {
+        const res = await fetch('/search-index.json');
+        if (!res.ok) {
+          runtime.searchLoadPromise = null;
+          return;
+        }
+        const items = (await res.json()) as SearchIndexItem[];
+        runtime.fuse = new Fuse(items, {
+          keys: [
+            { name: 'title', weight: 0.65 },
+            { name: 'subtitle', weight: 0.3 },
+            { name: 'kind', weight: 0.05 },
+          ],
+          threshold: 0.35,
+          ignoreLocation: true,
+        });
+      } catch (err) {
+        runtime.searchLoadPromise = null;
+        console.error('Failed to load search-index.json', err);
+      }
+    })();
+    return runtime.searchLoadPromise;
   }
 
   function renderSearchResults(rawQuery: string): void {
@@ -1292,8 +1381,16 @@ function initPersistedControlsOnce(): void {
       searchDropdown?.classList.add('hidden');
       return;
     }
-    const hits = runtime.fuse ? runtime.fuse.search(trimmed, { limit: 8 }).map((r) => r.item) : [];
     searchDropdown.innerHTML = '';
+    if (!runtime.fuse) {
+      const loading = document.createElement('div');
+      loading.className = 'p-3.5 text-xs text-stone-500';
+      loading.textContent = 'Searching…';
+      searchDropdown.appendChild(loading);
+      searchDropdown.classList.remove('hidden');
+      return;
+    }
+    const hits = runtime.fuse.search(trimmed, { limit: 8 }).map((r) => r.item);
     if (hits.length === 0) {
       const empty = document.createElement('div');
       empty.className = 'p-3.5 text-xs text-stone-500';
@@ -1339,8 +1436,12 @@ function initPersistedControlsOnce(): void {
     void ensureSearchIndex();
   });
   searchInput?.addEventListener('input', async (e) => {
-    await ensureSearchIndex();
-    renderSearchResults((e.target as HTMLInputElement).value);
+    const inputEl = e.target as HTMLInputElement;
+    if (!runtime.fuse) {
+      renderSearchResults(inputEl.value);
+      await ensureSearchIndex();
+    }
+    renderSearchResults(searchInput ? searchInput.value : inputEl.value);
   });
   searchClear?.addEventListener('click', () => {
     if (searchInput) searchInput.value = '';
@@ -1350,6 +1451,17 @@ function initPersistedControlsOnce(): void {
     if (searchBox && !searchBox.contains(e.target as Node)) {
       searchDropdown?.classList.add('hidden');
     }
+  });
+
+  // Preload search index on idle so instant paste/autofill has results immediately
+  if (typeof window.requestIdleCallback === 'function') {
+    window.requestIdleCallback(() => void ensureSearchIndex(), { timeout: 2000 });
+  } else {
+    globalThis.setTimeout(() => void ensureSearchIndex(), 500);
+  }
+
+  document.getElementById('podatlas-fallback-list-btn')?.addEventListener('click', () => {
+    setMobileView('drawer');
   });
 
   // Global keyboard shortcuts (/, Escape, Space, R)
@@ -1570,12 +1682,26 @@ function bindCurrentPageElements(): void {
 
 let desktopMediaListenerAttached = false;
 
+function scheduleMapInit(): void {
+  if (!isMapVisible() || runtime.map || runtime.mapInitPromise) return;
+  const start = () => {
+    if (isMapVisible()) {
+      void initMapOnce();
+    }
+  };
+  window.requestAnimationFrame(() => {
+    if (typeof window.requestIdleCallback === 'function') {
+      window.requestIdleCallback(start, { timeout: 1500 });
+    } else {
+      globalThis.setTimeout(start, 150);
+    }
+  });
+}
+
 document.addEventListener('astro:page-load', () => {
   initPersistedControlsOnce();
   bindCurrentPageElements();
-  if (isMapVisible()) {
-    void initMapOnce();
-  }
+  scheduleMapInit();
   if (!desktopMediaListenerAttached) {
     desktopMediaListenerAttached = true;
     const desktopMq = window.matchMedia('(min-width: 768px)');

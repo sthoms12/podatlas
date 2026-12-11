@@ -125,8 +125,9 @@ export async function onRequest(context: PagesContext): Promise<Response> {
 
   const pathname = url.pathname;
 
-  // Skip static files / well-known / feeds / maps / assets
+  // Skip static files / well-known / feeds / maps / assets / analytics proxy
   if (
+    pathname.startsWith('/_a/') ||
     pathname.startsWith('/_astro/') ||
     pathname.startsWith('/.well-known/') ||
     pathname.startsWith('/data/') ||

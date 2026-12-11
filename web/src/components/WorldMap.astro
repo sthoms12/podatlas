@@ -12,15 +12,37 @@ const features = geoJson.features;
 const totalEps = features.reduce((sum, f) => sum + f.properties.episodeCount, 0);
 ---
 
-<main
+<section
   id="podatlas-map-pane"
+  aria-label="Interactive 3D podcast world map"
   transition:persist="podatlas-map"
   class={`${hideOnMobileDefault ? 'hidden md:block' : 'block'} relative flex-1 min-w-0 min-h-0 bg-gradient-to-b from-[#d8e4f0] via-[#e8eff6] to-[#f3f0e9] overflow-hidden`}
 >
   <div id="podatlas-map-canvas" class="w-full h-full"></div>
 
+  <!-- WebGL Unavailable Fallback -->
+  <div
+    id="podatlas-map-fallback"
+    role="status"
+    class="hidden absolute inset-0 z-20 flex items-center justify-center p-6 bg-gradient-to-b from-[#d8e4f0] via-[#e8eff6] to-[#f3f0e9]"
+  >
+    <div class="max-w-sm rounded-2xl bg-white/95 backdrop-blur border border-stone-200/90 p-5 text-center shadow-sm space-y-2.5">
+      <p id="podatlas-map-fallback-text" class="text-sm font-medium text-stone-800">
+        Your browser can't show the 3D globe. Browse the list instead.
+      </p>
+      <button
+        id="podatlas-fallback-list-btn"
+        type="button"
+        class="md:hidden inline-flex items-center justify-center px-3.5 py-2 rounded-xl bg-stone-900 text-white text-xs font-semibold hover:bg-sky-700 transition cursor-pointer"
+      >
+        Browse city list
+      </button>
+    </div>
+  </div>
+
   <!-- Unified Floating Guide + Surprise Me Pill (safe width on mobile) -->
   <div
+    data-map-chrome
     class="absolute top-3 left-3 max-w-[calc(100%-4.5rem)] flex items-center gap-2 pl-3 pr-1.5 py-1.5 rounded-full bg-white/95 backdrop-blur border border-stone-200/90 text-xs text-stone-700 shadow-sm z-10"
   >
     <span class="hidden lg:inline font-medium text-stone-900 shrink-0">Spin &amp; click any pin</span>
@@ -57,7 +79,7 @@ const totalEps = features.reduce((sum, f) => sum + f.properties.episodeCount, 0)
   </div>
 
   <!-- Map Controls (Zoom, Reset, Globe/Flat Toggle) -->
-  <div class="absolute top-3 right-3 flex flex-col gap-1.5 z-10">
+  <div data-map-chrome class="absolute top-3 right-3 flex flex-col gap-1.5 z-10">
     <button
       id="podatlas-zoom-in"
       type="button"
@@ -117,6 +139,7 @@ const totalEps = features.reduce((sum, f) => sum + f.properties.episodeCount, 0)
   <!-- Story Map Mode Floating Pill (visible when playing an episode with geocoded stops) -->
   <div
     id="podatlas-story-pill"
+    data-map-chrome
     class="hidden absolute top-14 left-3 max-w-[calc(100%-4.5rem)] items-center gap-2 pl-3 pr-1.5 py-1.5 rounded-full bg-stone-900/95 backdrop-blur border border-stone-700 text-xs text-white shadow-md z-10"
   >
     <span class="w-2 h-2 rounded-full bg-amber-400 shrink-0" aria-hidden="true"></span>
@@ -140,4 +163,4 @@ const totalEps = features.reduce((sum, f) => sum + f.properties.episodeCount, 0)
     <span class="text-sky-400" aria-hidden="true">✈</span>
     <span id="podatlas-flight-toast-text">Flying to destination...</span>
   </div>
-</main>
+</section>

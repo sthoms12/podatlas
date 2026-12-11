@@ -68,14 +68,14 @@ function getBookCoverUrl(isbn?: string | null): string | null {
 
     <div class="relative flex items-start justify-between gap-3">
       <div class="min-w-0">
-        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-[11px] font-medium text-stone-400 mb-1.5 flex-wrap">
-          <a href="/" class="hover:text-stone-800 transition">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-[11px] font-medium text-stone-500 mb-1.5 flex-wrap">
+          <a href="/" class="inline-flex items-center min-h-[24px] py-1 hover:text-stone-800 transition">
             All destinations
           </a>
           <span aria-hidden="true">/</span>
           <a
             href={`/country/${encodeURIComponent(slugify(city.country))}`}
-            class="font-semibold uppercase tracking-widest text-stone-500 hover:text-sky-700 transition"
+            class="inline-flex items-center min-h-[24px] py-1 font-semibold uppercase tracking-widest text-stone-600 hover:text-sky-700 transition"
           >
             {city.country}
           </a>
@@ -141,21 +141,21 @@ function getBookCoverUrl(isbn?: string | null): string | null {
         data-tab-btn="episodes"
         class="py-2 px-1 rounded-lg text-[11.5px] sm:text-xs font-semibold bg-white text-stone-900 shadow-xs transition cursor-pointer whitespace-nowrap"
       >
-        Episodes <span class="text-stone-400 font-normal ml-0.5">{city.episodes.length}</span>
+        Episodes <span class="text-stone-600 font-normal ml-0.5">{city.episodes.length}</span>
       </button>
       <button
         type="button"
         data-tab-btn="books"
         class="py-2 px-1 rounded-lg text-[11.5px] sm:text-xs font-medium text-stone-600 hover:text-stone-900 transition cursor-pointer whitespace-nowrap"
       >
-        Books <span class="text-stone-400 font-normal ml-0.5">{city.books.length}</span>
+        Books <span class="text-stone-600 font-normal ml-0.5">{city.books.length}</span>
       </button>
       <button
         type="button"
         data-tab-btn="places"
         class="py-2 px-1 rounded-lg text-[11.5px] sm:text-xs font-medium text-stone-600 hover:text-stone-900 transition cursor-pointer whitespace-nowrap"
       >
-        Places &amp; Gear <span class="text-stone-400 font-normal ml-0.5">{city.placesAndGear.length}</span>
+        Places &amp; Gear <span class="text-stone-600 font-normal ml-0.5">{city.placesAndGear.length}</span>
       </button>
     </div>
   </div>
@@ -177,7 +177,7 @@ function getBookCoverUrl(isbn?: string | null): string | null {
                   <div class="flex items-center gap-2 flex-wrap">
                     <a
                       href={`/show/${encodeURIComponent(slugify(canonicalShowName(ep.show)))}`}
-                      class="text-xs font-semibold text-stone-700 hover:text-sky-700 hover:underline transition"
+                      class="inline-flex items-center min-h-[24px] py-1 text-xs font-semibold text-stone-700 hover:text-sky-700 hover:underline transition"
                     >
                       {canonicalShowName(ep.show)}
                     </a>
@@ -215,14 +215,14 @@ function getBookCoverUrl(isbn?: string | null): string | null {
 
               <p class="text-[13px] text-stone-600 leading-relaxed">{ep.summary}</p>
 
-              <div class="flex items-center justify-between text-xs text-stone-400">
+              <div class="flex items-center justify-between text-xs text-stone-500">
                 <span>{ep.publishedAt}</span>
                 <span class="font-mono">{formatTime(ep.durationSec)}</span>
               </div>
 
               {ep.mentions.length > 0 && (
                 <div class="pt-3 border-t border-stone-100 space-y-2">
-                  <div class="text-[11px] font-semibold uppercase tracking-wider text-stone-400">
+                  <div class="text-[11px] font-semibold uppercase tracking-wider text-stone-500">
                     Jump to a mention
                   </div>
                   <div class="flex flex-wrap gap-1.5">
@@ -316,11 +316,11 @@ function getBookCoverUrl(isbn?: string | null): string | null {
                     )}
                   </div>
                   {isWikidata ? (
-                    <div class="text-xs text-stone-400 mt-1.5">
+                    <div class="text-xs text-stone-500 mt-1.5">
                       Literary setting via <span class="text-stone-700 font-medium">Wikidata</span>
                     </div>
                   ) : showsLabel ? (
-                    <div class="text-xs text-stone-400 mt-1.5">
+                    <div class="text-xs text-stone-500 mt-1.5">
                       {showCount >= 2 ? 'Recommended on ' : 'Mentioned on '}
                       <span class="text-stone-700 font-medium">{showsLabel}</span>
                     </div>
@@ -486,7 +486,7 @@ function getBookCoverUrl(isbn?: string | null): string | null {
       aria-label={`${city.name} Podcast & Reading FAQ`}
       class="mt-6 pt-4 border-t border-stone-200/80 space-y-2"
     >
-      <h2 class="text-[11px] font-semibold uppercase tracking-wider text-stone-400 px-0.5">
+      <h2 class="text-[11px] font-semibold uppercase tracking-wider text-stone-500 px-0.5">
         Frequently Asked Questions
       </h2>
       <div class="space-y-2">
@@ -495,7 +495,7 @@ function getBookCoverUrl(isbn?: string | null): string | null {
             <details class="group rounded-xl bg-white border border-stone-200/80 px-3.5 py-2.5">
               <summary class="flex items-center justify-between gap-2 text-xs font-semibold text-stone-800 cursor-pointer list-none">
                 <span>{faq.question}</span>
-                <span class="text-stone-400 group-open:rotate-180 transition-transform shrink-0" aria-hidden="true">
+                <span class="text-stone-500 group-open:rotate-180 transition-transform shrink-0" aria-hidden="true">
                   ▾
                 </span>
               </summary>
@@ -513,7 +513,7 @@ function getBookCoverUrl(isbn?: string | null): string | null {
           aria-label="Explore related destinations"
           class="mt-5 pt-4 border-t border-stone-200/80 space-y-2"
         >
-          <h2 class="text-[11px] font-semibold uppercase tracking-wider text-stone-400 px-0.5">
+          <h2 class="text-[11px] font-semibold uppercase tracking-wider text-stone-500 px-0.5">
             Explore Next
           </h2>
           <div class="grid grid-cols-2 gap-2">
@@ -525,7 +525,7 @@ function getBookCoverUrl(isbn?: string | null): string | null {
                 <div class="text-xs font-semibold text-stone-900 group-hover:text-sky-700 truncate">
                   {other.name}
                 </div>
-                <div class="text-[10.5px] text-stone-400 truncate">
+                <div class="text-[10.5px] text-stone-500 truncate">
                   {other.country} · {other.episodes.length} eps
                 </div>
               </a>
