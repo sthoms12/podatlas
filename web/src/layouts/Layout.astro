@@ -79,17 +79,6 @@ const jsonLdEntries = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
   </head>
   <body class="bg-[#faf9f6] text-stone-900 antialiased selection:bg-sky-200/70 selection:text-stone-900">
     <slot />
-    <script>
-      document.addEventListener(
-        'error',
-        (evt) => {
-          const target = evt.target;
-          if (target instanceof HTMLImageElement && target.hasAttribute('data-hide-on-error')) {
-            target.style.display = 'none';
-          }
-        },
-        true
-      );
-    </script>
+    <script is:inline defer src="/img-fallback.js"></script>
   </body>
 </html>
