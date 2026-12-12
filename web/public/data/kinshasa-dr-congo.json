@@ -1,0 +1,25 @@
+{
+  "id": "kinshasa-dr-congo",
+  "name": "Kinshasa",
+  "country": "DR Congo",
+  "lat": -4.3276,
+  "lon": 15.3136,
+  "primaryCategory": "Culture",
+  "tagline": "Hub of Congolese pop and urban traditional Congotronics music",
+  "episodes": [
+    {
+      "id": "afropo-aec15a65ae",
+      "show": "Afropop Worldwide",
+      "title": "The Congotronics Story",
+      "category": "Culture",
+      "audioUrl": "https://feeds.soundcloud.com/stream/2429465361-afropop-worldwide-the-congotronics-story.mp3",
+      "durationSec": 3544,
+      "publishedAt": "2026-11-12",
+      "summary": "Explores how urban traditional bands from Kinshasa's ethnic neighborhoods, including Konono No 1 and Kisanzi Congo, evolved from Mobutu-era authenticity roots into the global Congotronics movement.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": []
+}

@@ -39,15 +39,15 @@
         "id": "paris-france",
         "name": "Paris",
         "country": "France",
-        "primaryCategory": "Food",
+        "primaryCategory": "Travel",
         "categories": [
-          "Food",
           "Travel",
+          "Food",
           "Culture"
         ],
-        "episodeCount": 4,
+        "episodeCount": 6,
         "bookCount": 6,
-        "placeCount": 25
+        "placeCount": 44
       }
     },
     {
@@ -171,6 +171,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -87.65,
+          41.85
+        ]
+      },
+      "properties": {
+        "id": "chicago-usa",
+        "name": "Chicago",
+        "country": "USA",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 2,
+        "bookCount": 5,
+        "placeCount": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.1883,
           55.9533
         ]
@@ -210,6 +232,29 @@
         "episodeCount": 2,
         "bookCount": 7,
         "placeCount": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1257,
+          51.5085
+        ]
+      },
+      "properties": {
+        "id": "london-united-kingdom",
+        "name": "London",
+        "country": "United Kingdom",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Food"
+        ],
+        "episodeCount": 2,
+        "bookCount": 5,
+        "placeCount": 1
       }
     },
     {
@@ -395,6 +440,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.3398,
+          46.4907
+        ]
+      },
+      "properties": {
+        "id": "bolzano-italy",
+        "name": "Bolzano",
+        "country": "Italy",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.5805,
           44.8412
         ]
@@ -476,28 +543,6 @@
         "episodeCount": 1,
         "bookCount": 6,
         "placeCount": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.65,
-          41.85
-        ]
-      },
-      "properties": {
-        "id": "chicago-usa",
-        "name": "Chicago",
-        "country": "USA",
-        "primaryCategory": "Culture",
-        "categories": [
-          "Culture"
-        ],
-        "episodeCount": 1,
-        "bookCount": 5,
-        "placeCount": 6
       }
     },
     {
@@ -703,6 +748,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.0534,
+          -17.8277
+        ]
+      },
+      "properties": {
+        "id": "harare-zimbabwe",
+        "name": "Harare",
+        "country": "Zimbabwe",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.1555,
           52.0592
         ]
@@ -740,6 +807,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3136,
+          -4.3276
+        ]
+      },
+      "properties": {
+        "id": "kinshasa-dr-congo",
+        "name": "Kinshasa",
+        "country": "DR Congo",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 0
       }
     },
     {
@@ -813,21 +902,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.1257,
-          51.5085
+          14.5051,
+          46.0511
         ]
       },
       "properties": {
-        "id": "london-united-kingdom",
-        "name": "London",
-        "country": "United Kingdom",
-        "primaryCategory": "History",
+        "id": "ljubljana-slovenia",
+        "name": "Ljubljana",
+        "country": "Slovenia",
+        "primaryCategory": "Travel",
         "categories": [
-          "History"
+          "Travel"
         ],
         "episodeCount": 1,
-        "bookCount": 5,
-        "placeCount": 1
+        "bookCount": 1,
+        "placeCount": 4
       }
     },
     {
@@ -938,6 +1027,28 @@
         "episodeCount": 1,
         "bookCount": 5,
         "placeCount": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1595,
+          46.6682
+        ]
+      },
+      "properties": {
+        "id": "merano-italy",
+        "name": "Merano",
+        "country": "Italy",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 17
       }
     },
     {
@@ -1077,6 +1188,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -43.1822,
+          -22.9064
+        ]
+      },
+      "properties": {
+        "id": "rio-de-janeiro-brazil",
+        "name": "Rio de Janeiro",
+        "country": "Brazil",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -99.9225,
           19.7603
         ]
@@ -1180,6 +1313,28 @@
         "episodeCount": 1,
         "bookCount": 1,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.9265,
+          32.2217
+        ]
+      },
+      "properties": {
+        "id": "tucson-usa",
+        "name": "Tucson",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 10
       }
     },
     {

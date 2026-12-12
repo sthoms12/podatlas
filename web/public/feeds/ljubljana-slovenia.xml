@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Ljubljana, Slovenia Podcast Playlist</title>
+    <link>https://podatlas.app/city/ljubljana-slovenia</link>
+    <atom:link href="https://podatlas.app/feeds/ljubljana-slovenia.xml" rel="self" type="application/rss+xml" />
+    <description>Fairy-tale capital with cobbled streets, iconic bridges, and a 900-year-old castle</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Fairy-tale capital with cobbled streets, iconic bridges, and a 900-year-old castle</itunes:summary>
+    <item>
+      <title>Armchair Explorer — LONELY PLANET: Slovenia's Secret Side - Bear Tracking, River Kayaking and the Slow Train South</title>
+      <guid isPermaLink="false">podatlas:ljubljana-slovenia:armcha-7d0a4359e8</guid>
+      <link>https://podatlas.app/city/ljubljana-slovenia</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Armchair Explorer: This episode follows a slow train journey starting in Ljubljana's cobbled old town before heading south to the primeval forests of Kočevsko and the wine region of Bela Krajina. Listeners learn about Ljubljana's historic bridges and castle alongside bear tracking, local trout farming, and kayaking past riverside bars on the Kolpa River.
+
+Mentioned:
+• [08:11] Lonely Planet Slovenia 11 (book)
+• [12:36] Ljubljana Old Town (place)
+• [12:36] Dragon Bridge (place)
+• [12:36] Triple Bridge (place)
+• [18:23] Kolpa River (place)</description>
+      <itunes:author>Armchair Explorer</itunes:author>
+      <itunes:duration>2195</itunes:duration>
+      <itunes:summary>This episode follows a slow train journey starting in Ljubljana's cobbled old town before heading south to the primeval forests of Kočevsko and the wine region of Bela Krajina. Listeners learn about Ljubljana's historic bridges and castle alongside bear tracking, local trout farming, and kayaking past riverside bars on the Kolpa River.</itunes:summary>
+      <enclosure url="https://episodes.captivate.fm/episode/d44bab79-c898-4422-9814-90316772d6d9.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

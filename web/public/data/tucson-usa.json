@@ -1,0 +1,277 @@
+{
+  "id": "tucson-usa",
+  "name": "Tucson",
+  "country": "USA",
+  "lat": 32.2217,
+  "lon": -110.9265,
+  "primaryCategory": "Travel",
+  "tagline": "Gateway to the Borderlands and UNESCO World City of Gastronomy",
+  "episodes": [
+    {
+      "id": "unpack-e83ff88ae6",
+      "show": "Unpacked by AFAR",
+      "title": "Where to Go in 2027: Southern Arizona, Where Tucson Is the Gateway to Two Nations",
+      "category": "Travel",
+      "audioUrl": "https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML7359660666.mp3",
+      "durationSec": 1023,
+      "publishedAt": "2026-12-12",
+      "summary": "Travelers learn how Tucson serves as a UNESCO-recognized culinary hub and binational springboard for exploring Southern Arizona and northern Mexico. The episode highlights historic Spanish colonial missions, newly designated national parklands, Sonoran specialties like rooftop-dried carne seca, and cross-border cultural tours.",
+      "mentions": [
+        {
+          "sec": 44,
+          "type": "place",
+          "label": "Chiricahua National Park"
+        },
+        {
+          "sec": 44,
+          "type": "place",
+          "label": "Organ Pipe Cactus National Monument"
+        },
+        {
+          "sec": 207,
+          "type": "place",
+          "label": "El Charro Café"
+        },
+        {
+          "sec": 456,
+          "type": "place",
+          "label": "Tumacácori National Historical Park"
+        },
+        {
+          "sec": 498,
+          "type": "place",
+          "label": "Fort Bowie National Historic Site"
+        },
+        {
+          "sec": 653,
+          "type": "place",
+          "label": "Arizona Inn"
+        },
+        {
+          "sec": 653,
+          "type": "place",
+          "label": "JTH Tucson"
+        },
+        {
+          "sec": 653,
+          "type": "place",
+          "label": "Saguaro National Park West"
+        },
+        {
+          "sec": 697,
+          "type": "place",
+          "label": "San Xavier del Bac Mission"
+        },
+        {
+          "sec": 697,
+          "type": "place",
+          "label": "Teatro Carmen"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Arizona Inn",
+      "type": "Landmark",
+      "note": "89-room, casita-style urban resort in Tucson recommended as a place to stay.",
+      "episodeId": "unpack-e83ff88ae6",
+      "timestampSec": 653,
+      "show": "Unpacked by AFAR",
+      "lat": 32.24195,
+      "lon": -110.94038,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chiricahua National Park",
+      "type": "Landmark",
+      "note": "Newly designated national park in southeastern Arizona featuring dramatic rock formations and deep Apache history.",
+      "episodeId": "unpack-e83ff88ae6",
+      "timestampSec": 44,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "El Charro Café",
+      "type": "Food",
+      "note": "Oldest Mexican restaurant in continuous operation by the same family in Tucson, known for drying its carne seca on the roof.",
+      "episodeId": "unpack-e83ff88ae6",
+      "timestampSec": 207,
+      "show": "Unpacked by AFAR",
+      "lat": 32.30782,
+      "lon": -110.84499,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "JTH Tucson",
+      "type": "Landmark",
+      "note": "Atmospheric boutique hotel situated on the edge of Saguaro National Park West.",
+      "episodeId": "unpack-e83ff88ae6",
+      "timestampSec": 653,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "San Xavier del Bac Mission",
+      "type": "Landmark",
+      "note": "18th-century church undergoing facade restoration by a team that includes Tohono O'odham conservators.",
+      "episodeId": "unpack-e83ff88ae6",
+      "timestampSec": 697,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Teatro Carmen",
+      "type": "Landmark",
+      "note": "Former Spanish-language theater in Tucson being restored into a performing arts space.",
+      "episodeId": "unpack-e83ff88ae6",
+      "timestampSec": 697,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tumacácori National Historical Park",
+      "type": "Landmark",
+      "note": "Historic Spanish colonial mission set within an O'odham village.",
+      "episodeId": "unpack-e83ff88ae6",
+      "timestampSec": 456,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fort Bowie National Historic Site",
+      "type": "Landmark",
+      "note": "Historic site in southeastern Arizona tied to the region's Apache history.",
+      "episodeId": "unpack-e83ff88ae6",
+      "timestampSec": 498,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Organ Pipe Cactus National Monument",
+      "type": "Landmark",
+      "note": "Southern Arizona desert monument recognized with Dark Sky status in May 2026.",
+      "episodeId": "unpack-e83ff88ae6",
+      "timestampSec": 44,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Saguaro National Park West",
+      "type": "Landmark",
+      "note": "Desert national park bordering the JTH Tucson boutique hotel.",
+      "episodeId": "unpack-e83ff88ae6",
+      "timestampSec": 653,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

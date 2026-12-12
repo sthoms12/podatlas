@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Tucson, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/tucson-usa</link>
+    <atom:link href="https://podatlas.app/feeds/tucson-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Gateway to the Borderlands and UNESCO World City of Gastronomy</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Gateway to the Borderlands and UNESCO World City of Gastronomy</itunes:summary>
+    <item>
+      <title>Unpacked by AFAR — Where to Go in 2027: Southern Arizona, Where Tucson Is the Gateway to Two Nations</title>
+      <guid isPermaLink="false">podatlas:tucson-usa:unpack-e83ff88ae6</guid>
+      <link>https://podatlas.app/city/tucson-usa</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Unpacked by AFAR: Travelers learn how Tucson serves as a UNESCO-recognized culinary hub and binational springboard for exploring Southern Arizona and northern Mexico. The episode highlights historic Spanish colonial missions, newly designated national parklands, Sonoran specialties like rooftop-dried carne seca, and cross-border cultural tours.
+
+Mentioned:
+• [00:44] Chiricahua National Park (place)
+• [00:44] Organ Pipe Cactus National Monument (place)
+• [03:27] El Charro Café (place)
+• [07:36] Tumacácori National Historical Park (place)
+• [08:18] Fort Bowie National Historic Site (place)
+• [10:53] Arizona Inn (place)
+• [10:53] JTH Tucson (place)
+• [10:53] Saguaro National Park West (place)
+• [11:37] San Xavier del Bac Mission (place)
+• [11:37] Teatro Carmen (place)</description>
+      <itunes:author>Unpacked by AFAR</itunes:author>
+      <itunes:duration>1023</itunes:duration>
+      <itunes:summary>Travelers learn how Tucson serves as a UNESCO-recognized culinary hub and binational springboard for exploring Southern Arizona and northern Mexico. The episode highlights historic Spanish colonial missions, newly designated national parklands, Sonoran specialties like rooftop-dried carne seca, and cross-border cultural tours.</itunes:summary>
+      <enclosure url="https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML7359660666.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

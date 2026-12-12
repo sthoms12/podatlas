@@ -188,6 +188,137 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "join-u-b0c05d5436",
+      "show": "Join Us in France",
+      "title": "East Paris Walk: Ménilmontant, Belleville and the Buttes-Chaumont",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/624_Belleville_Mnilmontant_etc_with_Yann_Darmon.mp3?dest-id=177531",
+      "durationSec": 3117,
+      "publishedAt": "2026-11-15",
+      "summary": "Listeners explore an off-the-beaten-path walking route through eastern Paris—from Père Lachaise and Ménilmontant to Belleville and the Parc des Buttes-Chaumont—highlighting street art, multicultural food, traditional bal-musette dining, and skyline views. The episode also covers local debate over LVMH-funded street renovations in the 8th arrondissement and the architectural history of Gare du Nord.",
+      "mentions": [
+        {
+          "sec": 291,
+          "type": "place",
+          "label": "Père Lachaise Cemetery"
+        },
+        {
+          "sec": 362,
+          "type": "place",
+          "label": "La Bellevilloise"
+        },
+        {
+          "sec": 597,
+          "type": "place",
+          "label": "Aux Folies de Belleville"
+        },
+        {
+          "sec": 678,
+          "type": "place",
+          "label": "Ménilmontant"
+        },
+        {
+          "sec": 712,
+          "type": "place",
+          "label": "Rue des Cascades"
+        },
+        {
+          "sec": 734,
+          "type": "place",
+          "label": "Parc de Belleville"
+        },
+        {
+          "sec": 907,
+          "type": "place",
+          "label": "Le Vieux Belleville"
+        },
+        {
+          "sec": 952,
+          "type": "place",
+          "label": "Rond"
+        },
+        {
+          "sec": 1032,
+          "type": "place",
+          "label": "Que du Bon"
+        },
+        {
+          "sec": 1062,
+          "type": "place",
+          "label": "Belleville"
+        },
+        {
+          "sec": 1074,
+          "type": "place",
+          "label": "13th Arrondissement Chinatown (Place d'Italie / Olympiades)"
+        },
+        {
+          "sec": 1149,
+          "type": "place",
+          "label": "Tang Frères"
+        },
+        {
+          "sec": 1480,
+          "type": "place",
+          "label": "Parc des Buttes-Chaumont"
+        },
+        {
+          "sec": 1518,
+          "type": "place",
+          "label": "Rosa Bonheur (Buttes-Chaumont)"
+        },
+        {
+          "sec": 1584,
+          "type": "place",
+          "label": "Canal Saint-Martin"
+        },
+        {
+          "sec": 1653,
+          "type": "place",
+          "label": "Théâtre de l'Ermitage"
+        },
+        {
+          "sec": 2744,
+          "type": "place",
+          "label": "Gare du Nord"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-ea-8594f9f418",
+      "show": "The Earful Tower: Paris",
+      "title": "The 12th arrondissement of Paris (with four locals)",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/12th_FINAL.mp3?dest-id=505794",
+      "durationSec": 1661,
+      "publishedAt": "2026-11-23",
+      "summary": "Listeners explore Paris's 12th arrondissement through conversations with locals, including social worker Abiola, restaurateur Loïc Estimbre, and celebrated chef Bruno Verjus. The episode touches on local eateries, neighborhood venues, and Verjus's announcement regarding the closure of his two-Michelin-starred restaurant, Table.",
+      "mentions": [
+        {
+          "sec": 139,
+          "type": "place",
+          "label": "12th arrondissement"
+        },
+        {
+          "sec": 504,
+          "type": "place",
+          "label": "Table"
+        },
+        {
+          "sec": 743,
+          "type": "place",
+          "label": "Magic Carpet 2"
+        },
+        {
+          "sec": 825,
+          "type": "place",
+          "label": "Ground Control"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -292,6 +423,148 @@
   ],
   "placesAndGear": [
     {
+      "name": "Belleville",
+      "type": "Landmark",
+      "note": "Diverse, lively neighborhood home to Paris's second Chinatown alongside North African, Middle Eastern, Jewish, and Armenian communities and a twice-weekly street market.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 1062,
+      "show": "Join Us in France",
+      "lat": 48.87173,
+      "lon": 2.38509,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)",
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Père Lachaise Cemetery",
+      "type": "Landmark",
+      "note": "Famous hilltop cemetery accessible near Gambetta metro, offering panoramic westward views toward the Eiffel Tower.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 291,
+      "show": "Join Us in France",
+      "lat": 48.86113,
+      "lon": 2.39401,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)",
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "12th arrondissement",
+      "type": "Landmark",
+      "note": "Parisian neighborhood featured in the episode and praised by local residents.",
+      "episodeId": "the-ea-8594f9f418",
+      "timestampSec": 139,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.83962,
+      "lon": 2.39575,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Aux Folies de Belleville",
+      "type": "Food",
+      "note": "Iconic local cafe-bar by the Belleville metro where Édith Piaf and Maurice Chevalier once performed.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 597,
+      "show": "Join Us in France",
+      "lat": 48.87226,
+      "lon": 2.37804,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Gare du Nord",
+      "type": "Landmark",
+      "note": "Europe's busiest train station, featuring Jacques Ignace Hittorff's 1864 facade with 23 statues representing connected cities and daylight-lit underground levels.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 2744,
+      "show": "Join Us in France",
+      "lat": 48.87957,
+      "lon": 2.35721,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "La Bellevilloise",
+      "type": "Landmark",
+      "note": "Historic former workers' co-op turned cultural venue and concert space in Ménilmontant featuring a rooftop bar with Paris skyline views.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 362,
+      "show": "Join Us in France",
+      "lat": 48.86834,
+      "lon": 2.392,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Le Vieux Belleville",
+      "type": "Food",
+      "note": "Traditional restaurant-musette hosting lively French chanson sing-alongs with live accordion music and dancing.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 907,
+      "show": "Join Us in France",
+      "lat": 48.87166,
+      "lon": 2.38637,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "L’Arret",
       "type": "Food",
       "note": "Paris eatery in the seventh arrondissement opened by Mashama Bailey and Johno Morisano, named after 'bus stop' as a nod to The Grey and serving accessible Southern dishes.",
@@ -305,6 +578,146 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ménilmontant",
+      "type": "Landmark",
+      "note": "Calm, village-like eastern Paris neighborhood known for two- and three-story houses, street art, and local bars.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 678,
+      "show": "Join Us in France",
+      "lat": 48.8667,
+      "lon": 2.38335,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Parc de Belleville",
+      "type": "Landmark",
+      "note": "Hilltop park with a belvedere viewpoint overlooking the Eiffel Tower and popular with locals on summer weekends.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 734,
+      "show": "Join Us in France",
+      "lat": 48.87155,
+      "lon": 2.38423,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Parc des Buttes-Chaumont",
+      "type": "Landmark",
+      "note": "Guest's favorite 19th-century man-made park in Paris featuring a lake, follies, hilltop views, and lively summer picnics.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 1480,
+      "show": "Join Us in France",
+      "lat": 48.87956,
+      "lon": 2.3821,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Que du Bon",
+      "type": "Food",
+      "note": "Calm, classic French bistro recommended in the Belleville neighborhood.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 1032,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rond",
+      "type": "Food",
+      "note": "Reasonably priced crêperie near Parc de Belleville serving traditional Brittany-style buckwheat galettes, crêpes, and cider.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 952,
+      "show": "Join Us in France",
+      "lat": 48.86973,
+      "lon": 2.30968,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rosa Bonheur (Buttes-Chaumont)",
+      "type": "Food",
+      "note": "Popular outdoor cafe and guinguette located inside the Parc des Buttes-Chaumont.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 1518,
+      "show": "Join Us in France",
+      "lat": 48.87998,
+      "lon": 2.38623,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rue des Cascades",
+      "type": "Landmark",
+      "note": "Quiet street between Ménilmontant and Belleville celebrated for its dense murals and street art.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 712,
+      "show": "Join Us in France",
+      "lat": 48.87219,
+      "lon": 2.39047,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -372,6 +785,26 @@
       "source": "podcast"
     },
     {
+      "name": "13th Arrondissement Chinatown (Place d'Italie / Olympiades)",
+      "type": "Landmark",
+      "note": "Paris's first and historic Chinatown established in the 1970s–80s around the Olympiades towers.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 1074,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "ABC Music Hall",
       "type": "Landmark",
       "note": "Now-defunct 1,200-seat Paris music hall in the Grands Boulevards district where Piaf's 1937 performances marked her major breakthrough.",
@@ -432,26 +865,6 @@
       "source": "podcast"
     },
     {
-      "name": "Belleville",
-      "type": "Landmark",
-      "note": "Historically working-class East Paris neighborhood with revolutionary roots, bals musettes dance halls, and Piaf's early childhood and street-singing origins.",
-      "episodeId": "the-fr-26e50b658e",
-      "timestampSec": 153,
-      "show": "The French Culture Podcast (by Paris Unlocked)",
-      "lat": 48.87173,
-      "lon": 2.38509,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "The French Culture Podcast (by Paris Unlocked)"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Bobino",
       "type": "Landmark",
       "note": "Prestigious music hall in Montparnasse where Piaf snagged a headlining spot in 1937.",
@@ -485,6 +898,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Canal Saint-Martin",
+      "type": "Landmark",
+      "note": "Popular canal district about a 20-minute walk from the Parc des Buttes-Chaumont.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 1584,
+      "show": "Join Us in France",
+      "lat": 48.86896,
+      "lon": 2.36717,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -552,6 +985,26 @@
       "source": "podcast"
     },
     {
+      "name": "Ground Control",
+      "type": "Landmark",
+      "note": "Venue on Avenue Daumesnil mentioned in the episode.",
+      "episodeId": "the-ea-8594f9f418",
+      "timestampSec": 825,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.84333,
+      "lon": 2.38116,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Karlštejn",
       "type": "Landmark",
       "note": "Czech castle and town visited on a day trip.",
@@ -605,6 +1058,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Taste of Prague Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Magic Carpet 2",
+      "type": "Landmark",
+      "note": "Local spot on rue Emilio Castelar mentioned in the episode.",
+      "episodeId": "the-ea-8594f9f418",
+      "timestampSec": 743,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -732,26 +1205,6 @@
       "source": "podcast"
     },
     {
-      "name": "Père Lachaise Cemetery",
-      "type": "Landmark",
-      "note": "Famous Parisian cemetery where Piaf is buried; her grave is one of the most visited sites there.",
-      "episodeId": "the-fr-26e50b658e",
-      "timestampSec": 1382,
-      "show": "The French Culture Podcast (by Paris Unlocked)",
-      "lat": 48.86113,
-      "lon": 2.39401,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "The French Culture Podcast (by Paris Unlocked)"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Smith and Son bookshop",
       "type": "Landmark",
       "note": "Bookshop mentioned during the episode.",
@@ -785,6 +1238,66 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Table",
+      "type": "Food",
+      "note": "Chef Bruno Verjus's two-Michelin-starred restaurant on rue de Prague, whose closure is discussed.",
+      "episodeId": "the-ea-8594f9f418",
+      "timestampSec": 504,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.84873,
+      "lon": 2.37585,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tang Frères",
+      "type": "Food",
+      "note": "Major Asian food importer and supermarket located in the 13th arrondissement Chinatown.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 1149,
+      "show": "Join Us in France",
+      "lat": 48.8897,
+      "lon": 2.37471,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Théâtre de l'Ermitage",
+      "type": "Landmark",
+      "note": "Local performance venue near Ménilmontant hosting plays and Sunday Brazilian samba concerts.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 1653,
+      "show": "Join Us in France",
+      "lat": 48.87003,
+      "lon": 2.39171,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
       ],
       "isUnesco": false,
       "unescoId": null,

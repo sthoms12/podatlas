@@ -49,6 +49,49 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "curiou-ce4985bfee",
+      "show": "Curious City (WBEZ)",
+      "title": "The Cubs-White Sox rivalry runs deep. How did it start?",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/2eec8638-6e3e-477b-9a36-378639955457/Cubs_Sox_Podcast_FINAL.mp3",
+      "durationSec": 1071,
+      "publishedAt": "2026-12-09",
+      "summary": "Explore how Chicago's geographic divisions and early baseball history created the enduring rivalry between the Cubs and the White Sox. Listeners learn about the 1906 World Series, neighborhood identities across the North, South, and West sides, and iconic landmarks like Wrigley Field.",
+      "mentions": [
+        {
+          "sec": 181,
+          "type": "place",
+          "label": "Wrigley Field"
+        },
+        {
+          "sec": 320,
+          "type": "place",
+          "label": "UIC Medical District"
+        },
+        {
+          "sec": 345,
+          "type": "place",
+          "label": "Chicago History Museum"
+        },
+        {
+          "sec": 396,
+          "type": "place",
+          "label": "Bridgeport"
+        },
+        {
+          "sec": 809,
+          "type": "place",
+          "label": "Lakeview"
+        },
+        {
+          "sec": 814,
+          "type": "place",
+          "label": "Hyde Park"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -135,6 +178,26 @@
   ],
   "placesAndGear": [
     {
+      "name": "Wrigley Field",
+      "type": "Landmark",
+      "note": "Iconic Northside ballpark of the Chicago Cubs (originally Wiegman Park), celebrated for its ivy-covered walls, hand-turned scoreboard, red marquee, and lively surrounding neighborhood bars.",
+      "episodeId": "curiou-ce4985bfee",
+      "timestampSec": 181,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.94818,
+      "lon": -87.65556,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "111th Street",
       "type": "Landmark",
       "note": "Southwest Side corridor bordering Mount Greenwood Cemetery where Irish and German saloons once served all-day funeral train visitors.",
@@ -143,6 +206,86 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.69257,
       "lon": -87.67055,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bridgeport",
+      "type": "Landmark",
+      "note": "Southside neighborhood whose Irish-American community warmly welcomed Charles Comiskey and helped establish the White Sox's Southside identity in 1900.",
+      "episodeId": "curiou-ce4985bfee",
+      "timestampSec": 396,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.83531,
+      "lon": -87.6462,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chicago History Museum",
+      "type": "Landmark",
+      "note": "Museum where chief historian Peter Alter works, cited during the discussion of Charles Comiskey and Chicago's baseball history.",
+      "episodeId": "curiou-ce4985bfee",
+      "timestampSec": 345,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.91199,
+      "lon": -87.63151,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hyde Park",
+      "type": "Landmark",
+      "note": "Southside neighborhood noted for multi-generational White Sox fan loyalty.",
+      "episodeId": "curiou-ce4985bfee",
+      "timestampSec": 814,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.79445,
+      "lon": -87.59392,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lakeview",
+      "type": "Landmark",
+      "note": "Northside neighborhood located just blocks from Wrigley Field.",
+      "episodeId": "curiou-ce4985bfee",
+      "timestampSec": 809,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.93269,
+      "lon": -87.66804,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -243,6 +386,26 @@
       "show": "Curious City (WBEZ)",
       "lat": null,
       "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "UIC Medical District",
+      "type": "Landmark",
+      "note": "Westside area where the Chicago White Stockings (later the Cubs) played at their home stadium for over two decades before moving to the Northside.",
+      "episodeId": "curiou-ce4985bfee",
+      "timestampSec": 320,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.86559,
+      "lon": -87.67535,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

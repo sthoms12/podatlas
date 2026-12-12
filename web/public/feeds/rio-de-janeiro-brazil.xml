@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Rio de Janeiro, Brazil Podcast Playlist</title>
+    <link>https://podatlas.app/city/rio-de-janeiro-brazil</link>
+    <atom:link href="https://podatlas.app/feeds/rio-de-janeiro-brazil.xml" rel="self" type="application/rss+xml" />
+    <description>Vibrant coastal city of samba, iconic beaches, and lush landscapes</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Vibrant coastal city of samba, iconic beaches, and lush landscapes</itunes:summary>
+    <item>
+      <title>Winging It Travel Podcast — Dreaming of Rio de Janeiro: Why I Need To Head Back After 12 Years for Samba, The Beach Lifestyle, Awesome People &amp; Cafes + Repurposed 2014 Stories</title>
+      <guid isPermaLink="false">podatlas:rio-de-janeiro-brazil:wingin-18074f6d91</guid>
+      <link>https://podatlas.app/city/rio-de-janeiro-brazil</link>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Winging It Travel Podcast: The host reflects on why Rio de Janeiro remains one of his favorite cities, highlighting its Copacabana and Ipanema beach cafe culture, samba music, and filé de frango. He also shares spots on his wishlist like Pedra do Sal and Tijuca National Park, alongside 2014 World Cup memories of a Rocinha walking tour and visiting Christ the Redeemer.
+
+Mentioned:
+• [02:04] Copacabana (place)
+• [02:04] Ipanema (place)
+• [02:04] Filé de frango (place)
+• [02:04] Pedra do Sal (place)
+• [02:04] Botanical Gardens (place)
+• [02:04] Tijuca National Park (place)
+• [02:04] Lapa (place)
+• [04:59] Rocinha (place)
+• [04:59] Christ the Redeemer (place)</description>
+      <itunes:author>Winging It Travel Podcast</itunes:author>
+      <itunes:duration>1237</itunes:duration>
+      <itunes:summary>The host reflects on why Rio de Janeiro remains one of his favorite cities, highlighting its Copacabana and Ipanema beach cafe culture, samba music, and filé de frango. He also shares spots on his wishlist like Pedra do Sal and Tijuca National Park, alongside 2014 World Cup memories of a Rocinha walking tour and visiting Christ the Redeemer.</itunes:summary>
+      <enclosure url="https://episodes.captivate.fm/episode/66ef2349-f5b7-414b-964e-bbcc8eba36f0.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

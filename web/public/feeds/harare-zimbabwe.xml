@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Harare, Zimbabwe Podcast Playlist</title>
+    <link>https://podatlas.app/city/harare-zimbabwe</link>
+    <atom:link href="https://podatlas.app/feeds/harare-zimbabwe.xml" rel="self" type="application/rss+xml" />
+    <description>Community-driven urban markets and grassroots climate resilience</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Community-driven urban markets and grassroots climate resilience</itunes:summary>
+    <item>
+      <title>African Cities — Urban markets, informality and climate resilience in Harare</title>
+      <guid isPermaLink="false">podatlas:harare-zimbabwe:africa-eb398f22d0</guid>
+      <link>https://podatlas.app/city/harare-zimbabwe</link>
+      <pubDate>Wed, 15 Apr 2026 00:00:00 +0000</pubDate>
+      <description>African Cities: This episode explores grassroots urban reform in Harare, highlighting efforts to upgrade local markets and protect traders' livelihoods after repeated market fires. Listeners also learn how informal settlement communities are collaborating with city authorities to build climate resilience and improve tenure security.
+
+Mentioned:
+• [10:57] Glen View 8 Furniture Complex (place)</description>
+      <itunes:author>African Cities</itunes:author>
+      <itunes:duration>2421</itunes:duration>
+      <itunes:summary>This episode explores grassroots urban reform in Harare, highlighting efforts to upgrade local markets and protect traders' livelihoods after repeated market fires. Listeners also learn how informal settlement communities are collaborating with city authorities to build climate resilience and improve tenure security.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1949126/episodes/18975605-urban-markets-informality-and-climate-resilience-in-harare.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

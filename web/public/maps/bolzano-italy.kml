@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Bolzano, Italy</name>
+    <description>South Tyrol's capital and home to Italy's largest Christmas market</description>
+    <Placemark>
+      <name>Alpe di Siusi</name>
+      <description>[Landmark] Europe's largest high-altitude alpine meadow with maintained trails and open mountain huts for year-round hiking, even in winter. (Untold Italy @ 11:39)</description>
+      <Point>
+        <coordinates>11.62471,46.53106,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dolomiti Superski</name>
+      <description>[Landmark] Massive winter sports area covering 450 ski lifts across the Dolomites on a single pass, suitable for beginners and experts alike. (Untold Italy @ 11:05)</description>
+      <Point>
+        <coordinates>11.71565,46.55079,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kurhaus Merano</name>
+      <description>[Landmark] Gorgeous early-1900s event hall along the river in Merano where live holiday concerts take place. (Untold Italy @ 14:00)</description>
+      <Point>
+        <coordinates>11.163,46.67043,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lago di Carezza</name>
+      <description>[Landmark] Scenic Dolomites lake that hosts a boutique lakeside Christmas market and atmospheric evening Krampus runs. (Untold Italy @ 16:35)</description>
+      <Point>
+        <coordinates>11.57587,46.40931,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Piazza Walther</name>
+      <description>[Landmark] Bolzano's central square for over 900 years, centered around the statue of Walther von der Vogelweide and hosting 80 Christmas market stalls. (Untold Italy @ 12:20)</description>
+      <Point>
+        <coordinates>11.35477,46.49814,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Val di Funes</name>
+      <description>[Landmark] Iconic green Dolomites valley framed by jagged peaks, known for sheep farms supplying local wool for market socks, hats, and gloves. (Untold Italy @ 34:00)</description>
+      <Point>
+        <coordinates>11.68294,46.64002,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

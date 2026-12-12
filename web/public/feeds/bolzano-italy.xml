@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Bolzano, Italy Podcast Playlist</title>
+    <link>https://podatlas.app/city/bolzano-italy</link>
+    <atom:link href="https://podatlas.app/feeds/bolzano-italy.xml" rel="self" type="application/rss+xml" />
+    <description>South Tyrol's capital and home to Italy's largest Christmas market</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>South Tyrol's capital and home to Italy's largest Christmas market</itunes:summary>
+    <item>
+      <title>Untold Italy — 354. Travel to Northern Italy's Magical Christmas Markets [From the Vault]</title>
+      <guid isPermaLink="false">podatlas:bolzano-italy:untold-041c360267</guid>
+      <link>https://podatlas.app/city/bolzano-italy</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Untold Italy: Travelers learn how Northern Italy's South Tyrol region blends Austrian-style Christmas markets with Italian hospitality across Bolzano, Merano, Brixen, and nearby Dolomites villages. The episode covers festive food and drink like Glühwein, Speckknödel, and hay-milk cheeses, alongside winter hiking, historic breweries, and dramatic December Krampus runs.
+
+Mentioned:
+• [07:36] Brixen Cathedral Square (place)
+• [08:01] Bishop's Palace (Hofburg Brixen) (place)
+• [09:11] Spitzbuben Cookies (place)
+• [09:34] Glühwein (place)
+• [11:05] Dolomiti Superski (place)
+• [11:39] Alpe di Siusi (place)
+• [12:20] Piazza Walther (place)
+• [14:00] Kurhaus Merano (place)
+• [16:00] Tyrol Castle (place)
+• [16:35] Lago di Carezza (place)
+• [22:55] Forst Brewery (Birra Forst) (place)
+• [25:35] Speckknödel (place)
+• [26:00] Felsenkeller at Forst Brewery (place)
+• [28:15] Tower of 12 (Zwölferturm) in Sterzing (place)
+• [32:37] Stelvio Cheese (Mila) (place)
+• [34:00] Val di Funes (place)
+• [35:06] Mountain Pine Schnapps (place)</description>
+      <itunes:author>Untold Italy</itunes:author>
+      <itunes:duration>2445</itunes:duration>
+      <itunes:summary>Travelers learn how Northern Italy's South Tyrol region blends Austrian-style Christmas markets with Italian hospitality across Bolzano, Merano, Brixen, and nearby Dolomites villages. The episode covers festive food and drink like Glühwein, Speckknödel, and hay-milk cheeses, alongside winter hiking, historic breweries, and dramatic December Krampus runs.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/api.spreaker.com/download/episode/76848793/ep354_untold_italy_christmas_markets_rerun_master.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

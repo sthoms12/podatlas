@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Kinshasa, DR Congo Podcast Playlist</title>
+    <link>https://podatlas.app/city/kinshasa-dr-congo</link>
+    <atom:link href="https://podatlas.app/feeds/kinshasa-dr-congo.xml" rel="self" type="application/rss+xml" />
+    <description>Hub of Congolese pop and urban traditional Congotronics music</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Hub of Congolese pop and urban traditional Congotronics music</itunes:summary>
+    <item>
+      <title>Afropop Worldwide — The Congotronics Story</title>
+      <guid isPermaLink="false">podatlas:kinshasa-dr-congo:afropo-aec15a65ae</guid>
+      <link>https://podatlas.app/city/kinshasa-dr-congo</link>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Afropop Worldwide: Explores how urban traditional bands from Kinshasa's ethnic neighborhoods, including Konono No 1 and Kisanzi Congo, evolved from Mobutu-era authenticity roots into the global Congotronics movement.</description>
+      <itunes:author>Afropop Worldwide</itunes:author>
+      <itunes:duration>3544</itunes:duration>
+      <itunes:summary>Explores how urban traditional bands from Kinshasa's ethnic neighborhoods, including Konono No 1 and Kisanzi Congo, evolved from Mobutu-era authenticity roots into the global Congotronics movement.</itunes:summary>
+      <enclosure url="https://feeds.soundcloud.com/stream/2429465361-afropop-worldwide-the-congotronics-story.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

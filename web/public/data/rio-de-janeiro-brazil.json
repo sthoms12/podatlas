@@ -1,0 +1,252 @@
+{
+  "id": "rio-de-janeiro-brazil",
+  "name": "Rio de Janeiro",
+  "country": "Brazil",
+  "lat": -22.9064,
+  "lon": -43.1822,
+  "primaryCategory": "Travel",
+  "tagline": "Vibrant coastal city of samba, iconic beaches, and lush landscapes",
+  "episodes": [
+    {
+      "id": "wingin-18074f6d91",
+      "show": "Winging It Travel Podcast",
+      "title": "Dreaming of Rio de Janeiro: Why I Need To Head Back After 12 Years for Samba, The Beach Lifestyle, Awesome People & Cafes + Repurposed 2014 Stories",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/66ef2349-f5b7-414b-964e-bbcc8eba36f0.mp3",
+      "durationSec": 1237,
+      "publishedAt": "2026-11-16",
+      "summary": "The host reflects on why Rio de Janeiro remains one of his favorite cities, highlighting its Copacabana and Ipanema beach cafe culture, samba music, and filé de frango. He also shares spots on his wishlist like Pedra do Sal and Tijuca National Park, alongside 2014 World Cup memories of a Rocinha walking tour and visiting Christ the Redeemer.",
+      "mentions": [
+        {
+          "sec": 124,
+          "type": "place",
+          "label": "Copacabana"
+        },
+        {
+          "sec": 124,
+          "type": "place",
+          "label": "Ipanema"
+        },
+        {
+          "sec": 124,
+          "type": "place",
+          "label": "Filé de frango"
+        },
+        {
+          "sec": 124,
+          "type": "place",
+          "label": "Pedra do Sal"
+        },
+        {
+          "sec": 124,
+          "type": "place",
+          "label": "Botanical Gardens"
+        },
+        {
+          "sec": 124,
+          "type": "place",
+          "label": "Tijuca National Park"
+        },
+        {
+          "sec": 124,
+          "type": "place",
+          "label": "Lapa"
+        },
+        {
+          "sec": 299,
+          "type": "place",
+          "label": "Rocinha"
+        },
+        {
+          "sec": 299,
+          "type": "place",
+          "label": "Christ the Redeemer"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Copacabana",
+      "type": "Landmark",
+      "note": "Famous beach neighborhood praised for morning routines, ocean walks, and great coffee.",
+      "episodeId": "wingin-18074f6d91",
+      "timestampSec": 124,
+      "show": "Winging It Travel Podcast",
+      "lat": -22.94889,
+      "lon": -43.15194,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": true,
+      "unescoId": "1100",
+      "unescoName": "Rio de Janeiro: Carioca Landscapes between the Mountain and the Sea",
+      "source": "podcast"
+    },
+    {
+      "name": "Filé de frango",
+      "type": "Food",
+      "note": "Chicken dish praised by the host as one of the culinary highlights of Rio.",
+      "episodeId": "wingin-18074f6d91",
+      "timestampSec": 124,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ipanema",
+      "type": "Landmark",
+      "note": "Beachfront neighborhood highlighted for its ocean walks and beach cafe culture.",
+      "episodeId": "wingin-18074f6d91",
+      "timestampSec": 124,
+      "show": "Winging It Travel Podcast",
+      "lat": -22.98396,
+      "lon": -43.20222,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rocinha",
+      "type": "Landmark",
+      "note": "Favela where the host took an eye-opening, community-led walking tour with a local guide.",
+      "episodeId": "wingin-18074f6d91",
+      "timestampSec": 299,
+      "show": "Winging It Travel Podcast",
+      "lat": -22.98852,
+      "lon": -43.24821,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Botanical Gardens",
+      "type": "Landmark",
+      "note": "Rio attraction the host plans to see on a future visit.",
+      "episodeId": "wingin-18074f6d91",
+      "timestampSec": 124,
+      "show": "Winging It Travel Podcast",
+      "lat": -22.96786,
+      "lon": -43.22512,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Christ the Redeemer",
+      "type": "Landmark",
+      "note": "Iconic landmark where the host bypassed massive lines for a photoshoot during the 2014 World Cup.",
+      "episodeId": "wingin-18074f6d91",
+      "timestampSec": 299,
+      "show": "Winging It Travel Podcast",
+      "lat": -22.95192,
+      "lon": -43.21046,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lapa",
+      "type": "Landmark",
+      "note": "Neighborhood the host hopes to visit on his return trip.",
+      "episodeId": "wingin-18074f6d91",
+      "timestampSec": 124,
+      "show": "Winging It Travel Podcast",
+      "lat": -22.91303,
+      "lon": -43.18224,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pedra do Sal",
+      "type": "Landmark",
+      "note": "Historic spot on the host's wishlist to visit on his next trip to Rio.",
+      "episodeId": "wingin-18074f6d91",
+      "timestampSec": 124,
+      "show": "Winging It Travel Podcast",
+      "lat": -22.89804,
+      "lon": -43.18541,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tijuca National Park",
+      "type": "Landmark",
+      "note": "Urban national park on the host's list of new spots to explore in Rio.",
+      "episodeId": "wingin-18074f6d91",
+      "timestampSec": 124,
+      "show": "Winging It Travel Podcast",
+      "lat": -22.95389,
+      "lon": -43.24722,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": true,
+      "unescoId": "1100",
+      "unescoName": "Rio de Janeiro: Carioca Landscapes between the Mountain and the Sea",
+      "source": "podcast"
+    }
+  ]
+}

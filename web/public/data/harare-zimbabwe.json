@@ -1,0 +1,52 @@
+{
+  "id": "harare-zimbabwe",
+  "name": "Harare",
+  "country": "Zimbabwe",
+  "lat": -17.8277,
+  "lon": 31.0534,
+  "primaryCategory": "Culture",
+  "tagline": "Community-driven urban markets and grassroots climate resilience",
+  "episodes": [
+    {
+      "id": "africa-eb398f22d0",
+      "show": "African Cities",
+      "title": "Urban markets, informality and climate resilience in Harare",
+      "category": "Culture",
+      "audioUrl": "https://www.buzzsprout.com/1949126/episodes/18975605-urban-markets-informality-and-climate-resilience-in-harare.mp3",
+      "durationSec": 2421,
+      "publishedAt": "2026-04-15",
+      "summary": "This episode explores grassroots urban reform in Harare, highlighting efforts to upgrade local markets and protect traders' livelihoods after repeated market fires. Listeners also learn how informal settlement communities are collaborating with city authorities to build climate resilience and improve tenure security.",
+      "mentions": [
+        {
+          "sec": 657,
+          "type": "place",
+          "label": "Glen View 8 Furniture Complex"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Glen View 8 Furniture Complex",
+      "type": "Landmark",
+      "note": "A Harare market complex where earlier action research helped traders build resilience against repeated market fires.",
+      "episodeId": "africa-eb398f22d0",
+      "timestampSec": 657,
+      "show": "African Cities",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "African Cities"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

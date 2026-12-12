@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Tucson, USA</name>
+    <description>Gateway to the Borderlands and UNESCO World City of Gastronomy</description>
+    <Placemark>
+      <name>Arizona Inn</name>
+      <description>[Landmark] 89-room, casita-style urban resort in Tucson recommended as a place to stay. (Unpacked by AFAR @ 10:53)</description>
+      <Point>
+        <coordinates>-110.94038,32.24195,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Charro Café</name>
+      <description>[Food] Oldest Mexican restaurant in continuous operation by the same family in Tucson, known for drying its carne seca on the roof. (Unpacked by AFAR @ 03:27)</description>
+      <Point>
+        <coordinates>-110.84499,32.30782,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

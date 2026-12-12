@@ -1,0 +1,151 @@
+{
+  "id": "ljubljana-slovenia",
+  "name": "Ljubljana",
+  "country": "Slovenia",
+  "lat": 46.0511,
+  "lon": 14.5051,
+  "primaryCategory": "Travel",
+  "tagline": "Fairy-tale capital with cobbled streets, iconic bridges, and a 900-year-old castle",
+  "episodes": [
+    {
+      "id": "armcha-7d0a4359e8",
+      "show": "Armchair Explorer",
+      "title": "LONELY PLANET: Slovenia's Secret Side - Bear Tracking, River Kayaking and the Slow Train South",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/d44bab79-c898-4422-9814-90316772d6d9.mp3",
+      "durationSec": 2195,
+      "publishedAt": "2026-11-23",
+      "summary": "This episode follows a slow train journey starting in Ljubljana's cobbled old town before heading south to the primeval forests of Kočevsko and the wine region of Bela Krajina. Listeners learn about Ljubljana's historic bridges and castle alongside bear tracking, local trout farming, and kayaking past riverside bars on the Kolpa River.",
+      "mentions": [
+        {
+          "sec": 491,
+          "type": "book",
+          "label": "Lonely Planet Slovenia 11"
+        },
+        {
+          "sec": 756,
+          "type": "place",
+          "label": "Ljubljana Old Town"
+        },
+        {
+          "sec": 756,
+          "type": "place",
+          "label": "Dragon Bridge"
+        },
+        {
+          "sec": 756,
+          "type": "place",
+          "label": "Triple Bridge"
+        },
+        {
+          "sec": 1103,
+          "type": "place",
+          "label": "Kolpa River"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Lonely Planet Slovenia 11",
+      "author": "Lonely Planet",
+      "isbn": null,
+      "openLibraryKey": "/works/OL39134651W",
+      "episodeId": "armcha-7d0a4359e8",
+      "show": "Armchair Explorer",
+      "timestampSec": 491,
+      "quote": "Mentioned as the guidebook authored by featured guest Virginia DiGaetano while detailing the Slovenia Green Capitals Escape Route.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Dragon Bridge",
+      "type": "Landmark",
+      "note": "Notable bridge in Ljubljana featured in the episode's walking highlights.",
+      "episodeId": "armcha-7d0a4359e8",
+      "timestampSec": 756,
+      "show": "Armchair Explorer",
+      "lat": 46.05193,
+      "lon": 14.51041,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kolpa River",
+      "type": "Landmark",
+      "note": "Warm, clear river in Bela Krajina recommended for a kayak bar crawl past medieval mills, riverside bars, and wild swimming spots.",
+      "episodeId": "armcha-7d0a4359e8",
+      "timestampSec": 1103,
+      "show": "Armchair Explorer",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ljubljana Old Town",
+      "type": "Landmark",
+      "note": "Cobbled historic center watched over by a 900-year-old castle, highlighted for wandering.",
+      "episodeId": "armcha-7d0a4359e8",
+      "timestampSec": 756,
+      "show": "Armchair Explorer",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Triple Bridge",
+      "type": "Landmark",
+      "note": "Notable bridge in Ljubljana featured in the episode's walking highlights.",
+      "episodeId": "armcha-7d0a4359e8",
+      "timestampSec": 756,
+      "show": "Armchair Explorer",
+      "lat": 46.05113,
+      "lon": 14.50621,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

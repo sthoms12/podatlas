@@ -4,10 +4,101 @@
     <name>PodAtlas Pins — Paris, France</name>
     <description>Annual late-August culinary retreat</description>
     <Placemark>
+      <name>Belleville</name>
+      <description>[Landmark] Recommended by 2 shows. Diverse, lively neighborhood home to Paris's second Chinatown alongside North African, Middle Eastern, Jewish, and Armenian communities and a twice-weekly street market. (Join Us in France @ 17:42)</description>
+      <Point>
+        <coordinates>2.38509,48.87173,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Père Lachaise Cemetery</name>
+      <description>[Landmark] Recommended by 2 shows. Famous hilltop cemetery accessible near Gambetta metro, offering panoramic westward views toward the Eiffel Tower. (Join Us in France @ 04:51)</description>
+      <Point>
+        <coordinates>2.39401,48.86113,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>12th arrondissement</name>
+      <description>[Landmark] Parisian neighborhood featured in the episode and praised by local residents. (The Earful Tower: Paris @ 02:19)</description>
+      <Point>
+        <coordinates>2.39575,48.83962,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Aux Folies de Belleville</name>
+      <description>[Food] Iconic local cafe-bar by the Belleville metro where Édith Piaf and Maurice Chevalier once performed. (Join Us in France @ 09:57)</description>
+      <Point>
+        <coordinates>2.37804,48.87226,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Gare du Nord</name>
+      <description>[Landmark] Europe's busiest train station, featuring Jacques Ignace Hittorff's 1864 facade with 23 statues representing connected cities and daylight-lit underground levels. (Join Us in France @ 45:44)</description>
+      <Point>
+        <coordinates>2.35721,48.87957,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Bellevilloise</name>
+      <description>[Landmark] Historic former workers' co-op turned cultural venue and concert space in Ménilmontant featuring a rooftop bar with Paris skyline views. (Join Us in France @ 06:02)</description>
+      <Point>
+        <coordinates>2.392,48.86834,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Le Vieux Belleville</name>
+      <description>[Food] Traditional restaurant-musette hosting lively French chanson sing-alongs with live accordion music and dancing. (Join Us in France @ 15:07)</description>
+      <Point>
+        <coordinates>2.38637,48.87166,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>L’Arret</name>
       <description>[Food] Paris eatery in the seventh arrondissement opened by Mashama Bailey and Johno Morisano, named after 'bus stop' as a nod to The Grey and serving accessible Southern dishes. (Gravy @ 10:00)</description>
       <Point>
         <coordinates>2.32885,48.85746,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ménilmontant</name>
+      <description>[Landmark] Calm, village-like eastern Paris neighborhood known for two- and three-story houses, street art, and local bars. (Join Us in France @ 11:18)</description>
+      <Point>
+        <coordinates>2.38335,48.8667,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Parc de Belleville</name>
+      <description>[Landmark] Hilltop park with a belvedere viewpoint overlooking the Eiffel Tower and popular with locals on summer weekends. (Join Us in France @ 12:14)</description>
+      <Point>
+        <coordinates>2.38423,48.87155,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Parc des Buttes-Chaumont</name>
+      <description>[Landmark] Guest's favorite 19th-century man-made park in Paris featuring a lake, follies, hilltop views, and lively summer picnics. (Join Us in France @ 24:40)</description>
+      <Point>
+        <coordinates>2.3821,48.87956,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rond</name>
+      <description>[Food] Reasonably priced crêperie near Parc de Belleville serving traditional Brittany-style buckwheat galettes, crêpes, and cider. (Join Us in France @ 15:52)</description>
+      <Point>
+        <coordinates>2.30968,48.86973,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rosa Bonheur (Buttes-Chaumont)</name>
+      <description>[Food] Popular outdoor cafe and guinguette located inside the Parc des Buttes-Chaumont. (Join Us in France @ 25:18)</description>
+      <Point>
+        <coordinates>2.38623,48.87998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rue des Cascades</name>
+      <description>[Landmark] Quiet street between Ménilmontant and Belleville celebrated for its dense murals and street art. (Join Us in France @ 11:52)</description>
+      <Point>
+        <coordinates>2.39047,48.87219,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -25,13 +116,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Belleville</name>
-      <description>[Landmark] Historically working-class East Paris neighborhood with revolutionary roots, bals musettes dance halls, and Piaf's early childhood and street-singing origins. (The French Culture Podcast (by Paris Unlocked) @ 02:33)</description>
-      <Point>
-        <coordinates>2.38509,48.87173,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Bobino</name>
       <description>[Landmark] Prestigious music hall in Montparnasse where Piaf snagged a headlining spot in 1937. (The French Culture Podcast (by Paris Unlocked) @ 59:19)</description>
       <Point>
@@ -46,10 +130,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Canal Saint-Martin</name>
+      <description>[Landmark] Popular canal district about a 20-minute walk from the Parc des Buttes-Chaumont. (Join Us in France @ 26:24)</description>
+      <Point>
+        <coordinates>2.36717,48.86896,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Eiffel Tower</name>
       <description>[Landmark] Famous Paris landmark located in the seventh arrondissement. (Gravy @ 10:00)</description>
       <Point>
         <coordinates>2.2945,48.85826,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ground Control</name>
+      <description>[Landmark] Venue on Avenue Daumesnil mentioned in the episode. (The Earful Tower: Paris @ 13:45)</description>
+      <Point>
+        <coordinates>2.38116,48.84333,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -102,10 +200,24 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Père Lachaise Cemetery</name>
-      <description>[Landmark] Famous Parisian cemetery where Piaf is buried; her grave is one of the most visited sites there. (The French Culture Podcast (by Paris Unlocked) @ 23:02)</description>
+      <name>Table</name>
+      <description>[Food] Chef Bruno Verjus's two-Michelin-starred restaurant on rue de Prague, whose closure is discussed. (The Earful Tower: Paris @ 08:24)</description>
       <Point>
-        <coordinates>2.39401,48.86113,0</coordinates>
+        <coordinates>2.37585,48.84873,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tang Frères</name>
+      <description>[Food] Major Asian food importer and supermarket located in the 13th arrondissement Chinatown. (Join Us in France @ 19:09)</description>
+      <Point>
+        <coordinates>2.37471,48.8897,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Théâtre de l'Ermitage</name>
+      <description>[Landmark] Local performance venue near Ménilmontant hosting plays and Sunday Brazilian samba concerts. (Join Us in France @ 27:33)</description>
+      <Point>
+        <coordinates>2.39171,48.87003,0</coordinates>
       </Point>
     </Placemark>
   </Document>

@@ -24,6 +24,18 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "milk-s-6247511f3a",
+      "show": "Christopher Kimball's Milk Street Radio",
+      "title": "Scandals, Sex, and Celebrities: Inside London's Restaurant Scene",
+      "category": "Food",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/pscrb.fm/rss/p/mgln.ai/e/p524/dovetail.prxu.org/9135/68c204fb-70e1-43dc-885e-1a18603184ea/MSR1027_Podcast.mp3",
+      "durationSec": 3062,
+      "publishedAt": "2026-12-11",
+      "summary": "Journalist Dylan Jones shares insider stories from the height of London's culinary revolution, exploring how the city became a global dining capital filled with eccentric restaurateurs, celebrity intrigue, and scandalous eateries.",
+      "mentions": [],
+      "source": "podcast"
     }
   ],
   "books": [

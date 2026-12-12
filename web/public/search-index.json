@@ -250,6 +250,80 @@
   },
   {
     "kind": "City",
+    "title": "Bordeaux, France",
+    "subtitle": "1 episodes · 5 books · 0 places",
+    "cityId": "bordeaux-france",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "B#001 - Travel to Normandy and Nouvelle-Aquitaine, France: Bordeaux, Dordogne, Cognac",
+    "subtitle": "Amateur Traveler · Bordeaux",
+    "cityId": "bordeaux-france",
+    "tab": "episodes",
+    "episodeId": "amateu-79d610d0df"
+  },
+  {
+    "kind": "Book",
+    "title": "La nouvelle Clarice",
+    "subtitle": "Set in Bordeaux · Jeanne Marie Leprince de Beaumont",
+    "cityId": "bordeaux-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Lettres de madame de G***",
+    "subtitle": "Set in Bordeaux · Unknown Author",
+    "cityId": "bordeaux-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Mémoires d'un touriste",
+    "subtitle": "Set in Bordeaux · Stendhal",
+    "cityId": "bordeaux-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Mémoires de monsieur de Berval",
+    "subtitle": "Set in Bordeaux · Jean-Philippe Fyot de La Marche",
+    "cityId": "bordeaux-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Sans Famille",
+    "subtitle": "Set in Bordeaux · Hector Malot",
+    "cityId": "bordeaux-france",
+    "tab": "books"
+  },
+  {
+    "kind": "City",
+    "title": "Braga, Portugal",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "braga-portugal",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Uncover: a festival dedicated to the power of image—and (hopefully) here to stay",
+    "subtitle": "The Portugal Chronicle Podcast · Braga",
+    "cityId": "braga-portugal",
+    "tab": "episodes",
+    "episodeId": "portug-f9ff94951d"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Candoso",
+    "subtitle": "Braga · Parish in Guimarães where artists gather for the week-long Westw",
+    "cityId": "braga-portugal",
+    "tab": "places",
+    "episodeId": "portug-f9ff94951d",
+    "timestampSec": 610
+  },
+  {
+    "kind": "City",
     "title": "Cairo, Egypt",
     "subtitle": "1 episodes · 5 books · 8 places",
     "cityId": "cairo-egypt",
@@ -432,7 +506,7 @@
   {
     "kind": "City",
     "title": "Chicago, USA",
-    "subtitle": "1 episodes · 5 books · 6 places",
+    "subtitle": "2 episodes · 5 books · 12 places",
     "cityId": "chicago-usa",
     "tab": "episodes"
   },
@@ -443,6 +517,14 @@
     "cityId": "chicago-usa",
     "tab": "episodes",
     "episodeId": "curiou-5644113906"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Cubs-White Sox rivalry runs deep. How did it start?",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-ce4985bfee"
   },
   {
     "kind": "Book",
@@ -481,12 +563,57 @@
   },
   {
     "kind": "Landmark",
+    "title": "Wrigley Field",
+    "subtitle": "Chicago · Iconic Northside ballpark of the Chicago Cubs (originally Wiegma",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-ce4985bfee",
+    "timestampSec": 181
+  },
+  {
+    "kind": "Landmark",
     "title": "111th Street",
     "subtitle": "Chicago · Southwest Side corridor bordering Mount Greenwood Cemetery where",
     "cityId": "chicago-usa",
     "tab": "places",
     "episodeId": "curiou-5644113906",
     "timestampSec": 418
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bridgeport",
+    "subtitle": "Chicago · Southside neighborhood whose Irish-American community warmly wel",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-ce4985bfee",
+    "timestampSec": 396
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chicago History Museum",
+    "subtitle": "Chicago · Museum where chief historian Peter Alter works, cited during the",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-ce4985bfee",
+    "timestampSec": 345
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hyde Park",
+    "subtitle": "Chicago · Southside neighborhood noted for multi-generational White Sox fa",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-ce4985bfee",
+    "timestampSec": 814
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lakeview",
+    "subtitle": "Chicago · Northside neighborhood located just blocks from Wrigley Field.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-ce4985bfee",
+    "timestampSec": 809
   },
   {
     "kind": "Landmark",
@@ -532,6 +659,15 @@
     "tab": "places",
     "episodeId": "curiou-5644113906",
     "timestampSec": 727
+  },
+  {
+    "kind": "Landmark",
+    "title": "UIC Medical District",
+    "subtitle": "Chicago · Westside area where the Chicago White Stockings (later the Cubs)",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-ce4985bfee",
+    "timestampSec": 320
   },
   {
     "kind": "City",
@@ -652,6 +788,21 @@
     "tab": "places",
     "episodeId": "diggin-a511d64f5b",
     "timestampSec": 373
+  },
+  {
+    "kind": "City",
+    "title": "Cognac, France",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "cognac-france",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "B#001 - Travel to Normandy and Nouvelle-Aquitaine, France: Bordeaux, Dordogne, Cognac",
+    "subtitle": "Amateur Traveler · Cognac",
+    "cityId": "cognac-france",
+    "tab": "episodes",
+    "episodeId": "amateu-79d610d0df"
   },
   {
     "kind": "City",
@@ -1265,6 +1416,30 @@
     "tab": "places",
     "episodeId": "armcha-b59f1f41fe",
     "timestampSec": 572
+  },
+  {
+    "kind": "City",
+    "title": "Guimarães, Portugal",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "guimaraes-portugal",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Uncover: a festival dedicated to the power of image—and (hopefully) here to stay",
+    "subtitle": "The Portugal Chronicle Podcast · Guimarães",
+    "cityId": "guimaraes-portugal",
+    "tab": "episodes",
+    "episodeId": "portug-f9ff94951d"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Candoso",
+    "subtitle": "Guimarães · Parish in Guimarães where artists gather for the week-long Westw",
+    "cityId": "guimaraes-portugal",
+    "tab": "places",
+    "episodeId": "portug-f9ff94951d",
+    "timestampSec": 610
   },
   {
     "kind": "City",
@@ -2002,7 +2177,7 @@
   {
     "kind": "City",
     "title": "London, United Kingdom",
-    "subtitle": "1 episodes · 5 books · 1 places",
+    "subtitle": "2 episodes · 5 books · 1 places",
     "cityId": "london-united-kingdom",
     "tab": "episodes"
   },
@@ -2013,6 +2188,14 @@
     "cityId": "london-united-kingdom",
     "tab": "episodes",
     "episodeId": "gone-m-9494269023"
+  },
+  {
+    "kind": "Episode",
+    "title": "Scandals, Sex, and Celebrities: Inside London's Restaurant Scene",
+    "subtitle": "Christopher Kimball's Milk Street Radio · London",
+    "cityId": "london-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "milk-s-6247511f3a"
   },
   {
     "kind": "Book",
@@ -3325,7 +3508,7 @@
   {
     "kind": "City",
     "title": "Paris, France",
-    "subtitle": "4 episodes · 6 books · 25 places",
+    "subtitle": "6 episodes · 6 books · 44 places",
     "cityId": "paris-france",
     "tab": "episodes"
   },
@@ -3360,6 +3543,22 @@
     "cityId": "paris-france",
     "tab": "episodes",
     "episodeId": "the-fr-26e50b658e"
+  },
+  {
+    "kind": "Episode",
+    "title": "East Paris Walk: Ménilmontant, Belleville and the Buttes-Chaumont",
+    "subtitle": "Join Us in France · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "join-u-b0c05d5436"
+  },
+  {
+    "kind": "Episode",
+    "title": "The 12th arrondissement of Paris (with four locals)",
+    "subtitle": "The Earful Tower: Paris · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "the-ea-8594f9f418"
   },
   {
     "kind": "Book",
@@ -3406,6 +3605,69 @@
     "tab": "books"
   },
   {
+    "kind": "Landmark",
+    "title": "Belleville",
+    "subtitle": "Paris · Diverse, lively neighborhood home to Paris's second Chinatown al",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 1062
+  },
+  {
+    "kind": "Landmark",
+    "title": "Père Lachaise Cemetery",
+    "subtitle": "Paris · Famous hilltop cemetery accessible near Gambetta metro, offering",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 291
+  },
+  {
+    "kind": "Landmark",
+    "title": "12th arrondissement",
+    "subtitle": "Paris · Parisian neighborhood featured in the episode and praised by loc",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-8594f9f418",
+    "timestampSec": 139
+  },
+  {
+    "kind": "Food",
+    "title": "Aux Folies de Belleville",
+    "subtitle": "Paris · Iconic local cafe-bar by the Belleville metro where Édith Piaf a",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 597
+  },
+  {
+    "kind": "Landmark",
+    "title": "Gare du Nord",
+    "subtitle": "Paris · Europe's busiest train station, featuring Jacques Ignace Hittorf",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 2744
+  },
+  {
+    "kind": "Landmark",
+    "title": "La Bellevilloise",
+    "subtitle": "Paris · Historic former workers' co-op turned cultural venue and concert",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 362
+  },
+  {
+    "kind": "Food",
+    "title": "Le Vieux Belleville",
+    "subtitle": "Paris · Traditional restaurant-musette hosting lively French chanson sin",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 907
+  },
+  {
     "kind": "Food",
     "title": "L’Arret",
     "subtitle": "Paris · Paris eatery in the seventh arrondissement opened by Mashama Bai",
@@ -3413,6 +3675,69 @@
     "tab": "places",
     "episodeId": "gravy-e9fa92632a",
     "timestampSec": 600
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ménilmontant",
+    "subtitle": "Paris · Calm, village-like eastern Paris neighborhood known for two- and",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 678
+  },
+  {
+    "kind": "Landmark",
+    "title": "Parc de Belleville",
+    "subtitle": "Paris · Hilltop park with a belvedere viewpoint overlooking the Eiffel T",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 734
+  },
+  {
+    "kind": "Landmark",
+    "title": "Parc des Buttes-Chaumont",
+    "subtitle": "Paris · Guest's favorite 19th-century man-made park in Paris featuring a",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 1480
+  },
+  {
+    "kind": "Food",
+    "title": "Que du Bon",
+    "subtitle": "Paris · Calm, classic French bistro recommended in the Belleville neighb",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 1032
+  },
+  {
+    "kind": "Food",
+    "title": "Rond",
+    "subtitle": "Paris · Reasonably priced crêperie near Parc de Belleville serving tradi",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 952
+  },
+  {
+    "kind": "Food",
+    "title": "Rosa Bonheur (Buttes-Chaumont)",
+    "subtitle": "Paris · Popular outdoor cafe and guinguette located inside the Parc des ",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 1518
+  },
+  {
+    "kind": "Landmark",
+    "title": "Rue des Cascades",
+    "subtitle": "Paris · Quiet street between Ménilmontant and Belleville celebrated for ",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 712
   },
   {
     "kind": "Landmark",
@@ -3443,6 +3768,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "13th Arrondissement Chinatown (Place d'Italie / Olympiades)",
+    "subtitle": "Paris · Paris's first and historic Chinatown established in the 1970s–80",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 1074
+  },
+  {
+    "kind": "Landmark",
     "title": "ABC Music Hall",
     "subtitle": "Paris · Now-defunct 1,200-seat Paris music hall in the Grands Boulevards",
     "cityId": "paris-france",
@@ -3470,15 +3804,6 @@
   },
   {
     "kind": "Landmark",
-    "title": "Belleville",
-    "subtitle": "Paris · Historically working-class East Paris neighborhood with revoluti",
-    "cityId": "paris-france",
-    "tab": "places",
-    "episodeId": "the-fr-26e50b658e",
-    "timestampSec": 153
-  },
-  {
-    "kind": "Landmark",
     "title": "Bobino",
     "subtitle": "Paris · Prestigious music hall in Montparnasse where Piaf snagged a head",
     "cityId": "paris-france",
@@ -3494,6 +3819,15 @@
     "tab": "places",
     "episodeId": "the-ea-c4131854b2",
     "timestampSec": 644
+  },
+  {
+    "kind": "Landmark",
+    "title": "Canal Saint-Martin",
+    "subtitle": "Paris · Popular canal district about a 20-minute walk from the Parc des ",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 1584
   },
   {
     "kind": "Landmark",
@@ -3524,6 +3858,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Ground Control",
+    "subtitle": "Paris · Venue on Avenue Daumesnil mentioned in the episode.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-8594f9f418",
+    "timestampSec": 825
+  },
+  {
+    "kind": "Landmark",
     "title": "Karlštejn",
     "subtitle": "Paris · Czech castle and town visited on a day trip.",
     "cityId": "paris-france",
@@ -3548,6 +3891,15 @@
     "tab": "places",
     "episodeId": "taste--b7e5086c4d",
     "timestampSec": 1941
+  },
+  {
+    "kind": "Landmark",
+    "title": "Magic Carpet 2",
+    "subtitle": "Paris · Local spot on rue Emilio Castelar mentioned in the episode.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-8594f9f418",
+    "timestampSec": 743
   },
   {
     "kind": "Landmark",
@@ -3605,15 +3957,6 @@
   },
   {
     "kind": "Landmark",
-    "title": "Père Lachaise Cemetery",
-    "subtitle": "Paris · Famous Parisian cemetery where Piaf is buried; her grave is one ",
-    "cityId": "paris-france",
-    "tab": "places",
-    "episodeId": "the-fr-26e50b658e",
-    "timestampSec": 1382
-  },
-  {
-    "kind": "Landmark",
     "title": "Smith and Son bookshop",
     "subtitle": "Paris · Bookshop mentioned during the episode.",
     "cityId": "paris-france",
@@ -3629,6 +3972,33 @@
     "tab": "places",
     "episodeId": "the-fr-26e50b658e",
     "timestampSec": 1394
+  },
+  {
+    "kind": "Food",
+    "title": "Table",
+    "subtitle": "Paris · Chef Bruno Verjus's two-Michelin-starred restaurant on rue de Pr",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-8594f9f418",
+    "timestampSec": 504
+  },
+  {
+    "kind": "Food",
+    "title": "Tang Frères",
+    "subtitle": "Paris · Major Asian food importer and supermarket located in the 13th ar",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 1149
+  },
+  {
+    "kind": "Landmark",
+    "title": "Théâtre de l'Ermitage",
+    "subtitle": "Paris · Local performance venue near Ménilmontant hosting plays and Sund",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 1653
   },
   {
     "kind": "City",
@@ -4238,6 +4608,21 @@
     "tab": "places",
     "episodeId": "histor-4c9c9a48df",
     "timestampSec": 3184
+  },
+  {
+    "kind": "City",
+    "title": "San Miguel Tenochtitlán, Mexico",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "san-miguel-tenochtitlan-mexico",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Rulers of Tenochtitlan - Empire of the Sun",
+    "subtitle": "Mexica: A History Podcast · San Miguel Tenochtitlán",
+    "cityId": "san-miguel-tenochtitlan-mexico",
+    "tab": "episodes",
+    "episodeId": "mexica-2dfb9bfe8f"
   },
   {
     "kind": "City",
@@ -5226,130 +5611,638 @@
   },
   {
     "kind": "City",
-    "title": "Bordeaux, France",
-    "subtitle": "1 episodes · 5 books · 0 places",
-    "cityId": "bordeaux-france",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "B#001 - Travel to Normandy and Nouvelle-Aquitaine, France: Bordeaux, Dordogne, Cognac",
-    "subtitle": "Amateur Traveler · Bordeaux",
-    "cityId": "bordeaux-france",
-    "tab": "episodes",
-    "episodeId": "amateu-79d610d0df"
-  },
-  {
-    "kind": "Book",
-    "title": "La nouvelle Clarice",
-    "subtitle": "Set in Bordeaux · Jeanne Marie Leprince de Beaumont",
-    "cityId": "bordeaux-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Lettres de madame de G***",
-    "subtitle": "Set in Bordeaux · Unknown Author",
-    "cityId": "bordeaux-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Mémoires d'un touriste",
-    "subtitle": "Set in Bordeaux · Stendhal",
-    "cityId": "bordeaux-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Mémoires de monsieur de Berval",
-    "subtitle": "Set in Bordeaux · Jean-Philippe Fyot de La Marche",
-    "cityId": "bordeaux-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Sans Famille",
-    "subtitle": "Set in Bordeaux · Hector Malot",
-    "cityId": "bordeaux-france",
-    "tab": "books"
-  },
-  {
-    "kind": "City",
-    "title": "Cognac, France",
-    "subtitle": "1 episodes · 0 books · 0 places",
-    "cityId": "cognac-france",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "B#001 - Travel to Normandy and Nouvelle-Aquitaine, France: Bordeaux, Dordogne, Cognac",
-    "subtitle": "Amateur Traveler · Cognac",
-    "cityId": "cognac-france",
-    "tab": "episodes",
-    "episodeId": "amateu-79d610d0df"
-  },
-  {
-    "kind": "City",
-    "title": "San Miguel Tenochtitlán, Mexico",
-    "subtitle": "1 episodes · 0 books · 0 places",
-    "cityId": "san-miguel-tenochtitlan-mexico",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Rulers of Tenochtitlan - Empire of the Sun",
-    "subtitle": "Mexica: A History Podcast · San Miguel Tenochtitlán",
-    "cityId": "san-miguel-tenochtitlan-mexico",
-    "tab": "episodes",
-    "episodeId": "mexica-2dfb9bfe8f"
-  },
-  {
-    "kind": "City",
-    "title": "Guimarães, Portugal",
+    "title": "Harare, Zimbabwe",
     "subtitle": "1 episodes · 0 books · 1 places",
-    "cityId": "guimaraes-portugal",
+    "cityId": "harare-zimbabwe",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Uncover: a festival dedicated to the power of image—and (hopefully) here to stay",
-    "subtitle": "The Portugal Chronicle Podcast · Guimarães",
-    "cityId": "guimaraes-portugal",
+    "title": "Urban markets, informality and climate resilience in Harare",
+    "subtitle": "African Cities · Harare",
+    "cityId": "harare-zimbabwe",
     "tab": "episodes",
-    "episodeId": "portug-f9ff94951d"
+    "episodeId": "africa-eb398f22d0"
   },
   {
     "kind": "Landmark",
-    "title": "Candoso",
-    "subtitle": "Guimarães · Parish in Guimarães where artists gather for the week-long Westw",
-    "cityId": "guimaraes-portugal",
+    "title": "Glen View 8 Furniture Complex",
+    "subtitle": "Harare · A Harare market complex where earlier action research helped tra",
+    "cityId": "harare-zimbabwe",
     "tab": "places",
-    "episodeId": "portug-f9ff94951d",
-    "timestampSec": 610
+    "episodeId": "africa-eb398f22d0",
+    "timestampSec": 657
   },
   {
     "kind": "City",
-    "title": "Braga, Portugal",
-    "subtitle": "1 episodes · 0 books · 1 places",
-    "cityId": "braga-portugal",
+    "title": "Kinshasa, DR Congo",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "kinshasa-dr-congo",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Uncover: a festival dedicated to the power of image—and (hopefully) here to stay",
-    "subtitle": "The Portugal Chronicle Podcast · Braga",
-    "cityId": "braga-portugal",
+    "title": "The Congotronics Story",
+    "subtitle": "Afropop Worldwide · Kinshasa",
+    "cityId": "kinshasa-dr-congo",
     "tab": "episodes",
-    "episodeId": "portug-f9ff94951d"
+    "episodeId": "afropo-aec15a65ae"
+  },
+  {
+    "kind": "City",
+    "title": "Ljubljana, Slovenia",
+    "subtitle": "1 episodes · 1 books · 4 places",
+    "cityId": "ljubljana-slovenia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "LONELY PLANET: Slovenia's Secret Side - Bear Tracking, River Kayaking and the Slow Train South",
+    "subtitle": "Armchair Explorer · Ljubljana",
+    "cityId": "ljubljana-slovenia",
+    "tab": "episodes",
+    "episodeId": "armcha-7d0a4359e8"
+  },
+  {
+    "kind": "Book",
+    "title": "Lonely Planet Slovenia 11",
+    "subtitle": "Lonely Planet · Ljubljana",
+    "cityId": "ljubljana-slovenia",
+    "tab": "books",
+    "episodeId": "armcha-7d0a4359e8",
+    "timestampSec": 491
   },
   {
     "kind": "Landmark",
-    "title": "Candoso",
-    "subtitle": "Braga · Parish in Guimarães where artists gather for the week-long Westw",
-    "cityId": "braga-portugal",
+    "title": "Dragon Bridge",
+    "subtitle": "Ljubljana · Notable bridge in Ljubljana featured in the episode's walking hi",
+    "cityId": "ljubljana-slovenia",
     "tab": "places",
-    "episodeId": "portug-f9ff94951d",
-    "timestampSec": 610
+    "episodeId": "armcha-7d0a4359e8",
+    "timestampSec": 756
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kolpa River",
+    "subtitle": "Ljubljana · Warm, clear river in Bela Krajina recommended for a kayak bar cr",
+    "cityId": "ljubljana-slovenia",
+    "tab": "places",
+    "episodeId": "armcha-7d0a4359e8",
+    "timestampSec": 1103
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ljubljana Old Town",
+    "subtitle": "Ljubljana · Cobbled historic center watched over by a 900-year-old castle, h",
+    "cityId": "ljubljana-slovenia",
+    "tab": "places",
+    "episodeId": "armcha-7d0a4359e8",
+    "timestampSec": 756
+  },
+  {
+    "kind": "Landmark",
+    "title": "Triple Bridge",
+    "subtitle": "Ljubljana · Notable bridge in Ljubljana featured in the episode's walking hi",
+    "cityId": "ljubljana-slovenia",
+    "tab": "places",
+    "episodeId": "armcha-7d0a4359e8",
+    "timestampSec": 756
+  },
+  {
+    "kind": "City",
+    "title": "Tucson, USA",
+    "subtitle": "1 episodes · 0 books · 10 places",
+    "cityId": "tucson-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Where to Go in 2027: Southern Arizona, Where Tucson Is the Gateway to Two Nations",
+    "subtitle": "Unpacked by AFAR · Tucson",
+    "cityId": "tucson-usa",
+    "tab": "episodes",
+    "episodeId": "unpack-e83ff88ae6"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Arizona Inn",
+    "subtitle": "Tucson · 89-room, casita-style urban resort in Tucson recommended as a pl",
+    "cityId": "tucson-usa",
+    "tab": "places",
+    "episodeId": "unpack-e83ff88ae6",
+    "timestampSec": 653
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chiricahua National Park",
+    "subtitle": "Tucson · Newly designated national park in southeastern Arizona featuring",
+    "cityId": "tucson-usa",
+    "tab": "places",
+    "episodeId": "unpack-e83ff88ae6",
+    "timestampSec": 44
+  },
+  {
+    "kind": "Food",
+    "title": "El Charro Café",
+    "subtitle": "Tucson · Oldest Mexican restaurant in continuous operation by the same fa",
+    "cityId": "tucson-usa",
+    "tab": "places",
+    "episodeId": "unpack-e83ff88ae6",
+    "timestampSec": 207
+  },
+  {
+    "kind": "Landmark",
+    "title": "JTH Tucson",
+    "subtitle": "Tucson · Atmospheric boutique hotel situated on the edge of Saguaro Natio",
+    "cityId": "tucson-usa",
+    "tab": "places",
+    "episodeId": "unpack-e83ff88ae6",
+    "timestampSec": 653
+  },
+  {
+    "kind": "Landmark",
+    "title": "San Xavier del Bac Mission",
+    "subtitle": "Tucson · 18th-century church undergoing facade restoration by a team that",
+    "cityId": "tucson-usa",
+    "tab": "places",
+    "episodeId": "unpack-e83ff88ae6",
+    "timestampSec": 697
+  },
+  {
+    "kind": "Landmark",
+    "title": "Teatro Carmen",
+    "subtitle": "Tucson · Former Spanish-language theater in Tucson being restored into a ",
+    "cityId": "tucson-usa",
+    "tab": "places",
+    "episodeId": "unpack-e83ff88ae6",
+    "timestampSec": 697
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tumacácori National Historical Park",
+    "subtitle": "Tucson · Historic Spanish colonial mission set within an O'odham village.",
+    "cityId": "tucson-usa",
+    "tab": "places",
+    "episodeId": "unpack-e83ff88ae6",
+    "timestampSec": 456
+  },
+  {
+    "kind": "Landmark",
+    "title": "Fort Bowie National Historic Site",
+    "subtitle": "Tucson · Historic site in southeastern Arizona tied to the region's Apach",
+    "cityId": "tucson-usa",
+    "tab": "places",
+    "episodeId": "unpack-e83ff88ae6",
+    "timestampSec": 498
+  },
+  {
+    "kind": "Landmark",
+    "title": "Organ Pipe Cactus National Monument",
+    "subtitle": "Tucson · Southern Arizona desert monument recognized with Dark Sky status",
+    "cityId": "tucson-usa",
+    "tab": "places",
+    "episodeId": "unpack-e83ff88ae6",
+    "timestampSec": 44
+  },
+  {
+    "kind": "Landmark",
+    "title": "Saguaro National Park West",
+    "subtitle": "Tucson · Desert national park bordering the JTH Tucson boutique hotel.",
+    "cityId": "tucson-usa",
+    "tab": "places",
+    "episodeId": "unpack-e83ff88ae6",
+    "timestampSec": 653
+  },
+  {
+    "kind": "City",
+    "title": "Bolzano, Italy",
+    "subtitle": "1 episodes · 0 books · 17 places",
+    "cityId": "bolzano-italy",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "354. Travel to Northern Italy's Magical Christmas Markets [From the Vault]",
+    "subtitle": "Untold Italy · Bolzano",
+    "cityId": "bolzano-italy",
+    "tab": "episodes",
+    "episodeId": "untold-041c360267"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Alpe di Siusi",
+    "subtitle": "Bolzano · Europe's largest high-altitude alpine meadow with maintained tra",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 699
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bishop's Palace (Hofburg Brixen)",
+    "subtitle": "Bolzano · Hosts an immersive, standing-room multimedia light and music fai",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 481
+  },
+  {
+    "kind": "Landmark",
+    "title": "Brixen Cathedral Square",
+    "subtitle": "Bolzano · Old-town square beneath the twin-bell-tower cathedral in South T",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 456
+  },
+  {
+    "kind": "Landmark",
+    "title": "Dolomiti Superski",
+    "subtitle": "Bolzano · Massive winter sports area covering 450 ski lifts across the Dol",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 665
+  },
+  {
+    "kind": "Food",
+    "title": "Felsenkeller at Forst Brewery",
+    "subtitle": "Bolzano · A cavern-like brewery cellar open specifically at Christmas for ",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 1560
+  },
+  {
+    "kind": "Food",
+    "title": "Forst Brewery (Birra Forst)",
+    "subtitle": "Bolzano · South Tyrol's oldest brewery in Algund near Merano, transformed ",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 1375
+  },
+  {
+    "kind": "Food",
+    "title": "Glühwein",
+    "subtitle": "Bolzano · Warm spiced red wine infused with cinnamon sticks, orange slices",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 574
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kurhaus Merano",
+    "subtitle": "Bolzano · Gorgeous early-1900s event hall along the river in Merano where ",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 840
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lago di Carezza",
+    "subtitle": "Bolzano · Scenic Dolomites lake that hosts a boutique lakeside Christmas m",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 995
+  },
+  {
+    "kind": "Food",
+    "title": "Mountain Pine Schnapps",
+    "subtitle": "Bolzano · Local distillery spirit sold at market stands that captures the ",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 2106
+  },
+  {
+    "kind": "Landmark",
+    "title": "Piazza Walther",
+    "subtitle": "Bolzano · Bolzano's central square for over 900 years, centered around the",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 740
+  },
+  {
+    "kind": "Food",
+    "title": "Speckknödel",
+    "subtitle": "Bolzano · Traditional South Tyrolean bacon dumplings served in broth or wi",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 1535
+  },
+  {
+    "kind": "Food",
+    "title": "Spitzbuben Cookies",
+    "subtitle": "Bolzano · Traditional jam-filled Christmas cookies—especially popular with",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 551
+  },
+  {
+    "kind": "Food",
+    "title": "Stelvio Cheese (Mila)",
+    "subtitle": "Bolzano · Rich local Alpine cheese made from hay milk, available to sample",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 1957
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tower of 12 (Zwölferturm) in Sterzing",
+    "subtitle": "Bolzano · 15th-century clock tower anchoring Sterzing's intimate and roman",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 1695
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tyrol Castle",
+    "subtitle": "Bolzano · One of South Tyrol's oldest castles, hosting a small two-weekend",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 960
+  },
+  {
+    "kind": "Landmark",
+    "title": "Val di Funes",
+    "subtitle": "Bolzano · Iconic green Dolomites valley framed by jagged peaks, known for ",
+    "cityId": "bolzano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 2040
+  },
+  {
+    "kind": "City",
+    "title": "Merano, Italy",
+    "subtitle": "1 episodes · 0 books · 17 places",
+    "cityId": "merano-italy",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "354. Travel to Northern Italy's Magical Christmas Markets [From the Vault]",
+    "subtitle": "Untold Italy · Merano",
+    "cityId": "merano-italy",
+    "tab": "episodes",
+    "episodeId": "untold-041c360267"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Alpe di Siusi",
+    "subtitle": "Merano · Europe's largest high-altitude alpine meadow with maintained tra",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 699
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bishop's Palace (Hofburg Brixen)",
+    "subtitle": "Merano · Hosts an immersive, standing-room multimedia light and music fai",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 481
+  },
+  {
+    "kind": "Landmark",
+    "title": "Brixen Cathedral Square",
+    "subtitle": "Merano · Old-town square beneath the twin-bell-tower cathedral in South T",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 456
+  },
+  {
+    "kind": "Landmark",
+    "title": "Dolomiti Superski",
+    "subtitle": "Merano · Massive winter sports area covering 450 ski lifts across the Dol",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 665
+  },
+  {
+    "kind": "Food",
+    "title": "Felsenkeller at Forst Brewery",
+    "subtitle": "Merano · A cavern-like brewery cellar open specifically at Christmas for ",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 1560
+  },
+  {
+    "kind": "Food",
+    "title": "Forst Brewery (Birra Forst)",
+    "subtitle": "Merano · South Tyrol's oldest brewery in Algund near Merano, transformed ",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 1375
+  },
+  {
+    "kind": "Food",
+    "title": "Glühwein",
+    "subtitle": "Merano · Warm spiced red wine infused with cinnamon sticks, orange slices",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 574
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kurhaus Merano",
+    "subtitle": "Merano · Gorgeous early-1900s event hall along the river in Merano where ",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 840
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lago di Carezza",
+    "subtitle": "Merano · Scenic Dolomites lake that hosts a boutique lakeside Christmas m",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 995
+  },
+  {
+    "kind": "Food",
+    "title": "Mountain Pine Schnapps",
+    "subtitle": "Merano · Local distillery spirit sold at market stands that captures the ",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 2106
+  },
+  {
+    "kind": "Landmark",
+    "title": "Piazza Walther",
+    "subtitle": "Merano · Bolzano's central square for over 900 years, centered around the",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 740
+  },
+  {
+    "kind": "Food",
+    "title": "Speckknödel",
+    "subtitle": "Merano · Traditional South Tyrolean bacon dumplings served in broth or wi",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 1535
+  },
+  {
+    "kind": "Food",
+    "title": "Spitzbuben Cookies",
+    "subtitle": "Merano · Traditional jam-filled Christmas cookies—especially popular with",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 551
+  },
+  {
+    "kind": "Food",
+    "title": "Stelvio Cheese (Mila)",
+    "subtitle": "Merano · Rich local Alpine cheese made from hay milk, available to sample",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 1957
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tower of 12 (Zwölferturm) in Sterzing",
+    "subtitle": "Merano · 15th-century clock tower anchoring Sterzing's intimate and roman",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 1695
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tyrol Castle",
+    "subtitle": "Merano · One of South Tyrol's oldest castles, hosting a small two-weekend",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 960
+  },
+  {
+    "kind": "Landmark",
+    "title": "Val di Funes",
+    "subtitle": "Merano · Iconic green Dolomites valley framed by jagged peaks, known for ",
+    "cityId": "merano-italy",
+    "tab": "places",
+    "episodeId": "untold-041c360267",
+    "timestampSec": 2040
+  },
+  {
+    "kind": "City",
+    "title": "Rio de Janeiro, Brazil",
+    "subtitle": "1 episodes · 0 books · 9 places",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Dreaming of Rio de Janeiro: Why I Need To Head Back After 12 Years for Samba, The Beach Lifestyle, Awesome People & Cafes + Repurposed 2014 Stories",
+    "subtitle": "Winging It Travel Podcast · Rio de Janeiro",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "episodes",
+    "episodeId": "wingin-18074f6d91"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Copacabana",
+    "subtitle": "Rio de Janeiro · Famous beach neighborhood praised for morning routines, ocean wa",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "wingin-18074f6d91",
+    "timestampSec": 124
+  },
+  {
+    "kind": "Food",
+    "title": "Filé de frango",
+    "subtitle": "Rio de Janeiro · Chicken dish praised by the host as one of the culinary highligh",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "wingin-18074f6d91",
+    "timestampSec": 124
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ipanema",
+    "subtitle": "Rio de Janeiro · Beachfront neighborhood highlighted for its ocean walks and beac",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "wingin-18074f6d91",
+    "timestampSec": 124
+  },
+  {
+    "kind": "Landmark",
+    "title": "Rocinha",
+    "subtitle": "Rio de Janeiro · Favela where the host took an eye-opening, community-led walking",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "wingin-18074f6d91",
+    "timestampSec": 299
+  },
+  {
+    "kind": "Landmark",
+    "title": "Botanical Gardens",
+    "subtitle": "Rio de Janeiro · Rio attraction the host plans to see on a future visit.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "wingin-18074f6d91",
+    "timestampSec": 124
+  },
+  {
+    "kind": "Landmark",
+    "title": "Christ the Redeemer",
+    "subtitle": "Rio de Janeiro · Iconic landmark where the host bypassed massive lines for a phot",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "wingin-18074f6d91",
+    "timestampSec": 299
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lapa",
+    "subtitle": "Rio de Janeiro · Neighborhood the host hopes to visit on his return trip.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "wingin-18074f6d91",
+    "timestampSec": 124
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pedra do Sal",
+    "subtitle": "Rio de Janeiro · Historic spot on the host's wishlist to visit on his next trip t",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "wingin-18074f6d91",
+    "timestampSec": 124
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tijuca National Park",
+    "subtitle": "Rio de Janeiro · Urban national park on the host's list of new spots to explore i",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "wingin-18074f6d91",
+    "timestampSec": 124
   }
 ]

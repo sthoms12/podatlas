@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Ljubljana, Slovenia</name>
+    <description>Fairy-tale capital with cobbled streets, iconic bridges, and a 900-year-old castle</description>
+    <Placemark>
+      <name>Dragon Bridge</name>
+      <description>[Landmark] Notable bridge in Ljubljana featured in the episode's walking highlights. (Armchair Explorer @ 12:36)</description>
+      <Point>
+        <coordinates>14.51041,46.05193,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Triple Bridge</name>
+      <description>[Landmark] Notable bridge in Ljubljana featured in the episode's walking highlights. (Armchair Explorer @ 12:36)</description>
+      <Point>
+        <coordinates>14.50621,46.05113,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

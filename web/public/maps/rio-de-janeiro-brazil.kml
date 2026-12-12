@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Rio de Janeiro, Brazil</name>
+    <description>Vibrant coastal city of samba, iconic beaches, and lush landscapes</description>
+    <Placemark>
+      <name>Copacabana</name>
+      <description>[Landmark] [UNESCO World Heritage] Famous beach neighborhood praised for morning routines, ocean walks, and great coffee. (Winging It Travel Podcast @ 02:04)</description>
+      <Point>
+        <coordinates>-43.15194,-22.94889,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ipanema</name>
+      <description>[Landmark] Beachfront neighborhood highlighted for its ocean walks and beach cafe culture. (Winging It Travel Podcast @ 02:04)</description>
+      <Point>
+        <coordinates>-43.20222,-22.98396,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rocinha</name>
+      <description>[Landmark] Favela where the host took an eye-opening, community-led walking tour with a local guide. (Winging It Travel Podcast @ 04:59)</description>
+      <Point>
+        <coordinates>-43.24821,-22.98852,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Botanical Gardens</name>
+      <description>[Landmark] Rio attraction the host plans to see on a future visit. (Winging It Travel Podcast @ 02:04)</description>
+      <Point>
+        <coordinates>-43.22512,-22.96786,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Christ the Redeemer</name>
+      <description>[Landmark] Iconic landmark where the host bypassed massive lines for a photoshoot during the 2014 World Cup. (Winging It Travel Podcast @ 04:59)</description>
+      <Point>
+        <coordinates>-43.21046,-22.95192,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lapa</name>
+      <description>[Landmark] Neighborhood the host hopes to visit on his return trip. (Winging It Travel Podcast @ 02:04)</description>
+      <Point>
+        <coordinates>-43.18224,-22.91303,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pedra do Sal</name>
+      <description>[Landmark] Historic spot on the host's wishlist to visit on his next trip to Rio. (Winging It Travel Podcast @ 02:04)</description>
+      <Point>
+        <coordinates>-43.18541,-22.89804,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tijuca National Park</name>
+      <description>[Landmark] [UNESCO World Heritage] Urban national park on the host's list of new spots to explore in Rio. (Winging It Travel Podcast @ 02:04)</description>
+      <Point>
+        <coordinates>-43.24722,-22.95389,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

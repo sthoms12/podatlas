@@ -4,10 +4,45 @@
     <name>PodAtlas Pins — Chicago, USA</name>
     <description>Winding political wards and hidden unincorporated enclaves on the Southwest Side</description>
     <Placemark>
+      <name>Wrigley Field</name>
+      <description>[Landmark] Iconic Northside ballpark of the Chicago Cubs (originally Wiegman Park), celebrated for its ivy-covered walls, hand-turned scoreboard, red marquee, and lively surrounding neighborhood bars. (Curious City (WBEZ) @ 03:01)</description>
+      <Point>
+        <coordinates>-87.65556,41.94818,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>111th Street</name>
       <description>[Landmark] Southwest Side corridor bordering Mount Greenwood Cemetery where Irish and German saloons once served all-day funeral train visitors. (Curious City (WBEZ) @ 06:58)</description>
       <Point>
         <coordinates>-87.67055,41.69257,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bridgeport</name>
+      <description>[Landmark] Southside neighborhood whose Irish-American community warmly welcomed Charles Comiskey and helped establish the White Sox's Southside identity in 1900. (Curious City (WBEZ) @ 06:36)</description>
+      <Point>
+        <coordinates>-87.6462,41.83531,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chicago History Museum</name>
+      <description>[Landmark] Museum where chief historian Peter Alter works, cited during the discussion of Charles Comiskey and Chicago's baseball history. (Curious City (WBEZ) @ 05:45)</description>
+      <Point>
+        <coordinates>-87.63151,41.91199,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hyde Park</name>
+      <description>[Landmark] Southside neighborhood noted for multi-generational White Sox fan loyalty. (Curious City (WBEZ) @ 13:34)</description>
+      <Point>
+        <coordinates>-87.59392,41.79445,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lakeview</name>
+      <description>[Landmark] Northside neighborhood located just blocks from Wrigley Field. (Curious City (WBEZ) @ 13:29)</description>
+      <Point>
+        <coordinates>-87.66804,41.93269,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -36,6 +71,13 @@
       <description>[Landmark] One of the historic cemeteries clustered along the Southwest Side's porous glacial sand ridges near Mount Greenwood. (Curious City (WBEZ) @ 05:47)</description>
       <Point>
         <coordinates>-87.69299,41.68789,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>UIC Medical District</name>
+      <description>[Landmark] Westside area where the Chicago White Stockings (later the Cubs) played at their home stadium for over two decades before moving to the Northside. (Curious City (WBEZ) @ 05:20)</description>
+      <Point>
+        <coordinates>-87.67535,41.86559,0</coordinates>
       </Point>
     </Placemark>
   </Document>

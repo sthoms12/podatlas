@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-12",
+    "kind": "data",
+    "title": "Added Harare, Zimbabwe, Kinshasa, DR Congo, Ljubljana, Slovenia +4 more",
+    "summary": "Automated pipeline refresh added 7 new cities, 11 new episodes, 1 book, 83 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Harare, Zimbabwe",
+        "href": "/city/harare-zimbabwe"
+      },
+      {
+        "label": "Kinshasa, DR Congo",
+        "href": "/city/kinshasa-dr-congo"
+      },
+      {
+        "label": "Ljubljana, Slovenia",
+        "href": "/city/ljubljana-slovenia"
+      },
+      {
+        "label": "Tucson, USA",
+        "href": "/city/tucson-usa"
+      },
+      {
+        "label": "Bolzano, Italy",
+        "href": "/city/bolzano-italy"
+      },
+      {
+        "label": "Merano, Italy",
+        "href": "/city/merano-italy"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "kind": "data",
     "title": "Added Bordeaux, France, Cognac, France, San Miguel Tenochtitlán, Mexico +2 more",

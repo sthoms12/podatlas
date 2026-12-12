@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Merano, Italy</name>
+    <description>Scenic riverside spa town blending Alpine charm with festive markets</description>
+    <Placemark>
+      <name>Kurhaus Merano</name>
+      <description>[Landmark] Gorgeous early-1900s event hall along the river in Merano where live holiday concerts take place. (Untold Italy @ 14:00)</description>
+      <Point>
+        <coordinates>11.163,46.67043,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,452 @@
+{
+  "id": "bolzano-italy",
+  "name": "Bolzano",
+  "country": "Italy",
+  "lat": 46.4907,
+  "lon": 11.3398,
+  "primaryCategory": "Travel",
+  "tagline": "South Tyrol's capital and home to Italy's largest Christmas market",
+  "episodes": [
+    {
+      "id": "untold-041c360267",
+      "show": "Untold Italy",
+      "title": "354. Travel to Northern Italy's Magical Christmas Markets [From the Vault]",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/api.spreaker.com/download/episode/76848793/ep354_untold_italy_christmas_markets_rerun_master.mp3",
+      "durationSec": 2445,
+      "publishedAt": "2026-12-11",
+      "summary": "Travelers learn how Northern Italy's South Tyrol region blends Austrian-style Christmas markets with Italian hospitality across Bolzano, Merano, Brixen, and nearby Dolomites villages. The episode covers festive food and drink like Glühwein, Speckknödel, and hay-milk cheeses, alongside winter hiking, historic breweries, and dramatic December Krampus runs.",
+      "mentions": [
+        {
+          "sec": 456,
+          "type": "place",
+          "label": "Brixen Cathedral Square"
+        },
+        {
+          "sec": 481,
+          "type": "place",
+          "label": "Bishop's Palace (Hofburg Brixen)"
+        },
+        {
+          "sec": 551,
+          "type": "place",
+          "label": "Spitzbuben Cookies"
+        },
+        {
+          "sec": 574,
+          "type": "place",
+          "label": "Glühwein"
+        },
+        {
+          "sec": 665,
+          "type": "place",
+          "label": "Dolomiti Superski"
+        },
+        {
+          "sec": 699,
+          "type": "place",
+          "label": "Alpe di Siusi"
+        },
+        {
+          "sec": 740,
+          "type": "place",
+          "label": "Piazza Walther"
+        },
+        {
+          "sec": 840,
+          "type": "place",
+          "label": "Kurhaus Merano"
+        },
+        {
+          "sec": 960,
+          "type": "place",
+          "label": "Tyrol Castle"
+        },
+        {
+          "sec": 995,
+          "type": "place",
+          "label": "Lago di Carezza"
+        },
+        {
+          "sec": 1375,
+          "type": "place",
+          "label": "Forst Brewery (Birra Forst)"
+        },
+        {
+          "sec": 1535,
+          "type": "place",
+          "label": "Speckknödel"
+        },
+        {
+          "sec": 1560,
+          "type": "place",
+          "label": "Felsenkeller at Forst Brewery"
+        },
+        {
+          "sec": 1695,
+          "type": "place",
+          "label": "Tower of 12 (Zwölferturm) in Sterzing"
+        },
+        {
+          "sec": 1957,
+          "type": "place",
+          "label": "Stelvio Cheese (Mila)"
+        },
+        {
+          "sec": 2040,
+          "type": "place",
+          "label": "Val di Funes"
+        },
+        {
+          "sec": 2106,
+          "type": "place",
+          "label": "Mountain Pine Schnapps"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Alpe di Siusi",
+      "type": "Landmark",
+      "note": "Europe's largest high-altitude alpine meadow with maintained trails and open mountain huts for year-round hiking, even in winter.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 699,
+      "show": "Untold Italy",
+      "lat": 46.53106,
+      "lon": 11.62471,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bishop's Palace (Hofburg Brixen)",
+      "type": "Landmark",
+      "note": "Hosts an immersive, standing-room multimedia light and music fairy-tale projection show across the palace walls during the Christmas market.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 481,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Brixen Cathedral Square",
+      "type": "Landmark",
+      "note": "Old-town square beneath the twin-bell-tower cathedral in South Tyrol's oldest town, hosting around 40 Christmas market stalls.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 456,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Dolomiti Superski",
+      "type": "Landmark",
+      "note": "Massive winter sports area covering 450 ski lifts across the Dolomites on a single pass, suitable for beginners and experts alike.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 665,
+      "show": "Untold Italy",
+      "lat": 46.55079,
+      "lon": 11.71565,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Felsenkeller at Forst Brewery",
+      "type": "Food",
+      "note": "A cavern-like brewery cellar open specifically at Christmas for plated multi-course festive dinners beneath a giant ornament chandelier.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 1560,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Forst Brewery (Birra Forst)",
+      "type": "Food",
+      "note": "South Tyrol's oldest brewery in Algund near Merano, transformed into the 'Christmas Forest' with an ice rink, beer garden, and South Tyrolean dining.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 1375,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Glühwein",
+      "type": "Food",
+      "note": "Warm spiced red wine infused with cinnamon sticks, orange slices, and cloves, sometimes spiked with rum or brandy.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 574,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kurhaus Merano",
+      "type": "Landmark",
+      "note": "Gorgeous early-1900s event hall along the river in Merano where live holiday concerts take place.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 840,
+      "show": "Untold Italy",
+      "lat": 46.67043,
+      "lon": 11.163,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lago di Carezza",
+      "type": "Landmark",
+      "note": "Scenic Dolomites lake that hosts a boutique lakeside Christmas market and atmospheric evening Krampus runs.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 995,
+      "show": "Untold Italy",
+      "lat": 46.40931,
+      "lon": 11.57587,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mountain Pine Schnapps",
+      "type": "Food",
+      "note": "Local distillery spirit sold at market stands that captures the crisp flavor of the winter Alps.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 2106,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Piazza Walther",
+      "type": "Landmark",
+      "note": "Bolzano's central square for over 900 years, centered around the statue of Walther von der Vogelweide and hosting 80 Christmas market stalls.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 740,
+      "show": "Untold Italy",
+      "lat": 46.49814,
+      "lon": 11.35477,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Speckknödel",
+      "type": "Food",
+      "note": "Traditional South Tyrolean bacon dumplings served in broth or with salad, alongside cheese and spinach variations.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 1535,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Spitzbuben Cookies",
+      "type": "Food",
+      "note": "Traditional jam-filled Christmas cookies—especially popular with apricot jam—sold throughout the markets.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 551,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Stelvio Cheese (Mila)",
+      "type": "Food",
+      "note": "Rich local Alpine cheese made from hay milk, available to sample at market booths.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 1957,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tower of 12 (Zwölferturm) in Sterzing",
+      "type": "Landmark",
+      "note": "15th-century clock tower anchoring Sterzing's intimate and romantic Christmas market.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 1695,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tyrol Castle",
+      "type": "Landmark",
+      "note": "One of South Tyrol's oldest castles, hosting a small two-weekend boutique Christmas market reached via horse-drawn carriage and a mountain tunnel.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 960,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Val di Funes",
+      "type": "Landmark",
+      "note": "Iconic green Dolomites valley framed by jagged peaks, known for sheep farms supplying local wool for market socks, hats, and gloves.",
+      "episodeId": "untold-041c360267",
+      "timestampSec": 2040,
+      "show": "Untold Italy",
+      "lat": 46.64002,
+      "lon": 11.68294,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}
