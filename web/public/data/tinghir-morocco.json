@@ -1,0 +1,202 @@
+{
+  "id": "tinghir-morocco",
+  "name": "Tinghir",
+  "country": "Morocco",
+  "lat": 31.5147,
+  "lon": -5.5328,
+  "primaryCategory": "Travel",
+  "tagline": "Oasis town gateway to the Todra Gorge and Berber-Jewish heritage",
+  "episodes": [
+    {
+      "id": "destin-052b598d89",
+      "show": "Destination Morocco Podcast",
+      "title": "Stunning Scenery, Towering Cliffs, a Beautiful Oasis and Wonderful Hospitality: Visit Todra Gorge",
+      "category": "Travel",
+      "audioUrl": "https://op3.dev/e/www.buzzsprout.com/1741170/episodes/19954969-stunning-scenery-towering-cliffs-a-beautiful-oasis-and-wonderful-hospitality-visit-todra-gorge.mp3",
+      "durationSec": 1506,
+      "publishedAt": "2026-10-15",
+      "summary": "From the oasis town of Tinghir in southern Morocco, guest Tayeb shares the history of the Todra Valley, including its Berber and Jewish roots, traditional hammam culture, and Friday couscous hospitality. Listeners also learn about trekking through the palm groves, nearby mountain villages, and staying at the tranquil Riad Bab Todra.",
+      "mentions": [
+        {
+          "sec": 137,
+          "type": "place",
+          "label": "Riad Bab Todra"
+        },
+        {
+          "sec": 151,
+          "type": "place",
+          "label": "Old Kasbah of Tinghir"
+        },
+        {
+          "sec": 234,
+          "type": "place",
+          "label": "Tinghir Palmery"
+        },
+        {
+          "sec": 304,
+          "type": "place",
+          "label": "Todra Valley"
+        },
+        {
+          "sec": 331,
+          "type": "place",
+          "label": "Tamtattouchte"
+        },
+        {
+          "sec": 755,
+          "type": "place",
+          "label": "Asfalou"
+        },
+        {
+          "sec": 1209,
+          "type": "place",
+          "label": "Friday Couscous"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Riad Bab Todra",
+      "type": "Landmark",
+      "note": "Peaceful, isolated boutique hotel with two suites, six rooms, homegrown organic garden vegetables, and guided mountain treks.",
+      "episodeId": "destin-052b598d89",
+      "timestampSec": 137,
+      "show": "Destination Morocco Podcast",
+      "lat": 31.52466,
+      "lon": -5.54548,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tinghir Palmery",
+      "type": "Landmark",
+      "note": "Lush palm grove behind Riad Bab Todra ideal for all-day walks, donkey rides, and peaceful outdoor lunches.",
+      "episodeId": "destin-052b598d89",
+      "timestampSec": 234,
+      "show": "Destination Morocco Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Todra Valley",
+      "type": "Landmark",
+      "note": "Scenic river valley named after a historical Berber Jewish queen, offering dramatic landscapes and walking trails.",
+      "episodeId": "destin-052b598d89",
+      "timestampSec": 304,
+      "show": "Destination Morocco Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Asfalou",
+      "type": "Landmark",
+      "note": "Historic village near Tinghir formerly inhabited by local Jewish residents, still home to an old synagogue.",
+      "episodeId": "destin-052b598d89",
+      "timestampSec": 755,
+      "show": "Destination Morocco Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Friday Couscous",
+      "type": "Food",
+      "note": "Traditional communal Friday meal shared among locals in Tinghir, highlighting the town's deep-rooted hospitality.",
+      "episodeId": "destin-052b598d89",
+      "timestampSec": 1209,
+      "show": "Destination Morocco Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Old Kasbah of Tinghir",
+      "type": "Landmark",
+      "note": "Historic kasbah where Tinghir's Berber Jewish Moroccan community famously lived.",
+      "episodeId": "destin-052b598d89",
+      "timestampSec": 151,
+      "show": "Destination Morocco Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tamtattouchte",
+      "type": "Landmark",
+      "note": "Scenic Berber mountain village about 27 kilometers away, reachable by trekking and known for snow in winter.",
+      "episodeId": "destin-052b598d89",
+      "timestampSec": 331,
+      "show": "Destination Morocco Podcast",
+      "lat": 31.6793,
+      "lon": -5.53723,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

@@ -249,6 +249,49 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-bo-ad3e525e39",
+      "show": "The Bowery Boys",
+      "title": "Ladies' Mile: A Gilded Age Shopping Spree (Rewind)",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/6f455275-7fd1-4434-91d1-1b470325d153/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=6f455275-7fd1-4434-91d1-1b470325d153&feed=mkeh0Frc",
+      "durationSec": 2838,
+      "publishedAt": "2026-12-11",
+      "summary": "Discover the history of New York City's Ladies' Mile Historic District, the late-19th-century shopping hub stretching between Union Square and Madison Square. Listeners learn how A.T. Stewart pioneered massive cast-iron department stores and how many of these architectural landmarks survive today as active retail spaces.",
+      "mentions": [
+        {
+          "sec": 325,
+          "type": "place",
+          "label": "Ladies' Mile Historic District"
+        },
+        {
+          "sec": 804,
+          "type": "place",
+          "label": "Marble Palace"
+        },
+        {
+          "sec": 804,
+          "type": "place",
+          "label": "City Hall"
+        },
+        {
+          "sec": 804,
+          "type": "place",
+          "label": "Astor Place"
+        },
+        {
+          "sec": 804,
+          "type": "place",
+          "label": "Union Square"
+        },
+        {
+          "sec": 804,
+          "type": "place",
+          "label": "Madison Square"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -475,6 +518,26 @@
       "source": "podcast"
     },
     {
+      "name": "Ladies' Mile Historic District",
+      "type": "Landmark",
+      "note": "Protected late-19th-century shopping district between Midtown and the Village known for surviving cast-iron department store buildings.",
+      "episodeId": "the-bo-ad3e525e39",
+      "timestampSec": 325,
+      "show": "The Bowery Boys",
+      "lat": 40.74,
+      "lon": -73.9925,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "LaGuardia Airport",
       "type": "Landmark",
       "note": "New York airport noted for transforming from one of the world's worst airports into one of the best in the U.S. without shutting down.",
@@ -595,6 +658,26 @@
       "source": "podcast"
     },
     {
+      "name": "Astor Place",
+      "type": "Landmark",
+      "note": "Location of A.T. Stewart's later cast-iron department store.",
+      "episodeId": "the-bo-ad3e525e39",
+      "timestampSec": 804,
+      "show": "The Bowery Boys",
+      "lat": 40.72985,
+      "lon": -73.99139,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Atlantic Street",
       "type": "Landmark",
       "note": "Historic northern boundary of Old South Brooklyn.",
@@ -688,6 +771,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "City Hall",
+      "type": "Landmark",
+      "note": "Referenced as the area near A.T. Stewart's original Marble Palace store.",
+      "episodeId": "the-bo-ad3e525e39",
+      "timestampSec": 804,
+      "show": "The Bowery Boys",
+      "lat": 40.71328,
+      "lon": -74.00698,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -795,6 +898,26 @@
       "source": "podcast"
     },
     {
+      "name": "Madison Square",
+      "type": "Landmark",
+      "note": "Northern boundary of the Ladies' Mile shopping blocks.",
+      "episodeId": "the-bo-ad3e525e39",
+      "timestampSec": 804,
+      "show": "The Bowery Boys",
+      "lat": 40.74499,
+      "lon": -73.9982,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Maialino",
       "type": "Food",
       "note": "New York restaurant where Chase Sinzer came up in the hospitality industry.",
@@ -823,6 +946,26 @@
       "show": "The Bowery Boys",
       "lat": 40.75796,
       "lon": -73.98553,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Marble Palace",
+      "type": "Landmark",
+      "note": "A.T. Stewart's original retail mecca near City Hall.",
+      "episodeId": "the-bo-ad3e525e39",
+      "timestampSec": 804,
+      "show": "The Bowery Boys",
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -968,6 +1111,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Union Square",
+      "type": "Landmark",
+      "note": "Southern boundary of the Ladies' Mile shopping blocks.",
+      "episodeId": "the-bo-ad3e525e39",
+      "timestampSec": 804,
+      "show": "The Bowery Boys",
+      "lat": 40.73607,
+      "lon": -73.99019,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
       ],
       "isUnesco": false,
       "unescoId": null,

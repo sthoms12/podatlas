@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Sunshine Coast, Australia</name>
+    <description>Coastal and hinterland holiday towns opened up by Queensland rail</description>
+    <Placemark>
+      <name>Buderim</name>
+      <description>[Landmark] Sunshine Coast mountain retreat destination accessed via historical rail links (The Queensland Rail History Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>153.05064,-26.68575,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Caloundra</name>
+      <description>[Landmark] Iconic Sunshine Coast seaside getaway opened up by rail travel (The Queensland Rail History Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>153.13544,-26.79816,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mooloolaba</name>
+      <description>[Landmark] Iconic Sunshine Coast beachside holiday destination (The Queensland Rail History Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>153.11318,-26.68526,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

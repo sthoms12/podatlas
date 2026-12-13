@@ -210,6 +210,99 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "three--e0033d41ac",
+      "show": "Three Castles Burning",
+      "title": "From The Sack 'Em Ups to the Anatomy Act: Body Snatching in Dublin Graveyards (with Warren Farrell)",
+      "category": "History",
+      "audioUrl": "https://traffic.libsyn.com/secure/threecastlesburning/Bodysnatchers.mp3?dest-id=1696553",
+      "durationSec": 3278,
+      "publishedAt": "2026-10-29",
+      "summary": "Recorded inside Dublin's historic Green Street Courthouse, this episode explores the city's 18th- and 19th-century body-snatching trade, religious burial disputes, and the rise of garden cemeteries like Glasnevin, Golden Bridge, and Mount Jerome. Listeners also learn where to find Dublin's macabre landmarks, from medical museums and historic pubs to overlooked literary graves.",
+      "mentions": [
+        {
+          "sec": 175,
+          "type": "book",
+          "label": "The Body Snatcher"
+        },
+        {
+          "sec": 2720,
+          "type": "book",
+          "label": "Cré na cille"
+        },
+        {
+          "sec": 2780,
+          "type": "book",
+          "label": "Not to be Taken at Bed-Time & Other Strange Stories"
+        },
+        {
+          "sec": 29,
+          "type": "place",
+          "label": "Green Street Courthouse"
+        },
+        {
+          "sec": 60,
+          "type": "place",
+          "label": "Glasnevin Cemetery"
+        },
+        {
+          "sec": 299,
+          "type": "place",
+          "label": "Kilmainham Gaol"
+        },
+        {
+          "sec": 308,
+          "type": "place",
+          "label": "Bully's Acre"
+        },
+        {
+          "sec": 882,
+          "type": "place",
+          "label": "Golden Bridge Cemetery"
+        },
+        {
+          "sec": 1041,
+          "type": "place",
+          "label": "Mount Jerome Cemetery"
+        },
+        {
+          "sec": 1307,
+          "type": "place",
+          "label": "Royal College of Surgeons in Ireland"
+        },
+        {
+          "sec": 2064,
+          "type": "place",
+          "label": "John Kavanagh's (The Gravediggers)"
+        },
+        {
+          "sec": 2238,
+          "type": "place",
+          "label": "Trinity College Anatomy Museum"
+        },
+        {
+          "sec": 2332,
+          "type": "place",
+          "label": "Fallon's Bar (The Capstan)"
+        },
+        {
+          "sec": 2476,
+          "type": "place",
+          "label": "Glasnevin Cemetery Museum"
+        },
+        {
+          "sec": 2913,
+          "type": "place",
+          "label": "Arbour Hill Cemetery"
+        },
+        {
+          "sec": 3207,
+          "type": "place",
+          "label": "Chapters Bookstore"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -223,6 +316,24 @@
       "timestampSec": 102,
       "quote": "A tribute to post-independence Irish modernist buildings that aims to record their stories and encourage adaptation over demolition.",
       "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Cré na cille",
+      "author": "Máirtín Ó Cadhain",
+      "isbn": null,
+      "openLibraryKey": "/works/OL671818W",
+      "episodeId": "three--e0033d41ac",
+      "show": "Three Castles Burning",
+      "timestampSec": 2720,
+      "quote": "Mentioned as a classic in the Irish supernatural tradition about a cemetery that comes to life at night.",
+      "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
@@ -258,6 +369,42 @@
       "show": "Three Castles Burning",
       "timestampSec": 1392,
       "quote": "Mentioned when discussing the endless well of Liberties folklore about Dean Jonathan Swift.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Not to be Taken at Bed-Time & Other Strange Stories",
+      "author": "Rosa Mulholland",
+      "isbn": null,
+      "openLibraryKey": "/works/OL20517361W",
+      "episodeId": "three--e0033d41ac",
+      "show": "Three Castles Burning",
+      "timestampSec": 2780,
+      "quote": "Cited as the biggest hit by Dublin gothic writer Rosa Mulholland, nicknamed the Mistress of the Macabre.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "The Body Snatcher",
+      "author": "Robert Louis Stevenson",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1833146W",
+      "episodeId": "three--e0033d41ac",
+      "show": "Three Castles Burning",
+      "timestampSec": 175,
+      "quote": "Quoted to illustrate how body snatching entered the literary canon of the 1880s.",
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -350,6 +497,26 @@
   ],
   "placesAndGear": [
     {
+      "name": "Bully's Acre",
+      "type": "Landmark",
+      "note": "Infamous poor-ground burial site across from Kilmainham Gaol with over 200,000 burials, shallow graves, and a heavy history of body snatching, including boxer Dan Donnelly.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 308,
+      "show": "Three Castles Burning",
+      "lat": 53.34287,
+      "lon": -6.30675,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Busáras",
       "type": "Landmark",
       "note": "Landmark 1953 central bus station and the first post-WWII office building in Europe, praised for its quality tiling and underused civic spaces.",
@@ -378,6 +545,26 @@
       "show": "Three Castles Burning",
       "lat": 53.34626,
       "lon": -6.27223,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chapters Bookstore",
+      "type": "Landmark",
+      "note": "Praised by guest Warren Farrell as his favourite Dublin bookshop and the launch venue for his book Curious Ireland.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 3207,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -490,11 +677,111 @@
       "source": "podcast"
     },
     {
+      "name": "Fallon's Bar (The Capstan)",
+      "type": "Food",
+      "note": "Historic Dublin pub where boxer Dan Donnelly died and where a replica of his famous preserved arm is on public display.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 2332,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Fusco's Chipper",
       "type": "Food",
       "note": "Beloved Meath Street fish and chip shop opened in July 1963 that also served as a community hub with an upstairs boxing and kickboxing club.",
       "episodeId": "three--b0e410e69e",
       "timestampSec": 1008,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Glasnevin Cemetery",
+      "type": "Landmark",
+      "note": "Ireland's unofficial national cemetery, featuring Victorian watchtowers, Daniel O'Connell's round tower, and graves of James Clarence Mangan, Rosa Mulholland, and Roger Casement.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 60,
+      "show": "Three Castles Burning",
+      "lat": 53.37208,
+      "lon": -6.27858,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Glasnevin Cemetery Museum",
+      "type": "Landmark",
+      "note": "Visitor centre museum beneath Glasnevin Cemetery with detailed displays and mannequins illustrating how grave robbers operated.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 2476,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Golden Bridge Cemetery",
+      "type": "Landmark",
+      "note": "Opened in 1828 as Ireland's first non-denominational cemetery thanks to Daniel O'Connell; still open to visitors along the Luas line.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 882,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Green Street Courthouse",
+      "type": "Landmark",
+      "note": "Historic Dublin courthouse where Robert Emmet stood trial; visitors can still see the original dock bar behind glass.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 29,
       "show": "Three Castles Burning",
       "lat": null,
       "lon": null,
@@ -578,6 +865,26 @@
       "show": "Three Castles Burning",
       "lat": 53.34054,
       "lon": -6.27823,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mount Jerome Cemetery",
+      "type": "Landmark",
+      "note": "Victorian garden cemetery linked to Dublin's supernatural literary heritage, holding graves of Tornley Stoker, Charlotte Stoker, Sheridan Le Fanu, and the Gresham vault.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 1041,
+      "show": "Three Castles Burning",
+      "lat": 53.32574,
+      "lon": -6.2843,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -679,6 +986,46 @@
       "lat": 53.33999,
       "lon": -6.2779,
       "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Trinity College Anatomy Museum",
+      "type": "Landmark",
+      "note": "Macabre medical museum displaying roughly 20,000 specimens, including the skeletons of 7-foot-2 Cornelius McGrath and 106-year-old centenarian James Conway.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 2238,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Arbour Hill Cemetery",
+      "type": "Landmark",
+      "note": "Dublin burial site of 1916 Rising leaders including Patrick Pearse and James Connolly.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 2913,
+      "show": "Three Castles Burning",
+      "lat": 53.35041,
+      "lon": -6.28676,
+      "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
@@ -810,6 +1157,46 @@
       "source": "podcast"
     },
     {
+      "name": "John Kavanagh's (The Gravediggers)",
+      "type": "Food",
+      "note": "Famous pub right beside Glasnevin Cemetery's wall, standing where the cemetery's Cuban bloodhounds were once housed.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 2064,
+      "show": "Three Castles Burning",
+      "lat": 53.36966,
+      "lon": -6.27193,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kilmainham Gaol",
+      "type": "Landmark",
+      "note": "Historic prison where Robert Emmet's death mask was made and where tours explore transportation sentences to Australia.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 299,
+      "show": "Three Castles Burning",
+      "lat": 53.34169,
+      "lon": -6.30957,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Michael Mallin Park",
       "type": "Landmark",
       "note": "Neighborhood park along the walk between Francis Street and Meath Street, featuring a mural of silk weaver and Irish Citizen Army leader Michael Mallin.",
@@ -858,6 +1245,26 @@
       "show": "Three Castles Burning",
       "lat": null,
       "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Royal College of Surgeons in Ireland",
+      "type": "Landmark",
+      "note": "Historic Dublin medical institution tied to 19th-century anatomy dissections and Sir Tornley Stoker.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 1307,
+      "show": "Three Castles Burning",
+      "lat": 53.33916,
+      "lon": -6.2627,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

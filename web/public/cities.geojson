@@ -21,9 +21,9 @@
           "Food",
           "Travel"
         ],
-        "episodeCount": 6,
+        "episodeCount": 7,
         "bookCount": 5,
-        "placeCount": 32
+        "placeCount": 38
       }
     },
     {
@@ -55,6 +55,52 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -6.2489,
+          53.3331
+        ]
+      },
+      "properties": {
+        "id": "dublin-ireland",
+        "name": "Dublin",
+        "country": "Ireland",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 4,
+        "bookCount": 11,
+        "placeCount": 43
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1332,
+          19.4326
+        ]
+      },
+      "properties": {
+        "id": "mexico-city-mexico",
+        "name": "Mexico City",
+        "country": "Mexico",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Food",
+          "Culture"
+        ],
+        "episodeCount": 4,
+        "bookCount": 7,
+        "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           12.4964,
           41.9028
         ]
@@ -71,28 +117,6 @@
         "episodeCount": 4,
         "bookCount": 8,
         "placeCount": 8
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.2489,
-          53.3331
-        ]
-      },
-      "properties": {
-        "id": "dublin-ireland",
-        "name": "Dublin",
-        "country": "Ireland",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 3,
-        "bookCount": 8,
-        "placeCount": 30
       }
     },
     {
@@ -140,30 +164,6 @@
         "episodeCount": 3,
         "bookCount": 3,
         "placeCount": 5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.1332,
-          19.4326
-        ]
-      },
-      "properties": {
-        "id": "mexico-city-mexico",
-        "name": "Mexico City",
-        "country": "Mexico",
-        "primaryCategory": "Food",
-        "categories": [
-          "Food",
-          "Culture",
-          "History"
-        ],
-        "episodeCount": 3,
-        "bookCount": 7,
-        "placeCount": 2
       }
     },
     {
@@ -410,6 +410,28 @@
         ],
         "episodeCount": 1,
         "bookCount": 1,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2728,
+          37.8716
+        ]
+      },
+      "properties": {
+        "id": "berkeley-usa",
+        "name": "Berkeley",
+        "country": "USA",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 1,
+        "bookCount": 3,
         "placeCount": 0
       }
     },
@@ -915,7 +937,7 @@
           "Travel"
         ],
         "episodeCount": 1,
-        "bookCount": 1,
+        "bookCount": 2,
         "placeCount": 4
       }
     },
@@ -1254,6 +1276,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -8.4694,
+          54.2697
+        ]
+      },
+      "properties": {
+        "id": "sligo-ireland",
+        "name": "Sligo",
+        "country": "Ireland",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.6793,
           27.7709
         ]
@@ -1269,6 +1313,50 @@
         "episodeCount": 1,
         "bookCount": 1,
         "placeCount": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.0796,
+          -26.6568
+        ]
+      },
+      "properties": {
+        "id": "sunshine-coast-australia",
+        "name": "Sunshine Coast",
+        "country": "Australia",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.5328,
+          31.5147
+        ]
+      },
+      "properties": {
+        "id": "tinghir-morocco",
+        "name": "Tinghir",
+        "country": "Morocco",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 7
       }
     },
     {

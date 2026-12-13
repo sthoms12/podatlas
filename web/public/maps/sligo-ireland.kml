@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Sligo, Ireland</name>
+    <description>Coastal town overlooked by a historic artillery fort and ringfort</description>
+    <Placemark>
+      <name>Green Fort</name>
+      <description>[Landmark] Prominent elevated landmark overlooking Sligo Town, originating as an early medieval ringfort and adapted into an artillery fort during the Nine Years War. (Amplify Archaeology Podcast @ 01:26)</description>
+      <Point>
+        <coordinates>-8.46761,54.27443,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

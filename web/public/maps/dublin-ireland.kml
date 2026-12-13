@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Dublin, Ireland</name>
     <description>Ireland's capital through the lens of 1980s investigative journalism</description>
     <Placemark>
+      <name>Bully's Acre</name>
+      <description>[Landmark] Infamous poor-ground burial site across from Kilmainham Gaol with over 200,000 burials, shallow graves, and a heavy history of body snatching, including boxer Dan Donnelly. (Three Castles Burning @ 05:08)</description>
+      <Point>
+        <coordinates>-6.30675,53.34287,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Busáras</name>
       <description>[Landmark] Landmark 1953 central bus station and the first post-WWII office building in Europe, praised for its quality tiling and underused civic spaces. (Three Castles Burning @ 19:48)</description>
       <Point>
@@ -15,6 +22,13 @@
       <description>[Landmark] 1930s social housing scheme by Herbert Simms praised for its park, kiosk, and dignified civic presence along the Luas line. (Three Castles Burning @ 11:35)</description>
       <Point>
         <coordinates>-6.27223,53.34626,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Glasnevin Cemetery</name>
+      <description>[Landmark] Ireland's unofficial national cemetery, featuring Victorian watchtowers, Daniel O'Connell's round tower, and graves of James Clarence Mangan, Rosa Mulholland, and Roger Casement. (Three Castles Burning @ 01:00)</description>
+      <Point>
+        <coordinates>-6.27858,53.37208,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -36,6 +50,13 @@
       <description>[Landmark] Laid out in 1680 linking Thomas Street and the Coombe; a bustling market street and home to Jack Roche's longtime greengrocers. (Three Castles Burning @ 07:39)</description>
       <Point>
         <coordinates>-6.27823,53.34054,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mount Jerome Cemetery</name>
+      <description>[Landmark] Victorian garden cemetery linked to Dublin's supernatural literary heritage, holding graves of Tornley Stoker, Charlotte Stoker, Sheridan Le Fanu, and the Gresham vault. (Three Castles Burning @ 17:21)</description>
+      <Point>
+        <coordinates>-6.2843,53.32574,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -67,6 +88,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Arbour Hill Cemetery</name>
+      <description>[Landmark] Dublin burial site of 1916 Rising leaders including Patrick Pearse and James Connolly. (Three Castles Burning @ 48:33)</description>
+      <Point>
+        <coordinates>-6.28676,53.35041,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Arthur's Pub</name>
       <description>[Food] Liberties pub on Thomas Street where Jack and Richie Power connected during the Liberties Festival. (Three Castles Burning @ 26:20)</description>
       <Point>
@@ -85,6 +113,27 @@
       <description>[Landmark] Known today as Dublin's antique quarter, running parallel to Meath Street. (Three Castles Burning @ 10:01)</description>
       <Point>
         <coordinates>-6.27562,53.34247,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>John Kavanagh's (The Gravediggers)</name>
+      <description>[Food] Famous pub right beside Glasnevin Cemetery's wall, standing where the cemetery's Cuban bloodhounds were once housed. (Three Castles Burning @ 34:24)</description>
+      <Point>
+        <coordinates>-6.27193,53.36966,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kilmainham Gaol</name>
+      <description>[Landmark] Historic prison where Robert Emmet's death mask was made and where tours explore transportation sentences to Australia. (Three Castles Burning @ 04:59)</description>
+      <Point>
+        <coordinates>-6.30957,53.34169,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Royal College of Surgeons in Ireland</name>
+      <description>[Landmark] Historic Dublin medical institution tied to 19th-century anatomy dissections and Sir Tornley Stoker. (Three Castles Burning @ 21:47)</description>
+      <Point>
+        <coordinates>-6.2627,53.33916,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

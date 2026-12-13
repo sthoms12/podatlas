@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Tinghir, Morocco Podcast Playlist</title>
+    <link>https://podatlas.app/city/tinghir-morocco</link>
+    <atom:link href="https://podatlas.app/feeds/tinghir-morocco.xml" rel="self" type="application/rss+xml" />
+    <description>Oasis town gateway to the Todra Gorge and Berber-Jewish heritage</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Oasis town gateway to the Todra Gorge and Berber-Jewish heritage</itunes:summary>
+    <item>
+      <title>Destination Morocco Podcast — Stunning Scenery, Towering Cliffs, a Beautiful Oasis and Wonderful Hospitality: Visit Todra Gorge</title>
+      <guid isPermaLink="false">podatlas:tinghir-morocco:destin-052b598d89</guid>
+      <link>https://podatlas.app/city/tinghir-morocco</link>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Destination Morocco Podcast: From the oasis town of Tinghir in southern Morocco, guest Tayeb shares the history of the Todra Valley, including its Berber and Jewish roots, traditional hammam culture, and Friday couscous hospitality. Listeners also learn about trekking through the palm groves, nearby mountain villages, and staying at the tranquil Riad Bab Todra.
+
+Mentioned:
+• [02:17] Riad Bab Todra (place)
+• [02:31] Old Kasbah of Tinghir (place)
+• [03:54] Tinghir Palmery (place)
+• [05:04] Todra Valley (place)
+• [05:31] Tamtattouchte (place)
+• [12:35] Asfalou (place)
+• [20:09] Friday Couscous (place)</description>
+      <itunes:author>Destination Morocco Podcast</itunes:author>
+      <itunes:duration>1506</itunes:duration>
+      <itunes:summary>From the oasis town of Tinghir in southern Morocco, guest Tayeb shares the history of the Todra Valley, including its Berber and Jewish roots, traditional hammam culture, and Friday couscous hospitality. Listeners also learn about trekking through the palm groves, nearby mountain villages, and staying at the tranquil Riad Bab Todra.</itunes:summary>
+      <enclosure url="https://op3.dev/e/www.buzzsprout.com/1741170/episodes/19954969-stunning-scenery-towering-cliffs-a-beautiful-oasis-and-wonderful-hospitality-visit-todra-gorge.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

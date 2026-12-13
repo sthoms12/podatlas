@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Berkeley, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/berkeley-usa</link>
+    <atom:link href="https://podatlas.app/feeds/berkeley-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Historic 1890s architecture meets modern wildfire resilience</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic 1890s architecture meets modern wildfire resilience</itunes:summary>
+    <item>
+      <title>99% Invisible — Zone Zero</title>
+      <guid isPermaLink="false">podatlas:berkeley-usa:99-per-4a9eef9b61</guid>
+      <link>https://podatlas.app/city/berkeley-usa</link>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <description>99% Invisible: Explores the debate over wildfire defensible space rules in Berkeley, California, examining how new restrictions on yard vegetation collide with the city's architectural history dating back to the 1890s.</description>
+      <itunes:author>99% Invisible</itunes:author>
+      <itunes:duration>2247</itunes:duration>
+      <itunes:summary>Explores the debate over wildfire defensible space rules in Berkeley, California, examining how new restrictions on yard vegetation collide with the city's architectural history dating back to the 1890s.</itunes:summary>
+      <enclosure url="https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/ceee3eec-1f1d-4e08-bca5-9ed2d577b937/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&amp;awEpisodeId=ceee3eec-1f1d-4e08-bca5-9ed2d577b937&amp;feed=BqbsxVfO" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

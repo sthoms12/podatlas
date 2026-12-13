@@ -1,0 +1,74 @@
+{
+  "id": "berkeley-usa",
+  "name": "Berkeley",
+  "country": "USA",
+  "lat": 37.8716,
+  "lon": -122.2728,
+  "primaryCategory": "Culture",
+  "tagline": "Historic 1890s architecture meets modern wildfire resilience",
+  "episodes": [
+    {
+      "id": "99-per-4a9eef9b61",
+      "show": "99% Invisible",
+      "title": "Zone Zero",
+      "category": "Culture",
+      "audioUrl": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/ceee3eec-1f1d-4e08-bca5-9ed2d577b937/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=ceee3eec-1f1d-4e08-bca5-9ed2d577b937&feed=BqbsxVfO",
+      "durationSec": 2247,
+      "publishedAt": "2026-11-03",
+      "summary": "Explores the debate over wildfire defensible space rules in Berkeley, California, examining how new restrictions on yard vegetation collide with the city's architectural history dating back to the 1890s.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "A Dinner to Die For",
+      "author": "Susan Dunlap",
+      "isbn": null,
+      "openLibraryKey": "/works/OL491249W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Berkeley (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q20009986",
+      "source": "wikidata"
+    },
+    {
+      "title": "A Fire So Wild",
+      "author": "Sarah Ruiz-Grossman",
+      "isbn": null,
+      "openLibraryKey": "/works/OL37626872W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Berkeley (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q124606008",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Cuckoo's Egg",
+      "author": "Clifford Stoll",
+      "isbn": null,
+      "openLibraryKey": "/works/OL3741565W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Berkeley (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1675896",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": []
+}

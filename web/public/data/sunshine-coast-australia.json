@@ -1,0 +1,152 @@
+{
+  "id": "sunshine-coast-australia",
+  "name": "Sunshine Coast",
+  "country": "Australia",
+  "lat": -26.6568,
+  "lon": 153.0796,
+  "primaryCategory": "History",
+  "tagline": "Coastal and hinterland holiday towns opened up by Queensland rail",
+  "episodes": [
+    {
+      "id": "queens-5540bc0826",
+      "show": "The Queensland Rail History Podcast",
+      "title": "Mini Ep 6 - Rails to Resorts: Queensland’s Coastal Getaways",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1823610/episodes/18074037-mini-ep-6-rails-to-resorts-queensland-s-coastal-getaways.mp3",
+      "durationSec": 1234,
+      "publishedAt": "2025-10-25",
+      "summary": "This episode explores the history of seaside holidays and rail travel in Queensland, tracing how railways opened up access to Sunshine Coast beach and mountain retreats. Listeners learn about the evolution from 18th-century European spa traditions to iconic destinations across the region.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Palmwoods"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Buderim"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Montville"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Mooloolaba"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Caloundra"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Buderim",
+      "type": "Landmark",
+      "note": "Sunshine Coast mountain retreat destination accessed via historical rail links",
+      "episodeId": "queens-5540bc0826",
+      "timestampSec": 0,
+      "show": "The Queensland Rail History Podcast",
+      "lat": -26.68575,
+      "lon": 153.05064,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Queensland Rail History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Caloundra",
+      "type": "Landmark",
+      "note": "Iconic Sunshine Coast seaside getaway opened up by rail travel",
+      "episodeId": "queens-5540bc0826",
+      "timestampSec": 0,
+      "show": "The Queensland Rail History Podcast",
+      "lat": -26.79816,
+      "lon": 153.13544,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Queensland Rail History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Montville",
+      "type": "Landmark",
+      "note": "Hinterland retreat destination in the Sunshine Coast connected by rail history",
+      "episodeId": "queens-5540bc0826",
+      "timestampSec": 0,
+      "show": "The Queensland Rail History Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Queensland Rail History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mooloolaba",
+      "type": "Landmark",
+      "note": "Iconic Sunshine Coast beachside holiday destination",
+      "episodeId": "queens-5540bc0826",
+      "timestampSec": 0,
+      "show": "The Queensland Rail History Podcast",
+      "lat": -26.68526,
+      "lon": 153.11318,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Queensland Rail History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Palmwoods",
+      "type": "Landmark",
+      "note": "Iconic Sunshine Coast destination opened up to holidaymakers by Queensland railways",
+      "episodeId": "queens-5540bc0826",
+      "timestampSec": 0,
+      "show": "The Queensland Rail History Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Queensland Rail History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

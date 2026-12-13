@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-13",
+    "kind": "data",
+    "title": "Added Berkeley, USA, Sligo, Ireland, Tinghir, Morocco +1 more",
+    "summary": "Automated pipeline refresh added 4 new cities, 7 new episodes, 7 books, 32 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Berkeley, USA",
+        "href": "/city/berkeley-usa"
+      },
+      {
+        "label": "Sligo, Ireland",
+        "href": "/city/sligo-ireland"
+      },
+      {
+        "label": "Tinghir, Morocco",
+        "href": "/city/tinghir-morocco"
+      },
+      {
+        "label": "Sunshine Coast, Australia",
+        "href": "/city/sunshine-coast-australia"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "kind": "data",
     "title": "Added Harare, Zimbabwe, Kinshasa, DR Congo, Ljubljana, Slovenia +4 more",

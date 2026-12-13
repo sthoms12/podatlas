@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Tinghir, Morocco</name>
+    <description>Oasis town gateway to the Todra Gorge and Berber-Jewish heritage</description>
+    <Placemark>
+      <name>Riad Bab Todra</name>
+      <description>[Landmark] Peaceful, isolated boutique hotel with two suites, six rooms, homegrown organic garden vegetables, and guided mountain treks. (Destination Morocco Podcast @ 02:17)</description>
+      <Point>
+        <coordinates>-5.54548,31.52466,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tamtattouchte</name>
+      <description>[Landmark] Scenic Berber mountain village about 27 kilometers away, reachable by trekking and known for snow in winter. (Destination Morocco Podcast @ 05:31)</description>
+      <Point>
+        <coordinates>-5.53723,31.6793,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

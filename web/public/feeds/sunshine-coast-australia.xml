@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Sunshine Coast, Australia Podcast Playlist</title>
+    <link>https://podatlas.app/city/sunshine-coast-australia</link>
+    <atom:link href="https://podatlas.app/feeds/sunshine-coast-australia.xml" rel="self" type="application/rss+xml" />
+    <description>Coastal and hinterland holiday towns opened up by Queensland rail</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Coastal and hinterland holiday towns opened up by Queensland rail</itunes:summary>
+    <item>
+      <title>The Queensland Rail History Podcast — Mini Ep 6 - Rails to Resorts: Queensland’s Coastal Getaways</title>
+      <guid isPermaLink="false">podatlas:sunshine-coast-australia:queens-5540bc0826</guid>
+      <link>https://podatlas.app/city/sunshine-coast-australia</link>
+      <pubDate>Sat, 25 Oct 2025 00:00:00 +0000</pubDate>
+      <description>The Queensland Rail History Podcast: This episode explores the history of seaside holidays and rail travel in Queensland, tracing how railways opened up access to Sunshine Coast beach and mountain retreats. Listeners learn about the evolution from 18th-century European spa traditions to iconic destinations across the region.
+
+Mentioned:
+• [00:00] Palmwoods (place)
+• [00:00] Buderim (place)
+• [00:00] Montville (place)
+• [00:00] Mooloolaba (place)
+• [00:00] Caloundra (place)</description>
+      <itunes:author>The Queensland Rail History Podcast</itunes:author>
+      <itunes:duration>1234</itunes:duration>
+      <itunes:summary>This episode explores the history of seaside holidays and rail travel in Queensland, tracing how railways opened up access to Sunshine Coast beach and mountain retreats. Listeners learn about the evolution from 18th-century European spa traditions to iconic destinations across the region.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1823610/episodes/18074037-mini-ep-6-rails-to-resorts-queensland-s-coastal-getaways.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

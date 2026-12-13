@@ -1,0 +1,52 @@
+{
+  "id": "sligo-ireland",
+  "name": "Sligo",
+  "country": "Ireland",
+  "lat": 54.2697,
+  "lon": -8.4694,
+  "primaryCategory": "History",
+  "tagline": "Coastal town overlooked by a historic artillery fort and ringfort",
+  "episodes": [
+    {
+      "id": "amplif-673499382e",
+      "show": "Amplify Archaeology Podcast",
+      "title": "Green Fort Archaeology Project Amplify Archaeology Podcast",
+      "category": "History",
+      "audioUrl": "https://media.blubrry.com/3841396/media.blubrry.com/amplify_archaeology/media.blubrry.com/amplify_archaeology/content.blubrry.com/amplify_archaeology/Green_Fort_Archaeology_Project_Amplify_Archaeology_Podcast.mp3",
+      "durationSec": 1570,
+      "publishedAt": "2025-09-24",
+      "summary": "Listeners learn about the history and recent archaeological excavation of the Green Fort in Sligo Town, uncovering over 1,000 artefacts from its time as an early medieval ringfort and later artillery fort.",
+      "mentions": [
+        {
+          "sec": 86,
+          "type": "place",
+          "label": "Green Fort"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Green Fort",
+      "type": "Landmark",
+      "note": "Prominent elevated landmark overlooking Sligo Town, originating as an early medieval ringfort and adapted into an artillery fort during the Nine Years War.",
+      "episodeId": "amplif-673499382e",
+      "timestampSec": 86,
+      "show": "Amplify Archaeology Podcast",
+      "lat": 54.27443,
+      "lon": -8.46761,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Amplify Archaeology Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

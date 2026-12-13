@@ -53,6 +53,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Ladies' Mile Historic District</name>
+      <description>[Landmark] Protected late-19th-century shopping district between Midtown and the Village known for surviving cast-iron department store buildings. (The Bowery Boys @ 05:25)</description>
+      <Point>
+        <coordinates>-73.9925,40.74,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>LaGuardia Airport</name>
       <description>[Landmark] New York airport noted for transforming from one of the world's worst airports into one of the best in the U.S. without shutting down. (The Urbanist (Monocle) @ 13:44)</description>
       <Point>
@@ -81,6 +88,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Astor Place</name>
+      <description>[Landmark] Location of A.T. Stewart's later cast-iron department store. (The Bowery Boys @ 13:24)</description>
+      <Point>
+        <coordinates>-73.99139,40.72985,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Bay Ridge</name>
       <description>[Landmark] Southern Brooklyn neighborhood referenced as outside the bounds of the original City of Brooklyn. (The Bowery Boys @ 17:56)</description>
       <Point>
@@ -99,6 +113,13 @@
       <description>[Food] New York restaurant where Chase Sinzer came up in the hospitality industry. (This Is TASTE @ 00:00)</description>
       <Point>
         <coordinates>-73.98606,40.68883,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>City Hall</name>
+      <description>[Landmark] Referenced as the area near A.T. Stewart's original Marble Palace store. (The Bowery Boys @ 13:24)</description>
+      <Point>
+        <coordinates>-74.00698,40.71328,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -137,6 +158,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Madison Square</name>
+      <description>[Landmark] Northern boundary of the Ladies' Mile shopping blocks. (The Bowery Boys @ 13:24)</description>
+      <Point>
+        <coordinates>-73.9982,40.74499,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Maialino</name>
       <description>[Food] New York restaurant where Chase Sinzer came up in the hospitality industry. (This Is TASTE @ 00:00)</description>
       <Point>
@@ -169,6 +197,13 @@
       <description>[Landmark] Elevated linear park in New York designed by Liz Diller, mentioned as a touchstone for adaptive infrastructure reuse. (The Urbanist (Monocle) @ 16:46)</description>
       <Point>
         <coordinates>-74.00489,40.7477,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Union Square</name>
+      <description>[Landmark] Southern boundary of the Ladies' Mile shopping blocks. (The Bowery Boys @ 13:24)</description>
+      <Point>
+        <coordinates>-73.99019,40.73607,0</coordinates>
       </Point>
     </Placemark>
   </Document>
