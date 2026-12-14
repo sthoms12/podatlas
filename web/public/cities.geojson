@@ -55,6 +55,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -99.1332,
+          19.4326
+        ]
+      },
+      "properties": {
+        "id": "mexico-city-mexico",
+        "name": "Mexico City",
+        "country": "Mexico",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Food",
+          "Culture"
+        ],
+        "episodeCount": 5,
+        "bookCount": 7,
+        "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -6.2489,
           53.3331
         ]
@@ -70,30 +94,6 @@
         "episodeCount": 4,
         "bookCount": 11,
         "placeCount": 43
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.1332,
-          19.4326
-        ]
-      },
-      "properties": {
-        "id": "mexico-city-mexico",
-        "name": "Mexico City",
-        "country": "Mexico",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Food",
-          "Culture"
-        ],
-        "episodeCount": 4,
-        "bookCount": 7,
-        "placeCount": 2
       }
     },
     {
@@ -1225,28 +1225,6 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 9
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.9225,
-          19.7603
-        ]
-      },
-      "properties": {
-        "id": "san-miguel-tenochtitlan-mexico",
-        "name": "San Miguel Tenochtitlán",
-        "country": "Mexico",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 1,
-        "bookCount": 0,
-        "placeCount": 0
       }
     },
     {

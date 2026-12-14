@@ -10,7 +10,7 @@ from pathlib import Path
 from .config import PipelineSettings
 from .export_static import export_static_site_data, load_existing_cities
 from .extract import LLMExtractor
-from .geocode import GeoNamesIndex, PlaceGeocoder, normalize_key, resolve_city
+from .geocode import GeoCity, GeoNamesIndex, PlaceGeocoder, normalize_key, resolve_city
 from .models import (
     BookRecord,
     CachedEpisodeTranscript,
@@ -18,6 +18,7 @@ from .models import (
     EpisodeExtraction,
     EpisodeMention,
     EpisodeRecord,
+    ExtractedCityRef,
     PlaceOrGearRecord,
 )
 from .nps import NPSClient, ingest_nps_parks
@@ -110,6 +111,22 @@ def load_cached_transcripts(cache_dir: Path) -> list[CachedEpisodeTranscript]:
     return items
 
 
+def is_placeholder_episode(ep: EpisodeRecord) -> bool:
+    """Return True if an episode is a hand-seeded placeholder (no playable audioUrl)."""
+    return not (ep.audioUrl or "").strip()
+
+
+def _remove_city_placeholders(city: CityData) -> int:
+    """Remove hand-seeded placeholder episodes (empty audioUrl) and their seeded books/places."""
+    placeholder_ids = {ep.id for ep in city.episodes if is_placeholder_episode(ep)}
+    if not placeholder_ids:
+        return 0
+    city.episodes = [ep for ep in city.episodes if ep.id not in placeholder_ids]
+    city.books = [b for b in city.books if b.episodeId not in placeholder_ids]
+    city.placesAndGear = [p for p in city.placesAndGear if p.episodeId not in placeholder_ids]
+    return len(placeholder_ids)
+
+
 def merge_extraction_into_cities(
     cities_by_id: dict[str, CityData],
     cached_ep: CachedEpisodeTranscript,
@@ -123,7 +140,7 @@ def merge_extraction_into_cities(
     if not extraction.isDestinationFocused or not extraction.primaryCities:
         return 0
 
-    updated = 0
+    resolved: list[tuple[ExtractedCityRef, GeoCity]] = []
     seen_city_ids: set[str] = set()
     for city_ref in extraction.primaryCities:
         geo = resolve_city(
@@ -136,9 +153,27 @@ def merge_extraction_into_cities(
         if not geo or geo.id in seen_city_ids:
             continue
         seen_city_ids.add(geo.id)
+        resolved.append((city_ref, geo))
 
+    if not resolved:
+        return 0
+
+    # Process existing cities before candidates that would create a brand-new city page.
+    resolved.sort(key=lambda pair: 0 if pair[1].id in cities_by_id else 1)
+
+    # F27: never create a new city page for an episode that already sits on an existing city.
+    episode_indexed_somewhere = any(
+        any(existing.id == cached_ep.id for existing in existing_city.episodes)
+        for existing_city in cities_by_id.values()
+    )
+    is_playable = bool((cached_ep.audioUrl or "").strip())
+
+    updated = 0
+    for city_ref, geo in resolved:
         city = cities_by_id.get(geo.id)
         if not city:
+            if episode_indexed_somewhere:
+                continue
             city = CityData(
                 id=geo.id,
                 name=geo.name,
@@ -153,7 +188,12 @@ def merge_extraction_into_cities(
 
         # Idempotent dedupe: skip if this episode ID is already indexed for this city
         if any(existing.id == cached_ep.id for existing in city.episodes):
+            episode_indexed_somewhere = True
             continue
+
+        # Replace hand-seeded placeholders (and their seeded books/places) once a real playable episode lands
+        if is_playable:
+            _remove_city_placeholders(city)
 
         existing_book_keys = {
             (normalize_key(b.title), b.episodeId) for b in city.books
@@ -252,9 +292,128 @@ def merge_extraction_into_cities(
                 mentions=mentions,
             )
         )
+        episode_indexed_somewhere = True
         updated += 1
 
     return updated
+
+
+# Existing high-demand cities prioritized before creating brand-new city pages
+PRIORITY_CITY_IDS: frozenset[str] = frozenset(
+    {
+        "rome-italy",
+        "new-york-city-usa",
+        "paris-france",
+        "chicago-usa",
+        "mexico-city-mexico",
+        "new-orleans-usa",
+    }
+)
+
+# Shows in shows.csv strongly associated with priority or placeholder cities
+PRIORITY_CITY_SHOW_SLUGS: dict[str, tuple[str, ...]] = {
+    "rome-italy": (
+        "history-of-rome",
+        "emperors-of-rome",
+        "untold-italy",
+        "only-a-bag-italy-travel",
+    ),
+    "new-york-city-usa": (
+        "the-bowery-boys",
+    ),
+    "paris-france": (
+        "the-earful-tower",
+        "the-french-culture-podcast",
+        "join-us-in-france",
+    ),
+    "chicago-usa": (
+        "curious-city-wbez",
+    ),
+    "mexico-city-mexico": (
+        "mexica-history-podcast",
+    ),
+    "new-orleans-usa": (
+        "gravy",
+        "the-southern-fork",
+        "talking-blues-oral-history",
+    ),
+    "kyoto-japan": (
+        "history-of-japan",
+        "abroad-in-japan",
+        "japan-station",
+        "pure-life-japan-travel",
+        "uncanny-japan",
+        "read-japanese-literature",
+    ),
+    "istanbul-turkey": (
+        "history-of-byzantium",
+        "ottoman-history-podcast",
+    ),
+    "lisbon-portugal": (
+        "portugal-chronicle-podcast",
+    ),
+    "cusco-peru": (
+        "latin-american-history",
+    ),
+    "marrakech-morocco": (
+        "destination-morocco-podcast",
+    ),
+}
+
+# Normalized title/location/description keywords for matching episodes to priority/placeholder cities
+PRIORITY_CITY_KEYWORDS: dict[str, tuple[str, ...]] = {
+    "rome-italy": ("rome", "roman"),
+    "new-york-city-usa": ("new york", "nyc", "manhattan", "brooklyn", "bowery"),
+    "paris-france": ("paris", "parisian"),
+    "chicago-usa": ("chicago",),
+    "mexico-city-mexico": ("mexico city", "tenochtitlan", "cdmx", "mexica"),
+    "new-orleans-usa": ("new orleans", "nola"),
+    "kyoto-japan": ("kyoto",),
+    "edinburgh-scotland": ("edinburgh",),
+    "istanbul-turkey": ("istanbul", "constantinople", "byzantium"),
+    "lisbon-portugal": ("lisbon", "lisboa"),
+    "reykjavik-iceland": ("reykjavik",),
+    "cusco-peru": ("cusco", "cuzco"),
+    "marrakech-morocco": ("marrakech", "marrakesh"),
+}
+
+
+def get_placeholder_city_ids(cities_by_id: dict[str, CityData]) -> set[str]:
+    """Return city IDs that still contain at least one hand-seeded placeholder episode."""
+    return {
+        city_id
+        for city_id, city in cities_by_id.items()
+        if any(is_placeholder_episode(ep) for ep in city.episodes)
+    }
+
+
+def get_priority_city_ids(output_dir: Path | None) -> set[str]:
+    """Return high-demand cities plus any existing cities that still have placeholder episodes."""
+    priority = set(PRIORITY_CITY_IDS)
+    if output_dir and output_dir.exists():
+        priority |= get_placeholder_city_ids(load_existing_cities(output_dir))
+    return priority
+
+
+def get_priority_show_slugs(priority_city_ids: set[str]) -> set[str]:
+    """Return show slugs tied to the active set of priority and placeholder cities."""
+    slugs: set[str] = set()
+    for city_id in priority_city_ids:
+        slugs.update(PRIORITY_CITY_SHOW_SLUGS.get(city_id, ()))
+    return slugs
+
+
+def _episode_matches_priority_keywords(raw_ep, priority_city_ids: set[str]) -> bool:
+    """Return True if an episode's title, location, or description mentions an active priority city."""
+    if not priority_city_ids:
+        return False
+    text = f"{raw_ep.title} {raw_ep.subject_location or ''} {(raw_ep.description or '')[:400]}"
+    haystack = f" {normalize_key(text)} "
+    for city_id in priority_city_ids:
+        for kw in PRIORITY_CITY_KEYWORDS.get(city_id, ()):
+            if f" {kw} " in haystack:
+                return True
+    return False
 
 
 _CITY_FOCUSED_AUDIO_KEYWORDS = (
@@ -276,13 +435,22 @@ _CITY_FOCUSED_AUDIO_KEYWORDS = (
 )
 
 
-def is_audio_transcription_candidate(raw_ep) -> bool:
+def is_audio_transcription_candidate(
+    raw_ep,
+    *,
+    priority_show_slugs: set[str] | None = None,
+    priority_city_ids: set[str] | None = None,
+) -> bool:
     """Return True if an audio-only episode is high-yield enough to spend Whisper minutes on.
 
     Free RSS <podcast:transcript> and <content:encoded> episodes are always ingested regardless
     of category; this filter only gates audio transcription so scarce free-tier Whisper minutes
     (e.g. Cloudflare's 10k Neurons/day) go toward destination-focused episodes.
     """
+    if priority_show_slugs and raw_ep.show_slug in priority_show_slugs:
+        return True
+    if priority_city_ids and _episode_matches_priority_keywords(raw_ep, priority_city_ids):
+        return True
     if (raw_ep.category or "").strip().lower() == "travel":
         return True
     if (raw_ep.subject_location or "").strip():
@@ -303,6 +471,9 @@ def run_transcribe_pass(
     checkpoint_path = settings.cache_dir / "last_processed.json"
     processed, saved_rr_index = _load_checkpoint_state(checkpoint_path)
 
+    priority_city_ids = get_priority_city_ids(settings.output_dir)
+    priority_show_slugs = get_priority_show_slugs(priority_city_ids)
+
     transcriber, audio_source = build_transcriber(settings, local_cls=WhisperTranscriber)
     print(f"[transcribe] Audio transcription backend: {audio_source}")
 
@@ -316,6 +487,7 @@ def run_transcribe_pass(
         "cachedFromRss": 0,
         "cachedFromContentEncoded": 0,
         "transcribedWithWhisper": 0,
+        "priorityEpisodesCached": 0,
         "audioMinutesTranscribed": 0,
         "skippedAlreadyCached": 0,
         "skippedFiltered": 0,
@@ -338,139 +510,162 @@ def run_transcribe_pass(
     exhausted: set[str] = set()
     ordered_indices = [(start_rr_index + offset) % len(shows) for offset in range(len(shows))]
 
-    while len(exhausted) < len(shows):
-        if max_episodes is not None and newly_cached >= max_episodes:
-            break
+    # Depth before breadth: spend daily budget on priority/placeholder-city shows first,
+    # then fall through to the remaining shows once priority shows have no pending episodes.
+    priority_indices = [i for i in ordered_indices if shows[i].slug in priority_show_slugs]
+    general_indices = [i for i in ordered_indices if shows[i].slug not in priority_show_slugs]
+    phases: list[tuple[bool, list[int]]] = []
+    if priority_indices:
+        phases.append((True, priority_indices))
+    if general_indices:
+        phases.append((False, general_indices))
 
-        for show_idx in ordered_indices:
+    for is_priority_phase, phase_indices in phases:
+        phase_slugs = {shows[i].slug for i in phase_indices}
+        while len(exhausted & phase_slugs) < len(phase_slugs):
             if max_episodes is not None and newly_cached >= max_episodes:
                 break
-            show = shows[show_idx]
-            if show.slug in exhausted:
-                continue
 
-            next_rr_index = (show_idx + 1) % len(shows)
-
-            if show.slug not in fetched_episodes:
-                try:
-                    fetched_episodes[show.slug] = fetch_rss_episodes(show)
-                except Exception as exc:
-                    print(f"[warn] Feed failed for {show.slug}: {exc}")
-                    stats["feedErrors"] += 1
-                    exhausted.add(show.slug)
-                    continue
-                cursors[show.slug] = 0
-
-            raw_episodes = fetched_episodes[show.slug]
-            idx = cursors[show.slug]
-            cached_for_show = False
-            consecutive_audio_errors = 0
-
-            while idx < len(raw_episodes):
-                raw_ep = raw_episodes[idx]
-                idx += 1
-
-                if raw_ep.guid in processed or transcript_cache_path(settings.cache_dir, raw_ep.id).exists():
-                    stats["skippedAlreadyCached"] += 1
+            for show_idx in phase_indices:
+                if max_episodes is not None and newly_cached >= max_episodes:
+                    break
+                show = shows[show_idx]
+                if show.slug in exhausted:
                     continue
 
-                skip, _reason = is_skippable_episode(raw_ep, min_duration_sec=settings.min_duration_sec)
-                if skip:
-                    stats["skippedFiltered"] += 1
-                    processed.add(raw_ep.guid)
-                    continue
+                next_rr_index = (show_idx + 1) % len(shows)
 
-                segments = fetch_transcript_if_available(raw_ep.transcript_url)
-                source: str = "rss_tag"
-                if segments:
-                    stats["cachedFromRss"] += 1
-                else:
-                    segments = parse_content_encoded_to_segments(
-                        raw_ep.content_encoded,
-                        duration_sec=raw_ep.duration_sec,
+                if show.slug not in fetched_episodes:
+                    try:
+                        raw_list = fetch_rss_episodes(show)
+                    except Exception as exc:
+                        print(f"[warn] Feed failed for {show.slug}: {exc}")
+                        stats["feedErrors"] += 1
+                        exhausted.add(show.slug)
+                        continue
+                    # Prefer episodes explicitly mentioning a priority or placeholder city
+                    raw_list.sort(
+                        key=lambda ep: 0 if _episode_matches_priority_keywords(ep, priority_city_ids) else 1
                     )
-                    if segments:
-                        source = "content_encoded"
-                        stats["cachedFromContentEncoded"] += 1
-                    elif raw_ep.audio_url:
-                        if transcriber is None:
-                            stats["skippedAudioNoTranscriber"] += 1
-                            continue
-                        if audio_quota_exhausted:
-                            stats["skippedAudioQuota"] += 1
-                            continue
-                        if audio_destination_only and not is_audio_transcription_candidate(raw_ep):
-                            stats["skippedAudioNonDestination"] += 1
-                            continue
-                        # Conservative 45-min fallback if RSS omits <itunes:duration>
-                        est_duration_sec = float(raw_ep.duration_sec) if raw_ep.duration_sec > 0 else 2700.0
-                        if max_audio_sec is not None and (audio_sec_used + est_duration_sec) > max_audio_sec:
-                            stats["skippedAudioBudget"] += 1
-                            continue
-                        try:
-                            segments = transcriber.transcribe_audio_url(raw_ep.audio_url)
-                        except Exception as exc:
-                            print(f"[warn] Audio transcription failed for {raw_ep.show_slug} | {raw_ep.title[:60]}: {exc}")
-                            stats["transcribeErrors"] += 1
-                            status_code = getattr(getattr(exc, "response", None), "status_code", None)
-                            if isinstance(exc, QuotaExhaustedError) or status_code == 429:
-                                print(
-                                    "[warn] Audio transcription quota exhausted (HTTP 429) — "
-                                    "disabling Whisper for remainder of run."
-                                )
-                                audio_quota_exhausted = True
-                                break
-                            consecutive_audio_errors += 1
-                            if consecutive_audio_errors >= max_consecutive_audio_errors_per_show:
-                                print(
-                                    f"[warn] Skipping remaining audio episodes for {show.slug} after "
-                                    f"{consecutive_audio_errors} consecutive transcription errors."
-                                )
-                                break
-                            continue
-                        if not segments:
-                            stats["transcribeErrors"] += 1
-                            consecutive_audio_errors += 1
-                            if consecutive_audio_errors >= max_consecutive_audio_errors_per_show:
-                                print(
-                                    f"[warn] Skipping remaining audio episodes for {show.slug} after "
-                                    f"{consecutive_audio_errors} consecutive empty transcriptions."
-                                )
-                                break
-                            continue
-                        consecutive_audio_errors = 0
-                        actual_sec = max((seg.end for seg in segments), default=0.0)
-                        audio_sec_used += actual_sec if actual_sec > 0 else est_duration_sec
-                        source = audio_source
-                        stats["transcribedWithWhisper"] += 1
-                    else:
+                    fetched_episodes[show.slug] = raw_list
+                    cursors[show.slug] = 0
+
+                raw_episodes = fetched_episodes[show.slug]
+                idx = cursors[show.slug]
+                cached_for_show = False
+                consecutive_audio_errors = 0
+
+                while idx < len(raw_episodes):
+                    raw_ep = raw_episodes[idx]
+                    idx += 1
+
+                    if raw_ep.guid in processed or transcript_cache_path(settings.cache_dir, raw_ep.id).exists():
+                        stats["skippedAlreadyCached"] += 1
                         continue
 
-                save_cached_transcript(
-                    settings.cache_dir,
-                    CachedEpisodeTranscript(
-                        id=raw_ep.id,
-                        guid=raw_ep.guid,
-                        showSlug=raw_ep.show_slug,
-                        showTitle=raw_ep.show_title,
-                        category=raw_ep.category,
-                        title=raw_ep.title,
-                        audioUrl=raw_ep.audio_url,
-                        durationSec=raw_ep.duration_sec,
-                        publishedAt=raw_ep.published_at,
-                        description=raw_ep.description,
-                        subjectLocation=raw_ep.subject_location,
-                        transcriptSource=source,  # type: ignore[arg-type]
-                        segments=segments,
-                    ),
-                )
-                newly_cached += 1
-                cached_for_show = True
-                break
+                    skip, _reason = is_skippable_episode(raw_ep, min_duration_sec=settings.min_duration_sec)
+                    if skip:
+                        stats["skippedFiltered"] += 1
+                        processed.add(raw_ep.guid)
+                        continue
 
-            cursors[show.slug] = idx
-            if idx >= len(raw_episodes) or not cached_for_show:
-                exhausted.add(show.slug)
+                    segments = fetch_transcript_if_available(raw_ep.transcript_url)
+                    source: str = "rss_tag"
+                    if segments:
+                        stats["cachedFromRss"] += 1
+                    else:
+                        segments = parse_content_encoded_to_segments(
+                            raw_ep.content_encoded,
+                            duration_sec=raw_ep.duration_sec,
+                        )
+                        if segments:
+                            source = "content_encoded"
+                            stats["cachedFromContentEncoded"] += 1
+                        elif raw_ep.audio_url:
+                            if transcriber is None:
+                                stats["skippedAudioNoTranscriber"] += 1
+                                continue
+                            if audio_quota_exhausted:
+                                stats["skippedAudioQuota"] += 1
+                                continue
+                            if audio_destination_only and not is_audio_transcription_candidate(
+                                raw_ep,
+                                priority_show_slugs=priority_show_slugs,
+                                priority_city_ids=priority_city_ids,
+                            ):
+                                stats["skippedAudioNonDestination"] += 1
+                                continue
+                            # Conservative 45-min fallback if RSS omits <itunes:duration>
+                            est_duration_sec = float(raw_ep.duration_sec) if raw_ep.duration_sec > 0 else 2700.0
+                            if max_audio_sec is not None and (audio_sec_used + est_duration_sec) > max_audio_sec:
+                                stats["skippedAudioBudget"] += 1
+                                continue
+                            try:
+                                segments = transcriber.transcribe_audio_url(raw_ep.audio_url)
+                            except Exception as exc:
+                                print(f"[warn] Audio transcription failed for {raw_ep.show_slug} | {raw_ep.title[:60]}: {exc}")
+                                stats["transcribeErrors"] += 1
+                                status_code = getattr(getattr(exc, "response", None), "status_code", None)
+                                if isinstance(exc, QuotaExhaustedError) or status_code == 429:
+                                    print(
+                                        "[warn] Audio transcription quota exhausted (HTTP 429) — "
+                                        "disabling Whisper for remainder of run."
+                                    )
+                                    audio_quota_exhausted = True
+                                    break
+                                consecutive_audio_errors += 1
+                                if consecutive_audio_errors >= max_consecutive_audio_errors_per_show:
+                                    print(
+                                        f"[warn] Skipping remaining audio episodes for {show.slug} after "
+                                        f"{consecutive_audio_errors} consecutive transcription errors."
+                                    )
+                                    break
+                                continue
+                            if not segments:
+                                stats["transcribeErrors"] += 1
+                                consecutive_audio_errors += 1
+                                if consecutive_audio_errors >= max_consecutive_audio_errors_per_show:
+                                    print(
+                                        f"[warn] Skipping remaining audio episodes for {show.slug} after "
+                                        f"{consecutive_audio_errors} consecutive empty transcriptions."
+                                    )
+                                    break
+                                continue
+                            consecutive_audio_errors = 0
+                            actual_sec = max((seg.end for seg in segments), default=0.0)
+                            audio_sec_used += actual_sec if actual_sec > 0 else est_duration_sec
+                            source = audio_source
+                            stats["transcribedWithWhisper"] += 1
+                        else:
+                            continue
+
+                    save_cached_transcript(
+                        settings.cache_dir,
+                        CachedEpisodeTranscript(
+                            id=raw_ep.id,
+                            guid=raw_ep.guid,
+                            showSlug=raw_ep.show_slug,
+                            showTitle=raw_ep.show_title,
+                            category=raw_ep.category,
+                            title=raw_ep.title,
+                            audioUrl=raw_ep.audio_url,
+                            durationSec=raw_ep.duration_sec,
+                            publishedAt=raw_ep.published_at,
+                            description=raw_ep.description,
+                            subjectLocation=raw_ep.subject_location,
+                            transcriptSource=source,  # type: ignore[arg-type]
+                            segments=segments,
+                        ),
+                    )
+                    newly_cached += 1
+                    if is_priority_phase or _episode_matches_priority_keywords(raw_ep, priority_city_ids):
+                        stats["priorityEpisodesCached"] += 1
+                    cached_for_show = True
+                    break
+
+                cursors[show.slug] = idx
+                if idx >= len(raw_episodes) or not cached_for_show:
+                    exhausted.add(show.slug)
 
     stats["audioMinutesTranscribed"] = round(audio_sec_used / 60.0)
     stats["roundRobinNextIndex"] = next_rr_index

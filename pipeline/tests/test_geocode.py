@@ -99,6 +99,56 @@ def test_resolve_city_overrides_and_blocklist():
     assert clyde_show.id == "clyde-new-zealand"
 
 
+def test_resolve_city_san_miguel_tenochtitlan_and_minor_namesake():
+    mexico_city = GeoCity("mexico-city-mexico", "Mexico City", "Mexico", "MX", 19.4326, -99.1332, 12294193)
+    san_miguel = GeoCity(
+        "san-miguel-tenochtitlan-mexico",
+        "San Miguel Tenochtitlán",
+        "Mexico",
+        "MX",
+        19.7603,
+        -99.9225,
+        11000,
+    )
+    minor_village = GeoCity(
+        "san-pedro-atlantis-mexico",
+        "San Pedro Atlantis",
+        "Mexico",
+        "MX",
+        19.8,
+        -99.5,
+        8500,
+    )
+    idx = GeoNamesIndex(
+        [mexico_city, san_miguel, minor_village],
+        aliases={
+            "tenochtitlan": [san_miguel],
+            "atlantis": [minor_village],
+        },
+    )
+
+    # F26: mexica-2dfb9bfe8f always resolves to Mexico City, never San Miguel Tenochtitlán
+    cdmx = resolve_city(
+        idx,
+        "San Miguel Tenochtitlán",
+        "Mexico",
+        episode_id="mexica-2dfb9bfe8f",
+    )
+    assert cdmx is not None
+    assert cdmx.id == "mexico-city-mexico"
+
+    # Any other episode referencing San Miguel Tenochtitlán is blocked
+    assert resolve_city(idx, "San Miguel Tenochtitlán", "Mexico", episode_id="some-other-ep") is None
+
+    # Historical Tenochtitlan resolves to Mexico City via canonical alias
+    hist = resolve_city(idx, "Tenochtitlan", "Mexico", episode_id="future-aztec-ep")
+    assert hist is not None
+    assert hist.id == "mexico-city-mexico"
+
+    # Generic minor namesake (small town matched only via alternate name) is rejected
+    assert resolve_city(idx, "Atlantis", "Mexico", episode_id="some-other-ep") is None
+
+
 def test_from_geonames_file_indexes_alternatenames_beyond_eight(tmp_path: Path):
     nyc_alts = ",".join(
         ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "New York", "NYC"]

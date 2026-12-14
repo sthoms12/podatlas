@@ -311,6 +311,7 @@ BLOCKED_CITY_IDS: frozenset[str] = frozenset(
     {
         "york-usa",
         "clyde-australia",
+        "san-miguel-tenochtitlan-mexico",
     }
 )
 
@@ -318,7 +319,18 @@ BLOCKED_CITY_IDS: frozenset[str] = frozenset(
 EPISODE_CITY_OVERRIDES: dict[str, str] = {
     "the-ur-b2758f411e": "new-york-city-usa",
     "diggin-a511d64f5b": "clyde-new-zealand",
+    "mexica-2dfb9bfe8f": "mexico-city-mexico",
 }
+
+# Historical or short city names that map to a canonical modern city rather than a minor namesake
+CANONICAL_CITY_ALIASES: dict[str, str] = {
+    "tenochtitlan": "mexico-city-mexico",
+    "constantinople": "istanbul-turkey",
+    "byzantium": "istanbul-turkey",
+}
+
+# Minimum population for accepting an alternate-name-only match (guards against minor namesakes)
+_MINOR_NAMESAKE_POP_THRESHOLD = 50_000
 
 # Default country hints for strongly regional shows whose towns collide with larger cities abroad
 SHOW_COUNTRY_HINTS: dict[str, str] = {
@@ -437,6 +449,15 @@ class GeoNamesIndex:
         return candidates[0]
 
 
+def _is_minor_namesake_alias(city_name: str, geo: GeoCity) -> bool:
+    """Return True if a small town (<50k pop) matched only via an alternate name, not its primary name."""
+    if geo.id in CUSTOM_CITIES_BY_ID:
+        return False
+    if geo.population >= _MINOR_NAMESAKE_POP_THRESHOLD:
+        return False
+    return normalize_key(city_name) != normalize_key(geo.name)
+
+
 def resolve_city(
     geonames: GeoNamesIndex,
     city_name: str,
@@ -445,10 +466,16 @@ def resolve_city(
     episode_id: str = "",
     show_slug: str = "",
 ) -> GeoCity | None:
-    """Resolve an extracted city reference with episode overrides, show hints, and blocklist checks."""
+    """Resolve an extracted city reference with episode overrides, aliases, show hints, and blocklist checks."""
     override_id = EPISODE_CITY_OVERRIDES.get(episode_id)
     if override_id:
         return geonames.lookup_by_id(override_id)
+
+    alias_id = CANONICAL_CITY_ALIASES.get(normalize_key(city_name))
+    if alias_id:
+        aliased = geonames.lookup_by_id(alias_id)
+        if aliased is not None:
+            return aliased
 
     show_country = SHOW_COUNTRY_HINTS.get(show_slug, "")
     effective_country = country_hint.strip() or show_country
@@ -457,7 +484,7 @@ def resolve_city(
     if (geo is None or geo.id in BLOCKED_CITY_IDS) and show_country and effective_country != show_country:
         geo = geonames.lookup(city_name, show_country)
 
-    if geo is None or geo.id in BLOCKED_CITY_IDS:
+    if geo is None or geo.id in BLOCKED_CITY_IDS or _is_minor_namesake_alias(city_name, geo):
         return None
     return geo
 
