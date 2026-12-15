@@ -25,6 +25,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>13th arrondissement</name>
+      <description>[Landmark] Featured Parisian district where guest Scott Dominic Carpenter lives and which he loves (The Earful Tower: Paris @ 03:34)</description>
+      <Point>
+        <coordinates>2.36361,48.82901,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Aux Folies de Belleville</name>
       <description>[Food] Iconic local cafe-bar by the Belleville metro where Édith Piaf and Maurice Chevalier once performed. (Join Us in France @ 09:57)</description>
       <Point>
@@ -50,6 +57,13 @@
       <description>[Food] Traditional restaurant-musette hosting lively French chanson sing-alongs with live accordion music and dancing. (Join Us in France @ 15:07)</description>
       <Point>
         <coordinates>2.38637,48.87166,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Luxembourg Gardens</name>
+      <description>[Landmark] Famous Paris park known for its iconic green chairs, serving as the topic and recording location of the episode. (The Earful Tower: Paris @ 00:00)</description>
+      <Point>
+        <coordinates>2.3352,48.84864,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

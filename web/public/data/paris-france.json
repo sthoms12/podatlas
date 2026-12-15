@@ -319,9 +319,80 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-ea-74805783e0",
+      "show": "The Earful Tower: Paris",
+      "title": "An ode to the chairs of Luxembourg Gardens",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/Luxembourg_episode.mp3?dest-id=505794",
+      "durationSec": 899,
+      "publishedAt": "2026-11-02",
+      "summary": "This episode explores the story and appeal of the iconic green chairs in Paris's Luxembourg Gardens with guest Jimmy Gardner, creator of the C.H.A.I.S.E.S art exhibition.",
+      "mentions": [
+        {
+          "sec": 381,
+          "type": "book",
+          "label": "Paris reborn"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Luxembourg Gardens"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-ea-c77625cfdc",
+      "show": "The Earful Tower: Paris",
+      "title": "The 13th arrondissement of Paris (with a local)",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/13th.mp3?dest-id=505794",
+      "durationSec": 1929,
+      "publishedAt": "2026-10-26",
+      "summary": "Part of 'The 20 Kingdoms' series, this episode spotlights Paris's 13th arrondissement through the perspective of local resident and American writer Scott Dominic Carpenter.",
+      "mentions": [
+        {
+          "sec": 214,
+          "type": "place",
+          "label": "13th arrondissement"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-ea-eb1849ad99",
+      "show": "The Earful Tower: Paris",
+      "title": "What to do with kids in Paris?",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/K_is_for_Kids.mp3?dest-id=505794",
+      "durationSec": 2030,
+      "publishedAt": "2026-10-19",
+      "summary": "This episode explores whether Paris is a child-friendly destination and highlights kid-oriented activities like painting classes and tours with Aly, the founder of Paris For Kids.",
+      "mentions": [],
+      "source": "podcast"
     }
   ],
   "books": [
+    {
+      "title": "Paris reborn",
+      "author": "Stephane Kirkland",
+      "isbn": null,
+      "openLibraryKey": "/works/OL19663839W",
+      "episodeId": "the-ea-74805783e0",
+      "show": "The Earful Tower: Paris",
+      "timestampSec": 381,
+      "quote": "Mentioned by guest Jimmy Gardner during the conversation in the park.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
     {
       "title": "The wheel of fortune",
       "author": "Édith Piaf",
@@ -485,6 +556,26 @@
       "source": "podcast"
     },
     {
+      "name": "13th arrondissement",
+      "type": "Landmark",
+      "note": "Featured Parisian district where guest Scott Dominic Carpenter lives and which he loves",
+      "episodeId": "the-ea-c77625cfdc",
+      "timestampSec": 214,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.82901,
+      "lon": 2.36361,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Aux Folies de Belleville",
       "type": "Food",
       "note": "Iconic local cafe-bar by the Belleville metro where Édith Piaf and Maurice Chevalier once performed.",
@@ -558,6 +649,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Luxembourg Gardens",
+      "type": "Landmark",
+      "note": "Famous Paris park known for its iconic green chairs, serving as the topic and recording location of the episode.",
+      "episodeId": "the-ea-74805783e0",
+      "timestampSec": 0,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.84864,
+      "lon": 2.3352,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
       ],
       "isUnesco": false,
       "unescoId": null,

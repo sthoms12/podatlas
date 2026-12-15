@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-15",
+    "kind": "data",
+    "title": "Added Memphis, USA",
+    "summary": "Automated pipeline refresh added 1 new city, 8 new episodes, 17 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Memphis, USA",
+        "href": "/city/memphis-usa"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "kind": "data",
     "title": "Added Berkeley, USA, Sligo, Ireland, Tinghir, Morocco +1 more",

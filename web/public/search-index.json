@@ -710,7 +710,7 @@
   {
     "kind": "City",
     "title": "Chicago, USA",
-    "subtitle": "2 episodes · 5 books · 12 places",
+    "subtitle": "4 episodes · 5 books · 18 places",
     "cityId": "chicago-usa",
     "tab": "episodes"
   },
@@ -729,6 +729,22 @@
     "cityId": "chicago-usa",
     "tab": "episodes",
     "episodeId": "curiou-ce4985bfee"
+  },
+  {
+    "kind": "Episode",
+    "title": "‘Rivalry is our last name:’ Chicago and Detroit battle on the dancefloor",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-23baa90d9f"
+  },
+  {
+    "kind": "Episode",
+    "title": "Who’s behind the CTA holiday train? Santa and the elves!",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-c6d44ce9ed"
   },
   {
     "kind": "Book",
@@ -767,6 +783,24 @@
   },
   {
     "kind": "Landmark",
+    "title": "CTA Holiday Train",
+    "subtitle": "Chicago · A festive Chicago Transit Authority train decorated with 62,000 ",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-c6d44ce9ed",
+    "timestampSec": 59
+  },
+  {
+    "kind": "Gear",
+    "title": "Layers and Gore-Tex",
+    "subtitle": "Chicago · Recommended by the CTA Holiday Train's Santa for enduring Chicag",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-c6d44ce9ed",
+    "timestampSec": 687
+  },
+  {
+    "kind": "Landmark",
     "title": "Wrigley Field",
     "subtitle": "Chicago · Iconic Northside ballpark of the Chicago Cubs (originally Wiegma",
     "cityId": "chicago-usa",
@@ -800,6 +834,33 @@
     "tab": "places",
     "episodeId": "curiou-ce4985bfee",
     "timestampSec": 345
+  },
+  {
+    "kind": "Landmark",
+    "title": "CTA Blue Line",
+    "subtitle": "Chicago · The original CTA line where rail workers launched the holiday tr",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-c6d44ce9ed",
+    "timestampSec": 525
+  },
+  {
+    "kind": "Landmark",
+    "title": "CTA Orange Line",
+    "subtitle": "Chicago · Line hosting the packed first official run of the holiday train ",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-c6d44ce9ed",
+    "timestampSec": 489
+  },
+  {
+    "kind": "Landmark",
+    "title": "CTA Skokie Shop",
+    "subtitle": "Chicago · The heavy maintenance warehouse in Skokie where the dedicated ho",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-c6d44ce9ed",
+    "timestampSec": 188
   },
   {
     "kind": "Landmark",
@@ -866,6 +927,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "The Loop",
+    "subtitle": "Chicago · Downtown Chicago's elevated train circuit where the CTA runs an ",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-c6d44ce9ed",
+    "timestampSec": 308
+  },
+  {
+    "kind": "Landmark",
     "title": "UIC Medical District",
     "subtitle": "Chicago · Westside area where the Chicago White Stockings (later the Cubs)",
     "cityId": "chicago-usa",
@@ -876,7 +946,7 @@
   {
     "kind": "City",
     "title": "Chichibu, Japan",
-    "subtitle": "1 episodes · 0 books · 3 places",
+    "subtitle": "2 episodes · 0 books · 5 places",
     "cityId": "chichibu-japan",
     "tab": "episodes"
   },
@@ -889,6 +959,14 @@
     "episodeId": "japan--cd86f8c75a"
   },
   {
+    "kind": "Episode",
+    "title": "The CRAZIEST Experience I Had on the Chichibu 34 Temple Pilgrimage (You Will Cry!)",
+    "subtitle": "Japan Station · Chichibu",
+    "cityId": "chichibu-japan",
+    "tab": "episodes",
+    "episodeId": "japan--e2fe40db10"
+  },
+  {
     "kind": "Landmark",
     "title": "Chichibu 34 Kannon Sanctuary",
     "subtitle": "Chichibu · A 34-temple Buddhist pilgrimage circuit in Chichibu highlighted ",
@@ -896,6 +974,24 @@
     "tab": "places",
     "episodeId": "japan--cd86f8c75a",
     "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chichibu 34 Kannon Temple Pilgrimage",
+    "subtitle": "Chichibu · Historic pilgrimage route in Chichibu, with the stretch from Tem",
+    "cityId": "chichibu-japan",
+    "tab": "places",
+    "episodeId": "japan--e2fe40db10",
+    "timestampSec": 216
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kannon-in (Temple 31)",
+    "subtitle": "Chichibu · Notable pilgrimage temple with an incredible approach, 300 steps",
+    "cityId": "chichibu-japan",
+    "tab": "places",
+    "episodeId": "japan--e2fe40db10",
+    "timestampSec": 429
   },
   {
     "kind": "Gear",
@@ -1947,25 +2043,9 @@
   {
     "kind": "City",
     "title": "Istanbul, Turkey",
-    "subtitle": "3 episodes · 7 books · 5 places",
+    "subtitle": "2 episodes · 5 books · 6 places",
     "cityId": "istanbul-turkey",
     "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "1453: The Walls of Constantinople & Hagia Sophia",
-    "subtitle": "The History of Byzantium · Istanbul",
-    "cityId": "istanbul-turkey",
-    "tab": "episodes",
-    "episodeId": "is-1"
-  },
-  {
-    "kind": "Episode",
-    "title": "Crossing to Kadıköy: Istanbul’s Best Breakfast & Meyhanes",
-    "subtitle": "Culinary Backstreets Audio · Istanbul",
-    "cityId": "istanbul-turkey",
-    "tab": "episodes",
-    "episodeId": "is-2"
   },
   {
     "kind": "Episode",
@@ -1976,22 +2056,12 @@
     "episodeId": "ottoma-a50c8e3657"
   },
   {
-    "kind": "Book",
-    "title": "1453: The Holy War for Constantinople",
-    "subtitle": "Roger Crowley · Istanbul",
+    "kind": "Episode",
+    "title": "Cümle Fener Burada",
+    "subtitle": "Ottoman History Podcast · Istanbul",
     "cityId": "istanbul-turkey",
-    "tab": "books",
-    "episodeId": "is-1",
-    "timestampSec": 1320
-  },
-  {
-    "kind": "Book",
-    "title": "Istanbul: Memories and the City",
-    "subtitle": "Orhan Pamuk · Istanbul",
-    "cityId": "istanbul-turkey",
-    "tab": "books",
-    "episodeId": "is-2",
-    "timestampSec": 1860
+    "tab": "episodes",
+    "episodeId": "ottoma-2a95a674dd"
   },
   {
     "kind": "Book",
@@ -2030,12 +2100,21 @@
   },
   {
     "kind": "Landmark",
-    "title": "Basilica Cistern",
-    "subtitle": "Istanbul · Subterranean forest of 336 Roman marble columns beneath Sultanah",
+    "title": "Fener",
+    "subtitle": "Istanbul · Historic Istanbul neighborhood at the center of Phanariot histor",
     "cityId": "istanbul-turkey",
     "tab": "places",
-    "episodeId": "is-1",
-    "timestampSec": 2700
+    "episodeId": "ottoma-2a95a674dd",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Koç University Research Center for Anatolian Civilizations (ANAMED)",
+    "subtitle": "Istanbul · Hosts the 'Cümle Fener Burada: Hane, Mahalle, Saray ve Şehir' ex",
+    "cityId": "istanbul-turkey",
+    "tab": "places",
+    "episodeId": "ottoma-2a95a674dd",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -2047,13 +2126,13 @@
     "timestampSec": 0
   },
   {
-    "kind": "Food",
-    "title": "Çiya Sofrası",
-    "subtitle": "Istanbul · Anatolian regional dishes rescued from forgotten village recipes",
+    "kind": "Landmark",
+    "title": "Golden Horn (Haliç)",
+    "subtitle": "Istanbul · Waterfront area in Istanbul noted for the architectural and spat",
     "cityId": "istanbul-turkey",
     "tab": "places",
-    "episodeId": "is-2",
-    "timestampSec": 900
+    "episodeId": "ottoma-2a95a674dd",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -3317,25 +3396,9 @@
   {
     "kind": "City",
     "title": "Mexico City, Mexico",
-    "subtitle": "5 episodes · 7 books · 2 places",
+    "subtitle": "5 episodes · 5 books · 4 places",
     "cityId": "mexico-city-mexico",
     "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Tacos al Pastor: From Lebanese Spit to CDMX Street Icon",
-    "subtitle": "Proof (America’s Test Kitchen) · Mexico City",
-    "cityId": "mexico-city-mexico",
-    "tab": "episodes",
-    "episodeId": "mx-1"
-  },
-  {
-    "kind": "Episode",
-    "title": "The Sinking City Built on Lake Texcoco",
-    "subtitle": "99% Invisible · Mexico City",
-    "cityId": "mexico-city-mexico",
-    "tab": "episodes",
-    "episodeId": "mx-2"
   },
   {
     "kind": "Episode",
@@ -3362,22 +3425,20 @@
     "episodeId": "mexica-2dfb9bfe8f"
   },
   {
-    "kind": "Book",
-    "title": "Fifth Sun: A New History of the Aztecs",
-    "subtitle": "Camilla Townsend · Mexico City",
+    "kind": "Episode",
+    "title": "Bonus Episode: The End of the Mexica (Ep 9)",
+    "subtitle": "Mexica: A History Podcast · Mexico City",
     "cityId": "mexico-city-mexico",
-    "tab": "books",
-    "episodeId": "mx-2",
-    "timestampSec": 1740
+    "tab": "episodes",
+    "episodeId": "mexica-7decf68a8b"
   },
   {
-    "kind": "Book",
-    "title": "Planet Taco: A Global History of Mexican Food",
-    "subtitle": "Jeffrey M. Pilcher · Mexico City",
+    "kind": "Episode",
+    "title": "Rulers of Tenochtitlan - The First Rulers",
+    "subtitle": "Mexica: A History Podcast · Mexico City",
     "cityId": "mexico-city-mexico",
-    "tab": "books",
-    "episodeId": "mx-1",
-    "timestampSec": 1680
+    "tab": "episodes",
+    "episodeId": "mexica-c10775b024"
   },
   {
     "kind": "Book",
@@ -3415,22 +3476,40 @@
     "tab": "books"
   },
   {
-    "kind": "Food",
-    "title": "El Vilsito",
-    "subtitle": "Mexico City · Working mechanic garage by day that transforms into a legendary ",
+    "kind": "Landmark",
+    "title": "Lake Texcoco",
+    "subtitle": "Mexico City · Historic marshy lake from which Tenochtitlan emerged.",
     "cityId": "mexico-city-mexico",
     "tab": "places",
-    "episodeId": "mx-1",
-    "timestampSec": 780
+    "episodeId": "mexica-c10775b024",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
-    "title": "Templo Mayor",
-    "subtitle": "Mexico City · Excavated Aztec pyramid sitting directly beside the Zócalo cathe",
+    "title": "Moctezuma's Palace",
+    "subtitle": "Mexico City · Abandoned by the Tenochca Mexica during the siege of Tenochtitla",
     "cityId": "mexico-city-mexico",
     "tab": "places",
-    "episodeId": "mx-2",
-    "timestampSec": 1020
+    "episodeId": "mexica-7decf68a8b",
+    "timestampSec": 916
+  },
+  {
+    "kind": "Landmark",
+    "title": "Sacred Precinct of Tenochtitlan",
+    "subtitle": "Mexico City · Ceremonial heart of Tenochtitlan abandoned by the Mexica as forc",
+    "cityId": "mexico-city-mexico",
+    "tab": "places",
+    "episodeId": "mexica-7decf68a8b",
+    "timestampSec": 916
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tlatelolco",
+    "subtitle": "Mexico City · Northern neighboring Mexica district where defenders sheltered a",
+    "cityId": "mexico-city-mexico",
+    "tab": "places",
+    "episodeId": "mexica-7decf68a8b",
+    "timestampSec": 916
   },
   {
     "kind": "City",
@@ -3620,43 +3699,25 @@
   {
     "kind": "City",
     "title": "New Orleans, USA",
-    "subtitle": "2 episodes · 6 books · 2 places",
+    "subtitle": "2 episodes · 4 books · 2 places",
     "cityId": "new-orleans-usa",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "How New Orleans Second Lines Invented Modern Rhythm",
-    "subtitle": "A History of Rock Music in 500 Songs · New Orleans",
+    "title": "There’s No Business Like Hansen’s Sno Bliz-ness",
+    "subtitle": "Gravy · New Orleans",
     "cityId": "new-orleans-usa",
     "tab": "episodes",
-    "episodeId": "no-1"
+    "episodeId": "gravy-9f7345facd"
   },
   {
     "kind": "Episode",
-    "title": "Dark Roux Diplomacy: Gumbo Across Bayou & City",
-    "subtitle": "Gravy (Southern Foodways) · New Orleans",
+    "title": "A New Orleans Legacy in Hot Sauce: Pepper Baumer of Baumer Brands and Crystal Hot Sauce (New Orleans, LA)",
+    "subtitle": "The Southern Fork · New Orleans",
     "cityId": "new-orleans-usa",
     "tab": "episodes",
-    "episodeId": "no-2"
-  },
-  {
-    "kind": "Book",
-    "title": "A Confederacy of Dunces",
-    "subtitle": "John Kennedy Toole · New Orleans",
-    "cityId": "new-orleans-usa",
-    "tab": "books",
-    "episodeId": "no-2",
-    "timestampSec": 1500
-  },
-  {
-    "kind": "Book",
-    "title": "Nine Lives: Mystery, Magic, Death & Life in New Orleans",
-    "subtitle": "Dan Baum · New Orleans",
-    "cityId": "new-orleans-usa",
-    "tab": "books",
-    "episodeId": "no-1",
-    "timestampSec": 2340
+    "episodeId": "the-so-b9ae10833c"
   },
   {
     "kind": "Book",
@@ -3688,26 +3749,26 @@
   },
   {
     "kind": "Food",
-    "title": "Dooky Chase’s Restaurant",
-    "subtitle": "New Orleans · Historic Creole landmark and civil-rights meeting place.",
+    "title": "Hansen’s Sno-Bliz",
+    "subtitle": "New Orleans · Historic cinder block corner shop on Tchoupitoulas Street named ",
     "cityId": "new-orleans-usa",
     "tab": "places",
-    "episodeId": "no-2",
-    "timestampSec": 840
+    "episodeId": "gravy-9f7345facd",
+    "timestampSec": 190
   },
   {
-    "kind": "Landmark",
-    "title": "Preservation Hall",
-    "subtitle": "New Orleans · Intimate acoustic jazz hall in the French Quarter—no drinks, no ",
+    "kind": "Food",
+    "title": "Brennan's",
+    "subtitle": "New Orleans · Famous New Orleans restaurant tied to the Brennan culinary famil",
     "cityId": "new-orleans-usa",
     "tab": "places",
-    "episodeId": "no-1",
-    "timestampSec": 1080
+    "episodeId": "the-so-b9ae10833c",
+    "timestampSec": 1337
   },
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "7 episodes · 5 books · 38 places",
+    "subtitle": "9 episodes · 5 books · 40 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -3766,6 +3827,22 @@
     "cityId": "new-york-city-usa",
     "tab": "episodes",
     "episodeId": "the-bo-ad3e525e39"
+  },
+  {
+    "kind": "Episode",
+    "title": "Boss Tweed and His Gilded Age House of Corruption (Rewind)",
+    "subtitle": "The Bowery Boys · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "the-bo-1b71caafa2"
+  },
+  {
+    "kind": "Episode",
+    "title": "Black Gotham: Origins of Gilded Age New York’s Black Elite",
+    "subtitle": "The Bowery Boys · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "the-bo-710e425015"
   },
   {
     "kind": "Book",
@@ -3930,6 +4007,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Tweed Courthouse",
+    "subtitle": "New York City · Originally called the New York County Courthouse; a historic str",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-1b71caafa2",
+    "timestampSec": 360
+  },
+  {
+    "kind": "Landmark",
     "title": "Astor Place",
     "subtitle": "New York City · Location of A.T. Stewart's later cast-iron department store.",
     "cityId": "new-york-city-usa",
@@ -4083,6 +4169,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "New York City Hall",
+    "subtitle": "New York City · Historic civic landmark located directly in front of the Tweed C",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-1b71caafa2",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
     "title": "Pennsylvania Station (Penn Station)",
     "subtitle": "New York City · The Western Hemisphere's busiest transit hub in New York; origin",
     "cityId": "new-york-city-usa",
@@ -4216,7 +4311,7 @@
   {
     "kind": "City",
     "title": "Paris, France",
-    "subtitle": "6 episodes · 6 books · 44 places",
+    "subtitle": "9 episodes · 7 books · 46 places",
     "cityId": "paris-france",
     "tab": "episodes"
   },
@@ -4267,6 +4362,39 @@
     "cityId": "paris-france",
     "tab": "episodes",
     "episodeId": "the-ea-8594f9f418"
+  },
+  {
+    "kind": "Episode",
+    "title": "An ode to the chairs of Luxembourg Gardens",
+    "subtitle": "The Earful Tower: Paris · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "the-ea-74805783e0"
+  },
+  {
+    "kind": "Episode",
+    "title": "The 13th arrondissement of Paris (with a local)",
+    "subtitle": "The Earful Tower: Paris · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "the-ea-c77625cfdc"
+  },
+  {
+    "kind": "Episode",
+    "title": "What to do with kids in Paris?",
+    "subtitle": "The Earful Tower: Paris · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "the-ea-eb1849ad99"
+  },
+  {
+    "kind": "Book",
+    "title": "Paris reborn",
+    "subtitle": "Stephane Kirkland · Paris",
+    "cityId": "paris-france",
+    "tab": "books",
+    "episodeId": "the-ea-74805783e0",
+    "timestampSec": 381
   },
   {
     "kind": "Book",
@@ -4340,6 +4468,15 @@
     "timestampSec": 139
   },
   {
+    "kind": "Landmark",
+    "title": "13th arrondissement",
+    "subtitle": "Paris · Featured Parisian district where guest Scott Dominic Carpenter l",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-c77625cfdc",
+    "timestampSec": 214
+  },
+  {
     "kind": "Food",
     "title": "Aux Folies de Belleville",
     "subtitle": "Paris · Iconic local cafe-bar by the Belleville metro where Édith Piaf a",
@@ -4374,6 +4511,15 @@
     "tab": "places",
     "episodeId": "join-u-b0c05d5436",
     "timestampSec": 907
+  },
+  {
+    "kind": "Landmark",
+    "title": "Luxembourg Gardens",
+    "subtitle": "Paris · Famous Paris park known for its iconic green chairs, serving as ",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-74805783e0",
+    "timestampSec": 0
   },
   {
     "kind": "Food",
@@ -6664,5 +6810,59 @@
     "tab": "places",
     "episodeId": "pure-l-e7f5ceff29",
     "timestampSec": 1771
+  },
+  {
+    "kind": "City",
+    "title": "Memphis, USA",
+    "subtitle": "1 episodes · 3 books · 2 places",
+    "cityId": "memphis-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "A Taste of Mexico City In Memphis",
+    "subtitle": "Gravy · Memphis",
+    "cityId": "memphis-usa",
+    "tab": "episodes",
+    "episodeId": "gravy-df855012cb"
+  },
+  {
+    "kind": "Book",
+    "title": "At Memphis Station",
+    "subtitle": "Set in Memphis · Johannes V. Jensen",
+    "cityId": "memphis-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Memphis",
+    "subtitle": "Set in Memphis · Unknown Author",
+    "cityId": "memphis-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Firm",
+    "subtitle": "Set in Memphis · John Grisham",
+    "cityId": "memphis-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Food",
+    "title": "Las Tortugas Deli Mexicana",
+    "subtitle": "Memphis · Memphis restaurant with two locations run by Pepe and Jonathan M",
+    "cityId": "memphis-usa",
+    "tab": "places",
+    "episodeId": "gravy-df855012cb",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "El Pedregal",
+    "subtitle": "Memphis · Mexico City neighborhood where Pepe grew up and where hollowed-o",
+    "cityId": "memphis-usa",
+    "tab": "places",
+    "episodeId": "gravy-df855012cb",
+    "timestampSec": 225
   }
 ]

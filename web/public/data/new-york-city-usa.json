@@ -292,6 +292,41 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-bo-1b71caafa2",
+      "show": "The Bowery Boys",
+      "title": "Boss Tweed and His Gilded Age House of Corruption (Rewind)",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/7e0abed6-08b8-40a7-9088-0e2003493d1e/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=7e0abed6-08b8-40a7-9088-0e2003493d1e&feed=mkeh0Frc",
+      "durationSec": 3302,
+      "publishedAt": "2026-10-23",
+      "summary": "History fans learn how New York City's Tweed Courthouse behind City Hall became a symbol of Gilded Age graft under Boss Tweed and Tammany Hall, before ultimately transforming into a beloved historic landmark in the 1980s.",
+      "mentions": [
+        {
+          "sec": 360,
+          "type": "place",
+          "label": "Tweed Courthouse"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "New York City Hall"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-bo-710e425015",
+      "show": "The Bowery Boys",
+      "title": "Black Gotham: Origins of Gilded Age New York’s Black Elite",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/c8aaa78e-085f-412e-94de-cee2b03ea56a/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=c8aaa78e-085f-412e-94de-cee2b03ea56a&feed=mkeh0Frc",
+      "durationSec": 3626,
+      "publishedAt": "2026-11-13",
+      "summary": "Listeners learn about the rise of New York City's prosperous Black professional class in the 19th century and Gilded Age, along with the real-life ancestral history that inspired characters in HBO's The Gilded Age.",
+      "mentions": [],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -658,6 +693,26 @@
       "source": "podcast"
     },
     {
+      "name": "Tweed Courthouse",
+      "type": "Landmark",
+      "note": "Originally called the New York County Courthouse; a historic structure behind City Hall famous as the center of Boss Tweed's Gilded Age corruption and preserved as a beloved landmark since the 1980s.",
+      "episodeId": "the-bo-1b71caafa2",
+      "timestampSec": 360,
+      "show": "The Bowery Boys",
+      "lat": 40.7134,
+      "lon": -74.00554,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Astor Place",
       "type": "Landmark",
       "note": "Location of A.T. Stewart's later cast-iron department store.",
@@ -991,6 +1046,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "New York City Hall",
+      "type": "Landmark",
+      "note": "Historic civic landmark located directly in front of the Tweed Courthouse.",
+      "episodeId": "the-bo-1b71caafa2",
+      "timestampSec": 0,
+      "show": "The Bowery Boys",
+      "lat": 40.71274,
+      "lon": -74.00594,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
       ],
       "isUnesco": false,
       "unescoId": null,

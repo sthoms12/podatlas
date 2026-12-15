@@ -9,34 +9,6 @@
     <itunes:author>PodAtlas</itunes:author>
     <itunes:summary>Aztec canals beneath leafy Art Deco neighborhoods and the greatest street-food capital in the Americas.</itunes:summary>
     <item>
-      <title>Proof (America’s Test Kitchen) — Tacos al Pastor: From Lebanese Spit to CDMX Street Icon</title>
-      <guid isPermaLink="false">podatlas:mexico-city-mexico:mx-1</guid>
-      <link>https://podatlas.app/city/mexico-city-mexico</link>
-      <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Proof (America’s Test Kitchen): How 1920s Lebanese immigrants in Puebla sparked Mexico City’s late-night trompo revolution.
-
-Mentioned:
-• [13:00] El Vilsito (place)
-• [28:00] Planet Taco by Jeffrey Pilcher (book)</description>
-      <itunes:author>Proof (America’s Test Kitchen)</itunes:author>
-      <itunes:duration>2340</itunes:duration>
-      <itunes:summary>How 1920s Lebanese immigrants in Puebla sparked Mexico City’s late-night trompo revolution.</itunes:summary>
-    </item>
-    <item>
-      <title>99% Invisible — The Sinking City Built on Lake Texcoco</title>
-      <guid isPermaLink="false">podatlas:mexico-city-mexico:mx-2</guid>
-      <link>https://podatlas.app/city/mexico-city-mexico</link>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
-      <description>99% Invisible: Why Mexico City’s palaces tilt sideways and how engineers battle geology every day.
-
-Mentioned:
-• [17:00] Templo Mayor Ruins (place)
-• [29:00] Fifth Sun by Camilla Townsend (book)</description>
-      <itunes:author>99% Invisible</itunes:author>
-      <itunes:duration>2280</itunes:duration>
-      <itunes:summary>Why Mexico City’s palaces tilt sideways and how engineers battle geology every day.</itunes:summary>
-    </item>
-    <item>
       <title>Mexica: A History Podcast — Rulers of Tenochtitlan - The Final Aztec Rulers</title>
       <guid isPermaLink="false">podatlas:mexico-city-mexico:mexica-3fcf4896d6</guid>
       <link>https://podatlas.app/city/mexico-city-mexico</link>
@@ -68,6 +40,36 @@ Mentioned:
       <itunes:duration>1172</itunes:duration>
       <itunes:summary>History fans learn about the traditional rulers (tlatoque) of Tenochtitlan, from Acamapichtli to Cuauhtémoc, and how leaders like Tizoc, Ahuitzotl, and Moctezuma Xocoyotzin expanded the city-state's empire from the Pacific Coast to the Gulf of Mexico before the arrival of Spanish ships.</itunes:summary>
       <enclosure url="https://www.buzzsprout.com/1910364/episodes/17764549-rulers-of-tenochtitlan-empire-of-the-sun.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Mexica: A History Podcast — Bonus Episode: The End of the Mexica (Ep 9)</title>
+      <guid isPermaLink="false">podatlas:mexico-city-mexico:mexica-7decf68a8b</guid>
+      <link>https://podatlas.app/city/mexico-city-mexico</link>
+      <pubDate>Tue, 14 Jun 2022 00:00:00 +0000</pubDate>
+      <description>Mexica: A History Podcast: History fans learn about the final siege of Tenochtitlan, the fall of Mexica power at Tlatelolco and Amaxac, and how Cortes began building colonial Mexico City directly over the buried Aztec capital.
+
+Mentioned:
+• [15:16] Moctezuma's Palace (place)
+• [15:16] Sacred Precinct of Tenochtitlan (place)
+• [15:16] Tlatelolco (place)</description>
+      <itunes:author>Mexica: A History Podcast</itunes:author>
+      <itunes:duration>4055</itunes:duration>
+      <itunes:summary>History fans learn about the final siege of Tenochtitlan, the fall of Mexica power at Tlatelolco and Amaxac, and how Cortes began building colonial Mexico City directly over the buried Aztec capital.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1910364/episodes/10256887-bonus-episode-the-end-of-the-mexica-ep-9.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Mexica: A History Podcast — Rulers of Tenochtitlan - The First Rulers</title>
+      <guid isPermaLink="false">podatlas:mexico-city-mexico:mexica-c10775b024</guid>
+      <link>https://podatlas.app/city/mexico-city-mexico</link>
+      <pubDate>Mon, 20 May 2024 00:00:00 +0000</pubDate>
+      <description>Mexica: A History Podcast: History fans learn about the rise of Tenochtitlan from the marshes of Lake Texcoco and its first three rulers (tlatoque)—Acamapichtli, Huitzilihuitl, and Chimalpopoca—while subject to King Tezozomoc.
+
+Mentioned:
+• [00:00] Lake Texcoco (place)</description>
+      <itunes:author>Mexica: A History Podcast</itunes:author>
+      <itunes:duration>1015</itunes:duration>
+      <itunes:summary>History fans learn about the rise of Tenochtitlan from the marshes of Lake Texcoco and its first three rulers (tlatoque)—Acamapichtli, Huitzilihuitl, and Chimalpopoca—while subject to King Tezozomoc.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1910364/episodes/15097954-rulers-of-tenochtitlan-the-first-rulers.mp3" length="0" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

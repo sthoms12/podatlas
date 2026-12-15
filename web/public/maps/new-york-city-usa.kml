@@ -88,6 +88,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Tweed Courthouse</name>
+      <description>[Landmark] Originally called the New York County Courthouse; a historic structure behind City Hall famous as the center of Boss Tweed's Gilded Age corruption and preserved as a beloved landmark since the 1980s. (The Bowery Boys @ 06:00)</description>
+      <Point>
+        <coordinates>-74.00554,40.7134,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Astor Place</name>
       <description>[Landmark] Location of A.T. Stewart's later cast-iron department store. (The Bowery Boys @ 13:24)</description>
       <Point>
@@ -176,6 +183,13 @@
       <description>[Landmark] The New York City borough whose streets host the annual Macy's Thanksgiving Day Parade route. (The Bowery Boys @ 00:00)</description>
       <Point>
         <coordinates>-73.98553,40.75796,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>New York City Hall</name>
+      <description>[Landmark] Historic civic landmark located directly in front of the Tweed Courthouse. (The Bowery Boys @ 00:00)</description>
+      <Point>
+        <coordinates>-74.00594,40.71274,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

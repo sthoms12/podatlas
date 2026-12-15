@@ -4,17 +4,17 @@
     <name>PodAtlas Pins — New Orleans, USA</name>
     <description>Brass bands, Congo Square jazz roots, gumbo debates, and Creole architecture.</description>
     <Placemark>
-      <name>Dooky Chase’s Restaurant</name>
-      <description>[Food] Historic Creole landmark and civil-rights meeting place. (Gravy (Southern Foodways) @ 14:00)</description>
+      <name>Hansen’s Sno-Bliz</name>
+      <description>[Food] Historic cinder block corner shop on Tchoupitoulas Street named a James Beard Foundation American Classic, still using 1930s hand-built ice-shaving machines and original handmade syrup recipes. (Gravy @ 03:10)</description>
       <Point>
-        <coordinates>-90.0752,29.9647,0</coordinates>
+        <coordinates>-90.10589,29.9169,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
-      <name>Preservation Hall</name>
-      <description>[Landmark] Intimate acoustic jazz hall in the French Quarter—no drinks, no AC, pure magic. (A History of Rock Music in 500 Songs @ 18:00)</description>
+      <name>Brennan's</name>
+      <description>[Food] Famous New Orleans restaurant tied to the Brennan culinary family, referenced via a past interview with Ralph Brennan. (The Southern Fork @ 22:17)</description>
       <Point>
-        <coordinates>-90.0654,29.9584,0</coordinates>
+        <coordinates>-90.06867,29.95427,0</coordinates>
       </Point>
     </Placemark>
   </Document>

@@ -9,33 +9,6 @@
     <itunes:author>PodAtlas</itunes:author>
     <itunes:summary>Where Byzantine domes meet Ottoman bazaars across the Bosphorus Strait.</itunes:summary>
     <item>
-      <title>The History of Byzantium — 1453: The Walls of Constantinople &amp; Hagia Sophia</title>
-      <guid isPermaLink="false">podatlas:istanbul-turkey:is-1</guid>
-      <link>https://podatlas.app/city/istanbul-turkey</link>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
-      <description>The History of Byzantium: Walk the Theodosian Walls and learn how Hagia Sophia’s dome stood for 1,500 years.
-
-Mentioned:
-• [22:00] 1453 by Roger Crowley (book)
-• [45:00] Basilica Cistern (place)</description>
-      <itunes:author>The History of Byzantium</itunes:author>
-      <itunes:duration>3600</itunes:duration>
-      <itunes:summary>Walk the Theodosian Walls and learn how Hagia Sophia’s dome stood for 1,500 years.</itunes:summary>
-    </item>
-    <item>
-      <title>Culinary Backstreets Audio — Crossing to Kadıköy: Istanbul’s Best Breakfast &amp; Meyhanes</title>
-      <guid isPermaLink="false">podatlas:istanbul-turkey:is-2</guid>
-      <link>https://podatlas.app/city/istanbul-turkey</link>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Culinary Backstreets Audio: Why the 20-minute commuter ferry to the Asian side unlocks Istanbul’s best street food.
-
-Mentioned:
-• [15:00] Çiya Sofrası (Kadıköy) (place)</description>
-      <itunes:author>Culinary Backstreets Audio</itunes:author>
-      <itunes:duration>2460</itunes:duration>
-      <itunes:summary>Why the 20-minute commuter ferry to the Asian side unlocks Istanbul’s best street food.</itunes:summary>
-    </item>
-    <item>
       <title>Ottoman History Podcast — Tersane-i Âmire: İşçiler, Göç ve İstanbul’un Dönüşümü</title>
       <guid isPermaLink="false">podatlas:istanbul-turkey:ottoma-a50c8e3657</guid>
       <link>https://podatlas.app/city/istanbul-turkey</link>
@@ -50,6 +23,22 @@ Mentioned:
       <itunes:duration>0</itunes:duration>
       <itunes:summary>History fans learn how the 19th-century modernization of the Imperial Arsenal (Tersane-i Âmire) transformed Istanbul's industrial labor, migration patterns, and the social and spatial fabric of neighborhoods like Kasımpaşa and Hasköy.</itunes:summary>
       <enclosure url="https://feeds.soundcloud.com/stream/2453502039-ottoman-history-podcast-tersane-i-mire-iler-g-ve.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ottoman History Podcast — Cümle Fener Burada</title>
+      <guid isPermaLink="false">podatlas:istanbul-turkey:ottoma-2a95a674dd</guid>
+      <link>https://podatlas.app/city/istanbul-turkey</link>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Ottoman History Podcast: Centered on the 'Cümle Fener Burada' exhibition at Istanbul's ANAMED, this episode explores the history, material culture, and architectural transformations of the Phanariot community in Fener along the Golden Horn. Listeners also learn how political rituals and cultural networks connected Istanbul with Bucharest and the Danubian Principalities before and after 1821.
+
+Mentioned:
+• [00:00] Koç University Research Center for Anatolian Civilizations (ANAMED) (place)
+• [00:00] Fener (place)
+• [00:00] Golden Horn (Haliç) (place)</description>
+      <itunes:author>Ottoman History Podcast</itunes:author>
+      <itunes:duration>0</itunes:duration>
+      <itunes:summary>Centered on the 'Cümle Fener Burada' exhibition at Istanbul's ANAMED, this episode explores the history, material culture, and architectural transformations of the Phanariot community in Fener along the Golden Horn. Listeners also learn how political rituals and cultural networks connected Istanbul with Bucharest and the Danubian Principalities before and after 1821.</itunes:summary>
+      <enclosure url="https://feeds.soundcloud.com/stream/2410210692-ottoman-history-podcast-cuemle-fener-burada.mp3" length="0" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

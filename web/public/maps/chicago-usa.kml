@@ -32,6 +32,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>CTA Blue Line</name>
+      <description>[Landmark] The original CTA line where rail workers launched the holiday train tradition in 1992 to deliver charity food boxes. (Curious City (WBEZ) @ 08:45)</description>
+      <Point>
+        <coordinates>-87.80837,41.98143,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Hyde Park</name>
       <description>[Landmark] Southside neighborhood noted for multi-generational White Sox fan loyalty. (Curious City (WBEZ) @ 13:34)</description>
       <Point>
@@ -71,6 +78,13 @@
       <description>[Landmark] One of the historic cemeteries clustered along the Southwest Side's porous glacial sand ridges near Mount Greenwood. (Curious City (WBEZ) @ 05:47)</description>
       <Point>
         <coordinates>-87.69299,41.68789,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Loop</name>
+      <description>[Landmark] Downtown Chicago's elevated train circuit where the CTA runs an unannounced test of the holiday train before Thanksgiving. (Curious City (WBEZ) @ 05:08)</description>
+      <Point>
+        <coordinates>-87.62946,41.88161,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

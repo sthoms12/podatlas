@@ -8,84 +8,43 @@
   "tagline": "Brass bands, Congo Square jazz roots, gumbo debates, and Creole architecture.",
   "episodes": [
     {
-      "id": "no-1",
-      "show": "A History of Rock Music in 500 Songs",
-      "title": "How New Orleans Second Lines Invented Modern Rhythm",
-      "category": "Culture",
-      "audioUrl": "",
-      "durationSec": 3300,
-      "publishedAt": "2026-09-03",
-      "summary": "From Congo Square drumming to Professor Longhair and Preservation Hall.",
+      "id": "gravy-9f7345facd",
+      "show": "Gravy",
+      "title": "There’s No Business Like Hansen’s Sno Bliz-ness",
+      "category": "Food",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG2133382628.mp3",
+      "durationSec": 1378,
+      "publishedAt": "2026-08-19",
+      "summary": "Discover the history of New Orleans' sno-ball culture through Hansen’s Sno-Bliz, a family-run institution operating since the late 1930s. Food and history fans learn how Ernest Hansen's patented ice-shaving machine and Mary Hansen's handmade syrups created a James Beard-honored classic on Tchoupitoulas Street.",
       "mentions": [
         {
-          "sec": 1080,
+          "sec": 190,
           "type": "place",
-          "label": "Preservation Hall"
-        },
-        {
-          "sec": 2340,
-          "type": "book",
-          "label": "Nine Lives by Dan Baum"
+          "label": "Hansen’s Sno-Bliz"
         }
       ],
       "source": "podcast"
     },
     {
-      "id": "no-2",
-      "show": "Gravy (Southern Foodways)",
-      "title": "Dark Roux Diplomacy: Gumbo Across Bayou & City",
+      "id": "the-so-b9ae10833c",
+      "show": "The Southern Fork",
+      "title": "A New Orleans Legacy in Hot Sauce: Pepper Baumer of Baumer Brands and Crystal Hot Sauce (New Orleans, LA)",
       "category": "Food",
-      "audioUrl": "",
-      "durationSec": 2040,
-      "publishedAt": "2026-10-22",
-      "summary": "Creole vs. Cajun gumbo lineages and the family kitchens keeping Bywater and Tremé fed.",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/thesouthernfork/pepper_final.mp3?dest-id=624305",
+      "durationSec": 1653,
+      "publishedAt": "2026-10-23",
+      "summary": "Listeners learn about New Orleans' rich food culture through the legacy of Crystal Hot Sauce and the renowned Brennan and Baumer culinary families. CEO Pepper Baumer shares insights on balancing historic local traditions with modern market strategies.",
       "mentions": [
         {
-          "sec": 840,
+          "sec": 1337,
           "type": "place",
-          "label": "Dooky Chase’s Restaurant"
+          "label": "Brennan's"
         }
       ],
       "source": "podcast"
     }
   ],
   "books": [
-    {
-      "title": "A Confederacy of Dunces",
-      "author": "John Kennedy Toole",
-      "isbn": "9780802130204",
-      "openLibraryKey": null,
-      "episodeId": "no-2",
-      "show": "Gravy (Southern Foodways)",
-      "timestampSec": 1500,
-      "quote": "The funniest French Quarter novel ever written.",
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Gravy (Southern Foodways)"
-      ],
-      "wikidataId": null,
-      "source": "podcast"
-    },
-    {
-      "title": "Nine Lives: Mystery, Magic, Death & Life in New Orleans",
-      "author": "Dan Baum",
-      "isbn": "9780385523202",
-      "openLibraryKey": null,
-      "episodeId": "no-1",
-      "show": "A History of Rock Music in 500 Songs",
-      "timestampSec": 2340,
-      "quote": "Follows nine real New Orleanians from Hurricane Betsy to Katrina.",
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "A History of Rock Music in 500 Songs"
-      ],
-      "wikidataId": null,
-      "source": "podcast"
-    },
     {
       "title": "Interview with the Vampire",
       "author": "Anne Rice",
@@ -153,19 +112,19 @@
   ],
   "placesAndGear": [
     {
-      "name": "Dooky Chase’s Restaurant",
+      "name": "Hansen’s Sno-Bliz",
       "type": "Food",
-      "note": "Historic Creole landmark and civil-rights meeting place.",
-      "episodeId": "no-2",
-      "timestampSec": 840,
-      "show": "Gravy (Southern Foodways)",
-      "lat": 29.9647,
-      "lon": -90.0752,
+      "note": "Historic cinder block corner shop on Tchoupitoulas Street named a James Beard Foundation American Classic, still using 1930s hand-built ice-shaving machines and original handmade syrup recipes.",
+      "episodeId": "gravy-9f7345facd",
+      "timestampSec": 190,
+      "show": "Gravy",
+      "lat": 29.9169,
+      "lon": -90.10589,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "Gravy (Southern Foodways)"
+        "Gravy"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -173,19 +132,19 @@
       "source": "podcast"
     },
     {
-      "name": "Preservation Hall",
-      "type": "Landmark",
-      "note": "Intimate acoustic jazz hall in the French Quarter—no drinks, no AC, pure magic.",
-      "episodeId": "no-1",
-      "timestampSec": 1080,
-      "show": "A History of Rock Music in 500 Songs",
-      "lat": 29.9584,
-      "lon": -90.0654,
-      "endorsement": "strong_rec",
+      "name": "Brennan's",
+      "type": "Food",
+      "note": "Famous New Orleans restaurant tied to the Brennan culinary family, referenced via a past interview with Ralph Brennan.",
+      "episodeId": "the-so-b9ae10833c",
+      "timestampSec": 1337,
+      "show": "The Southern Fork",
+      "lat": 29.95427,
+      "lon": -90.06867,
+      "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "A History of Rock Music in 500 Songs"
+        "The Southern Fork"
       ],
       "isUnesco": false,
       "unescoId": null,

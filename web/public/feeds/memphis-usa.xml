@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Memphis, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/memphis-usa</link>
+    <atom:link href="https://podatlas.app/feeds/memphis-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Home to authentic, Mexico City-inspired culinary gems</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Home to authentic, Mexico City-inspired culinary gems</itunes:summary>
+    <item>
+      <title>Gravy — A Taste of Mexico City In Memphis</title>
+      <guid isPermaLink="false">podatlas:memphis-usa:gravy-df855012cb</guid>
+      <link>https://podatlas.app/city/memphis-usa</link>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Gravy: Travelers and food fans in Memphis learn about Las Tortugas Deli Mexicana, a father-and-son restaurant serving hyper-fresh Mexico City-style tacos and tortas instead of Tex-Mex staples. The episode explores how Pepe and Jonathan Magallanes source daily premium ingredients to honor the culinary traditions of Pepe's childhood neighborhood.
+
+Mentioned:
+• [00:00] Las Tortugas Deli Mexicana (place)
+• [03:45] El Pedregal (place)</description>
+      <itunes:author>Gravy</itunes:author>
+      <itunes:duration>1341</itunes:duration>
+      <itunes:summary>Travelers and food fans in Memphis learn about Las Tortugas Deli Mexicana, a father-and-son restaurant serving hyper-fresh Mexico City-style tacos and tortas instead of Tex-Mex staples. The episode explores how Pepe and Jonathan Magallanes source daily premium ingredients to honor the culinary traditions of Pepe's childhood neighborhood.</itunes:summary>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG9567048012.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

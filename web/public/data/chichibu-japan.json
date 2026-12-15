@@ -34,6 +34,29 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "japan--e2fe40db10",
+      "show": "Japan Station",
+      "title": "The CRAZIEST Experience I Had on the Chichibu 34 Temple Pilgrimage (You Will Cry!)",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/japanstation/JS_246_-_My_most_epic_chichibu_34_temple_story.mp3?dest-id=837902",
+      "durationSec": 2893,
+      "publishedAt": "2026-12-15",
+      "summary": "The host shares his experience tackling the most remote and challenging stretch of Chichibu's 34 Kannon Temple Pilgrimage between Temples 30 and 32. Travelers learn about reaching Temple 31 (Kannon-in), navigating its 300 steps, transportation options, and obtaining a temple stamp (nokyo).",
+      "mentions": [
+        {
+          "sec": 216,
+          "type": "place",
+          "label": "Chichibu 34 Kannon Temple Pilgrimage"
+        },
+        {
+          "sec": 429,
+          "type": "place",
+          "label": "Kannon-in (Temple 31)"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [],
@@ -44,6 +67,46 @@
       "note": "A 34-temple Buddhist pilgrimage circuit in Chichibu highlighted as a bucket-list route accessible even for beginner hikers and walkers.",
       "episodeId": "japan--cd86f8c75a",
       "timestampSec": 0,
+      "show": "Japan Station",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chichibu 34 Kannon Temple Pilgrimage",
+      "type": "Landmark",
+      "note": "Historic pilgrimage route in Chichibu, with the stretch from Temple 30 to 32 highlighted as the most remote and challenging.",
+      "episodeId": "japan--e2fe40db10",
+      "timestampSec": 216,
+      "show": "Japan Station",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kannon-in (Temple 31)",
+      "type": "Landmark",
+      "note": "Notable pilgrimage temple with an incredible approach, 300 steps, and difficult-to-reach transportation and stamp (nokyo) access.",
+      "episodeId": "japan--e2fe40db10",
+      "timestampSec": 429,
       "show": "Japan Station",
       "lat": null,
       "lon": null,

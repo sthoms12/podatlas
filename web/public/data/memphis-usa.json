@@ -1,0 +1,126 @@
+{
+  "id": "memphis-usa",
+  "name": "Memphis",
+  "country": "USA",
+  "lat": 35.1495,
+  "lon": -90.049,
+  "primaryCategory": "Food",
+  "tagline": "Home to authentic, Mexico City-inspired culinary gems",
+  "episodes": [
+    {
+      "id": "gravy-df855012cb",
+      "show": "Gravy",
+      "title": "A Taste of Mexico City In Memphis",
+      "category": "Food",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG9567048012.mp3",
+      "durationSec": 1341,
+      "publishedAt": "2026-10-14",
+      "summary": "Travelers and food fans in Memphis learn about Las Tortugas Deli Mexicana, a father-and-son restaurant serving hyper-fresh Mexico City-style tacos and tortas instead of Tex-Mex staples. The episode explores how Pepe and Jonathan Magallanes source daily premium ingredients to honor the culinary traditions of Pepe's childhood neighborhood.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Las Tortugas Deli Mexicana"
+        },
+        {
+          "sec": 225,
+          "type": "place",
+          "label": "El Pedregal"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "At Memphis Station",
+      "author": "Johannes V. Jensen",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Memphis (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q22249625",
+      "source": "wikidata"
+    },
+    {
+      "title": "Memphis",
+      "author": "Unknown Author",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Memphis (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q6815790",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Firm",
+      "author": "John Grisham",
+      "isbn": null,
+      "openLibraryKey": "/works/OL76972W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Memphis (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1212467",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Las Tortugas Deli Mexicana",
+      "type": "Food",
+      "note": "Memphis restaurant with two locations run by Pepe and Jonathan Magallanes, celebrated for daily-sourced ingredients, salsas, agua frescas, tacos, and Mexico City-style torta sandwiches.",
+      "episodeId": "gravy-df855012cb",
+      "timestampSec": 0,
+      "show": "Gravy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "El Pedregal",
+      "type": "Landmark",
+      "note": "Mexico City neighborhood where Pepe grew up and where hollowed-out torta bread resembled turtle shells, inspiring the restaurant's name.",
+      "episodeId": "gravy-df855012cb",
+      "timestampSec": 225,
+      "show": "Gravy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

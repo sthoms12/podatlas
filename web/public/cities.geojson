@@ -21,9 +21,9 @@
           "Food",
           "Travel"
         ],
-        "episodeCount": 7,
+        "episodeCount": 9,
         "bookCount": 5,
-        "placeCount": 38
+        "placeCount": 40
       }
     },
     {
@@ -45,9 +45,9 @@
           "Food",
           "Culture"
         ],
-        "episodeCount": 6,
-        "bookCount": 6,
-        "placeCount": 44
+        "episodeCount": 9,
+        "bookCount": 7,
+        "placeCount": 46
       }
     },
     {
@@ -65,13 +65,33 @@
         "country": "Mexico",
         "primaryCategory": "History",
         "categories": [
-          "History",
-          "Food",
-          "Culture"
+          "History"
         ],
         "episodeCount": 5,
-        "bookCount": 7,
-        "placeCount": 2
+        "bookCount": 5,
+        "placeCount": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.65,
+          41.85
+        ]
+      },
+      "properties": {
+        "id": "chicago-usa",
+        "name": "Chicago",
+        "country": "USA",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 4,
+        "bookCount": 5,
+        "placeCount": 18
       }
     },
     {
@@ -124,29 +144,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.9784,
-          41.0082
-        ]
-      },
-      "properties": {
-        "id": "istanbul-turkey",
-        "name": "Istanbul",
-        "country": "Turkey",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Food"
-        ],
-        "episodeCount": 3,
-        "bookCount": 7,
-        "placeCount": 5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           135.7681,
           35.0116
         ]
@@ -171,21 +168,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.65,
-          41.85
+          139.0764,
+          35.9903
         ]
       },
       "properties": {
-        "id": "chicago-usa",
-        "name": "Chicago",
-        "country": "USA",
-        "primaryCategory": "Culture",
+        "id": "chichibu-japan",
+        "name": "Chichibu",
+        "country": "Japan",
+        "primaryCategory": "Travel",
         "categories": [
-          "Culture"
+          "Travel"
         ],
         "episodeCount": 2,
-        "bookCount": 5,
-        "placeCount": 12
+        "bookCount": 0,
+        "placeCount": 5
       }
     },
     {
@@ -209,6 +206,28 @@
         "episodeCount": 2,
         "bookCount": 7,
         "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9784,
+          41.0082
+        ]
+      },
+      "properties": {
+        "id": "istanbul-turkey",
+        "name": "Istanbul",
+        "country": "Turkey",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 2,
+        "bookCount": 5,
+        "placeCount": 6
       }
     },
     {
@@ -292,13 +311,12 @@
         "id": "new-orleans-usa",
         "name": "New Orleans",
         "country": "USA",
-        "primaryCategory": "Culture",
+        "primaryCategory": "Food",
         "categories": [
-          "Culture",
           "Food"
         ],
         "episodeCount": 2,
-        "bookCount": 6,
+        "bookCount": 4,
         "placeCount": 2
       }
     },
@@ -565,28 +583,6 @@
         "episodeCount": 1,
         "bookCount": 6,
         "placeCount": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.0764,
-          35.9903
-        ]
-      },
-      "properties": {
-        "id": "chichibu-japan",
-        "name": "Chichibu",
-        "country": "Japan",
-        "primaryCategory": "Travel",
-        "categories": [
-          "Travel"
-        ],
-        "episodeCount": 1,
-        "bookCount": 0,
-        "placeCount": 3
       }
     },
     {
@@ -1049,6 +1045,28 @@
         "episodeCount": 1,
         "bookCount": 5,
         "placeCount": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.049,
+          35.1495
+        ]
+      },
+      "properties": {
+        "id": "memphis-usa",
+        "name": "Memphis",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 1,
+        "bookCount": 3,
+        "placeCount": 2
       }
     },
     {

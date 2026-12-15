@@ -8,52 +8,6 @@
   "tagline": "Aztec canals beneath leafy Art Deco neighborhoods and the greatest street-food capital in the Americas.",
   "episodes": [
     {
-      "id": "mx-1",
-      "show": "Proof (America’s Test Kitchen)",
-      "title": "Tacos al Pastor: From Lebanese Spit to CDMX Street Icon",
-      "category": "Food",
-      "audioUrl": "",
-      "durationSec": 2340,
-      "publishedAt": "2026-10-18",
-      "summary": "How 1920s Lebanese immigrants in Puebla sparked Mexico City’s late-night trompo revolution.",
-      "mentions": [
-        {
-          "sec": 780,
-          "type": "place",
-          "label": "El Vilsito"
-        },
-        {
-          "sec": 1680,
-          "type": "book",
-          "label": "Planet Taco by Jeffrey Pilcher"
-        }
-      ],
-      "source": "podcast"
-    },
-    {
-      "id": "mx-2",
-      "show": "99% Invisible",
-      "title": "The Sinking City Built on Lake Texcoco",
-      "category": "Culture",
-      "audioUrl": "",
-      "durationSec": 2280,
-      "publishedAt": "2026-08-05",
-      "summary": "Why Mexico City’s palaces tilt sideways and how engineers battle geology every day.",
-      "mentions": [
-        {
-          "sec": 1020,
-          "type": "place",
-          "label": "Templo Mayor Ruins"
-        },
-        {
-          "sec": 1740,
-          "type": "book",
-          "label": "Fifth Sun by Camilla Townsend"
-        }
-      ],
-      "source": "podcast"
-    },
-    {
       "id": "mexica-3fcf4896d6",
       "show": "Mexica: A History Podcast",
       "title": "Rulers of Tenochtitlan - The Final Aztec Rulers",
@@ -88,45 +42,55 @@
       "summary": "History fans learn about the traditional rulers (tlatoque) of Tenochtitlan, from Acamapichtli to Cuauhtémoc, and how leaders like Tizoc, Ahuitzotl, and Moctezuma Xocoyotzin expanded the city-state's empire from the Pacific Coast to the Gulf of Mexico before the arrival of Spanish ships.",
       "mentions": [],
       "source": "podcast"
+    },
+    {
+      "id": "mexica-7decf68a8b",
+      "show": "Mexica: A History Podcast",
+      "title": "Bonus Episode: The End of the Mexica (Ep 9)",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1910364/episodes/10256887-bonus-episode-the-end-of-the-mexica-ep-9.mp3",
+      "durationSec": 4055,
+      "publishedAt": "2022-06-14",
+      "summary": "History fans learn about the final siege of Tenochtitlan, the fall of Mexica power at Tlatelolco and Amaxac, and how Cortes began building colonial Mexico City directly over the buried Aztec capital.",
+      "mentions": [
+        {
+          "sec": 916,
+          "type": "place",
+          "label": "Moctezuma's Palace"
+        },
+        {
+          "sec": 916,
+          "type": "place",
+          "label": "Sacred Precinct of Tenochtitlan"
+        },
+        {
+          "sec": 916,
+          "type": "place",
+          "label": "Tlatelolco"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "mexica-c10775b024",
+      "show": "Mexica: A History Podcast",
+      "title": "Rulers of Tenochtitlan - The First Rulers",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1910364/episodes/15097954-rulers-of-tenochtitlan-the-first-rulers.mp3",
+      "durationSec": 1015,
+      "publishedAt": "2024-05-20",
+      "summary": "History fans learn about the rise of Tenochtitlan from the marshes of Lake Texcoco and its first three rulers (tlatoque)—Acamapichtli, Huitzilihuitl, and Chimalpopoca—while subject to King Tezozomoc.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Lake Texcoco"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
-    {
-      "title": "Fifth Sun: A New History of the Aztecs",
-      "author": "Camilla Townsend",
-      "isbn": "9780190673062",
-      "openLibraryKey": null,
-      "episodeId": "mx-2",
-      "show": "99% Invisible",
-      "timestampSec": 1740,
-      "quote": "Told from indigenous Nahuatl sources—totally reframes Tenochtitlan.",
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "99% Invisible"
-      ],
-      "wikidataId": null,
-      "source": "podcast"
-    },
-    {
-      "title": "Planet Taco: A Global History of Mexican Food",
-      "author": "Jeffrey M. Pilcher",
-      "isbn": "9780190655778",
-      "openLibraryKey": null,
-      "episodeId": "mx-1",
-      "show": "Proof (America’s Test Kitchen)",
-      "timestampSec": 1680,
-      "quote": "Essential backstory for every taco stand in Roma and Condesa.",
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Proof (America’s Test Kitchen)"
-      ],
-      "wikidataId": null,
-      "source": "podcast"
-    },
     {
       "title": "Adonis Garcia",
       "author": "Luis Zapata",
@@ -210,19 +174,19 @@
   ],
   "placesAndGear": [
     {
-      "name": "El Vilsito",
-      "type": "Food",
-      "note": "Working mechanic garage by day that transforms into a legendary al pastor stand at night.",
-      "episodeId": "mx-1",
-      "timestampSec": 780,
-      "show": "Proof (America’s Test Kitchen)",
-      "lat": 19.3976,
-      "lon": -99.1597,
-      "endorsement": "strong_rec",
+      "name": "Lake Texcoco",
+      "type": "Landmark",
+      "note": "Historic marshy lake from which Tenochtitlan emerged.",
+      "episodeId": "mexica-c10775b024",
+      "timestampSec": 0,
+      "show": "Mexica: A History Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "Proof (America’s Test Kitchen)"
+        "Mexica: A History Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -230,19 +194,59 @@
       "source": "podcast"
     },
     {
-      "name": "Templo Mayor",
+      "name": "Moctezuma's Palace",
       "type": "Landmark",
-      "note": "Excavated Aztec pyramid sitting directly beside the Zócalo cathedral.",
-      "episodeId": "mx-2",
-      "timestampSec": 1020,
-      "show": "99% Invisible",
-      "lat": 19.435,
-      "lon": -99.1313,
-      "endorsement": "strong_rec",
+      "note": "Abandoned by the Tenochca Mexica during the siege of Tenochtitlan.",
+      "episodeId": "mexica-7decf68a8b",
+      "timestampSec": 916,
+      "show": "Mexica: A History Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "99% Invisible"
+        "Mexica: A History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sacred Precinct of Tenochtitlan",
+      "type": "Landmark",
+      "note": "Ceremonial heart of Tenochtitlan abandoned by the Mexica as forces depleted.",
+      "episodeId": "mexica-7decf68a8b",
+      "timestampSec": 916,
+      "show": "Mexica: A History Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Mexica: A History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tlatelolco",
+      "type": "Landmark",
+      "note": "Northern neighboring Mexica district where defenders sheltered after leaving Tenochtitlan.",
+      "episodeId": "mexica-7decf68a8b",
+      "timestampSec": 916,
+      "show": "Mexica: A History Podcast",
+      "lat": 19.45132,
+      "lon": -99.13705,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Mexica: A History Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,

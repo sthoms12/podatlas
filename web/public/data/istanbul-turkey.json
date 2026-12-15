@@ -8,47 +8,6 @@
   "tagline": "Where Byzantine domes meet Ottoman bazaars across the Bosphorus Strait.",
   "episodes": [
     {
-      "id": "is-1",
-      "show": "The History of Byzantium",
-      "title": "1453: The Walls of Constantinople & Hagia Sophia",
-      "category": "History",
-      "audioUrl": "",
-      "durationSec": 3600,
-      "publishedAt": "2026-08-12",
-      "summary": "Walk the Theodosian Walls and learn how Hagia Sophia’s dome stood for 1,500 years.",
-      "mentions": [
-        {
-          "sec": 1320,
-          "type": "book",
-          "label": "1453 by Roger Crowley"
-        },
-        {
-          "sec": 2700,
-          "type": "place",
-          "label": "Basilica Cistern"
-        }
-      ],
-      "source": "podcast"
-    },
-    {
-      "id": "is-2",
-      "show": "Culinary Backstreets Audio",
-      "title": "Crossing to Kadıköy: Istanbul’s Best Breakfast & Meyhanes",
-      "category": "Food",
-      "audioUrl": "",
-      "durationSec": 2460,
-      "publishedAt": "2026-10-09",
-      "summary": "Why the 20-minute commuter ferry to the Asian side unlocks Istanbul’s best street food.",
-      "mentions": [
-        {
-          "sec": 900,
-          "type": "place",
-          "label": "Çiya Sofrası (Kadıköy)"
-        }
-      ],
-      "source": "podcast"
-    },
-    {
       "id": "ottoma-a50c8e3657",
       "show": "Ottoman History Podcast",
       "title": "Tersane-i Âmire: İşçiler, Göç ve İstanbul’un Dönüşümü",
@@ -75,45 +34,37 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "ottoma-2a95a674dd",
+      "show": "Ottoman History Podcast",
+      "title": "Cümle Fener Burada",
+      "category": "History",
+      "audioUrl": "https://feeds.soundcloud.com/stream/2410210692-ottoman-history-podcast-cuemle-fener-burada.mp3",
+      "durationSec": 0,
+      "publishedAt": "2026-09-30",
+      "summary": "Centered on the 'Cümle Fener Burada' exhibition at Istanbul's ANAMED, this episode explores the history, material culture, and architectural transformations of the Phanariot community in Fener along the Golden Horn. Listeners also learn how political rituals and cultural networks connected Istanbul with Bucharest and the Danubian Principalities before and after 1821.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Koç University Research Center for Anatolian Civilizations (ANAMED)"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Fener"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Golden Horn (Haliç)"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
-    {
-      "title": "1453: The Holy War for Constantinople",
-      "author": "Roger Crowley",
-      "isbn": "9781401308506",
-      "openLibraryKey": null,
-      "episodeId": "is-1",
-      "show": "The History of Byzantium",
-      "timestampSec": 1320,
-      "quote": "Impossible to put down—every rampart you visit has a story.",
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "The History of Byzantium"
-      ],
-      "wikidataId": null,
-      "source": "podcast"
-    },
-    {
-      "title": "Istanbul: Memories and the City",
-      "author": "Orhan Pamuk",
-      "isbn": "9781400033881",
-      "openLibraryKey": null,
-      "episodeId": "is-2",
-      "show": "Culinary Backstreets Audio",
-      "timestampSec": 1860,
-      "quote": "Nobel laureate’s moody love letter to Bosphorus ferries.",
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Culinary Backstreets Audio"
-      ],
-      "wikidataId": null,
-      "source": "podcast"
-    },
     {
       "title": "From Russia, with Love",
       "author": "Ian Fleming",
@@ -197,19 +148,39 @@
   ],
   "placesAndGear": [
     {
-      "name": "Basilica Cistern",
+      "name": "Fener",
       "type": "Landmark",
-      "note": "Subterranean forest of 336 Roman marble columns beneath Sultanahmet.",
-      "episodeId": "is-1",
-      "timestampSec": 2700,
-      "show": "The History of Byzantium",
-      "lat": 41.0084,
-      "lon": 28.9779,
+      "note": "Historic Istanbul neighborhood at the center of Phanariot history, domestic life, and urban transformation.",
+      "episodeId": "ottoma-2a95a674dd",
+      "timestampSec": 0,
+      "show": "Ottoman History Podcast",
+      "lat": 41.02982,
+      "lon": 28.95092,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "The History of Byzantium"
+        "Ottoman History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Koç University Research Center for Anatolian Civilizations (ANAMED)",
+      "type": "Landmark",
+      "note": "Hosts the 'Cümle Fener Burada: Hane, Mahalle, Saray ve Şehir' exhibition examining Phanariot heritage.",
+      "episodeId": "ottoma-2a95a674dd",
+      "timestampSec": 0,
+      "show": "Ottoman History Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Ottoman History Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -237,19 +208,19 @@
       "source": "podcast"
     },
     {
-      "name": "Çiya Sofrası",
-      "type": "Food",
-      "note": "Anatolian regional dishes rescued from forgotten village recipes on the Asian side.",
-      "episodeId": "is-2",
-      "timestampSec": 900,
-      "show": "Culinary Backstreets Audio",
-      "lat": 40.9891,
-      "lon": 29.0246,
-      "endorsement": "strong_rec",
+      "name": "Golden Horn (Haliç)",
+      "type": "Landmark",
+      "note": "Waterfront area in Istanbul noted for the architectural and spatial changes shaped by the Phanariots.",
+      "episodeId": "ottoma-2a95a674dd",
+      "timestampSec": 0,
+      "show": "Ottoman History Podcast",
+      "lat": 41.05372,
+      "lon": 28.94964,
+      "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "Culinary Backstreets Audio"
+        "Ottoman History Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,
