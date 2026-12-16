@@ -441,6 +441,72 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-bo-2065fafe24",
+      "show": "The Bowery Boys",
+      "title": "#492 How Mamie Fish Partied Her Way to Gilded Age Power",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/398c52af-44bb-42b9-97ba-fd48a81369db/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=398c52af-44bb-42b9-97ba-fd48a81369db&feed=mkeh0Frc",
+      "durationSec": 3693,
+      "publishedAt": "2026-09-18",
+      "summary": "Explore the Gilded Age social history of New York City and Newport through the life of Mamie Fish, who rose from Gramercy Park and Astoria to transform elite entertaining with irreverent theme parties on Fifth Avenue and in Newport.",
+      "mentions": [
+        {
+          "sec": 637,
+          "type": "place",
+          "label": "Gramercy Park"
+        },
+        {
+          "sec": 637,
+          "type": "place",
+          "label": "Astoria"
+        },
+        {
+          "sec": 2784,
+          "type": "place",
+          "label": "Mamie Fish's Stanford White Mansion (Fifth Avenue)"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-bo-20cbde444f",
+      "show": "The Bowery Boys",
+      "title": "The World Trade Center in the 1970s (Rewind)",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/592541f1-a7b1-42d3-8537-cad0a61c09a5/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=592541f1-a7b1-42d3-8537-cad0a61c09a5&feed=mkeh0Frc",
+      "durationSec": 3867,
+      "publishedAt": "2026-09-11",
+      "summary": "This episode explores the 1970s origins, architectural controversy, and lasting cultural impact of the World Trade Center in Manhattan's Financial District. Listeners learn how the Twin Towers redefined New York City's skyline and how their legacy is preserved today at the National September 11 Memorial and Museum.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "World Trade Center (Twin Towers)"
+        },
+        {
+          "sec": 803,
+          "type": "place",
+          "label": "Studio 54"
+        },
+        {
+          "sec": 803,
+          "type": "place",
+          "label": "CBGB"
+        },
+        {
+          "sec": 1135,
+          "type": "place",
+          "label": "Financial District"
+        },
+        {
+          "sec": 2615,
+          "type": "place",
+          "label": "National September 11 Memorial and Museum"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -727,6 +793,46 @@
       "source": "podcast"
     },
     {
+      "name": "Mamie Fish's Stanford White Mansion (Fifth Avenue)",
+      "type": "Landmark",
+      "note": "Mamie Fish's Fifth Avenue mansion designed by Stanford White, featured on the Gilded Age Mansions of Fifth Avenue walking tour.",
+      "episodeId": "the-bo-2065fafe24",
+      "timestampSec": 2784,
+      "show": "The Bowery Boys",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "National September 11 Memorial and Museum",
+      "type": "Landmark",
+      "note": "Featured institution that memorializes those lost on 9/11 while celebrating the engineering history of the original Twin Towers.",
+      "episodeId": "the-bo-20cbde444f",
+      "timestampSec": 2615,
+      "show": "The Bowery Boys",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Penny",
       "type": "Food",
       "note": "One of the most talked-about restaurants in New York, co-founded by Chase Sinzer and chef Joshua Pinsky.",
@@ -827,6 +933,26 @@
       "source": "podcast"
     },
     {
+      "name": "World Trade Center (Twin Towers)",
+      "type": "Landmark",
+      "note": "Designed by Minoru Yamasaki and opened in 1973, the complex redefined the New York skyline and became an architectural and cultural icon.",
+      "episodeId": "the-bo-20cbde444f",
+      "timestampSec": 0,
+      "show": "The Bowery Boys",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Lower East Side",
       "type": "Landmark",
       "note": "Manhattan neighborhood where a crowded schoolroom became the center of a ghostly disturbance.",
@@ -875,6 +1001,26 @@
       "show": "The Bowery Boys",
       "lat": 40.72985,
       "lon": -73.99139,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Astoria",
+      "type": "Landmark",
+      "note": "Working-class neighborhood where Mamie Fish's family relocated after losing their fortune.",
+      "episodeId": "the-bo-2065fafe24",
+      "timestampSec": 637,
+      "show": "The Bowery Boys",
+      "lat": 40.77201,
+      "lon": -73.93027,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -980,6 +1126,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "CBGB",
+      "type": "Landmark",
+      "note": "Mentioned as a well-known emblem of 1970s New York City culture.",
+      "episodeId": "the-bo-20cbde444f",
+      "timestampSec": 803,
+      "show": "The Bowery Boys",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -1147,6 +1313,26 @@
       "source": "podcast"
     },
     {
+      "name": "Financial District",
+      "type": "Landmark",
+      "note": "Manhattan neighborhood where the World Trade Center was built to stimulate development.",
+      "episodeId": "the-bo-20cbde444f",
+      "timestampSec": 1135,
+      "show": "The Bowery Boys",
+      "lat": 40.70767,
+      "lon": -74.00927,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Flatbush",
       "type": "Landmark",
       "note": "Brooklyn neighborhood featured in an 1896 newspaper ghost story involving a disturbing cellar artifact.",
@@ -1175,6 +1361,26 @@
       "show": "The Bowery Boys",
       "lat": 40.76301,
       "lon": -73.83034,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Gramercy Park",
+      "type": "Landmark",
+      "note": "New York City neighborhood where Mamie Fish was raised in the 1850s.",
+      "episodeId": "the-bo-2065fafe24",
+      "timestampSec": 637,
+      "show": "The Bowery Boys",
+      "lat": 40.73795,
+      "lon": -73.98592,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1520,6 +1726,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Studio 54",
+      "type": "Landmark",
+      "note": "Mentioned as a famous cultural touchstone of 1970s New York City.",
+      "episodeId": "the-bo-20cbde444f",
+      "timestampSec": 803,
+      "show": "The Bowery Boys",
+      "lat": 40.76435,
+      "lon": -73.98378,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
       ],
       "isUnesco": false,
       "unescoId": null,

@@ -4,13 +4,6 @@
     <name>PodAtlas Pins — Paris, France</name>
     <description>Annual late-August culinary retreat</description>
     <Placemark>
-      <name>Belleville</name>
-      <description>[Landmark] Recommended by 2 shows. Diverse, lively neighborhood home to Paris's second Chinatown alongside North African, Middle Eastern, Jewish, and Armenian communities and a twice-weekly street market. (Join Us in France @ 17:42)</description>
-      <Point>
-        <coordinates>2.38509,48.87173,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Montmartre</name>
       <description>[Landmark] Recommended by 2 shows. Parisian neighborhood featured on The Earful Tower's walking tours. (The Earful Tower: Paris @ 19:15)</description>
       <Point>
@@ -18,10 +11,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Belleville</name>
+      <description>[Landmark] Recommended by 2 shows. Diverse, lively neighborhood home to Paris's second Chinatown alongside North African, Middle Eastern, Jewish, and Armenian communities and a twice-weekly street market. (Join Us in France @ 17:42)</description>
+      <Point>
+        <coordinates>2.38509,48.87173,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Père Lachaise Cemetery</name>
       <description>[Landmark] Recommended by 2 shows. Famous hilltop cemetery accessible near Gambetta metro, offering panoramic westward views toward the Eiffel Tower. (Join Us in France @ 04:51)</description>
       <Point>
         <coordinates>2.39401,48.86113,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Latin Quarter</name>
+      <description>[Landmark] Parisian neighborhood featured on The Earful Tower's walking tours. (The Earful Tower: Paris @ 19:15)</description>
+      <Point>
+        <coordinates>2.34252,48.8486,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -36,6 +43,13 @@
       <description>[Landmark] Featured Parisian district where guest Scott Dominic Carpenter lives and which he loves (The Earful Tower: Paris @ 03:34)</description>
       <Point>
         <coordinates>2.36361,48.82901,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>14th arrondissement</name>
+      <description>[Landmark] Parisian district explored in the episode with local guide April Pett (The Earful Tower: Paris @ 03:13)</description>
+      <Point>
+        <coordinates>2.32672,48.83285,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -71,13 +85,6 @@
       <description>[Landmark] Historic former workers' co-op turned cultural venue and concert space in Ménilmontant featuring a rooftop bar with Paris skyline views. (Join Us in France @ 06:02)</description>
       <Point>
         <coordinates>2.392,48.86834,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Latin Quarter</name>
-      <description>[Landmark] Parisian neighborhood featured on The Earful Tower's walking tours. (The Earful Tower: Paris @ 19:15)</description>
-      <Point>
-        <coordinates>2.34252,48.8486,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -221,6 +228,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Hôtel de Ville</name>
+      <description>[Landmark] Paris City Hall, featured as the central building the host attempts to get inside. (The Earful Tower: Paris @ 00:00)</description>
+      <Point>
+        <coordinates>2.35253,48.85643,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Hôtel-Dieu hospital</name>
       <description>[Landmark] Site where a 2,000-year-old stone and wood Gallic fortification built by the Parisii tribe was recently unearthed during construction. (The Earful Tower: Paris @ 00:00)</description>
       <Point>
@@ -232,6 +246,13 @@
       <description>[Landmark] Belleville cabaret and café near where Piaf grew up and sang early in her career. (The French Culture Podcast (by Paris Unlocked) @ 22:56)</description>
       <Point>
         <coordinates>2.37362,48.87131,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Marais</name>
+      <description>[Landmark] Paris neighborhood featured on The Earful Tower walking tours. (The Earful Tower: Paris @ 05:26)</description>
+      <Point>
+        <coordinates>2.36074,48.86038,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -288,6 +309,13 @@
       <description>[Landmark] Parisian district once notorious for its seedy cabarets and vibrant LGBTQ+ nightlife where Piaf built her early chanson réaliste repertoire. (The French Culture Podcast (by Paris Unlocked) @ 03:13)</description>
       <Point>
         <coordinates>2.33809,48.8823,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sisters Cafe</name>
+      <description>[Food] Visited for coffee during the episode (The Earful Tower: Paris @ 07:26)</description>
+      <Point>
+        <coordinates>2.32912,48.83394,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

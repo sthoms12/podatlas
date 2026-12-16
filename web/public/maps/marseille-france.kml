@@ -4,6 +4,69 @@
     <name>PodAtlas Pins — Marseille, France</name>
     <description>Sunny Mediterranean port and a historic capital of French hip hop</description>
     <Placemark>
+      <name>Le Panier</name>
+      <description>[Landmark] Recommended by 2 shows. Historic neighborhood closely connected with the pioneering Marseille rap group Fonky Family. (Unpacked by AFAR @ 13:54)</description>
+      <Point>
+        <coordinates>5.36803,43.29906,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Calanques National Park</name>
+      <description>[Landmark] Dramatic limestone cliffs and turquoise coves ideal for hiking in winter and boat tours year-round. (Join Us in France @ 02:57)</description>
+      <Point>
+        <coordinates>5.55293,43.19934,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chez Michel</name>
+      <description>[Food] Classic white-tablecloth institution open since the 1940s serving authentic bouillabaisse and great wine. (Join Us in France @ 16:53)</description>
+      <Point>
+        <coordinates>5.35607,43.2907,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chez Étienne</name>
+      <description>[Food] Classic Marseillaise restaurant recommended for sharing local anchovy pizza. (Join Us in France @ 20:51)</description>
+      <Point>
+        <coordinates>5.36996,43.30008,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Château d'If</name>
+      <description>[Landmark] 16th-century island fortress 20 minutes by boat from the Old Port; buy tickets early at the port. (Join Us in France @ 15:42)</description>
+      <Point>
+        <coordinates>5.32528,43.27986,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cours Julien</name>
+      <description>[Landmark] Lively artistic district not far from the city center. (Join Us in France @ 27:13)</description>
+      <Point>
+        <coordinates>5.38333,43.29347,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Endoume</name>
+      <description>[Landmark] Walkable seaside neighborhood with local bakeries and cafes for an authentic neighborhood stay. (Join Us in France @ 28:21)</description>
+      <Point>
+        <coordinates>5.35265,43.28152,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Grand Bar des Goudes</name>
+      <description>[Food] Patio restaurant in the fishing port of Les Goudes and winner of the World Bouillabaisse Championship. (Join Us in France @ 17:07)</description>
+      <Point>
+        <coordinates>5.34597,43.21508,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>InterContinental Marseille</name>
+      <description>[Landmark] Five-star hotel set back from the Old Port offering great views without the street noise. (Join Us in France @ 04:12)</description>
+      <Point>
+        <coordinates>5.36981,43.29859,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>L'Affranchi</name>
       <description>[Landmark] Essential hip hop venue in the Saint-Marcel area (212 boulevard de Saint-Marcel) featuring a 380-capacity concert hall, studio, and rehearsal rooms. (Unpacked by AFAR @ 13:09)</description>
       <Point>
@@ -18,10 +81,31 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Le Panier</name>
-      <description>[Landmark] Historic neighborhood closely connected with the pioneering Marseille rap group Fonky Family. (Unpacked by AFAR @ 13:54)</description>
+      <name>Les Goudes</name>
+      <description>[Landmark] Picturesque fishing village at the edge of Marseille serving as the gateway to the Calanques. (Join Us in France @ 17:20)</description>
       <Point>
-        <coordinates>5.36803,43.29906,0</coordinates>
+        <coordinates>5.34758,43.21531,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Malmousque</name>
+      <description>[Landmark] Charming coastal neighborhood near the sea with a quiet local atmosphere. (Join Us in France @ 28:21)</description>
+      <Point>
+        <coordinates>5.34768,43.28149,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mucem</name>
+      <description>[Landmark] National museum of European and Mediterranean civilizations connected to a 17th-century fort; free to walk the perimeter and rooftop. (Join Us in France @ 04:06)</description>
+      <Point>
+        <coordinates>5.36103,43.29673,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Palais Longchamp</name>
+      <description>[Landmark] 1860s Belle Époque palace with a park, fountain, Natural History Museum, and Musée des Beaux-Arts featuring 1720 plague paintings. (Join Us in France @ 12:45)</description>
+      <Point>
+        <coordinates>5.39461,43.30424,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -32,10 +116,38 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>La Joliette</name>
+      <description>[Landmark] Newly renovated business district just past the Mucem. (Join Us in France @ 27:03)</description>
+      <Point>
+        <coordinates>5.36673,43.3048,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Les Bords de Mer</name>
+      <description>[Landmark] Hotel perched right above a beach while remaining close to the city center. (Join Us in France @ 29:00)</description>
+      <Point>
+        <coordinates>5.35506,43.28966,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Marseille History Museum</name>
+      <description>[Landmark] Houses remains of the ancient Greek port from 2,600 years ago. (Join Us in France @ 10:11)</description>
+      <Point>
+        <coordinates>5.37569,43.29756,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Musée d'Histoire de Marseille</name>
       <description>[Landmark] Museum planning a May 2028 exhibition celebrating 40 years of Marseille rap. (Unpacked by AFAR @ 16:42)</description>
       <Point>
         <coordinates>5.37569,43.29756,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Orange Vélodrome Stadium</name>
+      <description>[Landmark] Home of Olympique de Marseille offering backstage family tours and vibrant football matches. (Join Us in France @ 41:14)</description>
+      <Point>
+        <coordinates>5.39591,43.26985,0</coordinates>
       </Point>
     </Placemark>
   </Document>

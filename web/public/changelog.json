@@ -2,6 +2,38 @@
   {
     "date": "2026-12-16",
     "kind": "data",
+    "title": "Added Evanston, USA, Birmingham, USA, Lille, France +4 more",
+    "summary": "Automated pipeline refresh added 7 new cities, 16 new episodes, 10 books, 122 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Evanston, USA",
+        "href": "/city/evanston-usa"
+      },
+      {
+        "label": "Birmingham, USA",
+        "href": "/city/birmingham-usa"
+      },
+      {
+        "label": "Lille, France",
+        "href": "/city/lille-france"
+      },
+      {
+        "label": "Verdun, France",
+        "href": "/city/verdun-france"
+      },
+      {
+        "label": "Cholula, Mexico",
+        "href": "/city/cholula-mexico"
+      },
+      {
+        "label": "Milan, Italy",
+        "href": "/city/milan-italy"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "data",
     "title": "Added Tokyo, Japan, Saint-Tropez, France, São Paulo, Brazil +3 more",
     "summary": "Automated pipeline refresh added 6 new cities, 18 new episodes, 8 books, 69 places & gear to PodAtlas.",
     "links": [

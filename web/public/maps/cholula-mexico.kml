@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Cholula, Mexico</name>
+    <description>Historic Mesoamerican city marked by the 1519 Spanish conquest</description>
+    <Placemark>
+      <name>Popocatepetl</name>
+      <description>[Landmark] [UNESCO World Heritage] Volcano climbed by Diego de Ordaz to get the first glimpse of Tenochtitlan and Lake Texcoco. (Mexica: A History Podcast @ 10:20)</description>
+      <Point>
+        <coordinates>-98.77362,18.96588,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Milan, Italy Podcast Playlist</title>
+    <link>https://podatlas.app/city/milan-italy</link>
+    <atom:link href="https://podatlas.app/feeds/milan-italy.xml" rel="self" type="application/rss+xml" />
+    <description>Northern Italy's metropolis experiencing unexpected demonstrations</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Northern Italy's metropolis experiencing unexpected demonstrations</itunes:summary>
+    <item>
+      <title>Only A Bag: An Italy Travel Podcast — Milan in the News: Violence and Demonstrations</title>
+      <guid isPermaLink="false">podatlas:milan-italy:only-a-fde40b5849</guid>
+      <link>https://podatlas.app/city/milan-italy</link>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Only A Bag: An Italy Travel Podcast: Travelers learn about recent unexpected protests and violence in Milan, how the situation differs from student protests in Torino and Bologna, and that it currently has a minimal impact on tourists.</description>
+      <itunes:author>Only A Bag: An Italy Travel Podcast</itunes:author>
+      <itunes:duration>3484</itunes:duration>
+      <itunes:summary>Travelers learn about recent unexpected protests and violence in Milan, how the situation differs from student protests in Torino and Bologna, and that it currently has a minimal impact on tourists.</itunes:summary>
+      <enclosure url="https://anchor.fm/s/5e033dac/podcast/play/127823591/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-21%2F1c17f730-7ada-7ceb-4975-ffdb72be3aec.m4a" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

@@ -116,6 +116,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Astoria</name>
+      <description>[Landmark] Working-class neighborhood where Mamie Fish's family relocated after losing their fortune. (The Bowery Boys @ 10:37)</description>
+      <Point>
+        <coordinates>-73.93027,40.77201,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Bay Ridge</name>
       <description>[Landmark] Southern Brooklyn neighborhood referenced as outside the bounds of the original City of Brooklyn. (The Bowery Boys @ 17:56)</description>
       <Point>
@@ -193,6 +200,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Financial District</name>
+      <description>[Landmark] Manhattan neighborhood where the World Trade Center was built to stimulate development. (The Bowery Boys @ 18:55)</description>
+      <Point>
+        <coordinates>-74.00927,40.70767,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Flatbush</name>
       <description>[Landmark] Brooklyn neighborhood featured in an 1896 newspaper ghost story involving a disturbing cellar artifact. (The Bowery Boys @ 37:54)</description>
       <Point>
@@ -204,6 +218,13 @@
       <description>[Landmark] Historic site in an old Dutch village tied to a sighting of three dancing ghosts. (The Bowery Boys @ 42:31)</description>
       <Point>
         <coordinates>-73.83034,40.76301,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Gramercy Park</name>
+      <description>[Landmark] New York City neighborhood where Mamie Fish was raised in the 1850s. (The Bowery Boys @ 10:37)</description>
+      <Point>
+        <coordinates>-73.98592,40.73795,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -281,6 +302,13 @@
       <description>[Landmark] [UNESCO World Heritage] Iconic monument that even has its own classic ghost story. (The Bowery Boys @ 35:34)</description>
       <Point>
         <coordinates>-74.04472,40.68944,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Studio 54</name>
+      <description>[Landmark] Mentioned as a famous cultural touchstone of 1970s New York City. (The Bowery Boys @ 13:23)</description>
+      <Point>
+        <coordinates>-73.98378,40.76435,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

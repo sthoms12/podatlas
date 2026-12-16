@@ -9,34 +9,6 @@
     <itunes:author>PodAtlas</itunes:author>
     <itunes:summary>Three millennia of emperors, Renaissance rivalries, and four sacred Roman pasta recipes.</itunes:summary>
     <item>
-      <title>Fall of Civilizations — Walking Caesar’s Forum: Power &amp; Propaganda in Stone</title>
-      <guid isPermaLink="false">podatlas:rome-italy:ro-1</guid>
-      <link>https://podatlas.app/city/rome-italy</link>
-      <pubDate>Thu, 04 Jun 2026 00:00:00 +0000</pubDate>
-      <description>Fall of Civilizations: What everyday Romans actually saw, smelled, and argued about in the Subura and Forum.
-
-Mentioned:
-• [20:00] SPQR by Mary Beard (book)
-• [48:20] Basilica of San Clemente (place)</description>
-      <itunes:author>Fall of Civilizations</itunes:author>
-      <itunes:duration>3900</itunes:duration>
-      <itunes:summary>What everyday Romans actually saw, smelled, and argued about in the Subura and Forum.</itunes:summary>
-    </item>
-    <item>
-      <title>Gastropod — The Real Science of Cacio e Pepe &amp; Carbonara</title>
-      <guid isPermaLink="false">podatlas:rome-italy:ro-2</guid>
-      <link>https://podatlas.app/city/rome-italy</link>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Gastropod: Why Pecorino Romano clumps, where Testaccio’s fifth-quarter cuisine started, and neighborhood trattorias.
-
-Mentioned:
-• [24:00] Testaccio Market (place)
-• [33:00] Tasting Rome by Katie Parla (book)</description>
-      <itunes:author>Gastropod</itunes:author>
-      <itunes:duration>2580</itunes:duration>
-      <itunes:summary>Why Pecorino Romano clumps, where Testaccio’s fifth-quarter cuisine started, and neighborhood trattorias.</itunes:summary>
-    </item>
-    <item>
       <title>The History of Rome — The Storm Before The Storm: Chapter 1- The Beasts of Italy</title>
       <guid isPermaLink="false">podatlas:rome-italy:histor-4c9c9a48df</guid>
       <link>https://podatlas.app/city/rome-italy</link>
@@ -66,6 +38,22 @@ Mentioned:
       <itunes:duration>2789</itunes:duration>
       <itunes:summary>Food writer and culinary guide Katie Parla explores the history and evolution of Roman food culture, tracing how people in Rome have eaten, feasted, snacked, and survived from prehistory through the post-war era to today.</itunes:summary>
       <enclosure url="https://rss.art19.com/episodes/999384e5-270e-4f60-b7e6-12d315c1639f.mp3?rss_browser=BAhJIg1Qb2RBdGxhcwY6BkVU--943679c9e4a1d6756a2b86009cbc7c99869cb324" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>The History of Rome — 174- The Sack of Rome Part II</title>
+      <guid isPermaLink="false">podatlas:rome-italy:histor-1d1afb954f</guid>
+      <link>https://podatlas.app/city/rome-italy</link>
+      <pubDate>Mon, 02 Apr 2012 00:00:00 +0000</pubDate>
+      <description>The History of Rome: History fans learn how the Vandals occupied and systematically plundered Rome for two weeks in 455 AD without burning the city, stripping treasures such as half the roof of the Temple of Jupiter. The episode also traces the political turmoil in Rome under short-lived emperors Petronius Maximus and Avitus during the final decades of the Western Roman Empire.
+
+Mentioned:
+• [07:42] Temple of Jupiter (place)
+• [16:40] Capitoline Hill (place)
+• [22:43] Theodosian Walls (place)</description>
+      <itunes:author>The History of Rome</itunes:author>
+      <itunes:duration>1456</itunes:duration>
+      <itunes:summary>History fans learn how the Vandals occupied and systematically plundered Rome for two weeks in 455 AD without burning the city, stripping treasures such as half the roof of the Temple of Jupiter. The episode also traces the political turmoil in Rome under short-lived emperors Petronius Maximus and Avitus during the final decades of the Western Roman Empire.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/historyofrome/174-_The_Sack_of_Rome_Part_2.mp3?dest-id=5627" length="0" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

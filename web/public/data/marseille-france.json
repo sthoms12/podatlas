@@ -49,9 +49,203 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "join-u-5861f7b31c",
+      "show": "Join Us in France",
+      "title": "Marseille Travel Guide: What Locals Want You to Know",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/619_Marseille_with_Emilie_Bonnel_and_Alexis_Steinman.mp3?dest-id=177531",
+      "durationSec": 3181,
+      "publishedAt": "2026-10-11",
+      "summary": "Locals Emilie Bonnel and Alexis Steinman share why Marseille shines in winter, highlighting its 2,600-year Greek and maritime heritage, modern museums like the Mucem and Cosquer Cave, and iconic architecture such as Le Corbusier's Unité d'Habitation. Listeners also learn where to find authentic bouillabaisse, panisse, local pastis, and walkable seaside neighborhoods, plus tips for cruise passengers and car-free day trips.",
+      "mentions": [
+        {
+          "sec": 1289,
+          "type": "book",
+          "label": "The Count of Monte Cristo"
+        },
+        {
+          "sec": 1519,
+          "type": "book",
+          "label": "Manon des sources"
+        },
+        {
+          "sec": 177,
+          "type": "place",
+          "label": "Calanques National Park"
+        },
+        {
+          "sec": 242,
+          "type": "place",
+          "label": "Old Port (Vieux-Port)"
+        },
+        {
+          "sec": 246,
+          "type": "place",
+          "label": "Mucem"
+        },
+        {
+          "sec": 252,
+          "type": "place",
+          "label": "InterContinental Marseille"
+        },
+        {
+          "sec": 611,
+          "type": "place",
+          "label": "Marseille History Museum"
+        },
+        {
+          "sec": 639,
+          "type": "place",
+          "label": "Cosquer Cave (Grotte Cosquer)"
+        },
+        {
+          "sec": 745,
+          "type": "place",
+          "label": "Notre-Dame de la Garde (La Bonne Mère)"
+        },
+        {
+          "sec": 765,
+          "type": "place",
+          "label": "Palais Longchamp"
+        },
+        {
+          "sec": 942,
+          "type": "place",
+          "label": "Château d'If"
+        },
+        {
+          "sec": 1013,
+          "type": "place",
+          "label": "Chez Michel"
+        },
+        {
+          "sec": 1027,
+          "type": "place",
+          "label": "Grand Bar des Goudes"
+        },
+        {
+          "sec": 1040,
+          "type": "place",
+          "label": "Les Goudes"
+        },
+        {
+          "sec": 1163,
+          "type": "place",
+          "label": "Pastis de la Plaine"
+        },
+        {
+          "sec": 1176,
+          "type": "place",
+          "label": "Château des Creissaux"
+        },
+        {
+          "sec": 1235,
+          "type": "place",
+          "label": "La Boîte à Sardines"
+        },
+        {
+          "sec": 1251,
+          "type": "place",
+          "label": "Chez Étienne"
+        },
+        {
+          "sec": 1251,
+          "type": "place",
+          "label": "Chez Zay"
+        },
+        {
+          "sec": 1623,
+          "type": "place",
+          "label": "La Joliette"
+        },
+        {
+          "sec": 1633,
+          "type": "place",
+          "label": "Cours Julien"
+        },
+        {
+          "sec": 1687,
+          "type": "place",
+          "label": "Sofitel Marseille Vieux-Port"
+        },
+        {
+          "sec": 1701,
+          "type": "place",
+          "label": "Endoume"
+        },
+        {
+          "sec": 1701,
+          "type": "place",
+          "label": "Malmousque"
+        },
+        {
+          "sec": 1740,
+          "type": "place",
+          "label": "Les Bords de Mer"
+        },
+        {
+          "sec": 1838,
+          "type": "place",
+          "label": "Le Panier"
+        },
+        {
+          "sec": 1938,
+          "type": "place",
+          "label": "Unité d'Habitation (Maison du Fada)"
+        },
+        {
+          "sec": 2474,
+          "type": "place",
+          "label": "Orange Vélodrome Stadium"
+        },
+        {
+          "sec": 2839,
+          "type": "place",
+          "label": "Forêt de Fontainebleau"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
+    {
+      "title": "The Count of Monte Cristo",
+      "author": "Alexandre Dumas",
+      "isbn": null,
+      "openLibraryKey": "/works/OL20201553W",
+      "episodeId": "join-u-5861f7b31c",
+      "show": "Join Us in France",
+      "timestampSec": 1289,
+      "quote": "Prized adventure novel inspired by Marseille's Château d'If fortress prison.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "wikidataId": "Q191838",
+      "source": "podcast"
+    },
+    {
+      "title": "Manon des sources",
+      "author": "Marcel Pagnol",
+      "isbn": null,
+      "openLibraryKey": "/works/OL3171213W",
+      "episodeId": "join-u-5861f7b31c",
+      "show": "Join Us in France",
+      "timestampSec": 1519,
+      "quote": "Classic Provençal novel capturing the regional character of Marseille and its surroundings.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
     {
       "title": "Total Chaos",
       "author": "Jean-Claude Izzo",
@@ -117,25 +311,250 @@
       "mentionedByShows": [],
       "wikidataId": "Q3333075",
       "source": "wikidata"
-    },
-    {
-      "title": "The Count of Monte Cristo",
-      "author": "Alexandre Dumas",
-      "isbn": null,
-      "openLibraryKey": "/works/OL15197048W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Marseille (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q191838",
-      "source": "wikidata"
     }
   ],
   "placesAndGear": [
+    {
+      "name": "Le Panier",
+      "type": "Landmark",
+      "note": "Historic neighborhood closely connected with the pioneering Marseille rap group Fonky Family.",
+      "episodeId": "unpack-194c337fca",
+      "timestampSec": 834,
+      "show": "Unpacked by AFAR",
+      "lat": 43.29906,
+      "lon": 5.36803,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "Unpacked by AFAR",
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Calanques National Park",
+      "type": "Landmark",
+      "note": "Dramatic limestone cliffs and turquoise coves ideal for hiking in winter and boat tours year-round.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 177,
+      "show": "Join Us in France",
+      "lat": 43.19934,
+      "lon": 5.55293,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chez Michel",
+      "type": "Food",
+      "note": "Classic white-tablecloth institution open since the 1940s serving authentic bouillabaisse and great wine.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1013,
+      "show": "Join Us in France",
+      "lat": 43.2907,
+      "lon": 5.35607,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chez Zay",
+      "type": "Food",
+      "note": "Authentic local favorite for Marseille-style pizza.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1251,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chez Étienne",
+      "type": "Food",
+      "note": "Classic Marseillaise restaurant recommended for sharing local anchovy pizza.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1251,
+      "show": "Join Us in France",
+      "lat": 43.30008,
+      "lon": 5.36996,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Château d'If",
+      "type": "Landmark",
+      "note": "16th-century island fortress 20 minutes by boat from the Old Port; buy tickets early at the port.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 942,
+      "show": "Join Us in France",
+      "lat": 43.27986,
+      "lon": 5.32528,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Château des Creissaux",
+      "type": "Food",
+      "note": "Refined, barrel-aged vintage pastis produced by cocktail historian Guillaume Ferroni.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1176,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cosquer Cave (Grotte Cosquer)",
+      "type": "Landmark",
+      "note": "Must-see reproduction of an underwater prehistoric painted cave explored aboard a small boat.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 639,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cours Julien",
+      "type": "Landmark",
+      "note": "Lively artistic district not far from the city center.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1633,
+      "show": "Join Us in France",
+      "lat": 43.29347,
+      "lon": 5.38333,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Endoume",
+      "type": "Landmark",
+      "note": "Walkable seaside neighborhood with local bakeries and cafes for an authentic neighborhood stay.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1701,
+      "show": "Join Us in France",
+      "lat": 43.28152,
+      "lon": 5.35265,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Grand Bar des Goudes",
+      "type": "Food",
+      "note": "Patio restaurant in the fishing port of Les Goudes and winner of the World Bouillabaisse Championship.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1027,
+      "show": "Join Us in France",
+      "lat": 43.21508,
+      "lon": 5.34597,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "InterContinental Marseille",
+      "type": "Landmark",
+      "note": "Five-star hotel set back from the Old Port offering great views without the street noise.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 252,
+      "show": "Join Us in France",
+      "lat": 43.29859,
+      "lon": 5.36981,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
     {
       "name": "L'Affranchi",
       "type": "Landmark",
@@ -150,6 +569,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "La Boîte à Sardines",
+      "type": "Food",
+      "note": "Must-visit creative seafood restaurant run by a fishmonger who sources directly from small fishermen.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1235,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -177,19 +616,159 @@
       "source": "podcast"
     },
     {
-      "name": "Le Panier",
+      "name": "Les Goudes",
       "type": "Landmark",
-      "note": "Historic neighborhood closely connected with the pioneering Marseille rap group Fonky Family.",
-      "episodeId": "unpack-194c337fca",
-      "timestampSec": 834,
-      "show": "Unpacked by AFAR",
-      "lat": 43.29906,
-      "lon": 5.36803,
+      "note": "Picturesque fishing village at the edge of Marseille serving as the gateway to the Calanques.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1040,
+      "show": "Join Us in France",
+      "lat": 43.21531,
+      "lon": 5.34758,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
-        "Unpacked by AFAR"
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Malmousque",
+      "type": "Landmark",
+      "note": "Charming coastal neighborhood near the sea with a quiet local atmosphere.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1701,
+      "show": "Join Us in France",
+      "lat": 43.28149,
+      "lon": 5.34768,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mucem",
+      "type": "Landmark",
+      "note": "National museum of European and Mediterranean civilizations connected to a 17th-century fort; free to walk the perimeter and rooftop.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 246,
+      "show": "Join Us in France",
+      "lat": 43.29673,
+      "lon": 5.36103,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Notre-Dame de la Garde (La Bonne Mère)",
+      "type": "Landmark",
+      "note": "Iconic hilltop basilica overlooking Marseille with 360-degree panoramic views.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 745,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Old Port (Vieux-Port)",
+      "type": "Landmark",
+      "note": "Central marina renovated by Norman Foster, featuring a daily morning fish market and boat shuttles.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 242,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Palais Longchamp",
+      "type": "Landmark",
+      "note": "1860s Belle Époque palace with a park, fountain, Natural History Museum, and Musée des Beaux-Arts featuring 1720 plague paintings.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 765,
+      "show": "Join Us in France",
+      "lat": 43.30424,
+      "lon": 5.39461,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pastis de la Plaine",
+      "type": "Food",
+      "note": "Local craft pastis maker where visitors can blend and bottle their own personalized pastis.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1163,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sofitel Marseille Vieux-Port",
+      "type": "Landmark",
+      "note": "Five-star hotel set back from the Old Port with harbor views and quieter rooms.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1687,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -217,6 +796,106 @@
       "source": "podcast"
     },
     {
+      "name": "Unité d'Habitation (Maison du Fada)",
+      "type": "Landmark",
+      "note": "Le Corbusier's UNESCO-listed brutalist residential building; free to visit the rooftop, cafe, and shops, with apartment tours via the tourist office.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1938,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Forêt de Fontainebleau",
+      "type": "Landmark",
+      "note": "Popular hiking forest southeast of Paris; mostly open again after a 2026 fire, though about 20% remains closed.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 2839,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "La Joliette",
+      "type": "Landmark",
+      "note": "Newly renovated business district just past the Mucem.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1623,
+      "show": "Join Us in France",
+      "lat": 43.3048,
+      "lon": 5.36673,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Les Bords de Mer",
+      "type": "Landmark",
+      "note": "Hotel perched right above a beach while remaining close to the city center.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 1740,
+      "show": "Join Us in France",
+      "lat": 43.28966,
+      "lon": 5.35506,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Marseille History Museum",
+      "type": "Landmark",
+      "note": "Houses remains of the ancient Greek port from 2,600 years ago.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 611,
+      "show": "Join Us in France",
+      "lat": 43.29756,
+      "lon": 5.37569,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Musée d'Histoire de Marseille",
       "type": "Landmark",
       "note": "Museum planning a May 2028 exhibition celebrating 40 years of Marseille rap.",
@@ -230,6 +909,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Orange Vélodrome Stadium",
+      "type": "Landmark",
+      "note": "Home of Olympique de Marseille offering backstage family tours and vibrant football matches.",
+      "episodeId": "join-u-5861f7b31c",
+      "timestampSec": 2474,
+      "show": "Join Us in France",
+      "lat": 43.26985,
+      "lon": 5.39591,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
       ],
       "isUnesco": false,
       "unescoId": null,

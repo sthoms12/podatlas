@@ -124,6 +124,24 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "mexica-8176d45a58",
+      "show": "Mexica: A History Podcast",
+      "title": "Moctezuma and the Valley of Mexico (Ep 1)",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1910364/episodes/9902520-moctezuma-and-the-valley-of-mexico-ep-1.mp3",
+      "durationSec": 2312,
+      "publishedAt": "2022-01-18",
+      "summary": "History fans learn about Emperor Moctezuma's habits, beliefs, and regional politics while exploring the streets of Tenochtitlan and the bustling Tlatelolco Market.",
+      "mentions": [
+        {
+          "sec": 92,
+          "type": "place",
+          "label": "Tlatelolco Market"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -318,6 +336,26 @@
       "show": "Mexica: A History Podcast",
       "lat": 19.45132,
       "lon": -99.13705,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Mexica: A History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tlatelolco Market",
+      "type": "Landmark",
+      "note": "Historic market in Tenochtitlan featured in the episode's portrayal of Mexica daily life.",
+      "episodeId": "mexica-8176d45a58",
+      "timestampSec": 92,
+      "show": "Mexica: A History Podcast",
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

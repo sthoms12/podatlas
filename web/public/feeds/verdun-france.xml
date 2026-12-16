@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Verdun, France Podcast Playlist</title>
+    <link>https://podatlas.app/city/verdun-france</link>
+    <atom:link href="https://podatlas.app/feeds/verdun-france.xml" rel="self" type="application/rss+xml" />
+    <description>Historic WWI battlefield hub and memorial sites in France's Grand Est</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic WWI battlefield hub and memorial sites in France's Grand Est</itunes:summary>
+    <item>
+      <title>Join Us in France — Visiting Verdun and the WWI Battlefields of Eastern France</title>
+      <guid isPermaLink="false">podatlas:verdun-france:join-u-b3758b8e75</guid>
+      <link>https://podatlas.app/city/verdun-france</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Join Us in France: Travelers learn about the sobering World War I battlefields, ossuaries, forts, and the Verdun Memorial Museum in and around Verdun in eastern France. The hosts also suggest basing yourself in nearby Metz and share films, books, and historical context on the Western Front.
+
+Mentioned:
+• [38:31] Johnny Got His Gun (book)
+• [38:48] The price of glory (book)
+• [38:57] The Guns of August (book)
+• [39:11] All Quiet on the Western Front (book)
+• [09:12] Meuse-Argonne American Cemetery (place)
+• [09:53] Montfaucon American Museum (place)
+• [10:26] Verdun Memorial (place)
+• [11:04] Douaumont Ossuary (place)
+• [12:04] Fort Douaumont (place)
+• [13:00] Fort Vaux (place)
+• [13:21] Trench of Bayonets (place)
+• [13:51] Butte de Vauquois (place)
+• [14:15] Chemin des Dames (place)
+• [14:46] Belleau Wood (place)
+• [15:04] Aisne-Marne American Cemetery (place)
+• [34:59] Menin Gate (place)
+• [35:02] In Flanders Fields Museum (place)
+• [35:06] Tyne Cot Cemetery (place)
+• [35:09] Langemarck German Cemetery (place)
+• [35:14] Essex Farm (place)
+• [35:21] Sanctuary Wood (Hill 62) (place)
+• [35:26] Dodengang (Trench of Death) (place)
+• [43:28] Musée d'Orsay (place)
+• [44:58] Bartholdi Museum (place)</description>
+      <itunes:author>Join Us in France</itunes:author>
+      <itunes:duration>3161</itunes:duration>
+      <itunes:summary>Travelers learn about the sobering World War I battlefields, ossuaries, forts, and the Verdun Memorial Museum in and around Verdun in eastern France. The hosts also suggest basing yourself in nearby Metz and share films, books, and historical context on the Western Front.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/623_WW1_Sites_in_the_Grand_Est_with_Elyse.mp3?dest-id=177531" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

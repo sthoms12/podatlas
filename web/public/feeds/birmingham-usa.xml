@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Birmingham, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/birmingham-usa</link>
+    <atom:link href="https://podatlas.app/feeds/birmingham-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Southern city uniting neighbors through kosher Jewish food traditions</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Southern city uniting neighbors through kosher Jewish food traditions</itunes:summary>
+    <item>
+      <title>Gravy — Brisket, Kugel, and Community in Birmingham</title>
+      <guid isPermaLink="false">podatlas:birmingham-usa:gravy-7e8bfe622f</guid>
+      <link>https://podatlas.app/city/birmingham-usa</link>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Gravy: This episode explores Birmingham's small Jewish community through the annual Jewish Food and Culture Fest at the Levite Jewish Community Center. Food and history fans learn how volunteers maintain strict kosher kitchens in a city with few kosher dining options while introducing classic dishes like kugel and hamantashen to non-Jewish neighbors.
+
+Mentioned:
+• [00:00] Levite Jewish Community Center (The J) (place)</description>
+      <itunes:author>Gravy</itunes:author>
+      <itunes:duration>1282</itunes:duration>
+      <itunes:summary>This episode explores Birmingham's small Jewish community through the annual Jewish Food and Culture Fest at the Levite Jewish Community Center. Food and history fans learn how volunteers maintain strict kosher kitchens in a city with few kosher dining options while introducing classic dishes like kugel and hamantashen to non-Jewish neighbors.</itunes:summary>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG2000631397.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

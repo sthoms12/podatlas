@@ -1,0 +1,620 @@
+{
+  "id": "verdun-france",
+  "name": "Verdun",
+  "country": "France",
+  "lat": 49.1596,
+  "lon": 5.3829,
+  "primaryCategory": "Travel",
+  "tagline": "Historic WWI battlefield hub and memorial sites in France's Grand Est",
+  "episodes": [
+    {
+      "id": "join-u-b3758b8e75",
+      "show": "Join Us in France",
+      "title": "Visiting Verdun and the WWI Battlefields of Eastern France",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/623_WW1_Sites_in_the_Grand_Est_with_Elyse.mp3?dest-id=177531",
+      "durationSec": 3161,
+      "publishedAt": "2026-11-08",
+      "summary": "Travelers learn about the sobering World War I battlefields, ossuaries, forts, and the Verdun Memorial Museum in and around Verdun in eastern France. The hosts also suggest basing yourself in nearby Metz and share films, books, and historical context on the Western Front.",
+      "mentions": [
+        {
+          "sec": 2311,
+          "type": "book",
+          "label": "Johnny Got His Gun"
+        },
+        {
+          "sec": 2328,
+          "type": "book",
+          "label": "The price of glory"
+        },
+        {
+          "sec": 2337,
+          "type": "book",
+          "label": "The Guns of August"
+        },
+        {
+          "sec": 2351,
+          "type": "book",
+          "label": "All Quiet on the Western Front"
+        },
+        {
+          "sec": 552,
+          "type": "place",
+          "label": "Meuse-Argonne American Cemetery"
+        },
+        {
+          "sec": 593,
+          "type": "place",
+          "label": "Montfaucon American Museum"
+        },
+        {
+          "sec": 626,
+          "type": "place",
+          "label": "Verdun Memorial"
+        },
+        {
+          "sec": 664,
+          "type": "place",
+          "label": "Douaumont Ossuary"
+        },
+        {
+          "sec": 724,
+          "type": "place",
+          "label": "Fort Douaumont"
+        },
+        {
+          "sec": 780,
+          "type": "place",
+          "label": "Fort Vaux"
+        },
+        {
+          "sec": 801,
+          "type": "place",
+          "label": "Trench of Bayonets"
+        },
+        {
+          "sec": 831,
+          "type": "place",
+          "label": "Butte de Vauquois"
+        },
+        {
+          "sec": 855,
+          "type": "place",
+          "label": "Chemin des Dames"
+        },
+        {
+          "sec": 886,
+          "type": "place",
+          "label": "Belleau Wood"
+        },
+        {
+          "sec": 904,
+          "type": "place",
+          "label": "Aisne-Marne American Cemetery"
+        },
+        {
+          "sec": 2099,
+          "type": "place",
+          "label": "Menin Gate"
+        },
+        {
+          "sec": 2102,
+          "type": "place",
+          "label": "In Flanders Fields Museum"
+        },
+        {
+          "sec": 2106,
+          "type": "place",
+          "label": "Tyne Cot Cemetery"
+        },
+        {
+          "sec": 2109,
+          "type": "place",
+          "label": "Langemarck German Cemetery"
+        },
+        {
+          "sec": 2114,
+          "type": "place",
+          "label": "Essex Farm"
+        },
+        {
+          "sec": 2121,
+          "type": "place",
+          "label": "Sanctuary Wood (Hill 62)"
+        },
+        {
+          "sec": 2126,
+          "type": "place",
+          "label": "Dodengang (Trench of Death)"
+        },
+        {
+          "sec": 2608,
+          "type": "place",
+          "label": "Musée d'Orsay"
+        },
+        {
+          "sec": 2698,
+          "type": "place",
+          "label": "Bartholdi Museum"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "All Quiet on the Western Front",
+      "author": "Erich Maria Remarque",
+      "isbn": null,
+      "openLibraryKey": "/works/OL38898913W",
+      "episodeId": "join-u-b3758b8e75",
+      "show": "Join Us in France",
+      "timestampSec": 2351,
+      "quote": "Praised as a classic anti-war novel told from the German perspective.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Johnny Got His Gun",
+      "author": "Dalton Trumbo",
+      "isbn": null,
+      "openLibraryKey": "/works/OL2269514W",
+      "episodeId": "join-u-b3758b8e75",
+      "show": "Join Us in France",
+      "timestampSec": 2311,
+      "quote": "Recommended as a disturbing classic about a soldier severely handicapped by World War I.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "The Guns of August",
+      "author": "Barbara Tuchman",
+      "isbn": null,
+      "openLibraryKey": "/works/OL3378527W",
+      "episodeId": "join-u-b3758b8e75",
+      "show": "Join Us in France",
+      "timestampSec": 2337,
+      "quote": "Recommended as a classic of historical writing on World War I.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "The price of glory",
+      "author": "Alistair Horne",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1412409W",
+      "episodeId": "join-u-b3758b8e75",
+      "show": "Join Us in France",
+      "timestampSec": 2328,
+      "quote": "Recommended by Elyse for understanding the Battle of Verdun.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Douaumont Ossuary",
+      "type": "Landmark",
+      "note": "Moving memorial containing the remains of 130,000 unidentified soldiers visible through exterior windows.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 664,
+      "show": "Join Us in France",
+      "lat": 49.20825,
+      "lon": 5.42369,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fort Douaumont",
+      "type": "Landmark",
+      "note": "Largest fort in the Verdun defensive system, reinforced with concrete, where visitors can walk underground galleries and barracks.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 724,
+      "show": "Join Us in France",
+      "lat": 49.21682,
+      "lon": 5.43882,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Meuse-Argonne American Cemetery",
+      "type": "Landmark",
+      "note": "Largest American military cemetery in Europe with over 14,000 graves and an informative visitor center.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 552,
+      "show": "Join Us in France",
+      "lat": 49.33409,
+      "lon": 5.09359,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Montfaucon American Museum",
+      "type": "Landmark",
+      "note": "Hilltop site captured by U.S. forces in 1918 offering panoramic views to help visualize the Meuse-Argonne battlefields.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 593,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Musée d'Orsay",
+      "type": "Landmark",
+      "note": "Paris museum hosting a Statue of Liberty exhibition through January 2027 featuring a VR construction experience.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 2608,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Verdun Memorial",
+      "type": "Landmark",
+      "note": "Modern museum covering the Battle of Verdun with weapons, personal accounts, and exhibits on daily life; called a must-see.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 626,
+      "show": "Join Us in France",
+      "lat": 49.19483,
+      "lon": 5.43328,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Aisne-Marne American Cemetery",
+      "type": "Landmark",
+      "note": "American military cemetery located near Belleau Wood.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 904,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bartholdi Museum",
+      "type": "Landmark",
+      "note": "Museum dedicated to the Statue of Liberty's sculptor in his hometown of Colmar, Alsace.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 2698,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Belleau Wood",
+      "type": "Landmark",
+      "note": "Battlefield where U.S. Marines fought fiercely in June 1918.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 886,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Butte de Vauquois",
+      "type": "Landmark",
+      "note": "Battlefield known for underground mine and tunnel warfare.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 831,
+      "show": "Join Us in France",
+      "lat": 49.20565,
+      "lon": 5.07006,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chemin des Dames",
+      "type": "Landmark",
+      "note": "Site of the disastrous 1917 Nivelle offensive and subsequent French army mutinies.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 855,
+      "show": "Join Us in France",
+      "lat": 49.11691,
+      "lon": 6.0882,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Dodengang (Trench of Death)",
+      "type": "Landmark",
+      "note": "Preserved WWI trench site in Belgium.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 2126,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Essex Farm",
+      "type": "Landmark",
+      "note": "WWI site in Belgium particularly meaningful to Canadians.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 2114,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fort Vaux",
+      "type": "Landmark",
+      "note": "Smaller fort near Douaumont remembered for Major Raynal's heroic defense during a German assault.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 780,
+      "show": "Join Us in France",
+      "lat": 49.20049,
+      "lon": 5.47014,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "In Flanders Fields Museum",
+      "type": "Landmark",
+      "note": "WWI museum in Ypres, Belgium.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 2102,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Langemarck German Cemetery",
+      "type": "Landmark",
+      "note": "German WWI military cemetery in Belgium.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 2109,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Menin Gate",
+      "type": "Landmark",
+      "note": "Notable WWI memorial site in Ypres, Belgium.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 2099,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sanctuary Wood (Hill 62)",
+      "type": "Landmark",
+      "note": "WWI battlefield site in Belgium.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 2121,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Trench of Bayonets",
+      "type": "Landmark",
+      "note": "Monument marking the legendary site where French soldiers were said to have been buried standing in their trench.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 801,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tyne Cot Cemetery",
+      "type": "Landmark",
+      "note": "Commonwealth WWI cemetery in Belgium.",
+      "episodeId": "join-u-b3758b8e75",
+      "timestampSec": 2106,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Verdun, France</name>
+    <description>Historic WWI battlefield hub and memorial sites in France's Grand Est</description>
+    <Placemark>
+      <name>Douaumont Ossuary</name>
+      <description>[Landmark] Moving memorial containing the remains of 130,000 unidentified soldiers visible through exterior windows. (Join Us in France @ 11:04)</description>
+      <Point>
+        <coordinates>5.42369,49.20825,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fort Douaumont</name>
+      <description>[Landmark] Largest fort in the Verdun defensive system, reinforced with concrete, where visitors can walk underground galleries and barracks. (Join Us in France @ 12:04)</description>
+      <Point>
+        <coordinates>5.43882,49.21682,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meuse-Argonne American Cemetery</name>
+      <description>[Landmark] Largest American military cemetery in Europe with over 14,000 graves and an informative visitor center. (Join Us in France @ 09:12)</description>
+      <Point>
+        <coordinates>5.09359,49.33409,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Verdun Memorial</name>
+      <description>[Landmark] Modern museum covering the Battle of Verdun with weapons, personal accounts, and exhibits on daily life; called a must-see. (Join Us in France @ 10:26)</description>
+      <Point>
+        <coordinates>5.43328,49.19483,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Butte de Vauquois</name>
+      <description>[Landmark] Battlefield known for underground mine and tunnel warfare. (Join Us in France @ 13:51)</description>
+      <Point>
+        <coordinates>5.07006,49.20565,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chemin des Dames</name>
+      <description>[Landmark] Site of the disastrous 1917 Nivelle offensive and subsequent French army mutinies. (Join Us in France @ 14:15)</description>
+      <Point>
+        <coordinates>6.0882,49.11691,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fort Vaux</name>
+      <description>[Landmark] Smaller fort near Douaumont remembered for Major Raynal's heroic defense during a German assault. (Join Us in France @ 13:00)</description>
+      <Point>
+        <coordinates>5.47014,49.20049,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

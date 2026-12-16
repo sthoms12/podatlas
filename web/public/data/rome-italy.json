@@ -8,52 +8,6 @@
   "tagline": "Three millennia of emperors, Renaissance rivalries, and four sacred Roman pasta recipes.",
   "episodes": [
     {
-      "id": "ro-1",
-      "show": "Fall of Civilizations",
-      "title": "Walking Caesar’s Forum: Power & Propaganda in Stone",
-      "category": "History",
-      "audioUrl": "",
-      "durationSec": 3900,
-      "publishedAt": "2026-06-04",
-      "summary": "What everyday Romans actually saw, smelled, and argued about in the Subura and Forum.",
-      "mentions": [
-        {
-          "sec": 1200,
-          "type": "book",
-          "label": "SPQR by Mary Beard"
-        },
-        {
-          "sec": 2900,
-          "type": "place",
-          "label": "Basilica of San Clemente"
-        }
-      ],
-      "source": "podcast"
-    },
-    {
-      "id": "ro-2",
-      "show": "Gastropod",
-      "title": "The Real Science of Cacio e Pepe & Carbonara",
-      "category": "Food",
-      "audioUrl": "",
-      "durationSec": 2580,
-      "publishedAt": "2026-09-29",
-      "summary": "Why Pecorino Romano clumps, where Testaccio’s fifth-quarter cuisine started, and neighborhood trattorias.",
-      "mentions": [
-        {
-          "sec": 1440,
-          "type": "place",
-          "label": "Testaccio Market"
-        },
-        {
-          "sec": 1980,
-          "type": "book",
-          "label": "Tasting Rome by Katie Parla"
-        }
-      ],
-      "source": "podcast"
-    },
-    {
       "id": "histor-4c9c9a48df",
       "show": "The History of Rome",
       "title": "The Storm Before The Storm: Chapter 1- The Beasts of Italy",
@@ -112,45 +66,37 @@
       "summary": "Food writer and culinary guide Katie Parla explores the history and evolution of Roman food culture, tracing how people in Rome have eaten, feasted, snacked, and survived from prehistory through the post-war era to today.",
       "mentions": [],
       "source": "podcast"
+    },
+    {
+      "id": "histor-1d1afb954f",
+      "show": "The History of Rome",
+      "title": "174- The Sack of Rome Part II",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/historyofrome/174-_The_Sack_of_Rome_Part_2.mp3?dest-id=5627",
+      "durationSec": 1456,
+      "publishedAt": "2012-04-02",
+      "summary": "History fans learn how the Vandals occupied and systematically plundered Rome for two weeks in 455 AD without burning the city, stripping treasures such as half the roof of the Temple of Jupiter. The episode also traces the political turmoil in Rome under short-lived emperors Petronius Maximus and Avitus during the final decades of the Western Roman Empire.",
+      "mentions": [
+        {
+          "sec": 462,
+          "type": "place",
+          "label": "Temple of Jupiter"
+        },
+        {
+          "sec": 1000,
+          "type": "place",
+          "label": "Capitoline Hill"
+        },
+        {
+          "sec": 1363,
+          "type": "place",
+          "label": "Theodosian Walls"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
-    {
-      "title": "SPQR: A History of Ancient Rome",
-      "author": "Mary Beard",
-      "isbn": "9781631492228",
-      "openLibraryKey": null,
-      "episodeId": "ro-1",
-      "show": "Fall of Civilizations",
-      "timestampSec": 1200,
-      "quote": "Witty, myth-busting Roman history that skips dry battle lists.",
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Fall of Civilizations"
-      ],
-      "wikidataId": null,
-      "source": "podcast"
-    },
-    {
-      "title": "Tasting Rome",
-      "author": "Katie Parla & Kristina Gill",
-      "isbn": "9780804187176",
-      "openLibraryKey": null,
-      "episodeId": "ro-2",
-      "show": "Gastropod",
-      "timestampSec": 1980,
-      "quote": "Half cookbook, half neighborhood guide to Testaccio and Trastevere.",
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Gastropod"
-      ],
-      "wikidataId": null,
-      "source": "podcast"
-    },
     {
       "title": "The Storm Before The Storm",
       "author": "Mike Duncan",
@@ -252,46 +198,6 @@
   ],
   "placesAndGear": [
     {
-      "name": "Basilica of San Clemente",
-      "type": "Landmark",
-      "note": "Descend 3 stories underground from a 12th-century church into a 1st-century Mithraic temple.",
-      "episodeId": "ro-1",
-      "timestampSec": 2900,
-      "show": "Fall of Civilizations",
-      "lat": 41.8894,
-      "lon": 12.4975,
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Fall of Civilizations"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
-      "name": "Testaccio Market",
-      "type": "Food",
-      "note": "Locals-first food hall famous for Mordi e Vai braised-beef sandwiches.",
-      "episodeId": "ro-2",
-      "timestampSec": 1440,
-      "show": "Gastropod",
-      "lat": 41.8777,
-      "lon": 12.4754,
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Gastropod"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Capitoline Hill",
       "type": "Landmark",
       "note": "Hilltop in Rome where Tiberius Gracchus convened the assembly and where 300 of his supporters were killed.",
@@ -301,7 +207,27 @@
       "lat": 41.89258,
       "lon": 12.48222,
       "endorsement": "casual_mention",
-      "mentionCount": 1,
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Temple of Jupiter",
+      "type": "Landmark",
+      "note": "Temple on the Capitoline Hill in front of which the voting assembly gathered and Tiberius Gracchus was beaten to death.",
+      "episodeId": "histor-4c9c9a48df",
+      "timestampSec": 1916,
+      "show": "The History of Rome",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The History of Rome"
@@ -352,14 +278,14 @@
       "source": "podcast"
     },
     {
-      "name": "Temple of Jupiter",
+      "name": "Temple of Saturn",
       "type": "Landmark",
-      "note": "Temple on the Capitoline Hill in front of which the voting assembly gathered and Tiberius Gracchus was beaten to death.",
+      "note": "Rome's state treasury, which Tiberius Gracchus locked with his personal seal to halt public business during the Lex Agraria standoff.",
       "episodeId": "histor-4c9c9a48df",
-      "timestampSec": 1916,
+      "timestampSec": 2153,
       "show": "The History of Rome",
-      "lat": null,
-      "lon": null,
+      "lat": 41.8924,
+      "lon": 12.48408,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -372,14 +298,14 @@
       "source": "podcast"
     },
     {
-      "name": "Temple of Saturn",
+      "name": "Theodosian Walls",
       "type": "Landmark",
-      "note": "Rome's state treasury, which Tiberius Gracchus locked with his personal seal to halt public business during the Lex Agraria standoff.",
-      "episodeId": "histor-4c9c9a48df",
-      "timestampSec": 2153,
+      "note": "Mentioned in passing as having been built in Constantinople by the Praetorian prefect Anthemius.",
+      "episodeId": "histor-1d1afb954f",
+      "timestampSec": 1363,
       "show": "The History of Rome",
-      "lat": 41.8924,
-      "lon": 12.48408,
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

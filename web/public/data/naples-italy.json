@@ -1,0 +1,727 @@
+{
+  "id": "naples-italy",
+  "name": "Naples",
+  "country": "Italy",
+  "lat": 40.8522,
+  "lon": 14.2681,
+  "primaryCategory": "Travel",
+  "tagline": "Vibrant southern metropolis of millennia-old ruins, art-filled metro stations, and world-class street food",
+  "episodes": [
+    {
+      "id": "untold-33a7060c31",
+      "show": "Untold Italy",
+      "title": "344. Naples - Where Pizza Is Just the Beginning [from the Vault]",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/api.spreaker.com/download/episode/75297164/ep344_untold_italy_unforgettable_naples_and_her_many_treasures_255_rerun_master.mp3",
+      "durationSec": 4339,
+      "publishedAt": "2026-10-02",
+      "summary": "Travelers learn how Naples blends 3,000 years of Greek, Roman, and Renaissance history with revitalized neighborhoods like Rione Sanità, art-filled metro stations, and coastal ruins like submerged Baia. Beyond its UNESCO-recognized pizza, the episode highlights Naples' passionate local culture, sweet pastries, street food, and scenic hillside-to-seafront walks.",
+      "mentions": [
+        {
+          "sec": 996,
+          "type": "place",
+          "label": "National Archaeological Museum of Naples (MANN)"
+        },
+        {
+          "sec": 727,
+          "type": "place",
+          "label": "Spanish Quarter (Quartieri Spagnoli)"
+        },
+        {
+          "sec": 754,
+          "type": "place",
+          "label": "Piazza Bellini"
+        },
+        {
+          "sec": 852,
+          "type": "place",
+          "label": "Spaccanapoli"
+        },
+        {
+          "sec": 1068,
+          "type": "place",
+          "label": "Rione Sanità"
+        },
+        {
+          "sec": 1369,
+          "type": "place",
+          "label": "Hypogeum Cristallini"
+        },
+        {
+          "sec": 1604,
+          "type": "place",
+          "label": "Jago Museum"
+        },
+        {
+          "sec": 1842,
+          "type": "place",
+          "label": "Pizzeria Tre Santi"
+        },
+        {
+          "sec": 1853,
+          "type": "place",
+          "label": "Isabella De Cham Pizza Fritta"
+        },
+        {
+          "sec": 1872,
+          "type": "place",
+          "label": "Pasticceria Poppella"
+        },
+        {
+          "sec": 1987,
+          "type": "place",
+          "label": "Toledo Metro Station"
+        },
+        {
+          "sec": 1995,
+          "type": "place",
+          "label": "Università Metro Station"
+        },
+        {
+          "sec": 2055,
+          "type": "place",
+          "label": "Municipio Metro Station"
+        },
+        {
+          "sec": 2086,
+          "type": "place",
+          "label": "Materdei Metro Station"
+        },
+        {
+          "sec": 2243,
+          "type": "place",
+          "label": "Vomero"
+        },
+        {
+          "sec": 2297,
+          "type": "place",
+          "label": "Certosa di San Martino"
+        },
+        {
+          "sec": 2306,
+          "type": "place",
+          "label": "Castel Sant'Elmo"
+        },
+        {
+          "sec": 2315,
+          "type": "place",
+          "label": "Pedamentina"
+        },
+        {
+          "sec": 2338,
+          "type": "place",
+          "label": "Villa Floridiana"
+        },
+        {
+          "sec": 2434,
+          "type": "place",
+          "label": "Calata San Francesco"
+        },
+        {
+          "sec": 2450,
+          "type": "place",
+          "label": "Chiaia"
+        },
+        {
+          "sec": 2556,
+          "type": "place",
+          "label": "Piazza del Plebiscito"
+        },
+        {
+          "sec": 2574,
+          "type": "place",
+          "label": "Castel dell'Ovo"
+        },
+        {
+          "sec": 2579,
+          "type": "place",
+          "label": "Castel Nuovo"
+        },
+        {
+          "sec": 2872,
+          "type": "place",
+          "label": "Complesso Monumentale di Sant'Anna dei Lombardi"
+        },
+        {
+          "sec": 3400,
+          "type": "place",
+          "label": "Pompeii"
+        },
+        {
+          "sec": 3416,
+          "type": "place",
+          "label": "Herculaneum"
+        },
+        {
+          "sec": 3432,
+          "type": "place",
+          "label": "Baia (Submerged Archaeological Park)"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Baia (Submerged Archaeological Park)",
+      "type": "Landmark",
+      "note": "Ancient Roman luxury resort 10 miles west of Naples with half of the city underwater, explorable on land or via glass-bottom boat, snorkeling, or scuba.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 3432,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Calata San Francesco",
+      "type": "Landmark",
+      "note": "Scenic historic stairway winding from Vomero down to the seaside in Chiaia with dramatic Mediterranean views.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2434,
+      "show": "Untold Italy",
+      "lat": 40.84111,
+      "lon": 14.22444,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Castel Nuovo",
+      "type": "Landmark",
+      "note": "Medieval castle built in 1279 featuring a grand throne room (Hall of the Barons) tied to King Ferrante's ruthless history and underground archaeological ruins.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2579,
+      "show": "Untold Italy",
+      "lat": 40.83832,
+      "lon": 14.25373,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Castel Sant'Elmo",
+      "type": "Landmark",
+      "note": "Hilltop castle in Vomero ideal for enjoying a coffee or spritz with sweeping views over Naples.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2306,
+      "show": "Untold Italy",
+      "lat": 40.84371,
+      "lon": 14.23925,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Certosa di San Martino",
+      "type": "Landmark",
+      "note": "Historic hilltop convent in Vomero housing notable art and a museum.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2297,
+      "show": "Untold Italy",
+      "lat": 40.84316,
+      "lon": 14.24106,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chiaia",
+      "type": "Landmark",
+      "note": "Upscale coastal neighborhood ('Beverly Hills of Naples') known for designer shopping, waterfront eateries, and kiosks selling hot taralli.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2450,
+      "show": "Untold Italy",
+      "lat": 40.83527,
+      "lon": 14.22827,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Complesso Monumentale di Sant'Anna dei Lombardi",
+      "type": "Landmark",
+      "note": "Must-see church complex featuring Giorgio Vasari's frescoed sacristy, Guido Mazzoni's terracotta Lamentation, an early Michelangelo sculpture, and the Crypt of the Abbots.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2872,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hypogeum Cristallini",
+      "type": "Landmark",
+      "note": "2,300-year-old ancient Greek underground burial tombs in Rione Sanità featuring preserved frescoes and painted stone beds, opened to the public in 2022.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 1369,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Isabella De Cham Pizza Fritta",
+      "type": "Food",
+      "note": "Guest's favorite eatery in Naples, run by an all-women team known for light, fluffy fried pizza.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 1853,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Jago Museum",
+      "type": "Landmark",
+      "note": "Contemporary marble sculpture museum by artist Jago housed inside a restored deconsecrated church in Rione Sanità.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 1604,
+      "show": "Untold Italy",
+      "lat": 40.85641,
+      "lon": 14.25604,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Materdei Metro Station",
+      "type": "Landmark",
+      "note": "Metro Art Station on the edge of Rione Sanità showcasing works by Sol LeWitt and contemporary floor mosaics.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2086,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Municipio Metro Station",
+      "type": "Landmark",
+      "note": "Metro station built around the foundations of Castel Nuovo and the ruins of a 3rd-century BC harbor discovered during excavation.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2055,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "National Archaeological Museum of Naples (MANN)",
+      "type": "Landmark",
+      "note": "World-class museum housing the artifacts excavated from Pompeii.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 996,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pasticceria Poppella",
+      "type": "Food",
+      "note": "Historic Neapolitan pastry shop in Rione Sanità famous for inventing the fiocchi di neve ('snowflake') pastries.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 1872,
+      "show": "Untold Italy",
+      "lat": 40.83906,
+      "lon": 14.24905,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pompeii",
+      "type": "Landmark",
+      "note": "Famed ancient Roman ruins near Naples, frequently visited as an excursion.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 3400,
+      "show": "Untold Italy",
+      "lat": 40.75111,
+      "lon": 14.48611,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": true,
+      "unescoId": "829",
+      "unescoName": "Archaeological Areas of Pompei, Herculaneum and Torre Annunziata",
+      "source": "podcast"
+    },
+    {
+      "name": "Rione Sanità",
+      "type": "Landmark",
+      "note": "Revitalized historic neighborhood whose catacombs and cultural sites are run by the local youth cooperative La Paranza.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 1068,
+      "show": "Untold Italy",
+      "lat": 40.85764,
+      "lon": 14.25196,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Toledo Metro Station",
+      "type": "Landmark",
+      "note": "Naples Metro Art Station voted the most beautiful subway station in Europe.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 1987,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Università Metro Station",
+      "type": "Landmark",
+      "note": "Digipop-themed Metro Art Station with bright colors, LED quotes, and staircase artwork of Dante and Beatrice.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 1995,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Villa Floridiana",
+      "type": "Landmark",
+      "note": "Former villa turned public park and gardens in Vomero overlooking Capri, the Sorrento Peninsula, and Mount Vesuvius.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2338,
+      "show": "Untold Italy",
+      "lat": 40.83948,
+      "lon": 14.23024,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Vomero",
+      "type": "Landmark",
+      "note": "Upscale hilltop neighborhood with wide tree-lined boulevards, outdoor cafes, shopping, and panoramic bay views.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2243,
+      "show": "Untold Italy",
+      "lat": 40.84622,
+      "lon": 14.21609,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Castel dell'Ovo",
+      "type": "Landmark",
+      "note": "Iconic seaside castle along the waterfront walk.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2574,
+      "show": "Untold Italy",
+      "lat": 40.82774,
+      "lon": 14.24803,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Herculaneum",
+      "type": "Landmark",
+      "note": "Well-preserved ancient Roman archaeological site near Naples.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 3416,
+      "show": "Untold Italy",
+      "lat": 40.80604,
+      "lon": 14.34698,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": true,
+      "unescoId": "829",
+      "unescoName": "Archaeological Areas of Pompei, Herculaneum and Torre Annunziata",
+      "source": "podcast"
+    },
+    {
+      "name": "Pedamentina",
+      "type": "Landmark",
+      "note": "Historic pedestrian staircase descending from Castel Sant'Elmo down into the Spanish Quarter.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2315,
+      "show": "Untold Italy",
+      "lat": 40.84487,
+      "lon": 14.24232,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Piazza Bellini",
+      "type": "Landmark",
+      "note": "Square where visitors can see ancient Greek ruins alongside Roman, Baroque, Renaissance, and modern layers within 100 meters.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 754,
+      "show": "Untold Italy",
+      "lat": 40.84994,
+      "lon": 14.25218,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Piazza del Plebiscito",
+      "type": "Landmark",
+      "note": "Grand royal square connecting Chiaia, the Bourbon Tunnel entrance, and the historic center.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 2556,
+      "show": "Untold Italy",
+      "lat": 40.83586,
+      "lon": 14.24857,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pizzeria Tre Santi",
+      "type": "Food",
+      "note": "Popular, Instagram-famous pizza spot located down the street from the Jago Museum in Rione Sanità.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 1842,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Spaccanapoli",
+      "type": "Landmark",
+      "note": "Historic street where the host sampled memorable fresh buffalo mozzarella bocconcini.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 852,
+      "show": "Untold Italy",
+      "lat": 40.84912,
+      "lon": 14.25744,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Spanish Quarter (Quartieri Spagnoli)",
+      "type": "Landmark",
+      "note": "Lively, chaotic historic neighborhood famous for street life and energy.",
+      "episodeId": "untold-33a7060c31",
+      "timestampSec": 727,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

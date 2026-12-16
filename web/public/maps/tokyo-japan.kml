@@ -3,5 +3,12 @@
   <Document>
     <name>PodAtlas Pins — Tokyo, Japan</name>
     <description>Home to bilingual improv comedy and vibrant live entertainment</description>
+    <Placemark>
+      <name>Takanawa Gateway Station</name>
+      <description>[Landmark] Notable Tokyo train station featured in a dedicated discussion. (Japan Station @ 07:16)</description>
+      <Point>
+        <coordinates>139.74066,35.6354,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>

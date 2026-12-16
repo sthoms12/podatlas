@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Lille, France</name>
+    <description>Lively French-Flemish university city and ideal base for World War I battlefields</description>
+    <Placemark>
+      <name>Aux Moules de Lille</name>
+      <description>[Food] Restaurant just off the Grand Place serving the best moules-frites the host has had, using large juicy mussels imported from the Netherlands. (Join Us in France @ 13:09)</description>
+      <Point>
+        <coordinates>3.06328,50.63603,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cafe Vedette</name>
+      <description>[Food] Lunch spot in Vieux Lille with a bright, tinted-glass-covered back patio and very good food. (Join Us in France @ 14:52)</description>
+      <Point>
+        <coordinates>3.0622,50.64148,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Maison Papillon</name>
+      <description>[Food] Boulangerie in Lille open early for pastries. (Join Us in France @ 15:53)</description>
+      <Point>
+        <coordinates>3.05885,50.63561,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Palais des Beaux-Arts de Lille</name>
+      <description>[Landmark] One of the largest art museums in France outside Paris, praised for its impressive curation. (Join Us in France @ 10:12)</description>
+      <Point>
+        <coordinates>3.06281,50.63046,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Vieille Bourse</name>
+      <description>[Landmark] Old stock exchange courtyard in Lille hosting a gorgeous outdoor book market. (Join Us in France @ 10:03)</description>
+      <Point>
+        <coordinates>3.06402,50.63705,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Vieux Lille</name>
+      <description>[Landmark] Charming historic city center filled with independent shops, cafes, vintage stores, and a Sunday morning market. (Join Us in France @ 09:18)</description>
+      <Point>
+        <coordinates>3.06034,50.64415,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Grand Place (Lille)</name>
+      <description>[Landmark] Main square in Lille featuring a massive bookstore and nearby dining. (Join Us in France @ 09:58)</description>
+      <Point>
+        <coordinates>3.17376,50.6918,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Cholula, Mexico Podcast Playlist</title>
+    <link>https://podatlas.app/city/cholula-mexico</link>
+    <atom:link href="https://podatlas.app/feeds/cholula-mexico.xml" rel="self" type="application/rss+xml" />
+    <description>Historic Mesoamerican city marked by the 1519 Spanish conquest</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic Mesoamerican city marked by the 1519 Spanish conquest</itunes:summary>
+    <item>
+      <title>Mexica: A History Podcast — Entering the Land of Mexico (Ep 6)</title>
+      <guid isPermaLink="false">podatlas:cholula-mexico:mexica-228ddd8b57</guid>
+      <link>https://podatlas.app/city/cholula-mexico</link>
+      <pubDate>Tue, 22 Feb 2022 00:00:00 +0000</pubDate>
+      <description>Mexica: A History Podcast: History fans learn about Hernan Cortes's violent stop in Cholula during the march toward Tenochtitlan, as well as Diego de Ordaz's ascent of the Popocatepetl volcano for the first Spanish glimpse of Lake Texcoco and the Mexica capital.
+
+Mentioned:
+• [10:20] Popocatepetl (place)
+• [10:20] Lake Texcoco (place)</description>
+      <itunes:author>Mexica: A History Podcast</itunes:author>
+      <itunes:duration>2188</itunes:duration>
+      <itunes:summary>History fans learn about Hernan Cortes's violent stop in Cholula during the march toward Tenochtitlan, as well as Diego de Ordaz's ascent of the Popocatepetl volcano for the first Spanish glimpse of Lake Texcoco and the Mexica capital.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1910364/episodes/10093246-entering-the-land-of-mexico-ep-6.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

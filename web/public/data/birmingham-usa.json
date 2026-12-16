@@ -1,0 +1,52 @@
+{
+  "id": "birmingham-usa",
+  "name": "Birmingham",
+  "country": "USA",
+  "lat": 33.5207,
+  "lon": -86.8025,
+  "primaryCategory": "Food",
+  "tagline": "Southern city uniting neighbors through kosher Jewish food traditions",
+  "episodes": [
+    {
+      "id": "gravy-7e8bfe622f",
+      "show": "Gravy",
+      "title": "Brisket, Kugel, and Community in Birmingham",
+      "category": "Food",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG2000631397.mp3",
+      "durationSec": 1282,
+      "publishedAt": "2026-09-16",
+      "summary": "This episode explores Birmingham's small Jewish community through the annual Jewish Food and Culture Fest at the Levite Jewish Community Center. Food and history fans learn how volunteers maintain strict kosher kitchens in a city with few kosher dining options while introducing classic dishes like kugel and hamantashen to non-Jewish neighbors.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Levite Jewish Community Center (The J)"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Levite Jewish Community Center (The J)",
+      "type": "Landmark",
+      "note": "Community center that hosts the annual kosher Jewish Food and Culture Fest in Birmingham.",
+      "episodeId": "gravy-7e8bfe622f",
+      "timestampSec": 0,
+      "show": "Gravy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

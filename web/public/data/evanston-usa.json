@@ -1,0 +1,25 @@
+{
+  "id": "evanston-usa",
+  "name": "Evanston",
+  "country": "USA",
+  "lat": 42.0411,
+  "lon": -87.6901,
+  "primaryCategory": "Culture",
+  "tagline": "Historic home of Frances Willard and the Woman's Christian Temperance Union",
+  "episodes": [
+    {
+      "id": "curiou-1dd8c7aad1",
+      "show": "Curious City (WBEZ)",
+      "title": "Evanstonian Frances Willard is still making waves more than a century after her death",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/b0728c8d-7207-445e-9530-dfd1798f4748/CC_Temperance_Podcast_FINAL.mp3",
+      "durationSec": 1416,
+      "publishedAt": "2026-12-16",
+      "summary": "Listeners learn about the contested modern legacy of Evanstonian Frances Willard, a once-famous champion of women's rights and the temperance movement. The episode visits Evanston to explore both Willard's history and the Woman's Christian Temperance Union she led.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": []
+}

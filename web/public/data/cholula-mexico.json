@@ -1,0 +1,77 @@
+{
+  "id": "cholula-mexico",
+  "name": "Cholula",
+  "country": "Mexico",
+  "lat": 19.0641,
+  "lon": -98.3035,
+  "primaryCategory": "History",
+  "tagline": "Historic Mesoamerican city marked by the 1519 Spanish conquest",
+  "episodes": [
+    {
+      "id": "mexica-228ddd8b57",
+      "show": "Mexica: A History Podcast",
+      "title": "Entering the Land of Mexico (Ep 6)",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1910364/episodes/10093246-entering-the-land-of-mexico-ep-6.mp3",
+      "durationSec": 2188,
+      "publishedAt": "2022-02-22",
+      "summary": "History fans learn about Hernan Cortes's violent stop in Cholula during the march toward Tenochtitlan, as well as Diego de Ordaz's ascent of the Popocatepetl volcano for the first Spanish glimpse of Lake Texcoco and the Mexica capital.",
+      "mentions": [
+        {
+          "sec": 620,
+          "type": "place",
+          "label": "Popocatepetl"
+        },
+        {
+          "sec": 620,
+          "type": "place",
+          "label": "Lake Texcoco"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Lake Texcoco",
+      "type": "Landmark",
+      "note": "The lake surrounding Tenochtitlan, first spotted by the expedition from Popocatepetl.",
+      "episodeId": "mexica-228ddd8b57",
+      "timestampSec": 620,
+      "show": "Mexica: A History Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Mexica: A History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Popocatepetl",
+      "type": "Landmark",
+      "note": "Volcano climbed by Diego de Ordaz to get the first glimpse of Tenochtitlan and Lake Texcoco.",
+      "episodeId": "mexica-228ddd8b57",
+      "timestampSec": 620,
+      "show": "Mexica: A History Podcast",
+      "lat": 18.96588,
+      "lon": -98.77362,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Mexica: A History Podcast"
+      ],
+      "isUnesco": true,
+      "unescoId": "702",
+      "unescoName": "Earliest 16th-Century Monasteries on the Slopes of Popocatepetl",
+      "source": "podcast"
+    }
+  ]
+}

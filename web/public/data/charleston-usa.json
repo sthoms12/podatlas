@@ -24,6 +24,65 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-so-62cf7c062b",
+      "show": "The Southern Fork",
+      "title": "Bintou N'Daw Follows Her Own Creative Compass at Bintü Atelier (Charleston, SC)",
+      "category": "Food",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/thesouthernfork/FINAL_bintu_puzzle.mp3?dest-id=624305",
+      "durationSec": 2148,
+      "publishedAt": "2026-02-15",
+      "summary": "Food travelers learn about Bintü Atelier in Charleston, SC, an African-inspired restaurant operated by James Beard Semifinalist Bintou N'Daw and her husband. The episode explores how N'Daw brings storytelling, cultural identity, and community connection into her cooking as she transitions from takeout to a full restaurant experience.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Bintü Atelier"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-so-9bd9b0612a",
+      "show": "The Southern Fork",
+      "title": "How Munkle Brewing Balances Tradition and Innovation with Local Ingredients (Charleston, SC)",
+      "category": "Food",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/thesouthernfork/FINAL_puzzle_palmer_munkle.mp3?dest-id=624305",
+      "durationSec": 1849,
+      "publishedAt": "2026-02-28",
+      "summary": "Listeners learn about Charleston's thriving Lowcountry craft brewery scene through the story of Munkle Brewing Co. Founder Palmer Quimby discusses how his Neck-area brewery pairs traditional craftsmanship with local ingredients and Southern hospitality.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Munkle Brewing Co."
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "The Neck"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-so-ae21d9c140",
+      "show": "The Southern Fork",
+      "title": "From the Culinary Institute of America to Cocktails: James Bolt's Gin Joint Journey (Charleston, SC)",
+      "category": "Food",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/thesouthernfork/FINAL_gin_joint_puzzle.mp3?dest-id=624305",
+      "durationSec": 1640,
+      "publishedAt": "2026-03-14",
+      "summary": "Listeners learn how Charleston's vibrant food scene inspires culinary-driven mixology, artisanal ice making, and mini cocktail trends at The Gin Joint.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "The Gin Joint"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -78,6 +137,46 @@
   ],
   "placesAndGear": [
     {
+      "name": "Bintü Atelier",
+      "type": "Food",
+      "note": "African-inspired restaurant in Charleston, SC owned and operated by Bintou N'Daw and her husband, known for layered flavors and storytelling as it transitions from takeout to a full restaurant experience.",
+      "episodeId": "the-so-62cf7c062b",
+      "timestampSec": 0,
+      "show": "The Southern Fork",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Southern Fork"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Munkle Brewing Co.",
+      "type": "Food",
+      "note": "Award-winning craft brewery in Charleston's Neck area known for blending traditional brewing, local ingredients, and hospitality.",
+      "episodeId": "the-so-9bd9b0612a",
+      "timestampSec": 0,
+      "show": "The Southern Fork",
+      "lat": 32.81802,
+      "lon": -79.95107,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Southern Fork"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Palmira Barbecue",
       "type": "Food",
       "note": "Charleston restaurant by pitmaster Hector Garate, recognized as Southern Living's Best New Barbecue Joint in the South and famous for its signature beef cheeks and Texas-style BBQ.",
@@ -87,6 +186,46 @@
       "lat": 32.8245,
       "lon": -80.03802,
       "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Southern Fork"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Gin Joint",
+      "type": "Food",
+      "note": "Charleston craft cocktail bar led by James Bolt, featuring culinary-driven mixology, specialty ice, and mini cocktails.",
+      "episodeId": "the-so-ae21d9c140",
+      "timestampSec": 0,
+      "show": "The Southern Fork",
+      "lat": 32.77945,
+      "lon": -79.92681,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Southern Fork"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Neck",
+      "type": "Landmark",
+      "note": "Charleston area home to Munkle Brewing Co.",
+      "episodeId": "the-so-9bd9b0612a",
+      "timestampSec": 0,
+      "show": "The Southern Fork",
+      "lat": 32.83069,
+      "lon": -79.82566,
+      "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [

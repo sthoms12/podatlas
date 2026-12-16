@@ -4,10 +4,31 @@
     <name>PodAtlas Pins — Charleston, USA</name>
     <description>Acclaimed Southern food city home to award-winning Texas-style barbecue</description>
     <Placemark>
+      <name>Munkle Brewing Co.</name>
+      <description>[Food] Award-winning craft brewery in Charleston's Neck area known for blending traditional brewing, local ingredients, and hospitality. (The Southern Fork @ 00:00)</description>
+      <Point>
+        <coordinates>-79.95107,32.81802,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Palmira Barbecue</name>
       <description>[Food] Charleston restaurant by pitmaster Hector Garate, recognized as Southern Living's Best New Barbecue Joint in the South and famous for its signature beef cheeks and Texas-style BBQ. (The Southern Fork @ 03:20)</description>
       <Point>
         <coordinates>-80.03802,32.8245,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Gin Joint</name>
+      <description>[Food] Charleston craft cocktail bar led by James Bolt, featuring culinary-driven mixology, specialty ice, and mini cocktails. (The Southern Fork @ 00:00)</description>
+      <Point>
+        <coordinates>-79.92681,32.77945,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Neck</name>
+      <description>[Landmark] Charleston area home to Munkle Brewing Co. (The Southern Fork @ 00:00)</description>
+      <Point>
+        <coordinates>-79.82566,32.83069,0</coordinates>
       </Point>
     </Placemark>
   </Document>

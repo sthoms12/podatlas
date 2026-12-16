@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Lille, France Podcast Playlist</title>
+    <link>https://podatlas.app/city/lille-france</link>
+    <atom:link href="https://podatlas.app/feeds/lille-france.xml" rel="self" type="application/rss+xml" />
+    <description>Lively French-Flemish university city and ideal base for World War I battlefields</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Lively French-Flemish university city and ideal base for World War I battlefields</itunes:summary>
+    <item>
+      <title>Join Us in France — Northeast France Itinerary: Lille, Metz, Nancy and Alsace, Episode 621</title>
+      <guid isPermaLink="false">podatlas:lille-france:join-u-0559fda28c</guid>
+      <link>https://podatlas.app/city/lille-france</link>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Join Us in France: Travelers learn how to use Lille as a lively cultural and culinary base for visiting World War I sites like Vimy Ridge and Ypres, why underrated Metz shines with its cathedral, Centre Pompidou, and Christmas markets, and how to time visits to Nancy and the Alsace wine region.
+
+Mentioned:
+• [09:18] Vieux Lille (place)
+• [09:58] Grand Place (Lille) (place)
+• [10:03] Vieille Bourse (place)
+• [10:12] Palais des Beaux-Arts de Lille (place)
+• [13:09] Aux Moules de Lille (place)
+• [14:52] Cafe Vedette (place)
+• [15:35] Artisan Gelato (place)
+• [15:41] Mamet (place)
+• [15:53] Maison Papillon (place)
+• [21:33] Menin Gate (Ypres) (place)
+• [22:34] Beaumont-Hamel (place)
+• [22:36] Vimy Ridge (place)
+• [25:38] Porte des Allemands (place)
+• [26:22] Metz Cathedral (place)
+• [26:54] Centre Pompidou-Metz (place)
+• [27:23] Martina Ristorante (place)
+• [28:44] Temple Neuf (place)
+• [28:53] Place Saint-Louis (place)
+• [30:18] Canada Venture (place)
+• [31:03] Les Arts &amp; Metiers (place)
+• [32:30] Place Stanislas (place)
+• [35:36] Villa Majorelle (place)</description>
+      <itunes:author>Join Us in France</itunes:author>
+      <itunes:duration>3550</itunes:duration>
+      <itunes:summary>Travelers learn how to use Lille as a lively cultural and culinary base for visiting World War I sites like Vimy Ridge and Ypres, why underrated Metz shines with its cathedral, Centre Pompidou, and Christmas markets, and how to time visits to Nancy and the Alsace wine region.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/621_Northwest_of_France_with_Jennifer_Hanniman.mp3?dest-id=177531" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

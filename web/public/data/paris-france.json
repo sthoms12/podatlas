@@ -481,6 +481,67 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-ea-22d190c825",
+      "show": "The Earful Tower: Paris",
+      "title": "The 14th arrondissement of Paris (with a local)",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/14th.mp3?dest-id=505794",
+      "durationSec": 2003,
+      "publishedAt": "2026-09-06",
+      "summary": "Local Canadian tour guide April Pett shares what she loves about living in Paris's 14th arrondissement, highlighting local stops for coffee and lunch.",
+      "mentions": [
+        {
+          "sec": 193,
+          "type": "place",
+          "label": "14th arrondissement"
+        },
+        {
+          "sec": 446,
+          "type": "place",
+          "label": "Sisters Cafe"
+        },
+        {
+          "sec": 481,
+          "type": "place",
+          "label": "Le Saut du Crapaud"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-ea-da4d43fa86",
+      "show": "The Earful Tower: Paris",
+      "title": "Hotel de Ville: Can I get inside the 'impenetrable' City Hall of Paris",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/Hotel_De_Ville.mp3?dest-id=505794",
+      "durationSec": 1509,
+      "publishedAt": "2026-09-14",
+      "summary": "The host teams up with intern Ashlyn Patton to see if they can gain access to the Hôtel de Ville, Paris's historic and seemingly impenetrable City Hall.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Hôtel de Ville"
+        },
+        {
+          "sec": 326,
+          "type": "place",
+          "label": "Marais"
+        },
+        {
+          "sec": 326,
+          "type": "place",
+          "label": "Montmartre"
+        },
+        {
+          "sec": 326,
+          "type": "place",
+          "label": "Latin Quarter"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -603,6 +664,27 @@
   ],
   "placesAndGear": [
     {
+      "name": "Montmartre",
+      "type": "Landmark",
+      "note": "Parisian neighborhood featured on The Earful Tower's walking tours.",
+      "episodeId": "the-ea-0c39060f1e",
+      "timestampSec": 1155,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.88546,
+      "lon": 2.33915,
+      "endorsement": "strong_rec",
+      "mentionCount": 3,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "The French Culture Podcast (by Paris Unlocked)",
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Belleville",
       "type": "Landmark",
       "note": "Diverse, lively neighborhood home to Paris's second Chinatown alongside North African, Middle Eastern, Jewish, and Armenian communities and a twice-weekly street market.",
@@ -624,27 +706,6 @@
       "source": "podcast"
     },
     {
-      "name": "Montmartre",
-      "type": "Landmark",
-      "note": "Parisian neighborhood featured on The Earful Tower's walking tours.",
-      "episodeId": "the-ea-0c39060f1e",
-      "timestampSec": 1155,
-      "show": "The Earful Tower: Paris",
-      "lat": 48.88546,
-      "lon": 2.33915,
-      "endorsement": "strong_rec",
-      "mentionCount": 2,
-      "uniqueShowCount": 2,
-      "mentionedByShows": [
-        "The French Culture Podcast (by Paris Unlocked)",
-        "The Earful Tower: Paris"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Père Lachaise Cemetery",
       "type": "Landmark",
       "note": "Famous hilltop cemetery accessible near Gambetta metro, offering panoramic westward views toward the Eiffel Tower.",
@@ -659,6 +720,26 @@
       "mentionedByShows": [
         "The French Culture Podcast (by Paris Unlocked)",
         "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Latin Quarter",
+      "type": "Landmark",
+      "note": "Parisian neighborhood featured on The Earful Tower's walking tours.",
+      "episodeId": "the-ea-0c39060f1e",
+      "timestampSec": 1155,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.8486,
+      "lon": 2.34252,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -694,6 +775,26 @@
       "show": "The Earful Tower: Paris",
       "lat": 48.82901,
       "lon": 2.36361,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "14th arrondissement",
+      "type": "Landmark",
+      "note": "Parisian district explored in the episode with local guide April Pett",
+      "episodeId": "the-ea-22d190c825",
+      "timestampSec": 193,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.83285,
+      "lon": 2.32672,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -799,26 +900,6 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Join Us in France"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
-      "name": "Latin Quarter",
-      "type": "Landmark",
-      "note": "Parisian neighborhood featured on The Earful Tower's walking tours.",
-      "episodeId": "the-ea-0c39060f1e",
-      "timestampSec": 1155,
-      "show": "The Earful Tower: Paris",
-      "lat": 48.8486,
-      "lon": 2.34252,
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "The Earful Tower: Paris"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -1386,6 +1467,26 @@
       "source": "podcast"
     },
     {
+      "name": "Hôtel de Ville",
+      "type": "Landmark",
+      "note": "Paris City Hall, featured as the central building the host attempts to get inside.",
+      "episodeId": "the-ea-da4d43fa86",
+      "timestampSec": 0,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.85643,
+      "lon": 2.35253,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Hôtel-Dieu hospital",
       "type": "Landmark",
       "note": "Site where a 2,000-year-old stone and wood Gallic fortification built by the Parisii tribe was recently unearthed during construction.",
@@ -1466,6 +1567,26 @@
       "source": "podcast"
     },
     {
+      "name": "Le Saut du Crapaud",
+      "type": "Food",
+      "note": "Visited for lunch during the episode",
+      "episodeId": "the-ea-22d190c825",
+      "timestampSec": 481,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Magic Carpet 2",
       "type": "Landmark",
       "note": "Local spot on rue Emilio Castelar mentioned in the episode.",
@@ -1474,6 +1595,26 @@
       "show": "The Earful Tower: Paris",
       "lat": null,
       "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Marais",
+      "type": "Landmark",
+      "note": "Paris neighborhood featured on The Earful Tower walking tours.",
+      "episodeId": "the-ea-da4d43fa86",
+      "timestampSec": 326,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.86038,
+      "lon": 2.36074,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1659,6 +1800,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sisters Cafe",
+      "type": "Food",
+      "note": "Visited for coffee during the episode",
+      "episodeId": "the-ea-22d190c825",
+      "timestampSec": 446,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.83394,
+      "lon": 2.32912,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
       ],
       "isUnesco": false,
       "unescoId": null,

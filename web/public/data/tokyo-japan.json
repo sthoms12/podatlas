@@ -18,6 +18,49 @@
       "summary": "Listeners learn about Tokyo's longest-running English and Japanese bilingual improv comedy group, the Pirates of Tokyo Bay, including their 16-year history, audience dynamics, and how to attend a live show.",
       "mentions": [],
       "source": "podcast"
+    },
+    {
+      "id": "japan--3fbfea8f35",
+      "show": "Japan Station",
+      "title": "Overlooked Train Gems in Tokyo & Beyond",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/japanstation/JS_236_-_overlooked_train_stuff_in_tokyo_and_beyond_GR_final.mp3?dest-id=837902",
+      "durationSec": 2972,
+      "publishedAt": "2026-10-14",
+      "summary": "This episode explores overlooked trains, stations, and rail history in Tokyo and across Japan, including Okutama via the Tokyo Adventure Line, Takanawa Gateway and the historic Takanawa Embankment, the Oigawa Railway, and the Hi no Tori express between Nagoya and Osaka.",
+      "mentions": [
+        {
+          "sec": 258,
+          "type": "place",
+          "label": "Oigawa Railway"
+        },
+        {
+          "sec": 372,
+          "type": "place",
+          "label": "Okutama (Tokyo Adventure Line)"
+        },
+        {
+          "sec": 436,
+          "type": "place",
+          "label": "Takanawa Gateway Station"
+        },
+        {
+          "sec": 463,
+          "type": "place",
+          "label": "Takanawa Embankment"
+        },
+        {
+          "sec": 566,
+          "type": "place",
+          "label": "Hi no Tori Train"
+        },
+        {
+          "sec": 1336,
+          "type": "gear",
+          "label": "Mobal Voice & Data Plan"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -102,5 +145,126 @@
       "source": "wikidata"
     }
   ],
-  "placesAndGear": []
+  "placesAndGear": [
+    {
+      "name": "Mobal Voice & Data Plan",
+      "type": "Gear",
+      "note": "Recommended for travelers who want a Japanese phone number while in Japan.",
+      "episodeId": "japan--3fbfea8f35",
+      "timestampSec": 1336,
+      "show": "Japan Station",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hi no Tori Train",
+      "type": "Landmark",
+      "note": "Express train connecting Nagoya and Osaka.",
+      "episodeId": "japan--3fbfea8f35",
+      "timestampSec": 566,
+      "show": "Japan Station",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Oigawa Railway",
+      "type": "Landmark",
+      "note": "Rural railway in Japan discussed along with its recent price increase and the broader trend of rural railways closing down.",
+      "episodeId": "japan--3fbfea8f35",
+      "timestampSec": 258,
+      "show": "Japan Station",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Okutama (Tokyo Adventure Line)",
+      "type": "Landmark",
+      "note": "Outdoor destination area in western Tokyo reached via the Tokyo Adventure Line.",
+      "episodeId": "japan--3fbfea8f35",
+      "timestampSec": 372,
+      "show": "Japan Station",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Takanawa Embankment",
+      "type": "Landmark",
+      "note": "Historic Tokyo railway embankment discussed for its historical significance.",
+      "episodeId": "japan--3fbfea8f35",
+      "timestampSec": 463,
+      "show": "Japan Station",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Takanawa Gateway Station",
+      "type": "Landmark",
+      "note": "Notable Tokyo train station featured in a dedicated discussion.",
+      "episodeId": "japan--3fbfea8f35",
+      "timestampSec": 436,
+      "show": "Japan Station",
+      "lat": 35.6354,
+      "lon": 139.74066,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
 }

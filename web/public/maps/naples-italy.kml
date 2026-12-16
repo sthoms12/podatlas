@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Naples, Italy</name>
+    <description>Vibrant southern metropolis of millennia-old ruins, art-filled metro stations, and world-class street food</description>
+    <Placemark>
+      <name>Calata San Francesco</name>
+      <description>[Landmark] Scenic historic stairway winding from Vomero down to the seaside in Chiaia with dramatic Mediterranean views. (Untold Italy @ 40:34)</description>
+      <Point>
+        <coordinates>14.22444,40.84111,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Castel Nuovo</name>
+      <description>[Landmark] Medieval castle built in 1279 featuring a grand throne room (Hall of the Barons) tied to King Ferrante's ruthless history and underground archaeological ruins. (Untold Italy @ 42:59)</description>
+      <Point>
+        <coordinates>14.25373,40.83832,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Castel Sant'Elmo</name>
+      <description>[Landmark] Hilltop castle in Vomero ideal for enjoying a coffee or spritz with sweeping views over Naples. (Untold Italy @ 38:26)</description>
+      <Point>
+        <coordinates>14.23925,40.84371,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Certosa di San Martino</name>
+      <description>[Landmark] Historic hilltop convent in Vomero housing notable art and a museum. (Untold Italy @ 38:17)</description>
+      <Point>
+        <coordinates>14.24106,40.84316,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chiaia</name>
+      <description>[Landmark] Upscale coastal neighborhood ('Beverly Hills of Naples') known for designer shopping, waterfront eateries, and kiosks selling hot taralli. (Untold Italy @ 40:50)</description>
+      <Point>
+        <coordinates>14.22827,40.83527,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jago Museum</name>
+      <description>[Landmark] Contemporary marble sculpture museum by artist Jago housed inside a restored deconsecrated church in Rione Sanità. (Untold Italy @ 26:44)</description>
+      <Point>
+        <coordinates>14.25604,40.85641,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pasticceria Poppella</name>
+      <description>[Food] Historic Neapolitan pastry shop in Rione Sanità famous for inventing the fiocchi di neve ('snowflake') pastries. (Untold Italy @ 31:12)</description>
+      <Point>
+        <coordinates>14.24905,40.83906,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pompeii</name>
+      <description>[Landmark] [UNESCO World Heritage] Famed ancient Roman ruins near Naples, frequently visited as an excursion. (Untold Italy @ 56:40)</description>
+      <Point>
+        <coordinates>14.48611,40.75111,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rione Sanità</name>
+      <description>[Landmark] Revitalized historic neighborhood whose catacombs and cultural sites are run by the local youth cooperative La Paranza. (Untold Italy @ 17:48)</description>
+      <Point>
+        <coordinates>14.25196,40.85764,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Villa Floridiana</name>
+      <description>[Landmark] Former villa turned public park and gardens in Vomero overlooking Capri, the Sorrento Peninsula, and Mount Vesuvius. (Untold Italy @ 38:58)</description>
+      <Point>
+        <coordinates>14.23024,40.83948,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Vomero</name>
+      <description>[Landmark] Upscale hilltop neighborhood with wide tree-lined boulevards, outdoor cafes, shopping, and panoramic bay views. (Untold Italy @ 37:23)</description>
+      <Point>
+        <coordinates>14.21609,40.84622,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Castel dell'Ovo</name>
+      <description>[Landmark] Iconic seaside castle along the waterfront walk. (Untold Italy @ 42:54)</description>
+      <Point>
+        <coordinates>14.24803,40.82774,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Herculaneum</name>
+      <description>[Landmark] [UNESCO World Heritage] Well-preserved ancient Roman archaeological site near Naples. (Untold Italy @ 56:56)</description>
+      <Point>
+        <coordinates>14.34698,40.80604,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pedamentina</name>
+      <description>[Landmark] Historic pedestrian staircase descending from Castel Sant'Elmo down into the Spanish Quarter. (Untold Italy @ 38:35)</description>
+      <Point>
+        <coordinates>14.24232,40.84487,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Piazza Bellini</name>
+      <description>[Landmark] Square where visitors can see ancient Greek ruins alongside Roman, Baroque, Renaissance, and modern layers within 100 meters. (Untold Italy @ 12:34)</description>
+      <Point>
+        <coordinates>14.25218,40.84994,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Piazza del Plebiscito</name>
+      <description>[Landmark] Grand royal square connecting Chiaia, the Bourbon Tunnel entrance, and the historic center. (Untold Italy @ 42:36)</description>
+      <Point>
+        <coordinates>14.24857,40.83586,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Spaccanapoli</name>
+      <description>[Landmark] Historic street where the host sampled memorable fresh buffalo mozzarella bocconcini. (Untold Italy @ 14:12)</description>
+      <Point>
+        <coordinates>14.25744,40.84912,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

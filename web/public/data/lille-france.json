@@ -1,0 +1,610 @@
+{
+  "id": "lille-france",
+  "name": "Lille",
+  "country": "France",
+  "lat": 50.6339,
+  "lon": 3.0551,
+  "primaryCategory": "Travel",
+  "tagline": "Lively French-Flemish university city and ideal base for World War I battlefields",
+  "episodes": [
+    {
+      "id": "join-u-0559fda28c",
+      "show": "Join Us in France",
+      "title": "Northeast France Itinerary: Lille, Metz, Nancy and Alsace, Episode 621",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/621_Northwest_of_France_with_Jennifer_Hanniman.mp3?dest-id=177531",
+      "durationSec": 3550,
+      "publishedAt": "2026-10-25",
+      "summary": "Travelers learn how to use Lille as a lively cultural and culinary base for visiting World War I sites like Vimy Ridge and Ypres, why underrated Metz shines with its cathedral, Centre Pompidou, and Christmas markets, and how to time visits to Nancy and the Alsace wine region.",
+      "mentions": [
+        {
+          "sec": 558,
+          "type": "place",
+          "label": "Vieux Lille"
+        },
+        {
+          "sec": 598,
+          "type": "place",
+          "label": "Grand Place (Lille)"
+        },
+        {
+          "sec": 603,
+          "type": "place",
+          "label": "Vieille Bourse"
+        },
+        {
+          "sec": 612,
+          "type": "place",
+          "label": "Palais des Beaux-Arts de Lille"
+        },
+        {
+          "sec": 789,
+          "type": "place",
+          "label": "Aux Moules de Lille"
+        },
+        {
+          "sec": 892,
+          "type": "place",
+          "label": "Cafe Vedette"
+        },
+        {
+          "sec": 935,
+          "type": "place",
+          "label": "Artisan Gelato"
+        },
+        {
+          "sec": 941,
+          "type": "place",
+          "label": "Mamet"
+        },
+        {
+          "sec": 953,
+          "type": "place",
+          "label": "Maison Papillon"
+        },
+        {
+          "sec": 1293,
+          "type": "place",
+          "label": "Menin Gate (Ypres)"
+        },
+        {
+          "sec": 1354,
+          "type": "place",
+          "label": "Beaumont-Hamel"
+        },
+        {
+          "sec": 1356,
+          "type": "place",
+          "label": "Vimy Ridge"
+        },
+        {
+          "sec": 1538,
+          "type": "place",
+          "label": "Porte des Allemands"
+        },
+        {
+          "sec": 1582,
+          "type": "place",
+          "label": "Metz Cathedral"
+        },
+        {
+          "sec": 1614,
+          "type": "place",
+          "label": "Centre Pompidou-Metz"
+        },
+        {
+          "sec": 1643,
+          "type": "place",
+          "label": "Martina Ristorante"
+        },
+        {
+          "sec": 1724,
+          "type": "place",
+          "label": "Temple Neuf"
+        },
+        {
+          "sec": 1733,
+          "type": "place",
+          "label": "Place Saint-Louis"
+        },
+        {
+          "sec": 1818,
+          "type": "place",
+          "label": "Canada Venture"
+        },
+        {
+          "sec": 1863,
+          "type": "place",
+          "label": "Les Arts & Metiers"
+        },
+        {
+          "sec": 1950,
+          "type": "place",
+          "label": "Place Stanislas"
+        },
+        {
+          "sec": 2136,
+          "type": "place",
+          "label": "Villa Majorelle"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Blue Is the Warmest Color",
+      "author": "Jul' Maroh",
+      "isbn": null,
+      "openLibraryKey": "/books/OL25441205M",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lille (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3228373",
+      "source": "wikidata"
+    },
+    {
+      "title": "Les folies d’un conscrit",
+      "author": "Jacques Salbigoton Quesné",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lille (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q123255441",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Aux Moules de Lille",
+      "type": "Food",
+      "note": "Restaurant just off the Grand Place serving the best moules-frites the host has had, using large juicy mussels imported from the Netherlands.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 789,
+      "show": "Join Us in France",
+      "lat": 50.63603,
+      "lon": 3.06328,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Beaumont-Hamel",
+      "type": "Landmark",
+      "note": "Essential World War I memorial site about an hour from Lille, recommended with student guides.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1354,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cafe Vedette",
+      "type": "Food",
+      "note": "Lunch spot in Vieux Lille with a bright, tinted-glass-covered back patio and very good food.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 892,
+      "show": "Join Us in France",
+      "lat": 50.64148,
+      "lon": 3.0622,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Centre Pompidou-Metz",
+      "type": "Landmark",
+      "note": "Modern art museum in Metz praised for its striking architecture and exhibition design, even for non-fans of modern art.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1614,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Les Arts & Metiers",
+      "type": "Food",
+      "note": "Recommended lunch spot near the Metz train station with a lovely tree-lined patio that is open on Sundays.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1863,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Maison Papillon",
+      "type": "Food",
+      "note": "Boulangerie in Lille open early for pastries.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 953,
+      "show": "Join Us in France",
+      "lat": 50.63561,
+      "lon": 3.05885,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Martina Ristorante",
+      "type": "Food",
+      "note": "Busy Italian restaurant in Metz offering standout dishes; reservations required in advance.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1643,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Menin Gate (Ypres)",
+      "type": "Landmark",
+      "note": "Belgian memorial an easy drive from Lille where the Last Post ceremony honors Commonwealth soldiers every evening at 8:00 PM.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1293,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Metz Cathedral",
+      "type": "Landmark",
+      "note": "Magnificent Gothic cathedral famous for its phenomenal stained glass and nighttime illumination.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1582,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Palais des Beaux-Arts de Lille",
+      "type": "Landmark",
+      "note": "One of the largest art museums in France outside Paris, praised for its impressive curation.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 612,
+      "show": "Join Us in France",
+      "lat": 50.63046,
+      "lon": 3.06281,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Place Saint-Louis",
+      "type": "Landmark",
+      "note": "Lively square in Metz lined with overflowing patios and occasional outdoor salsa dancing.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1733,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Place Stanislas",
+      "type": "Landmark",
+      "note": "Beautiful main town square in Nancy where New Year's Eve fireworks take place.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1950,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Porte des Allemands",
+      "type": "Landmark",
+      "note": "Gorgeous castle-like fortified gate in Metz, great to visit on Sundays when shops are closed.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1538,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Temple Neuf",
+      "type": "Landmark",
+      "note": "Scenic landmark in Metz noted as especially beautiful illuminated at night.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1724,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Vieille Bourse",
+      "type": "Landmark",
+      "note": "Old stock exchange courtyard in Lille hosting a gorgeous outdoor book market.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 603,
+      "show": "Join Us in France",
+      "lat": 50.63705,
+      "lon": 3.06402,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Vieux Lille",
+      "type": "Landmark",
+      "note": "Charming historic city center filled with independent shops, cafes, vintage stores, and a Sunday morning market.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 558,
+      "show": "Join Us in France",
+      "lat": 50.64415,
+      "lon": 3.06034,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Vimy Ridge",
+      "type": "Landmark",
+      "note": "Spectacular Canadian World War I memorial site 30 minutes from Lille with highly praised student tour guides.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1356,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Artisan Gelato",
+      "type": "Food",
+      "note": "Gelato shop recommended in Lille.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 935,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Canada Venture",
+      "type": "Food",
+      "note": "Quebec cabin-themed restaurant in Metz serving poutine and Canadian treats in a fun atmosphere.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 1818,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Grand Place (Lille)",
+      "type": "Landmark",
+      "note": "Main square in Lille featuring a massive bookstore and nearby dining.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 598,
+      "show": "Join Us in France",
+      "lat": 50.6918,
+      "lon": 3.17376,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mamet",
+      "type": "Food",
+      "note": "Northern French cafe chain with six locations, recommended for Sunday brunch in Lille.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 941,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Villa Majorelle",
+      "type": "Landmark",
+      "note": "Notable Art Nouveau landmark associated with L'Ecole de Nancy.",
+      "episodeId": "join-u-0559fda28c",
+      "timestampSec": 2136,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

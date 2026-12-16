@@ -21,9 +21,9 @@
           "Food",
           "Travel"
         ],
-        "episodeCount": 12,
+        "episodeCount": 14,
         "bookCount": 5,
-        "placeCount": 54
+        "placeCount": 62
       }
     },
     {
@@ -45,9 +45,9 @@
           "Food",
           "Culture"
         ],
-        "episodeCount": 12,
+        "episodeCount": 14,
         "bookCount": 7,
-        "placeCount": 59
+        "placeCount": 64
       }
     },
     {
@@ -67,9 +67,9 @@
         "categories": [
           "History"
         ],
-        "episodeCount": 7,
+        "episodeCount": 8,
         "bookCount": 5,
-        "placeCount": 6
+        "placeCount": 7
       }
     },
     {
@@ -99,6 +99,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -79.9327,
+          32.7763
+        ]
+      },
+      "properties": {
+        "id": "charleston-usa",
+        "name": "Charleston",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 4,
+        "bookCount": 3,
+        "placeCount": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -6.2489,
           53.3331
         ]
@@ -114,29 +136,6 @@
         "episodeCount": 4,
         "bookCount": 11,
         "placeCount": 43
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.4964,
-          41.9028
-        ]
-      },
-      "properties": {
-        "id": "rome-italy",
-        "name": "Rome",
-        "country": "Italy",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Food"
-        ],
-        "episodeCount": 4,
-        "bookCount": 8,
-        "placeCount": 8
       }
     },
     {
@@ -183,6 +182,29 @@
         "episodeCount": 3,
         "bookCount": 4,
         "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      },
+      "properties": {
+        "id": "rome-italy",
+        "name": "Rome",
+        "country": "Italy",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Food"
+        ],
+        "episodeCount": 3,
+        "bookCount": 6,
+        "placeCount": 7
       }
     },
     {
@@ -303,6 +325,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.3811,
+          43.297
+        ]
+      },
+      "properties": {
+        "id": "marseille-france",
+        "name": "Marseille",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 2,
+        "bookCount": 6,
+        "placeCount": 31
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           144.9633,
           -37.814
         ]
@@ -341,6 +385,28 @@
         "episodeCount": 2,
         "bookCount": 7,
         "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6917,
+          35.6895
+        ]
+      },
+      "properties": {
+        "id": "tokyo-japan",
+        "name": "Tokyo",
+        "country": "Japan",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 2,
+        "bookCount": 5,
+        "placeCount": 6
       }
     },
     {
@@ -480,6 +546,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -86.8025,
+          33.5207
+        ]
+      },
+      "properties": {
+        "id": "birmingham-usa",
+        "name": "Birmingham",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -74.0817,
           4.6097
         ]
@@ -612,21 +700,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.9327,
-          32.7763
+          -98.3035,
+          19.0641
         ]
       },
       "properties": {
-        "id": "charleston-usa",
-        "name": "Charleston",
-        "country": "USA",
-        "primaryCategory": "Food",
+        "id": "cholula-mexico",
+        "name": "Cholula",
+        "country": "Mexico",
+        "primaryCategory": "History",
         "categories": [
-          "Food"
+          "History"
         ],
         "episodeCount": 1,
-        "bookCount": 3,
-        "placeCount": 1
+        "bookCount": 0,
+        "placeCount": 2
       }
     },
     {
@@ -737,6 +825,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6901,
+          42.0411
+        ]
+      },
+      "properties": {
+        "id": "evanston-usa",
+        "name": "Evanston",
+        "country": "USA",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 0
       }
     },
     {
@@ -986,6 +1096,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.0551,
+          50.6339
+        ]
+      },
+      "properties": {
+        "id": "lille-france",
+        "name": "Lille",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 2,
+        "placeCount": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.5051,
           46.0511
         ]
@@ -1096,28 +1228,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5.3811,
-          43.297
-        ]
-      },
-      "properties": {
-        "id": "marseille-france",
-        "name": "Marseille",
-        "country": "France",
-        "primaryCategory": "Travel",
-        "categories": [
-          "Travel"
-        ],
-        "episodeCount": 1,
-        "bookCount": 5,
-        "placeCount": 5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -90.049,
           35.1495
         ]
@@ -1162,6 +1272,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.1895,
+          45.4643
+        ]
+      },
+      "properties": {
+        "id": "milan-italy",
+        "name": "Milan",
+        "country": "Italy",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -87.9065,
           43.0389
         ]
@@ -1199,6 +1331,28 @@
         "episodeCount": 1,
         "bookCount": 5,
         "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2681,
+          40.8522
+        ]
+      },
+      "properties": {
+        "id": "naples-italy",
+        "name": "Naples",
+        "country": "Italy",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 28
       }
     },
     {
@@ -1470,28 +1624,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.6917,
-          35.6895
-        ]
-      },
-      "properties": {
-        "id": "tokyo-japan",
-        "name": "Tokyo",
-        "country": "Japan",
-        "primaryCategory": "Travel",
-        "categories": [
-          "Travel"
-        ],
-        "episodeCount": 1,
-        "bookCount": 5,
-        "placeCount": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -79.3839,
           43.6533
         ]
@@ -1573,6 +1705,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3829,
+          49.1596
+        ]
+      },
+      "properties": {
+        "id": "verdun-france",
+        "name": "Verdun",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 4,
+        "placeCount": 20
       }
     },
     {

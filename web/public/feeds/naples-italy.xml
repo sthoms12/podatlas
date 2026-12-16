@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Naples, Italy Podcast Playlist</title>
+    <link>https://podatlas.app/city/naples-italy</link>
+    <atom:link href="https://podatlas.app/feeds/naples-italy.xml" rel="self" type="application/rss+xml" />
+    <description>Vibrant southern metropolis of millennia-old ruins, art-filled metro stations, and world-class street food</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Vibrant southern metropolis of millennia-old ruins, art-filled metro stations, and world-class street food</itunes:summary>
+    <item>
+      <title>Untold Italy — 344. Naples - Where Pizza Is Just the Beginning [from the Vault]</title>
+      <guid isPermaLink="false">podatlas:naples-italy:untold-33a7060c31</guid>
+      <link>https://podatlas.app/city/naples-italy</link>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Untold Italy: Travelers learn how Naples blends 3,000 years of Greek, Roman, and Renaissance history with revitalized neighborhoods like Rione Sanità, art-filled metro stations, and coastal ruins like submerged Baia. Beyond its UNESCO-recognized pizza, the episode highlights Naples' passionate local culture, sweet pastries, street food, and scenic hillside-to-seafront walks.
+
+Mentioned:
+• [16:36] National Archaeological Museum of Naples (MANN) (place)
+• [12:07] Spanish Quarter (Quartieri Spagnoli) (place)
+• [12:34] Piazza Bellini (place)
+• [14:12] Spaccanapoli (place)
+• [17:48] Rione Sanità (place)
+• [22:49] Hypogeum Cristallini (place)
+• [26:44] Jago Museum (place)
+• [30:42] Pizzeria Tre Santi (place)
+• [30:53] Isabella De Cham Pizza Fritta (place)
+• [31:12] Pasticceria Poppella (place)
+• [33:07] Toledo Metro Station (place)
+• [33:15] Università Metro Station (place)
+• [34:15] Municipio Metro Station (place)
+• [34:46] Materdei Metro Station (place)
+• [37:23] Vomero (place)
+• [38:17] Certosa di San Martino (place)
+• [38:26] Castel Sant'Elmo (place)
+• [38:35] Pedamentina (place)
+• [38:58] Villa Floridiana (place)
+• [40:34] Calata San Francesco (place)
+• [40:50] Chiaia (place)
+• [42:36] Piazza del Plebiscito (place)
+• [42:54] Castel dell'Ovo (place)
+• [42:59] Castel Nuovo (place)
+• [47:52] Complesso Monumentale di Sant'Anna dei Lombardi (place)
+• [56:40] Pompeii (place)
+• [56:56] Herculaneum (place)
+• [57:12] Baia (Submerged Archaeological Park) (place)</description>
+      <itunes:author>Untold Italy</itunes:author>
+      <itunes:duration>4339</itunes:duration>
+      <itunes:summary>Travelers learn how Naples blends 3,000 years of Greek, Roman, and Renaissance history with revitalized neighborhoods like Rione Sanità, art-filled metro stations, and coastal ruins like submerged Baia. Beyond its UNESCO-recognized pizza, the episode highlights Naples' passionate local culture, sweet pastries, street food, and scenic hillside-to-seafront walks.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/api.spreaker.com/download/episode/75297164/ep344_untold_italy_unforgettable_naples_and_her_many_treasures_255_rerun_master.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
