@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Lecce, Italy Podcast Playlist</title>
+    <link>https://podatlas.app/city/lecce-italy</link>
+    <atom:link href="https://podatlas.app/feeds/lecce-italy.xml" rel="self" type="application/rss+xml" />
+    <description>The Baroque 'Florence of the South' with hidden Roman ruins and vibrant Pugliese food</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>The Baroque 'Florence of the South' with hidden Roman ruins and vibrant Pugliese food</itunes:summary>
+    <item>
+      <title>Untold Italy — 350. Lecce - the Hidden Heart of Puglia [From the Vault]</title>
+      <guid isPermaLink="false">podatlas:lecce-italy:untold-784576a026</guid>
+      <link>https://podatlas.app/city/lecce-italy</link>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Untold Italy: Host Katie Clark and local guide Paolo explore Lecce's exuberant Baroque architecture, hidden courtyards, and layered history spanning Roman ruins and Ottoman defense. Listeners also learn about Lecce's post-1990s renaissance, traditional papier-mâché craft, and signature local specialties like pasticciotto, rustico, ciceri e tria, and caffè leccese.
+
+Mentioned:
+• [37:15] Caffè Leccese (place)
+• [35:50] Rustico (place)
+• [10:02] Lecce Old Town &amp; City Gates (place)
+• [13:41] Lecce Cathedral &amp; Bell Tower (place)
+• [14:35] Church of Otranto (place)
+• [17:12] Roman Amphitheater (place)
+• [17:14] Roman Theater (place)
+• [19:32] Fargiano Museum (Museo Faggiano) (place)
+• [33:26] Ciceri e Tria (place)
+• [33:57] Pezzetti (place)
+• [34:40] Orecchiette &amp; Maritati (place)
+• [36:58] Pasticciotto (place)
+• [42:18] Chapel of St. Paul (Galatina) (place)</description>
+      <itunes:author>Untold Italy</itunes:author>
+      <itunes:duration>3123</itunes:duration>
+      <itunes:summary>Host Katie Clark and local guide Paolo explore Lecce's exuberant Baroque architecture, hidden courtyards, and layered history spanning Roman ruins and Ottoman defense. Listeners also learn about Lecce's post-1990s renaissance, traditional papier-mâché craft, and signature local specialties like pasticciotto, rustico, ciceri e tria, and caffè leccese.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/api.spreaker.com/download/episode/76176716/ep349_untold_italy_lecce_hidden_heart_of_puglia_rerun_194_master.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

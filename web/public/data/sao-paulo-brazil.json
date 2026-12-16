@@ -1,0 +1,25 @@
+{
+  "id": "sao-paulo-brazil",
+  "name": "São Paulo",
+  "country": "Brazil",
+  "lat": -23.5475,
+  "lon": -46.6361,
+  "primaryCategory": "History",
+  "tagline": "From precarious Jesuit mission to Bandeirante launchpad",
+  "episodes": [
+    {
+      "id": "latin--62a8c51565",
+      "show": "The Latin American History Podcast",
+      "title": "The Bandeirantes - Part 2",
+      "category": "History",
+      "audioUrl": "https://audio4.redcircle.com/episodes/b9205b3e-dc8f-4efc-bcb1-7caf7013f764/stream.mp3",
+      "durationSec": 1377,
+      "publishedAt": "2026-08-23",
+      "summary": "This episode explores how the Bandeirantes emerged from early São Paulo, tracing the city's origins as an isolated Jesuit mission settlement founded from coastal São Vicente. History fans learn how São Paulo's rugged inland geography, scarce currency, Tupi-speaking mixed-race society, and defensive militias shaped a self-reliant culture that launched expeditions into Brazil's interior.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": []
+}

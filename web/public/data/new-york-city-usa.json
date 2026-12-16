@@ -327,6 +327,120 @@
       "summary": "Listeners learn about the rise of New York City's prosperous Black professional class in the 19th century and Gilded Age, along with the real-life ancestral history that inspired characters in HBO's The Gilded Age.",
       "mentions": [],
       "source": "podcast"
+    },
+    {
+      "id": "the-bo-9dfe179307",
+      "show": "The Bowery Boys",
+      "title": "New York's Most Haunted Historic Places (Best of)",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/789bfe82-39d6-479d-893b-aac6dc927d7e/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=789bfe82-39d6-479d-893b-aac6dc927d7e&feed=mkeh0Frc",
+      "durationSec": 3854,
+      "publishedAt": "2026-10-02",
+      "summary": "This compilation episode shares New York City's historical tales through its urban legends and ghost stories. Listeners learn about eerie lore tied to iconic landmarks, hotels, bars, and restaurants that can still be visited today.",
+      "mentions": [
+        {
+          "sec": 2134,
+          "type": "place",
+          "label": "Ear Inn"
+        },
+        {
+          "sec": 2134,
+          "type": "place",
+          "label": "Chelsea Hotel"
+        },
+        {
+          "sec": 2134,
+          "type": "place",
+          "label": "One If by Land, Two If By Sea"
+        },
+        {
+          "sec": 2134,
+          "type": "place",
+          "label": "Statue of Liberty"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-bo-abf96b6d63",
+      "show": "The Bowery Boys",
+      "title": "Ghost Stories of Old New York (Live At Joe's Pub 2025)",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/b79555e3-85c4-477a-9c62-e1239ba71312/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=b79555e3-85c4-477a-9c62-e1239ba71312&feed=mkeh0Frc",
+      "durationSec": 4070,
+      "publishedAt": "2026-10-16",
+      "summary": "In this live Halloween cabaret show, hosts Greg and Tom share five historical New York City ghost stories spanning neighborhoods from Hell's Kitchen and the Upper West Side to Two Bridges and Flushing.",
+      "mentions": [
+        {
+          "sec": 1100,
+          "type": "place",
+          "label": "Hell's Kitchen"
+        },
+        {
+          "sec": 1598,
+          "type": "place",
+          "label": "Upper West Side"
+        },
+        {
+          "sec": 2056,
+          "type": "place",
+          "label": "Two Bridges"
+        },
+        {
+          "sec": 2551,
+          "type": "place",
+          "label": "Flushing Meeting House"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-bo-b119147896",
+      "show": "The Bowery Boys",
+      "title": "#494 Scary Stories of Old New York",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/ff4323a8-6666-428c-8f04-d9b186a1b8ca/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=ff4323a8-6666-428c-8f04-d9b186a1b8ca&feed=mkeh0Frc",
+      "durationSec": 5216,
+      "publishedAt": "2026-10-09",
+      "summary": "Discover New York City's eerie past through historical newspaper accounts of late-19th and early-20th-century ghost stories across Manhattan and Brooklyn, alongside the legacy of Harry Houdini in Queens and Harlem.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Central Park"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Empire State Building"
+        },
+        {
+          "sec": 2274,
+          "type": "place",
+          "label": "Flatbush"
+        },
+        {
+          "sec": 2817,
+          "type": "place",
+          "label": "Lower East Side"
+        },
+        {
+          "sec": 3266,
+          "type": "place",
+          "label": "42nd Street"
+        },
+        {
+          "sec": 3697,
+          "type": "place",
+          "label": "Queens"
+        },
+        {
+          "sec": 3697,
+          "type": "place",
+          "label": "Harlem"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -713,6 +827,46 @@
       "source": "podcast"
     },
     {
+      "name": "Lower East Side",
+      "type": "Landmark",
+      "note": "Manhattan neighborhood where a crowded schoolroom became the center of a ghostly disturbance.",
+      "episodeId": "the-bo-b119147896",
+      "timestampSec": 2817,
+      "show": "The Bowery Boys",
+      "lat": 40.71594,
+      "lon": -73.98681,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "42nd Street",
+      "type": "Landmark",
+      "note": "Location of a deteriorating house featured in a 1902 tale involving street gangs and spirits.",
+      "episodeId": "the-bo-b119147896",
+      "timestampSec": 3266,
+      "show": "The Bowery Boys",
+      "lat": 40.63555,
+      "lon": -73.98241,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Astor Place",
       "type": "Landmark",
       "note": "Location of A.T. Stewart's later cast-iron department store.",
@@ -833,6 +987,46 @@
       "source": "podcast"
     },
     {
+      "name": "Central Park",
+      "type": "Landmark",
+      "note": "Referenced in the atmospheric introduction setting a spooky autumn scene in New York.",
+      "episodeId": "the-bo-b119147896",
+      "timestampSec": 0,
+      "show": "The Bowery Boys",
+      "lat": 40.78277,
+      "lon": -73.96536,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chelsea Hotel",
+      "type": "Landmark",
+      "note": "Famous historic hotel associated with New York City ghost stories.",
+      "episodeId": "the-bo-9dfe179307",
+      "timestampSec": 2134,
+      "show": "The Bowery Boys",
+      "lat": 40.74437,
+      "lon": -73.99682,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "City Hall",
       "type": "Landmark",
       "note": "Referenced as the area near A.T. Stewart's original Marble Palace store.",
@@ -873,6 +1067,26 @@
       "source": "podcast"
     },
     {
+      "name": "Ear Inn",
+      "type": "Food",
+      "note": "Historic NYC bar tied to old urban legends and ghost stories.",
+      "episodeId": "the-bo-9dfe179307",
+      "timestampSec": 2134,
+      "show": "The Bowery Boys",
+      "lat": 40.7259,
+      "lon": -74.00949,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "East Village",
       "type": "Landmark",
       "note": "New York City neighborhood home to the wine bar Stars.",
@@ -886,6 +1100,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Empire State Building",
+      "type": "Landmark",
+      "note": "Mentioned in the opening scene-setting for New York's spooky atmosphere.",
+      "episodeId": "the-bo-b119147896",
+      "timestampSec": 0,
+      "show": "The Bowery Boys",
+      "lat": 40.74844,
+      "lon": -73.98566,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -913,14 +1147,74 @@
       "source": "podcast"
     },
     {
-      "name": "Lower East Side",
+      "name": "Flatbush",
       "type": "Landmark",
-      "note": "Historic neighborhood where seltzer delivery men once served the streets.",
-      "episodeId": "the-bo-79f372f558",
-      "timestampSec": 0,
+      "note": "Brooklyn neighborhood featured in an 1896 newspaper ghost story involving a disturbing cellar artifact.",
+      "episodeId": "the-bo-b119147896",
+      "timestampSec": 2274,
       "show": "The Bowery Boys",
-      "lat": 40.71594,
-      "lon": -73.98681,
+      "lat": 40.65205,
+      "lon": -73.95903,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Flushing Meeting House",
+      "type": "Landmark",
+      "note": "Historic site in an old Dutch village tied to a sighting of three dancing ghosts.",
+      "episodeId": "the-bo-abf96b6d63",
+      "timestampSec": 2551,
+      "show": "The Bowery Boys",
+      "lat": 40.76301,
+      "lon": -73.83034,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Harlem",
+      "type": "Landmark",
+      "note": "Manhattan neighborhood home to Harry Houdini's former brownstone.",
+      "episodeId": "the-bo-b119147896",
+      "timestampSec": 3697,
+      "show": "The Bowery Boys",
+      "lat": 40.80786,
+      "lon": -73.94547,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hell's Kitchen",
+      "type": "Landmark",
+      "note": "Setting for a ghost story about a tormented actress encountering a colonial-era spirit.",
+      "episodeId": "the-bo-abf96b6d63",
+      "timestampSec": 1100,
+      "show": "The Bowery Boys",
+      "lat": 40.76442,
+      "lon": -73.99239,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1073,6 +1367,26 @@
       "source": "podcast"
     },
     {
+      "name": "One If by Land, Two If By Sea",
+      "type": "Food",
+      "note": "Historic restaurant featured for its connection to old New York City legends.",
+      "episodeId": "the-bo-9dfe179307",
+      "timestampSec": 2134,
+      "show": "The Bowery Boys",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Pennsylvania Station (Penn Station)",
       "type": "Landmark",
       "note": "The Western Hemisphere's busiest transit hub in New York; originally a 1910 McKim, Mead & White Beaux-Arts masterpiece demolished in the 1960s, now slated for a major overhaul.",
@@ -1086,6 +1400,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Queens",
+      "type": "Landmark",
+      "note": "Borough containing Harry Houdini's mysterious grave site, known for spooky ceremonies.",
+      "episodeId": "the-bo-b119147896",
+      "timestampSec": 3697,
+      "show": "The Bowery Boys",
+      "lat": 40.71351,
+      "lon": -73.82831,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -1153,6 +1487,26 @@
       "source": "podcast"
     },
     {
+      "name": "Statue of Liberty",
+      "type": "Landmark",
+      "note": "Iconic monument that even has its own classic ghost story.",
+      "episodeId": "the-bo-9dfe179307",
+      "timestampSec": 2134,
+      "show": "The Bowery Boys",
+      "lat": 40.68944,
+      "lon": -74.04472,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": true,
+      "unescoId": "307",
+      "unescoName": "Statue of Liberty",
+      "source": "podcast"
+    },
+    {
       "name": "Stockholm Library",
       "type": "Landmark",
       "note": "Famous Stockholm building cited as an architectural precedent for merging a cylinder atop a square.",
@@ -1193,6 +1547,26 @@
       "source": "podcast"
     },
     {
+      "name": "Two Bridges",
+      "type": "Landmark",
+      "note": "Neighborhood featuring a story about a haunted tenement and a gangster.",
+      "episodeId": "the-bo-abf96b6d63",
+      "timestampSec": 2056,
+      "show": "The Bowery Boys",
+      "lat": 40.71129,
+      "lon": -73.99223,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Union Square",
       "type": "Landmark",
       "note": "Southern boundary of the Ladies' Mile shopping blocks.",
@@ -1201,6 +1575,26 @@
       "show": "The Bowery Boys",
       "lat": 40.73607,
       "lon": -73.99019,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Upper West Side",
+      "type": "Landmark",
+      "note": "Location of a haunting involving an old mansion with a padlocked room.",
+      "episodeId": "the-bo-abf96b6d63",
+      "timestampSec": 1598,
+      "show": "The Bowery Boys",
+      "lat": 40.78705,
+      "lon": -73.97542,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

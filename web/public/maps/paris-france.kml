@@ -11,6 +11,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Montmartre</name>
+      <description>[Landmark] Recommended by 2 shows. Parisian neighborhood featured on The Earful Tower's walking tours. (The Earful Tower: Paris @ 19:15)</description>
+      <Point>
+        <coordinates>2.33915,48.88546,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Père Lachaise Cemetery</name>
       <description>[Landmark] Recommended by 2 shows. Famous hilltop cemetery accessible near Gambetta metro, offering panoramic westward views toward the Eiffel Tower. (Join Us in France @ 04:51)</description>
       <Point>
@@ -32,6 +39,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>15th Arrondissement</name>
+      <description>[Landmark] Highly recommended non-touristy, local-feeling Paris neighborhood with quiet streets, small shops, and restaurants. (Join Us in France @ 44:45)</description>
+      <Point>
+        <coordinates>2.29277,48.84112,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>6th Arrondissement</name>
+      <description>[Landmark] Central Paris neighborhood praised for having quiet, lovely residential pockets despite its popularity. (Join Us in France @ 42:31)</description>
+      <Point>
+        <coordinates>2.33295,48.85043,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Aux Folies de Belleville</name>
       <description>[Food] Iconic local cafe-bar by the Belleville metro where Édith Piaf and Maurice Chevalier once performed. (Join Us in France @ 09:57)</description>
       <Point>
@@ -50,6 +71,13 @@
       <description>[Landmark] Historic former workers' co-op turned cultural venue and concert space in Ménilmontant featuring a rooftop bar with Paris skyline views. (Join Us in France @ 06:02)</description>
       <Point>
         <coordinates>2.392,48.86834,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Latin Quarter</name>
+      <description>[Landmark] Parisian neighborhood featured on The Earful Tower's walking tours. (The Earful Tower: Paris @ 19:15)</description>
+      <Point>
+        <coordinates>2.34252,48.8486,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -116,6 +144,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Saint-Germain-des-Prés</name>
+      <description>[Landmark] Classic, beloved Left Bank neighborhood mentioned as an appealing area in Paris. (Join Us in France @ 44:42)</description>
+      <Point>
+        <coordinates>2.33371,48.85443,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>The Grey</name>
       <description>[Food] Acclaimed restaurant in Savannah, Georgia, housed in a restored once-segregated bus station highlighting coastal Southern cuisine and Black culinary traditions. (Gravy @ 05:34)</description>
       <Point>
@@ -123,10 +158,31 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>The Marais</name>
+      <description>[Landmark] Parisian neighborhood featured on The Earful Tower's walking tours. (The Earful Tower: Paris @ 19:15)</description>
+      <Point>
+        <coordinates>2.35802,48.8578,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>16th Arrondissement</name>
+      <description>[Landmark] Paris neighborhood where the guest stayed during her initial three-month rental. (Join Us in France @ 42:27)</description>
+      <Point>
+        <coordinates>2.27649,48.86363,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Arc de Triomphe</name>
       <description>[Landmark] Monument at the top of the Champs-Élysées where Piaf was busking in late 1935 when she was discovered by club owner Louis Leplée. (The French Culture Podcast (by Paris Unlocked) @ 42:05)</description>
       <Point>
         <coordinates>2.29504,48.87378,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Banks of the Seine</name>
+      <description>[Landmark] [UNESCO World Heritage] Riverfront area near the 15th arrondissement noted as a pleasant spot for walking dogs. (Join Us in France @ 45:57)</description>
+      <Point>
+        <coordinates>2.32114,48.8655,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -165,6 +221,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Hôtel-Dieu hospital</name>
+      <description>[Landmark] Site where a 2,000-year-old stone and wood Gallic fortification built by the Parisii tribe was recently unearthed during construction. (The Earful Tower: Paris @ 00:00)</description>
+      <Point>
+        <coordinates>2.34886,48.85468,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>La Java</name>
       <description>[Landmark] Belleville cabaret and café near where Piaf grew up and sang early in her career. (The French Culture Podcast (by Paris Unlocked) @ 22:56)</description>
       <Point>
@@ -172,10 +235,10 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Montmartre</name>
-      <description>[Landmark] Parisian neighborhood whose cabaret scene Piaf entered around 1933. (The French Culture Podcast (by Paris Unlocked) @ 39:07)</description>
+      <name>Montparnasse</name>
+      <description>[Landmark] Paris neighborhood where the guest visited a recommended hair salon. (Join Us in France @ 34:17)</description>
       <Point>
-        <coordinates>2.33915,48.88546,0</coordinates>
+        <coordinates>2.3283,48.84348,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -207,6 +270,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Parc André Citroën</name>
+      <description>[Landmark] Notable green space located in the 15th arrondissement. (Join Us in France @ 45:54)</description>
+      <Point>
+        <coordinates>2.27454,48.84119,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paris Catacombs</name>
+      <description>[Landmark] Mentioned in passing while discussing landmarks near the 14th and 15th arrondissements. (Join Us in France @ 45:40)</description>
+      <Point>
+        <coordinates>2.33229,48.83374,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Pigalle</name>
       <description>[Landmark] Parisian district once notorious for its seedy cabarets and vibrant LGBTQ+ nightlife where Piaf built her early chanson réaliste repertoire. (The French Culture Podcast (by Paris Unlocked) @ 03:13)</description>
       <Point>
@@ -232,6 +309,13 @@
       <description>[Landmark] Local performance venue near Ménilmontant hosting plays and Sunday Brazilian samba concerts. (Join Us in France @ 27:33)</description>
       <Point>
         <coordinates>2.39171,48.87003,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Île de la Cité</name>
+      <description>[Landmark] Island in the center of Paris where the ancient Gallic wall was discovered beneath Hôtel-Dieu. (The Earful Tower: Paris @ 00:00)</description>
+      <Point>
+        <coordinates>2.34748,48.85471,0</coordinates>
       </Point>
     </Placemark>
   </Document>

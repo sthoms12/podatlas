@@ -1,0 +1,89 @@
+{
+  "id": "venice-italy",
+  "name": "Venice",
+  "country": "Italy",
+  "lat": 45.4371,
+  "lon": 12.3326,
+  "primaryCategory": "Travel",
+  "tagline": "Historic lagoon city of canals and ornate palazzi",
+  "episodes": [
+    {
+      "id": "only-a-003604f81d",
+      "show": "Only A Bag: An Italy Travel Podcast",
+      "title": "The Cursed Mansion on the Grand Canal in Venice",
+      "category": "Travel",
+      "audioUrl": "https://anchor.fm/s/5e033dac/podcast/play/128378589/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-29%2F0401fd91-f5b2-a8cb-1603-6c87fae82f21.m4a",
+      "durationSec": 1551,
+      "publishedAt": "2026-10-30",
+      "summary": "This Halloween episode visits Ca'Dario, a palazzo along Venice's Grand Canal rumored to be cursed and haunted by its former residents.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Ca'Dario"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Grand Canal"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "only-a-d36673399d",
+      "show": "Only A Bag: An Italy Travel Podcast",
+      "title": "RERUN: Carnevale in Venice",
+      "category": "Travel",
+      "audioUrl": "https://anchor.fm/s/5e033dac/podcast/play/128732035/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2Fc304ae0f-7b1b-5b40-79d8-584844ce8c56.m4a",
+      "durationSec": 1650,
+      "publishedAt": "2026-11-04",
+      "summary": "The hosts introduce a rerun episode offering trip-planning information for Carnevale in Venice, highlighting the city's winter appeal and vibrant costumed crowds.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Ca'Dario",
+      "type": "Landmark",
+      "note": "Palazzo on the Grand Canal allegedly cursed and haunted by prior residents.",
+      "episodeId": "only-a-003604f81d",
+      "timestampSec": 0,
+      "show": "Only A Bag: An Italy Travel Podcast",
+      "lat": 45.43087,
+      "lon": 12.33222,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Only A Bag: An Italy Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Grand Canal",
+      "type": "Landmark",
+      "note": "Major waterway in Venice along which Ca'Dario is located.",
+      "episodeId": "only-a-003604f81d",
+      "timestampSec": 0,
+      "show": "Only A Bag: An Italy Travel Podcast",
+      "lat": 45.43777,
+      "lon": 12.33559,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Only A Bag: An Italy Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

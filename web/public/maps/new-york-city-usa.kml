@@ -95,6 +95,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Lower East Side</name>
+      <description>[Landmark] Manhattan neighborhood where a crowded schoolroom became the center of a ghostly disturbance. (The Bowery Boys @ 46:57)</description>
+      <Point>
+        <coordinates>-73.98681,40.71594,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>42nd Street</name>
+      <description>[Landmark] Location of a deteriorating house featured in a 1902 tale involving street gangs and spirits. (The Bowery Boys @ 54:26)</description>
+      <Point>
+        <coordinates>-73.98241,40.63555,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Astor Place</name>
       <description>[Landmark] Location of A.T. Stewart's later cast-iron department store. (The Bowery Boys @ 13:24)</description>
       <Point>
@@ -123,6 +137,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Central Park</name>
+      <description>[Landmark] Referenced in the atmospheric introduction setting a spooky autumn scene in New York. (The Bowery Boys @ 00:00)</description>
+      <Point>
+        <coordinates>-73.96536,40.78277,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chelsea Hotel</name>
+      <description>[Landmark] Famous historic hotel associated with New York City ghost stories. (The Bowery Boys @ 35:34)</description>
+      <Point>
+        <coordinates>-73.99682,40.74437,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>City Hall</name>
       <description>[Landmark] Referenced as the area near A.T. Stewart's original Marble Palace store. (The Bowery Boys @ 13:24)</description>
       <Point>
@@ -137,10 +165,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Ear Inn</name>
+      <description>[Food] Historic NYC bar tied to old urban legends and ghost stories. (The Bowery Boys @ 35:34)</description>
+      <Point>
+        <coordinates>-74.00949,40.7259,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>East Village</name>
       <description>[Landmark] New York City neighborhood home to the wine bar Stars. (This Is TASTE @ 00:00)</description>
       <Point>
         <coordinates>-73.98736,40.72927,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Empire State Building</name>
+      <description>[Landmark] Mentioned in the opening scene-setting for New York's spooky atmosphere. (The Bowery Boys @ 00:00)</description>
+      <Point>
+        <coordinates>-73.98566,40.74844,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -151,10 +193,31 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Lower East Side</name>
-      <description>[Landmark] Historic neighborhood where seltzer delivery men once served the streets. (The Bowery Boys @ 00:00)</description>
+      <name>Flatbush</name>
+      <description>[Landmark] Brooklyn neighborhood featured in an 1896 newspaper ghost story involving a disturbing cellar artifact. (The Bowery Boys @ 37:54)</description>
       <Point>
-        <coordinates>-73.98681,40.71594,0</coordinates>
+        <coordinates>-73.95903,40.65205,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Flushing Meeting House</name>
+      <description>[Landmark] Historic site in an old Dutch village tied to a sighting of three dancing ghosts. (The Bowery Boys @ 42:31)</description>
+      <Point>
+        <coordinates>-73.83034,40.76301,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Harlem</name>
+      <description>[Landmark] Manhattan neighborhood home to Harry Houdini's former brownstone. (The Bowery Boys @ 61:37)</description>
+      <Point>
+        <coordinates>-73.94547,40.80786,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hell's Kitchen</name>
+      <description>[Landmark] Setting for a ghost story about a tormented actress encountering a colonial-era spirit. (The Bowery Boys @ 18:20)</description>
+      <Point>
+        <coordinates>-73.99239,40.76442,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -200,10 +263,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Queens</name>
+      <description>[Landmark] Borough containing Harry Houdini's mysterious grave site, known for spooky ceremonies. (The Bowery Boys @ 61:37)</description>
+      <Point>
+        <coordinates>-73.82831,40.71351,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>South Brooklyn</name>
       <description>[Landmark] Historical name for the area south of Atlantic Street when Brooklyn was an independent city. (The Bowery Boys @ 17:56)</description>
       <Point>
         <coordinates>-73.99956,40.65987,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Statue of Liberty</name>
+      <description>[Landmark] [UNESCO World Heritage] Iconic monument that even has its own classic ghost story. (The Bowery Boys @ 35:34)</description>
+      <Point>
+        <coordinates>-74.04472,40.68944,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -214,10 +291,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Two Bridges</name>
+      <description>[Landmark] Neighborhood featuring a story about a haunted tenement and a gangster. (The Bowery Boys @ 34:16)</description>
+      <Point>
+        <coordinates>-73.99223,40.71129,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Union Square</name>
       <description>[Landmark] Southern boundary of the Ladies' Mile shopping blocks. (The Bowery Boys @ 13:24)</description>
       <Point>
         <coordinates>-73.99019,40.73607,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Upper West Side</name>
+      <description>[Landmark] Location of a haunting involving an old mansion with a padlocked room. (The Bowery Boys @ 26:38)</description>
+      <Point>
+        <coordinates>-73.97542,40.78705,0</coordinates>
       </Point>
     </Placemark>
   </Document>

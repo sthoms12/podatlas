@@ -1,0 +1,602 @@
+{
+  "id": "saint-tropez-france",
+  "name": "Saint-Tropez",
+  "country": "France",
+  "lat": 43.2676,
+  "lon": 6.6405,
+  "primaryCategory": "Travel",
+  "tagline": "Glamorous Riviera town experienced in peaceful off-season solitude",
+  "episodes": [
+    {
+      "id": "join-u-81ad1be098",
+      "show": "Join Us in France",
+      "title": "Saint-Tropez in Winter: Three Months Without the Crowds",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/628_Saint-Tropez_Area_with_Sarah_Longcore_and_Graham_Smith.mp3?dest-id=177531",
+      "durationSec": 3732,
+      "publishedAt": "2026-12-13",
+      "summary": "Travelers Sarah Longcore and Graham Smith share how spending three winter months in the hills above Saint-Tropez lets you enjoy coastal hikes, secluded beaches, Provençal village markets, and hilltop towns without the summer traffic or crowds.",
+      "mentions": [
+        {
+          "sec": 452,
+          "type": "gear",
+          "label": "Passions Monuments Card"
+        },
+        {
+          "sec": 481,
+          "type": "place",
+          "label": "Abbaye du Thoronet"
+        },
+        {
+          "sec": 709,
+          "type": "place",
+          "label": "Saint-Tropez Market (Place du Marché)"
+        },
+        {
+          "sec": 791,
+          "type": "place",
+          "label": "Sentier du Littoral (Saint-Tropez)"
+        },
+        {
+          "sec": 1000,
+          "type": "place",
+          "label": "Sainte-Maxime"
+        },
+        {
+          "sec": 1097,
+          "type": "place",
+          "label": "Bormes-les-Mimosas"
+        },
+        {
+          "sec": 1116,
+          "type": "place",
+          "label": "Tourtour"
+        },
+        {
+          "sec": 1186,
+          "type": "place",
+          "label": "Grimaud"
+        },
+        {
+          "sec": 1226,
+          "type": "place",
+          "label": "Chez Jeff et Ju"
+        },
+        {
+          "sec": 1280,
+          "type": "place",
+          "label": "Fairy Bridge Hike (Grimaud)"
+        },
+        {
+          "sec": 1468,
+          "type": "place",
+          "label": "Gassin Tourist Office Crèche"
+        },
+        {
+          "sec": 1690,
+          "type": "place",
+          "label": "Musée des Beaux-Arts (Draguignan)"
+        },
+        {
+          "sec": 1792,
+          "type": "place",
+          "label": "Draguignan Dolmen"
+        },
+        {
+          "sec": 1920,
+          "type": "place",
+          "label": "Saint-Paul-de-Vence"
+        },
+        {
+          "sec": 2177,
+          "type": "place",
+          "label": "Plage du Débarquement (Cavalaire-sur-Mer)"
+        },
+        {
+          "sec": 2209,
+          "type": "place",
+          "label": "Plage de Bonporteau"
+        },
+        {
+          "sec": 2242,
+          "type": "place",
+          "label": "Balade sur le Sentier du Fenouiller"
+        },
+        {
+          "sec": 2360,
+          "type": "place",
+          "label": "Fort Fresnay"
+        },
+        {
+          "sec": 2506,
+          "type": "gear",
+          "label": "Crossbody Purse"
+        },
+        {
+          "sec": 3163,
+          "type": "place",
+          "label": "Notre-Dame Cathedral (Paris)"
+        },
+        {
+          "sec": 3320,
+          "type": "place",
+          "label": "Place de la Comédie (Montpellier)"
+        },
+        {
+          "sec": 3341,
+          "type": "place",
+          "label": "Montpellier Christmas Market (Promenade du Pérou)"
+        },
+        {
+          "sec": 3430,
+          "type": "gear",
+          "label": "Google Translate (Live Translation)"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Abbaye du Thoronet",
+      "type": "Landmark",
+      "note": "Historic Cistercian sister abbey to Abbaye de Sénanque near La Garde-Freinet with rich history and no crowds.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 481,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Balade sur le Sentier du Fenouiller",
+      "type": "Landmark",
+      "note": "Flat, stream-crossing coastal trail starting from Chemin Pierre Foncin that leads to Plage de Bonporteau.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 2242,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bormes-les-Mimosas",
+      "type": "Landmark",
+      "note": "One of Les Plus Beaux Villages; the tourist office offers a self-guided walking tour map.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 1097,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chez Jeff et Ju",
+      "type": "Food",
+      "note": "Guests' favorite restaurant in Grimaud, praised for its warm atmosphere and multiple vegetarian options.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 1226,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fairy Bridge Hike (Grimaud)",
+      "type": "Landmark",
+      "note": "Easy 1-to-2-mile valley trail starting by the Grimaud windmill with river views and the chateau above.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 1280,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Gassin Tourist Office Crèche",
+      "type": "Landmark",
+      "note": "Elaborate Provençal nativity display featuring santons dressed by the designer of Brigitte Bardot's wedding dress.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 1468,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Google Translate (Live Translation)",
+      "type": "Gear",
+      "note": "Free smartphone tool enabling non-French speakers to follow French-only guided tours in real time.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 3430,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Grimaud",
+      "type": "Landmark",
+      "note": "Hilltop village between La Garde-Freinet and the sea featuring chateau ruins and great restaurants.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 1186,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Musée des Beaux-Arts (Draguignan)",
+      "type": "Landmark",
+      "note": "Intimate small-town museum housing works by Rodin, Camille Claudel, and Cézanne.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 1690,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Passions Monuments Card",
+      "type": "Gear",
+      "note": "Monument pass ($80–85 for two) granting free access to over 80 French heritage sites, including many in Provence.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 452,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Plage de Bonporteau",
+      "type": "Landmark",
+      "note": "Secluded sandy beach near Cavalaire-sur-Mer with views toward Porquerolles, reached via a 1.5-mile hike.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 2209,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Saint-Paul-de-Vence",
+      "type": "Landmark",
+      "note": "Famous artistic hilltop village near Nice featuring Marc Chagall's grave, enjoyable without crowds in February.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 1920,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Saint-Tropez Market (Place du Marché)",
+      "type": "Food",
+      "note": "Lively weekend Provençal market featuring local cheeses, honey, and food vendors, bustling again by February.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 709,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sainte-Maxime",
+      "type": "Landmark",
+      "note": "Lively year-round town across the Bay of Saint-Tropez with a pedestrian center, beaches, and winter dining.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 1000,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sentier du Littoral (Saint-Tropez)",
+      "type": "Landmark",
+      "note": "Scenic coastal trail along the Mediterranean that passes Brigitte Bardot's seaside grave and former residence.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 791,
+      "show": "Join Us in France",
+      "lat": 43.27313,
+      "lon": 6.68686,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tourtour",
+      "type": "Landmark",
+      "note": "Sparkling hilltop village (Plus Beaux Villages) with cobblestone streets and an old chateau.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 1116,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Crossbody Purse",
+      "type": "Gear",
+      "note": "Kept worn at all times for essentials like passport and wallet, saving them when a backpack was left on a train.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 2506,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Draguignan Dolmen",
+      "type": "Landmark",
+      "note": "Prehistoric stone monument tucked inside a residential neighborhood two kilometers outside Draguignan.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 1792,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fort Fresnay",
+      "type": "Landmark",
+      "note": "Vestiges of an old fort overlooking La Garde-Freinet, accessible via a hike directly from the village.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 2360,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Montpellier Christmas Market (Promenade du Pérou)",
+      "type": "Food",
+      "note": "Pleasant 1–2 hour market behind the Arc de Triomphe featuring seating for snacks like fresh oysters and white wine.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 3341,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Notre-Dame Cathedral (Paris)",
+      "type": "Landmark",
+      "note": "Home to six newly unveiled Pentecost-themed stained glass windows by Claire Tabouret in the south aisle.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 3163,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Place de la Comédie (Montpellier)",
+      "type": "Landmark",
+      "note": "Central gathering square in Montpellier surrounded by lively winter cafe terraces.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 3320,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Plage du Débarquement (Cavalaire-sur-Mer)",
+      "type": "Landmark",
+      "note": "Historic Mediterranean WWII landing beach with monuments and nearby hillside bunkers.",
+      "episodeId": "join-u-81ad1be098",
+      "timestampSec": 2177,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

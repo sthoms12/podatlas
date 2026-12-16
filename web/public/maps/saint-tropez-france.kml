@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Saint-Tropez, France</name>
+    <description>Glamorous Riviera town experienced in peaceful off-season solitude</description>
+    <Placemark>
+      <name>Sentier du Littoral (Saint-Tropez)</name>
+      <description>[Landmark] Scenic coastal trail along the Mediterranean that passes Brigitte Bardot's seaside grave and former residence. (Join Us in France @ 13:11)</description>
+      <Point>
+        <coordinates>6.68686,43.27313,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

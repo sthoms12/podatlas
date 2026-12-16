@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Venice, Italy</name>
+    <description>Historic lagoon city of canals and ornate palazzi</description>
+    <Placemark>
+      <name>Ca'Dario</name>
+      <description>[Landmark] Palazzo on the Grand Canal allegedly cursed and haunted by prior residents. (Only A Bag: An Italy Travel Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>12.33222,45.43087,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Grand Canal</name>
+      <description>[Landmark] Major waterway in Venice along which Ca'Dario is located. (Only A Bag: An Italy Travel Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>12.33559,45.43777,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

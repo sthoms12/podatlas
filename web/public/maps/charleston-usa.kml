@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Charleston, USA</name>
+    <description>Acclaimed Southern food city home to award-winning Texas-style barbecue</description>
+    <Placemark>
+      <name>Palmira Barbecue</name>
+      <description>[Food] Charleston restaurant by pitmaster Hector Garate, recognized as Southern Living's Best New Barbecue Joint in the South and famous for its signature beef cheeks and Texas-style BBQ. (The Southern Fork @ 03:20)</description>
+      <Point>
+        <coordinates>-80.03802,32.8245,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

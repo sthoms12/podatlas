@@ -21,9 +21,9 @@
           "Food",
           "Travel"
         ],
-        "episodeCount": 9,
+        "episodeCount": 12,
         "bookCount": 5,
-        "placeCount": 40
+        "placeCount": 54
       }
     },
     {
@@ -45,9 +45,9 @@
           "Food",
           "Culture"
         ],
-        "episodeCount": 9,
+        "episodeCount": 12,
         "bookCount": 7,
-        "placeCount": 46
+        "placeCount": 59
       }
     },
     {
@@ -67,9 +67,9 @@
         "categories": [
           "History"
         ],
-        "episodeCount": 5,
+        "episodeCount": 7,
         "bookCount": 5,
-        "placeCount": 4
+        "placeCount": 6
       }
     },
     {
@@ -89,9 +89,9 @@
         "categories": [
           "Culture"
         ],
-        "episodeCount": 4,
+        "episodeCount": 6,
         "bookCount": 5,
-        "placeCount": 18
+        "placeCount": 19
       }
     },
     {
@@ -161,6 +161,28 @@
         "episodeCount": 3,
         "bookCount": 3,
         "placeCount": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0715,
+          29.9511
+        ]
+      },
+      "properties": {
+        "id": "new-orleans-usa",
+        "name": "New Orleans",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 3,
+        "bookCount": 4,
+        "placeCount": 2
       }
     },
     {
@@ -303,28 +325,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.0715,
-          29.9511
-        ]
-      },
-      "properties": {
-        "id": "new-orleans-usa",
-        "name": "New Orleans",
-        "country": "USA",
-        "primaryCategory": "Food",
-        "categories": [
-          "Food"
-        ],
-        "episodeCount": 2,
-        "bookCount": 4,
-        "placeCount": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -21.9426,
           64.1466
         ]
@@ -363,6 +363,28 @@
         "episodeCount": 2,
         "bookCount": 1,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3326,
+          45.4371
+        ]
+      },
+      "properties": {
+        "id": "venice-italy",
+        "name": "Venice",
+        "country": "Italy",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 2,
+        "bookCount": 0,
+        "placeCount": 2
       }
     },
     {
@@ -583,6 +605,28 @@
         "episodeCount": 1,
         "bookCount": 6,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9327,
+          32.7763
+        ]
+      },
+      "properties": {
+        "id": "charleston-usa",
+        "name": "Charleston",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 1,
+        "bookCount": 3,
+        "placeCount": 1
       }
     },
     {
@@ -891,6 +935,28 @@
         "episodeCount": 1,
         "bookCount": 6,
         "placeCount": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1724,
+          40.3548
+        ]
+      },
+      "properties": {
+        "id": "lecce-italy",
+        "name": "Lecce",
+        "country": "Italy",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 13
       }
     },
     {
@@ -1250,6 +1316,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.6405,
+          43.2676
+        ]
+      },
+      "properties": {
+        "id": "saint-tropez-france",
+        "name": "Saint-Tropez",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.8501,
           1.2897
         ]
@@ -1338,6 +1426,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -46.6361,
+          -23.5475
+        ]
+      },
+      "properties": {
+        "id": "sao-paulo-brazil",
+        "name": "São Paulo",
+        "country": "Brazil",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.5328,
           31.5147
         ]
@@ -1353,6 +1463,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6917,
+          35.6895
+        ]
+      },
+      "properties": {
+        "id": "tokyo-japan",
+        "name": "Tokyo",
+        "country": "Japan",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 0
       }
     },
     {

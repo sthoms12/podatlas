@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-16",
+    "kind": "data",
+    "title": "Added Tokyo, Japan, Saint-Tropez, France, São Paulo, Brazil +3 more",
+    "summary": "Automated pipeline refresh added 6 new cities, 18 new episodes, 8 books, 69 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Tokyo, Japan",
+        "href": "/city/tokyo-japan"
+      },
+      {
+        "label": "Saint-Tropez, France",
+        "href": "/city/saint-tropez-france"
+      },
+      {
+        "label": "São Paulo, Brazil",
+        "href": "/city/sao-paulo-brazil"
+      },
+      {
+        "label": "Venice, Italy",
+        "href": "/city/venice-italy"
+      },
+      {
+        "label": "Charleston, USA",
+        "href": "/city/charleston-usa"
+      },
+      {
+        "label": "Lecce, Italy",
+        "href": "/city/lecce-italy"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "kind": "data",
     "title": "Added Memphis, USA",

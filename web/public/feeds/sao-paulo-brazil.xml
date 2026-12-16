@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: São Paulo, Brazil Podcast Playlist</title>
+    <link>https://podatlas.app/city/sao-paulo-brazil</link>
+    <atom:link href="https://podatlas.app/feeds/sao-paulo-brazil.xml" rel="self" type="application/rss+xml" />
+    <description>From precarious Jesuit mission to Bandeirante launchpad</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>From precarious Jesuit mission to Bandeirante launchpad</itunes:summary>
+    <item>
+      <title>The Latin American History Podcast — The Bandeirantes - Part 2</title>
+      <guid isPermaLink="false">podatlas:sao-paulo-brazil:latin--62a8c51565</guid>
+      <link>https://podatlas.app/city/sao-paulo-brazil</link>
+      <pubDate>Sun, 23 Aug 2026 00:00:00 +0000</pubDate>
+      <description>The Latin American History Podcast: This episode explores how the Bandeirantes emerged from early São Paulo, tracing the city's origins as an isolated Jesuit mission settlement founded from coastal São Vicente. History fans learn how São Paulo's rugged inland geography, scarce currency, Tupi-speaking mixed-race society, and defensive militias shaped a self-reliant culture that launched expeditions into Brazil's interior.</description>
+      <itunes:author>The Latin American History Podcast</itunes:author>
+      <itunes:duration>1377</itunes:duration>
+      <itunes:summary>This episode explores how the Bandeirantes emerged from early São Paulo, tracing the city's origins as an isolated Jesuit mission settlement founded from coastal São Vicente. History fans learn how São Paulo's rugged inland geography, scarce currency, Tupi-speaking mixed-race society, and defensive militias shaped a self-reliant culture that launched expeditions into Brazil's interior.</itunes:summary>
+      <enclosure url="https://audio4.redcircle.com/episodes/b9205b3e-dc8f-4efc-bcb1-7caf7013f764/stream.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

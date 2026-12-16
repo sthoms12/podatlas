@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Lecce, Italy</name>
+    <description>The Baroque 'Florence of the South' with hidden Roman ruins and vibrant Pugliese food</description>
+    <Placemark>
+      <name>Caffè Leccese</name>
+      <description>[Food] Typical Lecce iced espresso poured over ice with almond syrup instead of sugar. (Untold Italy @ 37:15)</description>
+      <Point>
+        <coordinates>18.17591,40.35115,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pasticciotto</name>
+      <description>[Food] Shortbread pastry filled with lemon-scented custard, traditionally eaten with Caffè Leccese. (Untold Italy @ 36:58)</description>
+      <Point>
+        <coordinates>18.30819,39.84575,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pezzetti</name>
+      <description>[Food] Traditional local dish of horse meat slow-cooked for hours in tomato sauce. (Untold Italy @ 33:57)</description>
+      <Point>
+        <coordinates>18.11738,39.93592,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

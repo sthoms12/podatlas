@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Saint-Tropez, France Podcast Playlist</title>
+    <link>https://podatlas.app/city/saint-tropez-france</link>
+    <atom:link href="https://podatlas.app/feeds/saint-tropez-france.xml" rel="self" type="application/rss+xml" />
+    <description>Glamorous Riviera town experienced in peaceful off-season solitude</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Glamorous Riviera town experienced in peaceful off-season solitude</itunes:summary>
+    <item>
+      <title>Join Us in France — Saint-Tropez in Winter: Three Months Without the Crowds</title>
+      <guid isPermaLink="false">podatlas:saint-tropez-france:join-u-81ad1be098</guid>
+      <link>https://podatlas.app/city/saint-tropez-france</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Join Us in France: Travelers Sarah Longcore and Graham Smith share how spending three winter months in the hills above Saint-Tropez lets you enjoy coastal hikes, secluded beaches, Provençal village markets, and hilltop towns without the summer traffic or crowds.
+
+Mentioned:
+• [07:32] Passions Monuments Card (gear)
+• [08:01] Abbaye du Thoronet (place)
+• [11:49] Saint-Tropez Market (Place du Marché) (place)
+• [13:11] Sentier du Littoral (Saint-Tropez) (place)
+• [16:40] Sainte-Maxime (place)
+• [18:17] Bormes-les-Mimosas (place)
+• [18:36] Tourtour (place)
+• [19:46] Grimaud (place)
+• [20:26] Chez Jeff et Ju (place)
+• [21:20] Fairy Bridge Hike (Grimaud) (place)
+• [24:28] Gassin Tourist Office Crèche (place)
+• [28:10] Musée des Beaux-Arts (Draguignan) (place)
+• [29:52] Draguignan Dolmen (place)
+• [32:00] Saint-Paul-de-Vence (place)
+• [36:17] Plage du Débarquement (Cavalaire-sur-Mer) (place)
+• [36:49] Plage de Bonporteau (place)
+• [37:22] Balade sur le Sentier du Fenouiller (place)
+• [39:20] Fort Fresnay (place)
+• [41:46] Crossbody Purse (gear)
+• [52:43] Notre-Dame Cathedral (Paris) (place)
+• [55:20] Place de la Comédie (Montpellier) (place)
+• [55:41] Montpellier Christmas Market (Promenade du Pérou) (place)
+• [57:10] Google Translate (Live Translation) (gear)</description>
+      <itunes:author>Join Us in France</itunes:author>
+      <itunes:duration>3732</itunes:duration>
+      <itunes:summary>Travelers Sarah Longcore and Graham Smith share how spending three winter months in the hills above Saint-Tropez lets you enjoy coastal hikes, secluded beaches, Provençal village markets, and hilltop towns without the summer traffic or crowds.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/628_Saint-Tropez_Area_with_Sarah_Longcore_and_Graham_Smith.mp3?dest-id=177531" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

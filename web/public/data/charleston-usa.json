@@ -1,0 +1,101 @@
+{
+  "id": "charleston-usa",
+  "name": "Charleston",
+  "country": "USA",
+  "lat": 32.7763,
+  "lon": -79.9327,
+  "primaryCategory": "Food",
+  "tagline": "Acclaimed Southern food city home to award-winning Texas-style barbecue",
+  "episodes": [
+    {
+      "id": "the-so-c230a038db",
+      "show": "The Southern Fork",
+      "title": "From Puerto Rican Roots to Renowned Pitmaster: Hector Garate's Palmira Barbecue Journeyfrom Pop-ups to a Growing BBQ Empire (Charleston, SC)",
+      "category": "Food",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/thesouthernfork/Hector_FINAL_.mp3?dest-id=624305",
+      "durationSec": 1688,
+      "publishedAt": "2026-10-08",
+      "summary": "Food fans learn about Charleston's Palmira Barbecue and its pitmaster Hector Garate, whose craftsmanship turned pop-ups into one of the South's most acclaimed barbecue spots. The episode highlights the restaurant's award-winning Texas-style barbecue and signature beef cheeks.",
+      "mentions": [
+        {
+          "sec": 200,
+          "type": "place",
+          "label": "Palmira Barbecue"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Porgy",
+      "author": "DuBose Heyward",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Charleston (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q7230083",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Gold-Bug",
+      "author": "Edgar Allan Poe",
+      "isbn": null,
+      "openLibraryKey": "/works/OL40983W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Charleston (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q878580",
+      "source": "wikidata"
+    },
+    {
+      "title": "War Drums",
+      "author": "Herbert Ravenel Sass",
+      "isbn": null,
+      "openLibraryKey": "/works/OL5818527W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Charleston (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q124605146",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Palmira Barbecue",
+      "type": "Food",
+      "note": "Charleston restaurant by pitmaster Hector Garate, recognized as Southern Living's Best New Barbecue Joint in the South and famous for its signature beef cheeks and Texas-style BBQ.",
+      "episodeId": "the-so-c230a038db",
+      "timestampSec": 200,
+      "show": "The Southern Fork",
+      "lat": 32.8245,
+      "lon": -80.03802,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Southern Fork"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

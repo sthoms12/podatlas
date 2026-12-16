@@ -88,6 +88,42 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "mexica-631ca5cca7",
+      "show": "Mexica: A History Podcast",
+      "title": "Foreigners in Tenochtitlan (Ep 7)",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1910364/episodes/10107161-foreigners-in-tenochtitlan-ep-7.mp3",
+      "durationSec": 3377,
+      "publishedAt": "2022-03-01",
+      "summary": "History enthusiasts learn about Hernán Cortés' entry into the Mexica capital of Tenochtitlan along its causeway, his initial welcome by Moctezuma, and the hostage crisis and Festival of Toxcatl massacre that plunged the city into violence.",
+      "mentions": [
+        {
+          "sec": 646,
+          "type": "place",
+          "label": "Palace of Axayacatl"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "mexica-d455d6ca00",
+      "show": "Mexica: A History Podcast",
+      "title": "Fall of Tenochtitlan (Ep 8)",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1910364/episodes/10183542-fall-of-tenochtitlan-ep-8.mp3",
+      "durationSec": 2812,
+      "publishedAt": "2022-03-10",
+      "summary": "Chronicles the dramatic turning points in Tenochtitlan following the Toxcatl Massacre, including the death of Moctezuma at Axayactl's palace and the Spanish retreat along the city's causeways during the Noche Triste. History fans also learn about the Battle of Otumba, the devastating plague that struck the city, and Cortes's return with a refreshed army.",
+      "mentions": [
+        {
+          "sec": 633,
+          "type": "place",
+          "label": "Axayactl's palace"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -174,6 +210,26 @@
   ],
   "placesAndGear": [
     {
+      "name": "Axayactl's palace",
+      "type": "Landmark",
+      "note": "Palace in Tenochtitlan where Cortes and his forces were pinned down and where Moctezuma was killed.",
+      "episodeId": "mexica-d455d6ca00",
+      "timestampSec": 633,
+      "show": "Mexica: A History Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Mexica: A History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Lake Texcoco",
       "type": "Landmark",
       "note": "Historic marshy lake from which Tenochtitlan emerged.",
@@ -199,6 +255,26 @@
       "note": "Abandoned by the Tenochca Mexica during the siege of Tenochtitlan.",
       "episodeId": "mexica-7decf68a8b",
       "timestampSec": 916,
+      "show": "Mexica: A History Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Mexica: A History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Palace of Axayacatl",
+      "type": "Landmark",
+      "note": "Palace of the former Tlatoani in Tenochtitlan where Cortés and the Spanish were granted lodging upon arrival.",
+      "episodeId": "mexica-631ca5cca7",
+      "timestampSec": 646,
       "show": "Mexica: A History Podcast",
       "lat": null,
       "lon": null,

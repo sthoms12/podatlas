@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Venice, Italy Podcast Playlist</title>
+    <link>https://podatlas.app/city/venice-italy</link>
+    <atom:link href="https://podatlas.app/feeds/venice-italy.xml" rel="self" type="application/rss+xml" />
+    <description>Historic lagoon city of canals and ornate palazzi</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic lagoon city of canals and ornate palazzi</itunes:summary>
+    <item>
+      <title>Only A Bag: An Italy Travel Podcast — The Cursed Mansion on the Grand Canal in Venice</title>
+      <guid isPermaLink="false">podatlas:venice-italy:only-a-003604f81d</guid>
+      <link>https://podatlas.app/city/venice-italy</link>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Only A Bag: An Italy Travel Podcast: This Halloween episode visits Ca'Dario, a palazzo along Venice's Grand Canal rumored to be cursed and haunted by its former residents.
+
+Mentioned:
+• [00:00] Ca'Dario (place)
+• [00:00] Grand Canal (place)</description>
+      <itunes:author>Only A Bag: An Italy Travel Podcast</itunes:author>
+      <itunes:duration>1551</itunes:duration>
+      <itunes:summary>This Halloween episode visits Ca'Dario, a palazzo along Venice's Grand Canal rumored to be cursed and haunted by its former residents.</itunes:summary>
+      <enclosure url="https://anchor.fm/s/5e033dac/podcast/play/128378589/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-29%2F0401fd91-f5b2-a8cb-1603-6c87fae82f21.m4a" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Only A Bag: An Italy Travel Podcast — RERUN: Carnevale in Venice</title>
+      <guid isPermaLink="false">podatlas:venice-italy:only-a-d36673399d</guid>
+      <link>https://podatlas.app/city/venice-italy</link>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Only A Bag: An Italy Travel Podcast: The hosts introduce a rerun episode offering trip-planning information for Carnevale in Venice, highlighting the city's winter appeal and vibrant costumed crowds.</description>
+      <itunes:author>Only A Bag: An Italy Travel Podcast</itunes:author>
+      <itunes:duration>1650</itunes:duration>
+      <itunes:summary>The hosts introduce a rerun episode offering trip-planning information for Carnevale in Venice, highlighting the city's winter appeal and vibrant costumed crowds.</itunes:summary>
+      <enclosure url="https://anchor.fm/s/5e033dac/podcast/play/128732035/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2Fc304ae0f-7b1b-5b40-79d8-584844ce8c56.m4a" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

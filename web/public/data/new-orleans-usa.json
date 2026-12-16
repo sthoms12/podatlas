@@ -42,6 +42,18 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "gravy-7994f7668b",
+      "show": "Gravy",
+      "title": "Tasting Haiti in New Orleans",
+      "category": "Food",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG6998051802.mp3",
+      "durationSec": 1480,
+      "publishedAt": "2026-06-24",
+      "summary": "Discover how nineteenth-century Haitian migrants profoundly shaped New Orleans' architecture, Second Line parades, and iconic dishes like red beans and rice, boudin, and jambalaya. Food historian Zella Palmer and reporter Eva Tesfaye trace this cultural legacy and spotlight modern chefs bringing Haitian cuisine back to the city's forefront.",
+      "mentions": [],
+      "source": "podcast"
     }
   ],
   "books": [

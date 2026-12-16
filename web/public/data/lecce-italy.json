@@ -1,0 +1,352 @@
+{
+  "id": "lecce-italy",
+  "name": "Lecce",
+  "country": "Italy",
+  "lat": 40.3548,
+  "lon": 18.1724,
+  "primaryCategory": "Travel",
+  "tagline": "The Baroque 'Florence of the South' with hidden Roman ruins and vibrant Pugliese food",
+  "episodes": [
+    {
+      "id": "untold-784576a026",
+      "show": "Untold Italy",
+      "title": "350. Lecce - the Hidden Heart of Puglia [From the Vault]",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/api.spreaker.com/download/episode/76176716/ep349_untold_italy_lecce_hidden_heart_of_puglia_rerun_194_master.mp3",
+      "durationSec": 3123,
+      "publishedAt": "2026-11-13",
+      "summary": "Host Katie Clark and local guide Paolo explore Lecce's exuberant Baroque architecture, hidden courtyards, and layered history spanning Roman ruins and Ottoman defense. Listeners also learn about Lecce's post-1990s renaissance, traditional papier-mâché craft, and signature local specialties like pasticciotto, rustico, ciceri e tria, and caffè leccese.",
+      "mentions": [
+        {
+          "sec": 2235,
+          "type": "place",
+          "label": "Caffè Leccese"
+        },
+        {
+          "sec": 2150,
+          "type": "place",
+          "label": "Rustico"
+        },
+        {
+          "sec": 602,
+          "type": "place",
+          "label": "Lecce Old Town & City Gates"
+        },
+        {
+          "sec": 821,
+          "type": "place",
+          "label": "Lecce Cathedral & Bell Tower"
+        },
+        {
+          "sec": 875,
+          "type": "place",
+          "label": "Church of Otranto"
+        },
+        {
+          "sec": 1032,
+          "type": "place",
+          "label": "Roman Amphitheater"
+        },
+        {
+          "sec": 1034,
+          "type": "place",
+          "label": "Roman Theater"
+        },
+        {
+          "sec": 1172,
+          "type": "place",
+          "label": "Fargiano Museum (Museo Faggiano)"
+        },
+        {
+          "sec": 2006,
+          "type": "place",
+          "label": "Ciceri e Tria"
+        },
+        {
+          "sec": 2037,
+          "type": "place",
+          "label": "Pezzetti"
+        },
+        {
+          "sec": 2080,
+          "type": "place",
+          "label": "Orecchiette & Maritati"
+        },
+        {
+          "sec": 2218,
+          "type": "place",
+          "label": "Pasticciotto"
+        },
+        {
+          "sec": 2538,
+          "type": "place",
+          "label": "Chapel of St. Paul (Galatina)"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Caffè Leccese",
+      "type": "Food",
+      "note": "Typical Lecce iced espresso poured over ice with almond syrup instead of sugar.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 2235,
+      "show": "Untold Italy",
+      "lat": 40.35115,
+      "lon": 18.17591,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ciceri e Tria",
+      "type": "Food",
+      "note": "Lecce's signature pasta dish made with chickpeas and deep-fried pasta strips for crunch.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 2006,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fargiano Museum (Museo Faggiano)",
+      "type": "Landmark",
+      "note": "Private museum created after a family renovating a planned restaurant uncovered layers of Roman and pre-Roman relics beneath the floor.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 1172,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lecce Cathedral & Bell Tower",
+      "type": "Landmark",
+      "note": "Historic cathedral square and lookout bell tower built high enough to spot both the Ionian and Adriatic coasts.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 821,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lecce Old Town & City Gates",
+      "type": "Landmark",
+      "note": "Car-free historic center entered through grand gates, featuring pale yellow stone, cobblestones, and secret courtyard gardens.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 602,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pasticciotto",
+      "type": "Food",
+      "note": "Shortbread pastry filled with lemon-scented custard, traditionally eaten with Caffè Leccese.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 2218,
+      "show": "Untold Italy",
+      "lat": 39.84575,
+      "lon": 18.30819,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Roman Amphitheater",
+      "type": "Landmark",
+      "note": "Well-preserved Roman amphitheater excavated in the 1930s right beneath Lecce's main square.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 1032,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Roman Theater",
+      "type": "Landmark",
+      "note": "Well-preserved ancient Roman theater located in the historic center.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 1034,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rustico",
+      "type": "Food",
+      "note": "Flaky puff pastry filled with béchamel sauce, oozy mozzarella, tomato, and black pepper, popular as an afternoon snack.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 2150,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chapel of St. Paul (Galatina)",
+      "type": "Landmark",
+      "note": "Historic chapel in nearby Galatina tied to the traditional Pizzica folk music and dance.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 2538,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Church of Otranto",
+      "type": "Landmark",
+      "note": "Church in nearby Otranto containing a chapel with the bones of martyrs from the 1480 Ottoman invasion.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 875,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Orecchiette & Maritati",
+      "type": "Food",
+      "note": "Classic Pugliese ear-shaped pasta paired with hollow maccheroni ('newlyweds') and topped with tomato sauce and salty or fermented ricotta.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 2080,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pezzetti",
+      "type": "Food",
+      "note": "Traditional local dish of horse meat slow-cooked for hours in tomato sauce.",
+      "episodeId": "untold-784576a026",
+      "timestampSec": 2037,
+      "show": "Untold Italy",
+      "lat": 39.93592,
+      "lon": 18.11738,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}
