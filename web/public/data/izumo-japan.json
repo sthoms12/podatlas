@@ -1,0 +1,77 @@
+{
+  "id": "izumo-japan",
+  "name": "Izumo",
+  "country": "Japan",
+  "lat": 35.3667,
+  "lon": 132.7667,
+  "primaryCategory": "Travel",
+  "tagline": "Home to one of Japan's oldest and most famous Shinto shrines",
+  "episodes": [
+    {
+      "id": "japan--0095a61867",
+      "show": "Japan Station",
+      "title": "Why you GOTTA go to IZUMO TAISHA",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/japanstation/JS_234_-_Why_you_gotta_visit_IZUMO_TAISHA_PR.mp3?dest-id=837902",
+      "durationSec": 2734,
+      "publishedAt": "2026-10-01",
+      "summary": "Explore the origins, architecture, and mythology of Izumo Taisha, including its ancient 48-meter height, the Kamiari Festival, and its reputation as a famous matchmaking shrine.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Izumo Taisha"
+        },
+        {
+          "sec": 752,
+          "type": "place",
+          "label": "Izumo Taishakyo Mission of Hawaii"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Izumo Taisha",
+      "type": "Landmark",
+      "note": "One of Japan's most famous Shinto shrines, known for its ancient architectural scale, the kuniyuzuri myth, the Kamiari Festival, and matchmaking lore.",
+      "episodeId": "japan--0095a61867",
+      "timestampSec": 0,
+      "show": "Japan Station",
+      "lat": 35.3998,
+      "lon": 132.68515,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Izumo Taishakyo Mission of Hawaii",
+      "type": "Landmark",
+      "note": "Discussed as an overseas branch associated with Izumo Taisha.",
+      "episodeId": "japan--0095a61867",
+      "timestampSec": 752,
+      "show": "Japan Station",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

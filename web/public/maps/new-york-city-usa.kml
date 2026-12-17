@@ -4,10 +4,31 @@
     <name>PodAtlas Pins — New York City, USA</name>
     <description>Historic hub of door-to-door seltzer delivery and classic soda fountain egg creams</description>
     <Placemark>
+      <name>Broadway</name>
+      <description>[Landmark] Recommended by 2 shows. Mid-19th-century hub for grand department stores, hotels, retail, and entertainment in SoHo. (The Bowery Boys @ 23:36)</description>
+      <Point>
+        <coordinates>-73.94274,40.83682,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Carroll Gardens</name>
       <description>[Landmark] Historic Brooklyn neighborhood famed for its 19th-century brownstones and time-travel-like streetscape. (The Bowery Boys @ 00:00)</description>
       <Point>
         <coordinates>-73.9948,40.67842,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Downtown Brooklyn</name>
+      <description>[Landmark] Historic civic center and former heart of the independent City of Brooklyn, featuring shopping districts, a tech campus, and high-rise towers. (The Bowery Boys @ 00:00)</description>
+      <Point>
+        <coordinates>-73.98676,40.69157,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>SoHo</name>
+      <description>[Landmark] Neighborhood south of Houston Street known for extraordinary architecture, bustling weekend sidewalks, and historic character. (The Bowery Boys @ 12:38)</description>
+      <Point>
+        <coordinates>-73.99875,40.72288,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -22,6 +43,13 @@
       <description>[Food] Restored historic pharmacy and dessert shop serving award-winning egg creams in tribute to New York's soda fountain past. (The Bowery Boys @ 55:01)</description>
       <Point>
         <coordinates>-73.99931,40.684,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cast Iron District</name>
+      <description>[Landmark] Streets between Houston and Canal containing the world's greatest surviving collection of Gilded Age cast-iron architecture. (The Bowery Boys @ 23:36)</description>
+      <Point>
+        <coordinates>-74.00111,40.72306,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -64,6 +92,13 @@
       <description>[Landmark] New York airport noted for transforming from one of the world's worst airports into one of the best in the U.S. without shutting down. (The Urbanist (Monocle) @ 13:44)</description>
       <Point>
         <coordinates>-73.87336,40.77571,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Little Italy</name>
+      <description>[Landmark] Charming Manhattan neighborhood and an important landmark in American immigration history. (The Bowery Boys @ 14:32)</description>
+      <Point>
+        <coordinates>-73.99822,40.71927,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -130,10 +165,10 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Broadway</name>
-      <description>[Landmark] Noted for enjoying a star-studded theater season. (The Frommer's Travel Show @ 00:00)</description>
+      <name>Brooklyn Bridge</name>
+      <description>[Landmark] Bridge whose construction helped transform Downtown Brooklyn into a major destination. (The Bowery Boys @ 16:01)</description>
       <Point>
-        <coordinates>-73.94274,40.83682,0</coordinates>
+        <coordinates>-73.99642,40.70565,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -141,6 +176,20 @@
       <description>[Food] New York restaurant where Chase Sinzer came up in the hospitality industry. (This Is TASTE @ 00:00)</description>
       <Point>
         <coordinates>-73.98606,40.68883,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Brooklyn Tower</name>
+      <description>[Landmark] The tallest building in Brooklyn, built following the 2004 zoning changes that brought high-end residential towers to the neighborhood. (The Bowery Boys @ 33:27)</description>
+      <Point>
+        <coordinates>-73.98232,40.69052,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cadman Plaza</name>
+      <description>[Landmark] 20th-century development created as part of efforts to modernize Downtown Brooklyn. (The Bowery Boys @ 26:48)</description>
+      <Point>
+        <coordinates>-73.9906,40.69842,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -172,6 +221,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Di Palo’s</name>
+      <description>[Food] One of New York's oldest continuously operating shops located in Little Italy. (The Bowery Boys @ 26:06)</description>
+      <Point>
+        <coordinates>-73.99655,40.7192,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Ear Inn</name>
       <description>[Food] Historic NYC bar tied to old urban legends and ghost stories. (The Bowery Boys @ 35:34)</description>
       <Point>
@@ -200,6 +256,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Ferrara Bakery</name>
+      <description>[Food] One of New York's oldest continuously operating shops located in Little Italy. (The Bowery Boys @ 26:06)</description>
+      <Point>
+        <coordinates>-73.99825,40.71741,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Financial District</name>
       <description>[Landmark] Manhattan neighborhood where the World Trade Center was built to stimulate development. (The Bowery Boys @ 18:55)</description>
       <Point>
@@ -218,6 +281,13 @@
       <description>[Landmark] Historic site in an old Dutch village tied to a sighting of three dancing ghosts. (The Bowery Boys @ 42:31)</description>
       <Point>
         <coordinates>-73.83034,40.76301,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fulton Street</name>
+      <description>[Landmark] Historic thoroughfare that hosted premier department stores during Brooklyn's Gilded Age. (The Bowery Boys @ 16:01)</description>
+      <Point>
+        <coordinates>-74.00721,40.70884,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

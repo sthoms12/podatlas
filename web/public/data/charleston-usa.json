@@ -83,6 +83,24 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-so-74d8daf8b5",
+      "show": "The Southern Fork",
+      "title": "GroceryRx: A New Approach to Nutrition and Health in the South Carolina Lowcountry (Charleston, SC)",
+      "category": "Food",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/thesouthernfork/FINAL_puzzle_grocery_rx.mp3?dest-id=624305",
+      "durationSec": 1543,
+      "publishedAt": "2026-01-30",
+      "summary": "Dietician Olivia Myers discusses GroceryRx, the food pharmacy and nutrition education arm of Charleston's Lowcountry Street Grocery. Listeners learn about grassroots efforts to address food insecurity and improve community health through local food programs in the South Carolina Lowcountry.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Lowcountry Street Grocery (GroceryRx)"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -141,6 +159,26 @@
       "type": "Food",
       "note": "African-inspired restaurant in Charleston, SC owned and operated by Bintou N'Daw and her husband, known for layered flavors and storytelling as it transitions from takeout to a full restaurant experience.",
       "episodeId": "the-so-62cf7c062b",
+      "timestampSec": 0,
+      "show": "The Southern Fork",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Southern Fork"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lowcountry Street Grocery (GroceryRx)",
+      "type": "Food",
+      "note": "Charleston-based street grocery and its food pharmacy and nutrition education arm working to combat food insecurity in the Lowcountry.",
+      "episodeId": "the-so-74d8daf8b5",
       "timestampSec": 0,
       "show": "The Southern Fork",
       "lat": null,

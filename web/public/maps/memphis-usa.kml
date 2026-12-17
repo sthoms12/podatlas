@@ -3,5 +3,12 @@
   <Document>
     <name>PodAtlas Pins — Memphis, USA</name>
     <description>Home to authentic, Mexico City-inspired culinary gems</description>
+    <Placemark>
+      <name>Pink Palace Museum</name>
+      <description>[Landmark] Memphis museum visited to explore exhibits and history on how Piggly Wiggly transformed grocery shopping. (Gravy @ 00:00)</description>
+      <Point>
+        <coordinates>-89.95936,35.12534,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>

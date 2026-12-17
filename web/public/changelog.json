@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-17",
+    "kind": "data",
+    "title": "Added Izumo, Japan, Florence, Italy",
+    "summary": "Automated pipeline refresh added 2 new cities, 10 new episodes, 32 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Izumo, Japan",
+        "href": "/city/izumo-japan"
+      },
+      {
+        "label": "Florence, Italy",
+        "href": "/city/florence-italy"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "kind": "data",
     "title": "Added Evanston, USA, Birmingham, USA, Lille, France +4 more",

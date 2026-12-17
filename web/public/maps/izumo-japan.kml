@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Izumo, Japan</name>
+    <description>Home to one of Japan's oldest and most famous Shinto shrines</description>
+    <Placemark>
+      <name>Izumo Taisha</name>
+      <description>[Landmark] One of Japan's most famous Shinto shrines, known for its ancient architectural scale, the kuniyuzuri myth, the Kamiari Festival, and matchmaking lore. (Japan Station @ 00:00)</description>
+      <Point>
+        <coordinates>132.68515,35.3998,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

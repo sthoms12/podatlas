@@ -232,6 +232,30 @@
   },
   {
     "kind": "City",
+    "title": "Birmingham, USA",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "birmingham-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Brisket, Kugel, and Community in Birmingham",
+    "subtitle": "Gravy · Birmingham",
+    "cityId": "birmingham-usa",
+    "tab": "episodes",
+    "episodeId": "gravy-7e8bfe622f"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Levite Jewish Community Center (The J)",
+    "subtitle": "Birmingham · Community center that hosts the annual kosher Jewish Food and Cu",
+    "cityId": "birmingham-usa",
+    "tab": "places",
+    "episodeId": "gravy-7e8bfe622f",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
     "title": "Bogotá, Colombia",
     "subtitle": "1 episodes · 4 books · 1 places",
     "cityId": "bogota-colombia",
@@ -710,7 +734,7 @@
   {
     "kind": "City",
     "title": "Charleston, USA",
-    "subtitle": "4 episodes · 3 books · 5 places",
+    "subtitle": "5 episodes · 3 books · 6 places",
     "cityId": "charleston-usa",
     "tab": "episodes"
   },
@@ -747,6 +771,14 @@
     "episodeId": "the-so-ae21d9c140"
   },
   {
+    "kind": "Episode",
+    "title": "GroceryRx: A New Approach to Nutrition and Health in the South Carolina Lowcountry (Charleston, SC)",
+    "subtitle": "The Southern Fork · Charleston",
+    "cityId": "charleston-usa",
+    "tab": "episodes",
+    "episodeId": "the-so-74d8daf8b5"
+  },
+  {
     "kind": "Book",
     "title": "Porgy",
     "subtitle": "Set in Charleston · DuBose Heyward",
@@ -774,6 +806,15 @@
     "cityId": "charleston-usa",
     "tab": "places",
     "episodeId": "the-so-62cf7c062b",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Lowcountry Street Grocery (GroceryRx)",
+    "subtitle": "Charleston · Charleston-based street grocery and its food pharmacy and nutrit",
+    "cityId": "charleston-usa",
+    "tab": "places",
+    "episodeId": "the-so-74d8daf8b5",
     "timestampSec": 0
   },
   {
@@ -1140,6 +1181,39 @@
     "tab": "places",
     "episodeId": "japan--cd86f8c75a",
     "timestampSec": 703
+  },
+  {
+    "kind": "City",
+    "title": "Cholula, Mexico",
+    "subtitle": "1 episodes · 0 books · 2 places",
+    "cityId": "cholula-mexico",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Entering the Land of Mexico (Ep 6)",
+    "subtitle": "Mexica: A History Podcast · Cholula",
+    "cityId": "cholula-mexico",
+    "tab": "episodes",
+    "episodeId": "mexica-228ddd8b57"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lake Texcoco",
+    "subtitle": "Cholula · The lake surrounding Tenochtitlan, first spotted by the expediti",
+    "cityId": "cholula-mexico",
+    "tab": "places",
+    "episodeId": "mexica-228ddd8b57",
+    "timestampSec": 620
+  },
+  {
+    "kind": "Landmark",
+    "title": "Popocatepetl",
+    "subtitle": "Cholula · Volcano climbed by Diego de Ordaz to get the first glimpse of Te",
+    "cityId": "cholula-mexico",
+    "tab": "places",
+    "episodeId": "mexica-228ddd8b57",
+    "timestampSec": 620
   },
   {
     "kind": "City",
@@ -1932,6 +2006,21 @@
     "tab": "places",
     "episodeId": "ed-2",
     "timestampSec": 1620
+  },
+  {
+    "kind": "City",
+    "title": "Evanston, USA",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "evanston-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Evanstonian Frances Willard is still making waves more than a century after her death",
+    "subtitle": "Curious City (WBEZ) · Evanston",
+    "cityId": "evanston-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-1dd8c7aad1"
   },
   {
     "kind": "City",
@@ -2797,6 +2886,233 @@
     "tab": "places",
     "episodeId": "taste--b7e5086c4d",
     "timestampSec": 1738
+  },
+  {
+    "kind": "City",
+    "title": "Lille, France",
+    "subtitle": "1 episodes · 2 books · 22 places",
+    "cityId": "lille-france",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Northeast France Itinerary: Lille, Metz, Nancy and Alsace, Episode 621",
+    "subtitle": "Join Us in France · Lille",
+    "cityId": "lille-france",
+    "tab": "episodes",
+    "episodeId": "join-u-0559fda28c"
+  },
+  {
+    "kind": "Book",
+    "title": "Blue Is the Warmest Color",
+    "subtitle": "Set in Lille · Jul' Maroh",
+    "cityId": "lille-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Les folies d’un conscrit",
+    "subtitle": "Set in Lille · Jacques Salbigoton Quesné",
+    "cityId": "lille-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Food",
+    "title": "Aux Moules de Lille",
+    "subtitle": "Lille · Restaurant just off the Grand Place serving the best moules-frit",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 789
+  },
+  {
+    "kind": "Landmark",
+    "title": "Beaumont-Hamel",
+    "subtitle": "Lille · Essential World War I memorial site about an hour from Lille, re",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1354
+  },
+  {
+    "kind": "Food",
+    "title": "Cafe Vedette",
+    "subtitle": "Lille · Lunch spot in Vieux Lille with a bright, tinted-glass-covered ba",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 892
+  },
+  {
+    "kind": "Landmark",
+    "title": "Centre Pompidou-Metz",
+    "subtitle": "Lille · Modern art museum in Metz praised for its striking architecture ",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1614
+  },
+  {
+    "kind": "Food",
+    "title": "Les Arts & Metiers",
+    "subtitle": "Lille · Recommended lunch spot near the Metz train station with a lovely",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1863
+  },
+  {
+    "kind": "Food",
+    "title": "Maison Papillon",
+    "subtitle": "Lille · Boulangerie in Lille open early for pastries.",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 953
+  },
+  {
+    "kind": "Food",
+    "title": "Martina Ristorante",
+    "subtitle": "Lille · Busy Italian restaurant in Metz offering standout dishes; reserv",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1643
+  },
+  {
+    "kind": "Landmark",
+    "title": "Menin Gate (Ypres)",
+    "subtitle": "Lille · Belgian memorial an easy drive from Lille where the Last Post ce",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1293
+  },
+  {
+    "kind": "Landmark",
+    "title": "Metz Cathedral",
+    "subtitle": "Lille · Magnificent Gothic cathedral famous for its phenomenal stained g",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1582
+  },
+  {
+    "kind": "Landmark",
+    "title": "Palais des Beaux-Arts de Lille",
+    "subtitle": "Lille · One of the largest art museums in France outside Paris, praised ",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 612
+  },
+  {
+    "kind": "Landmark",
+    "title": "Place Saint-Louis",
+    "subtitle": "Lille · Lively square in Metz lined with overflowing patios and occasion",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1733
+  },
+  {
+    "kind": "Landmark",
+    "title": "Place Stanislas",
+    "subtitle": "Lille · Beautiful main town square in Nancy where New Year's Eve firewor",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1950
+  },
+  {
+    "kind": "Landmark",
+    "title": "Porte des Allemands",
+    "subtitle": "Lille · Gorgeous castle-like fortified gate in Metz, great to visit on S",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1538
+  },
+  {
+    "kind": "Landmark",
+    "title": "Temple Neuf",
+    "subtitle": "Lille · Scenic landmark in Metz noted as especially beautiful illuminate",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1724
+  },
+  {
+    "kind": "Landmark",
+    "title": "Vieille Bourse",
+    "subtitle": "Lille · Old stock exchange courtyard in Lille hosting a gorgeous outdoor",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 603
+  },
+  {
+    "kind": "Landmark",
+    "title": "Vieux Lille",
+    "subtitle": "Lille · Charming historic city center filled with independent shops, caf",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 558
+  },
+  {
+    "kind": "Landmark",
+    "title": "Vimy Ridge",
+    "subtitle": "Lille · Spectacular Canadian World War I memorial site 30 minutes from L",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1356
+  },
+  {
+    "kind": "Food",
+    "title": "Artisan Gelato",
+    "subtitle": "Lille · Gelato shop recommended in Lille.",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 935
+  },
+  {
+    "kind": "Food",
+    "title": "Canada Venture",
+    "subtitle": "Lille · Quebec cabin-themed restaurant in Metz serving poutine and Canad",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 1818
+  },
+  {
+    "kind": "Landmark",
+    "title": "Grand Place (Lille)",
+    "subtitle": "Lille · Main square in Lille featuring a massive bookstore and nearby di",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 598
+  },
+  {
+    "kind": "Food",
+    "title": "Mamet",
+    "subtitle": "Lille · Northern French cafe chain with six locations, recommended for S",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 941
+  },
+  {
+    "kind": "Landmark",
+    "title": "Villa Majorelle",
+    "subtitle": "Lille · Notable Art Nouveau landmark associated with L'Ecole de Nancy.",
+    "cityId": "lille-france",
+    "tab": "places",
+    "episodeId": "join-u-0559fda28c",
+    "timestampSec": 2136
   },
   {
     "kind": "City",
@@ -3743,7 +4059,7 @@
   {
     "kind": "City",
     "title": "Memphis, USA",
-    "subtitle": "1 episodes · 3 books · 2 places",
+    "subtitle": "2 episodes · 3 books · 4 places",
     "cityId": "memphis-usa",
     "tab": "episodes"
   },
@@ -3754,6 +4070,14 @@
     "cityId": "memphis-usa",
     "tab": "episodes",
     "episodeId": "gravy-df855012cb"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Piggly Wiggly Way: A Memphis Story",
+    "subtitle": "Gravy · Memphis",
+    "cityId": "memphis-usa",
+    "tab": "episodes",
+    "episodeId": "gravy-2c5c0e1da9"
   },
   {
     "kind": "Book",
@@ -3793,6 +4117,24 @@
     "tab": "places",
     "episodeId": "gravy-df855012cb",
     "timestampSec": 225
+  },
+  {
+    "kind": "Food",
+    "title": "Piggly Wiggly",
+    "subtitle": "Memphis · Historic self-service grocery store chain founded in Memphis in ",
+    "cityId": "memphis-usa",
+    "tab": "places",
+    "episodeId": "gravy-2c5c0e1da9",
+    "timestampSec": 255
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pink Palace Museum",
+    "subtitle": "Memphis · Memphis museum visited to explore exhibits and history on how Pi",
+    "cityId": "memphis-usa",
+    "tab": "places",
+    "episodeId": "gravy-2c5c0e1da9",
+    "timestampSec": 0
   },
   {
     "kind": "City",
@@ -4133,6 +4475,56 @@
   },
   {
     "kind": "City",
+    "title": "Milan, Italy",
+    "subtitle": "1 episodes · 5 books · 0 places",
+    "cityId": "milan-italy",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Milan in the News: Violence and Demonstrations",
+    "subtitle": "Only A Bag: An Italy Travel Podcast · Milan",
+    "cityId": "milan-italy",
+    "tab": "episodes",
+    "episodeId": "only-a-fde40b5849"
+  },
+  {
+    "kind": "Book",
+    "title": "Die schwarzen Brüder",
+    "subtitle": "Set in Milan · Kurt Held",
+    "cityId": "milan-italy",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Foucault's Pendulum",
+    "subtitle": "Set in Milan · Umberto Eco",
+    "cityId": "milan-italy",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "La fille du tambour-major",
+    "subtitle": "Set in Milan · Jacques Offenbach",
+    "cityId": "milan-italy",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Numero Zero",
+    "subtitle": "Set in Milan · Umberto Eco",
+    "cityId": "milan-italy",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Charterhouse of Parma",
+    "subtitle": "Set in Milan · Stendhal",
+    "cityId": "milan-italy",
+    "tab": "books"
+  },
+  {
+    "kind": "City",
     "title": "Milwaukee, USA",
     "subtitle": "1 episodes · 3 books · 9 places",
     "cityId": "milwaukee-usa",
@@ -4318,6 +4710,273 @@
   },
   {
     "kind": "City",
+    "title": "Naples, Italy",
+    "subtitle": "1 episodes · 0 books · 28 places",
+    "cityId": "naples-italy",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "344. Naples - Where Pizza Is Just the Beginning [from the Vault]",
+    "subtitle": "Untold Italy · Naples",
+    "cityId": "naples-italy",
+    "tab": "episodes",
+    "episodeId": "untold-33a7060c31"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Baia (Submerged Archaeological Park)",
+    "subtitle": "Naples · Ancient Roman luxury resort 10 miles west of Naples with half of",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 3432
+  },
+  {
+    "kind": "Landmark",
+    "title": "Calata San Francesco",
+    "subtitle": "Naples · Scenic historic stairway winding from Vomero down to the seaside",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2434
+  },
+  {
+    "kind": "Landmark",
+    "title": "Castel Nuovo",
+    "subtitle": "Naples · Medieval castle built in 1279 featuring a grand throne room (Hal",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2579
+  },
+  {
+    "kind": "Landmark",
+    "title": "Castel Sant'Elmo",
+    "subtitle": "Naples · Hilltop castle in Vomero ideal for enjoying a coffee or spritz w",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2306
+  },
+  {
+    "kind": "Landmark",
+    "title": "Certosa di San Martino",
+    "subtitle": "Naples · Historic hilltop convent in Vomero housing notable art and a mus",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2297
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chiaia",
+    "subtitle": "Naples · Upscale coastal neighborhood ('Beverly Hills of Naples') known f",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2450
+  },
+  {
+    "kind": "Landmark",
+    "title": "Complesso Monumentale di Sant'Anna dei Lombardi",
+    "subtitle": "Naples · Must-see church complex featuring Giorgio Vasari's frescoed sacr",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2872
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hypogeum Cristallini",
+    "subtitle": "Naples · 2,300-year-old ancient Greek underground burial tombs in Rione S",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 1369
+  },
+  {
+    "kind": "Food",
+    "title": "Isabella De Cham Pizza Fritta",
+    "subtitle": "Naples · Guest's favorite eatery in Naples, run by an all-women team know",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 1853
+  },
+  {
+    "kind": "Landmark",
+    "title": "Jago Museum",
+    "subtitle": "Naples · Contemporary marble sculpture museum by artist Jago housed insid",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 1604
+  },
+  {
+    "kind": "Landmark",
+    "title": "Materdei Metro Station",
+    "subtitle": "Naples · Metro Art Station on the edge of Rione Sanità showcasing works b",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2086
+  },
+  {
+    "kind": "Landmark",
+    "title": "Municipio Metro Station",
+    "subtitle": "Naples · Metro station built around the foundations of Castel Nuovo and t",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2055
+  },
+  {
+    "kind": "Landmark",
+    "title": "National Archaeological Museum of Naples (MANN)",
+    "subtitle": "Naples · World-class museum housing the artifacts excavated from Pompeii.",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 996
+  },
+  {
+    "kind": "Food",
+    "title": "Pasticceria Poppella",
+    "subtitle": "Naples · Historic Neapolitan pastry shop in Rione Sanità famous for inven",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 1872
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pompeii",
+    "subtitle": "Naples · Famed ancient Roman ruins near Naples, frequently visited as an ",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 3400
+  },
+  {
+    "kind": "Landmark",
+    "title": "Rione Sanità",
+    "subtitle": "Naples · Revitalized historic neighborhood whose catacombs and cultural s",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 1068
+  },
+  {
+    "kind": "Landmark",
+    "title": "Toledo Metro Station",
+    "subtitle": "Naples · Naples Metro Art Station voted the most beautiful subway station",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 1987
+  },
+  {
+    "kind": "Landmark",
+    "title": "Università Metro Station",
+    "subtitle": "Naples · Digipop-themed Metro Art Station with bright colors, LED quotes,",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 1995
+  },
+  {
+    "kind": "Landmark",
+    "title": "Villa Floridiana",
+    "subtitle": "Naples · Former villa turned public park and gardens in Vomero overlookin",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2338
+  },
+  {
+    "kind": "Landmark",
+    "title": "Vomero",
+    "subtitle": "Naples · Upscale hilltop neighborhood with wide tree-lined boulevards, ou",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2243
+  },
+  {
+    "kind": "Landmark",
+    "title": "Castel dell'Ovo",
+    "subtitle": "Naples · Iconic seaside castle along the waterfront walk.",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2574
+  },
+  {
+    "kind": "Landmark",
+    "title": "Herculaneum",
+    "subtitle": "Naples · Well-preserved ancient Roman archaeological site near Naples.",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 3416
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pedamentina",
+    "subtitle": "Naples · Historic pedestrian staircase descending from Castel Sant'Elmo d",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2315
+  },
+  {
+    "kind": "Landmark",
+    "title": "Piazza Bellini",
+    "subtitle": "Naples · Square where visitors can see ancient Greek ruins alongside Roma",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 754
+  },
+  {
+    "kind": "Landmark",
+    "title": "Piazza del Plebiscito",
+    "subtitle": "Naples · Grand royal square connecting Chiaia, the Bourbon Tunnel entranc",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 2556
+  },
+  {
+    "kind": "Food",
+    "title": "Pizzeria Tre Santi",
+    "subtitle": "Naples · Popular, Instagram-famous pizza spot located down the street fro",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 1842
+  },
+  {
+    "kind": "Landmark",
+    "title": "Spaccanapoli",
+    "subtitle": "Naples · Historic street where the host sampled memorable fresh buffalo m",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 852
+  },
+  {
+    "kind": "Landmark",
+    "title": "Spanish Quarter (Quartieri Spagnoli)",
+    "subtitle": "Naples · Lively, chaotic historic neighborhood famous for street life and",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "untold-33a7060c31",
+    "timestampSec": 727
+  },
+  {
+    "kind": "City",
     "title": "New Orleans, USA",
     "subtitle": "3 episodes · 4 books · 2 places",
     "cityId": "new-orleans-usa",
@@ -4396,7 +5055,7 @@
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "14 episodes · 5 books · 62 places",
+    "subtitle": "17 episodes · 5 books · 75 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -4513,6 +5172,30 @@
     "episodeId": "the-bo-20cbde444f"
   },
   {
+    "kind": "Episode",
+    "title": "Little Italy: From Immigrant Enclave To Italian Theme Park (Rewind)",
+    "subtitle": "The Bowery Boys · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "the-bo-97c751aa20"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Story of SoHo: A Lofty History (Rewind)",
+    "subtitle": "The Bowery Boys · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "the-bo-c1aa446897"
+  },
+  {
+    "kind": "Episode",
+    "title": "What's Up With Downtown Brooklyn? (Rewind)",
+    "subtitle": "The Bowery Boys · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "the-bo-eb614313e4"
+  },
+  {
     "kind": "Book",
     "title": "Around the World in Eighty Days",
     "subtitle": "Set in New York City · Jules Verne",
@@ -4549,12 +5232,39 @@
   },
   {
     "kind": "Landmark",
+    "title": "Broadway",
+    "subtitle": "New York City · Mid-19th-century hub for grand department stores, hotels, retail",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-c1aa446897",
+    "timestampSec": 1416
+  },
+  {
+    "kind": "Landmark",
     "title": "Carroll Gardens",
     "subtitle": "New York City · Historic Brooklyn neighborhood famed for its 19th-century browns",
     "cityId": "new-york-city-usa",
     "tab": "places",
     "episodeId": "the-bo-829d6af9c3",
     "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Downtown Brooklyn",
+    "subtitle": "New York City · Historic civic center and former heart of the independent City o",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-eb614313e4",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "SoHo",
+    "subtitle": "New York City · Neighborhood south of Houston Street known for extraordinary arc",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-c1aa446897",
+    "timestampSec": 758
   },
   {
     "kind": "Landmark",
@@ -4573,6 +5283,15 @@
     "tab": "places",
     "episodeId": "the-bo-79f372f558",
     "timestampSec": 3301
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cast Iron District",
+    "subtitle": "New York City · Streets between Houston and Canal containing the world's greates",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-c1aa446897",
+    "timestampSec": 1416
   },
   {
     "kind": "Food",
@@ -4627,6 +5346,15 @@
     "tab": "places",
     "episodeId": "the-ur-b2758f411e",
     "timestampSec": 824
+  },
+  {
+    "kind": "Landmark",
+    "title": "Little Italy",
+    "subtitle": "New York City · Charming Manhattan neighborhood and an important landmark in Ame",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-97c751aa20",
+    "timestampSec": 872
   },
   {
     "kind": "Landmark",
@@ -4774,12 +5502,30 @@
   },
   {
     "kind": "Landmark",
-    "title": "Broadway",
-    "subtitle": "New York City · Noted for enjoying a star-studded theater season.",
+    "title": "Borough Hall (Brooklyn City Hall)",
+    "subtitle": "New York City · Former Brooklyn City Hall that served as the focal point of Broo",
     "cityId": "new-york-city-usa",
     "tab": "places",
-    "episodeId": "fromme-4d37d73348",
-    "timestampSec": 0
+    "episodeId": "the-bo-eb614313e4",
+    "timestampSec": 961
+  },
+  {
+    "kind": "Landmark",
+    "title": "Brooklyn Academy of Music",
+    "subtitle": "New York City · Historic entertainment venue that helped establish Downtown Broo",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-eb614313e4",
+    "timestampSec": 961
+  },
+  {
+    "kind": "Landmark",
+    "title": "Brooklyn Bridge",
+    "subtitle": "New York City · Bridge whose construction helped transform Downtown Brooklyn int",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-eb614313e4",
+    "timestampSec": 961
   },
   {
     "kind": "Food",
@@ -4789,6 +5535,24 @@
     "tab": "places",
     "episodeId": "this-i-5eb570133d",
     "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Brooklyn Tower",
+    "subtitle": "New York City · The tallest building in Brooklyn, built following the 2004 zonin",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-eb614313e4",
+    "timestampSec": 2007
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cadman Plaza",
+    "subtitle": "New York City · 20th-century development created as part of efforts to modernize",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-eb614313e4",
+    "timestampSec": 1608
   },
   {
     "kind": "Landmark",
@@ -4837,6 +5601,15 @@
   },
   {
     "kind": "Food",
+    "title": "Di Palo’s",
+    "subtitle": "New York City · One of New York's oldest continuously operating shops located in",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-97c751aa20",
+    "timestampSec": 1566
+  },
+  {
+    "kind": "Food",
     "title": "Ear Inn",
     "subtitle": "New York City · Historic NYC bar tied to old urban legends and ghost stories.",
     "cityId": "new-york-city-usa",
@@ -4872,6 +5645,15 @@
     "timestampSec": 705
   },
   {
+    "kind": "Food",
+    "title": "Ferrara Bakery",
+    "subtitle": "New York City · One of New York's oldest continuously operating shops located in",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-97c751aa20",
+    "timestampSec": 1566
+  },
+  {
     "kind": "Landmark",
     "title": "Financial District",
     "subtitle": "New York City · Manhattan neighborhood where the World Trade Center was built to",
@@ -4897,6 +5679,24 @@
     "tab": "places",
     "episodeId": "the-bo-abf96b6d63",
     "timestampSec": 2551
+  },
+  {
+    "kind": "Landmark",
+    "title": "Fulton Street",
+    "subtitle": "New York City · Historic thoroughfare that hosted premier department stores duri",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-eb614313e4",
+    "timestampSec": 961
+  },
+  {
+    "kind": "Food",
+    "title": "Gage & Tollners",
+    "subtitle": "New York City · Exclusive restaurant noted as part of Downtown Brooklyn's Gilded",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-eb614313e4",
+    "timestampSec": 961
   },
   {
     "kind": "Landmark",
@@ -5177,7 +5977,7 @@
   {
     "kind": "City",
     "title": "Paris, France",
-    "subtitle": "14 episodes · 7 books · 64 places",
+    "subtitle": "17 episodes · 7 books · 78 places",
     "cityId": "paris-france",
     "tab": "episodes"
   },
@@ -5294,6 +6094,30 @@
     "episodeId": "the-ea-da4d43fa86"
   },
   {
+    "kind": "Episode",
+    "title": "The 15th arrondissement of Paris (with a local)",
+    "subtitle": "The Earful Tower: Paris · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "the-ea-87cc717f91"
+  },
+  {
+    "kind": "Episode",
+    "title": "Street art, a hidden gem of a Paris museum, and the forbidden catacombs",
+    "subtitle": "The Earful Tower: Paris · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "the-ea-a159a4fa21"
+  },
+  {
+    "kind": "Episode",
+    "title": "Ten things to do in Paris in 2026 (Bucket List Update)",
+    "subtitle": "The Earful Tower: Paris · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "the-ea-f97c3dcbb5"
+  },
+  {
     "kind": "Book",
     "title": "Paris reborn",
     "subtitle": "Stephane Kirkland · Paris",
@@ -5301,6 +6125,15 @@
     "tab": "books",
     "episodeId": "the-ea-74805783e0",
     "timestampSec": 381
+  },
+  {
+    "kind": "Book",
+    "title": "The Count of Monte Cristo",
+    "subtitle": "Alexandre Dumas · Paris",
+    "cityId": "paris-france",
+    "tab": "books",
+    "episodeId": "the-ea-f97c3dcbb5",
+    "timestampSec": 948
   },
   {
     "kind": "Book",
@@ -5315,13 +6148,6 @@
     "kind": "Book",
     "title": "Les Misérables",
     "subtitle": "Set in Paris · Victor Hugo",
-    "cityId": "paris-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Count of Monte Cristo",
-    "subtitle": "Set in Paris · Alexandre Dumas",
     "cityId": "paris-france",
     "tab": "books"
   },
@@ -5372,6 +6198,15 @@
     "tab": "places",
     "episodeId": "join-u-b0c05d5436",
     "timestampSec": 291
+  },
+  {
+    "kind": "Landmark",
+    "title": "Paris Catacombs",
+    "subtitle": "Paris · Featured in a recounting of visiting the illegal sections of the",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-a159a4fa21",
+    "timestampSec": 701
   },
   {
     "kind": "Landmark",
@@ -5437,6 +6272,15 @@
     "timestampSec": 597
   },
   {
+    "kind": "Food",
+    "title": "Danico",
+    "subtitle": "Paris · Cocktail bar rated among the top 30 bars in the world, located i",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-f97c3dcbb5",
+    "timestampSec": 446
+  },
+  {
     "kind": "Landmark",
     "title": "Gare du Nord",
     "subtitle": "Paris · Europe's busiest train station, featuring Jacques Ignace Hittorf",
@@ -5447,12 +6291,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Grand Rex",
+    "subtitle": "Paris · Europe's largest non-IMAX movie screen, also hosting concerts an",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-f97c3dcbb5",
+    "timestampSec": 137
+  },
+  {
+    "kind": "Landmark",
     "title": "La Bellevilloise",
     "subtitle": "Paris · Historic former workers' co-op turned cultural venue and concert",
     "cityId": "paris-france",
     "tab": "places",
     "episodeId": "join-u-b0c05d5436",
     "timestampSec": 362
+  },
+  {
+    "kind": "Food",
+    "title": "La fée verte",
+    "subtitle": "Paris · Authentic spot to drink absinthe, described as the real deal and",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-f97c3dcbb5",
+    "timestampSec": 584
   },
   {
     "kind": "Food",
@@ -5483,12 +6345,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Musée de Minéralogie",
+    "subtitle": "Paris · Hosted the 'Codex on the Rocks' street art exhibition by Codex U",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-a159a4fa21",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
     "title": "Ménilmontant",
     "subtitle": "Paris · Calm, village-like eastern Paris neighborhood known for two- and",
     "cityId": "paris-france",
     "tab": "places",
     "episodeId": "join-u-b0c05d5436",
     "timestampSec": 678
+  },
+  {
+    "kind": "Landmark",
+    "title": "Notre Dame",
+    "subtitle": "Paris · Cathedral reopened to the public for tower climbs after the fire",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-f97c3dcbb5",
+    "timestampSec": 325
   },
   {
     "kind": "Landmark",
@@ -5645,6 +6525,24 @@
   },
   {
     "kind": "Landmark",
+    "title": "Beaugrenelle",
+    "subtitle": "Paris · A large shopping mall near the Seine that includes a cinema.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-87cc717f91",
+    "timestampSec": 788
+  },
+  {
+    "kind": "Food",
+    "title": "Beefbar",
+    "subtitle": "Paris · Paris restaurant not yet visited by the hosts, though its sister",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-f97c3dcbb5",
+    "timestampSec": 823
+  },
+  {
+    "kind": "Landmark",
     "title": "Bobino",
     "subtitle": "Paris · Prestigious music hall in Montparnasse where Piaf snagged a head",
     "cityId": "paris-france",
@@ -5662,6 +6560,15 @@
     "timestampSec": 644
   },
   {
+    "kind": "Food",
+    "title": "Café du Commerce",
+    "subtitle": "Paris · Located at 51 Rue du Commerce in the 15th arrondissement.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-87cc717f91",
+    "timestampSec": 459
+  },
+  {
     "kind": "Landmark",
     "title": "Canal Saint-Martin",
     "subtitle": "Paris · Popular canal district about a 20-minute walk from the Parc des ",
@@ -5669,6 +6576,24 @@
     "tab": "places",
     "episodeId": "join-u-b0c05d5436",
     "timestampSec": 1584
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cognacq-Jay Museum",
+    "subtitle": "Paris · 18th-century art collection from La Samaritaine's founder, thoug",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-f97c3dcbb5",
+    "timestampSec": 666
+  },
+  {
+    "kind": "Landmark",
+    "title": "Comédie-Française",
+    "subtitle": "Paris · Historic theater the host is looking forward to visiting soon.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-f97c3dcbb5",
+    "timestampSec": 948
   },
   {
     "kind": "Landmark",
@@ -5752,6 +6677,15 @@
     "timestampSec": 1941
   },
   {
+    "kind": "Landmark",
+    "title": "Le Marais",
+    "subtitle": "Paris · Neighborhood featured in The Earful Tower walking tours.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-a159a4fa21",
+    "timestampSec": 953
+  },
+  {
     "kind": "Food",
     "title": "Le Saut du Crapaud",
     "subtitle": "Paris · Visited for lunch during the episode",
@@ -5777,6 +6711,15 @@
     "tab": "places",
     "episodeId": "the-ea-da4d43fa86",
     "timestampSec": 326
+  },
+  {
+    "kind": "Food",
+    "title": "Marché Grenelle",
+    "subtitle": "Paris · Market on Boulevard de Grenelle located between the Dupleix and ",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-87cc717f91",
+    "timestampSec": 573
   },
   {
     "kind": "Landmark",
@@ -5843,21 +6786,30 @@
   },
   {
     "kind": "Landmark",
-    "title": "Paris Catacombs",
-    "subtitle": "Paris · Mentioned in passing while discussing landmarks near the 14th an",
-    "cityId": "paris-france",
-    "tab": "places",
-    "episodeId": "join-u-a8b3cab618",
-    "timestampSec": 2740
-  },
-  {
-    "kind": "Landmark",
     "title": "Pigalle",
     "subtitle": "Paris · Parisian district once notorious for its seedy cabarets and vibr",
     "cityId": "paris-france",
     "tab": "places",
     "episodeId": "the-fr-26e50b658e",
     "timestampSec": 193
+  },
+  {
+    "kind": "Landmark",
+    "title": "Rue du Commerce",
+    "subtitle": "Paris · A major shopping street featuring boutiques and a Sunday flea ma",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-87cc717f91",
+    "timestampSec": 688
+  },
+  {
+    "kind": "Food",
+    "title": "Sang Bong Lo",
+    "subtitle": "Paris · Located at 8 Rue Viala in the 15th arrondissement.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-87cc717f91",
+    "timestampSec": 340
   },
   {
     "kind": "Food",
@@ -8017,491 +8969,6 @@
   },
   {
     "kind": "City",
-    "title": "Vico Equense, Italy",
-    "subtitle": "1 episodes · 0 books · 12 places",
-    "cityId": "vico-equense-italy",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Vico Equense, Italy: Why We'd Stay Here Instead of Sorrento",
-    "subtitle": "Truly Expat Travel · Vico Equense",
-    "cityId": "vico-equense-italy",
-    "tab": "episodes",
-    "episodeId": "truly--c73e6f2388"
-  },
-  {
-    "kind": "Food",
-    "title": "Chirase Restaurante",
-    "subtitle": "Vico Equense · Seafood restaurant right next to the Vico Equense train station ",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 481
-  },
-  {
-    "kind": "Landmark",
-    "title": "Church of Santissima Annunziata",
-    "subtitle": "Vico Equense · Clifftop cathedral and the town's most famous spot for taking su",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 587
-  },
-  {
-    "kind": "Food",
-    "title": "Gabrielle Gelateria",
-    "subtitle": "Vico Equense · Renowned gelateria awarded three cones by the Gambero Rosso food",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 1495
-  },
-  {
-    "kind": "Food",
-    "title": "Giutino, University of Pizza",
-    "subtitle": "Vico Equense · Famous large, family-friendly restaurant where pizza by the mete",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 380
-  },
-  {
-    "kind": "Food",
-    "title": "Grand Cafe Zerilli",
-    "subtitle": "Vico Equense · Friendly cafe right on the main roundabout; go-to breakfast spot",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 1463
-  },
-  {
-    "kind": "Landmark",
-    "title": "Naples Underground Tunnels",
-    "subtitle": "Vico Equense · Guided tunnel walking tour in Naples described as a highlight de",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 1795
-  },
-  {
-    "kind": "Landmark",
-    "title": "Pompeii",
-    "subtitle": "Vico Equense · Must-see archaeological ruins about 30 minutes away by train; be",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 1696
-  },
-  {
-    "kind": "Food",
-    "title": "Taramia Restaurante",
-    "subtitle": "Vico Equense · Splurge dining spot with outdoor balcony seating; highly recomme",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 1362
-  },
-  {
-    "kind": "Food",
-    "title": "Terasa Delfonso",
-    "subtitle": "Vico Equense · Alfresco restaurant with spectacular views near a local school; ",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 1318
-  },
-  {
-    "kind": "Gear",
-    "title": "Umbrella (for sun shade)",
-    "subtitle": "Vico Equense · Recommended to pack when visiting Pompeii in summer due to inten",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 1704
-  },
-  {
-    "kind": "Landmark",
-    "title": "Blue Grotto (Capri)",
-    "subtitle": "Vico Equense · Famous sea cave on Capri accessible via small rowboats depending",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 1836
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lattari Hills",
-    "subtitle": "Vico Equense · Nearby hills known for hiking and local farms producing aged Pro",
-    "cityId": "vico-equense-italy",
-    "tab": "places",
-    "episodeId": "truly--c73e6f2388",
-    "timestampSec": 1188
-  },
-  {
-    "kind": "City",
-    "title": "Wādī Mūsá, Jordan",
-    "subtitle": "1 episodes · 0 books · 9 places",
-    "cityId": "wadi-musa-jordan",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Petra, Jordan: Walking the Siq to the Treasury and Beyond | Thanksgiving Best Of",
-    "subtitle": "Pure Life Podcast: Japan Travel & Immersive Escapes · Wādī Mūsá",
-    "cityId": "wadi-musa-jordan",
-    "tab": "episodes",
-    "episodeId": "pure-l-e7f5ceff29"
-  },
-  {
-    "kind": "Landmark",
-    "title": "The Siq",
-    "subtitle": "Wādī Mūsá · Surreal, colorful narrow canyon formed by tectonic plates, featu",
-    "cityId": "wadi-musa-jordan",
-    "tab": "places",
-    "episodeId": "pure-l-e7f5ceff29",
-    "timestampSec": 951
-  },
-  {
-    "kind": "Landmark",
-    "title": "The Treasury (Al-Khazneh)",
-    "subtitle": "Wādī Mūsá · Breathtaking 130-foot-tall rock-carved facade featured in Indian",
-    "cityId": "wadi-musa-jordan",
-    "tab": "places",
-    "episodeId": "pure-l-e7f5ceff29",
-    "timestampSec": 1066
-  },
-  {
-    "kind": "Landmark",
-    "title": "Byzantine Church",
-    "subtitle": "Wādī Mūsá · Historic ruin passed along the camel ride route near the Roman r",
-    "cityId": "wadi-musa-jordan",
-    "tab": "places",
-    "episodeId": "pure-l-e7f5ceff29",
-    "timestampSec": 1473
-  },
-  {
-    "kind": "Landmark",
-    "title": "Colonnaded Street",
-    "subtitle": "Wādī Mūsá · Pillared avenue among the old Roman ruins at the end of the main",
-    "cityId": "wadi-musa-jordan",
-    "tab": "places",
-    "episodeId": "pure-l-e7f5ceff29",
-    "timestampSec": 1401
-  },
-  {
-    "kind": "Food",
-    "title": "Hideaways",
-    "subtitle": "Wādī Mūsá · Restaurant in Eilat where the hosts had dinner the night before ",
-    "cityId": "wadi-musa-jordan",
-    "tab": "places",
-    "episodeId": "pure-l-e7f5ceff29",
-    "timestampSec": 492
-  },
-  {
-    "kind": "Landmark",
-    "title": "Petra Theater",
-    "subtitle": "Wādī Mūsá · Ancient theater opening onto a plaza with nearby caves and shops",
-    "cityId": "wadi-musa-jordan",
-    "tab": "places",
-    "episodeId": "pure-l-e7f5ceff29",
-    "timestampSec": 1271
-  },
-  {
-    "kind": "Landmark",
-    "title": "Petra Visitor's Center",
-    "subtitle": "Wādī Mūsá · Ultra-modern park entrance building where tickets are arranged b",
-    "cityId": "wadi-musa-jordan",
-    "tab": "places",
-    "episodeId": "pure-l-e7f5ceff29",
-    "timestampSec": 814
-  },
-  {
-    "kind": "Landmark",
-    "title": "Street of Facades",
-    "subtitle": "Wādī Mūsá · Winding stretch lined with carved rock facades that the hosts tr",
-    "cityId": "wadi-musa-jordan",
-    "tab": "places",
-    "episodeId": "pure-l-e7f5ceff29",
-    "timestampSec": 1388
-  },
-  {
-    "kind": "Landmark",
-    "title": "The Monastery (Ad Deir)",
-    "subtitle": "Wādī Mūsá · Hilltop monument in Petra recommended for visitors staying overn",
-    "cityId": "wadi-musa-jordan",
-    "tab": "places",
-    "episodeId": "pure-l-e7f5ceff29",
-    "timestampSec": 1771
-  },
-  {
-    "kind": "City",
-    "title": "Evanston, USA",
-    "subtitle": "1 episodes · 0 books · 0 places",
-    "cityId": "evanston-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Evanstonian Frances Willard is still making waves more than a century after her death",
-    "subtitle": "Curious City (WBEZ) · Evanston",
-    "cityId": "evanston-usa",
-    "tab": "episodes",
-    "episodeId": "curiou-1dd8c7aad1"
-  },
-  {
-    "kind": "City",
-    "title": "Birmingham, USA",
-    "subtitle": "1 episodes · 0 books · 1 places",
-    "cityId": "birmingham-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Brisket, Kugel, and Community in Birmingham",
-    "subtitle": "Gravy · Birmingham",
-    "cityId": "birmingham-usa",
-    "tab": "episodes",
-    "episodeId": "gravy-7e8bfe622f"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Levite Jewish Community Center (The J)",
-    "subtitle": "Birmingham · Community center that hosts the annual kosher Jewish Food and Cu",
-    "cityId": "birmingham-usa",
-    "tab": "places",
-    "episodeId": "gravy-7e8bfe622f",
-    "timestampSec": 0
-  },
-  {
-    "kind": "City",
-    "title": "Lille, France",
-    "subtitle": "1 episodes · 2 books · 22 places",
-    "cityId": "lille-france",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Northeast France Itinerary: Lille, Metz, Nancy and Alsace, Episode 621",
-    "subtitle": "Join Us in France · Lille",
-    "cityId": "lille-france",
-    "tab": "episodes",
-    "episodeId": "join-u-0559fda28c"
-  },
-  {
-    "kind": "Book",
-    "title": "Blue Is the Warmest Color",
-    "subtitle": "Set in Lille · Jul' Maroh",
-    "cityId": "lille-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Les folies d’un conscrit",
-    "subtitle": "Set in Lille · Jacques Salbigoton Quesné",
-    "cityId": "lille-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Food",
-    "title": "Aux Moules de Lille",
-    "subtitle": "Lille · Restaurant just off the Grand Place serving the best moules-frit",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 789
-  },
-  {
-    "kind": "Landmark",
-    "title": "Beaumont-Hamel",
-    "subtitle": "Lille · Essential World War I memorial site about an hour from Lille, re",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1354
-  },
-  {
-    "kind": "Food",
-    "title": "Cafe Vedette",
-    "subtitle": "Lille · Lunch spot in Vieux Lille with a bright, tinted-glass-covered ba",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 892
-  },
-  {
-    "kind": "Landmark",
-    "title": "Centre Pompidou-Metz",
-    "subtitle": "Lille · Modern art museum in Metz praised for its striking architecture ",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1614
-  },
-  {
-    "kind": "Food",
-    "title": "Les Arts & Metiers",
-    "subtitle": "Lille · Recommended lunch spot near the Metz train station with a lovely",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1863
-  },
-  {
-    "kind": "Food",
-    "title": "Maison Papillon",
-    "subtitle": "Lille · Boulangerie in Lille open early for pastries.",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 953
-  },
-  {
-    "kind": "Food",
-    "title": "Martina Ristorante",
-    "subtitle": "Lille · Busy Italian restaurant in Metz offering standout dishes; reserv",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1643
-  },
-  {
-    "kind": "Landmark",
-    "title": "Menin Gate (Ypres)",
-    "subtitle": "Lille · Belgian memorial an easy drive from Lille where the Last Post ce",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1293
-  },
-  {
-    "kind": "Landmark",
-    "title": "Metz Cathedral",
-    "subtitle": "Lille · Magnificent Gothic cathedral famous for its phenomenal stained g",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1582
-  },
-  {
-    "kind": "Landmark",
-    "title": "Palais des Beaux-Arts de Lille",
-    "subtitle": "Lille · One of the largest art museums in France outside Paris, praised ",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 612
-  },
-  {
-    "kind": "Landmark",
-    "title": "Place Saint-Louis",
-    "subtitle": "Lille · Lively square in Metz lined with overflowing patios and occasion",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1733
-  },
-  {
-    "kind": "Landmark",
-    "title": "Place Stanislas",
-    "subtitle": "Lille · Beautiful main town square in Nancy where New Year's Eve firewor",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1950
-  },
-  {
-    "kind": "Landmark",
-    "title": "Porte des Allemands",
-    "subtitle": "Lille · Gorgeous castle-like fortified gate in Metz, great to visit on S",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1538
-  },
-  {
-    "kind": "Landmark",
-    "title": "Temple Neuf",
-    "subtitle": "Lille · Scenic landmark in Metz noted as especially beautiful illuminate",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1724
-  },
-  {
-    "kind": "Landmark",
-    "title": "Vieille Bourse",
-    "subtitle": "Lille · Old stock exchange courtyard in Lille hosting a gorgeous outdoor",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 603
-  },
-  {
-    "kind": "Landmark",
-    "title": "Vieux Lille",
-    "subtitle": "Lille · Charming historic city center filled with independent shops, caf",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 558
-  },
-  {
-    "kind": "Landmark",
-    "title": "Vimy Ridge",
-    "subtitle": "Lille · Spectacular Canadian World War I memorial site 30 minutes from L",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1356
-  },
-  {
-    "kind": "Food",
-    "title": "Artisan Gelato",
-    "subtitle": "Lille · Gelato shop recommended in Lille.",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 935
-  },
-  {
-    "kind": "Food",
-    "title": "Canada Venture",
-    "subtitle": "Lille · Quebec cabin-themed restaurant in Metz serving poutine and Canad",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 1818
-  },
-  {
-    "kind": "Landmark",
-    "title": "Grand Place (Lille)",
-    "subtitle": "Lille · Main square in Lille featuring a massive bookstore and nearby di",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 598
-  },
-  {
-    "kind": "Food",
-    "title": "Mamet",
-    "subtitle": "Lille · Northern French cafe chain with six locations, recommended for S",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 941
-  },
-  {
-    "kind": "Landmark",
-    "title": "Villa Majorelle",
-    "subtitle": "Lille · Notable Art Nouveau landmark associated with L'Ecole de Nancy.",
-    "cityId": "lille-france",
-    "tab": "places",
-    "episodeId": "join-u-0559fda28c",
-    "timestampSec": 2136
-  },
-  {
-    "kind": "City",
     "title": "Verdun, France",
     "subtitle": "1 episodes · 4 books · 20 places",
     "cityId": "verdun-france",
@@ -8733,352 +9200,269 @@
   },
   {
     "kind": "City",
-    "title": "Cholula, Mexico",
-    "subtitle": "1 episodes · 0 books · 2 places",
-    "cityId": "cholula-mexico",
+    "title": "Vico Equense, Italy",
+    "subtitle": "1 episodes · 0 books · 12 places",
+    "cityId": "vico-equense-italy",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Entering the Land of Mexico (Ep 6)",
-    "subtitle": "Mexica: A History Podcast · Cholula",
-    "cityId": "cholula-mexico",
+    "title": "Vico Equense, Italy: Why We'd Stay Here Instead of Sorrento",
+    "subtitle": "Truly Expat Travel · Vico Equense",
+    "cityId": "vico-equense-italy",
     "tab": "episodes",
-    "episodeId": "mexica-228ddd8b57"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lake Texcoco",
-    "subtitle": "Cholula · The lake surrounding Tenochtitlan, first spotted by the expediti",
-    "cityId": "cholula-mexico",
-    "tab": "places",
-    "episodeId": "mexica-228ddd8b57",
-    "timestampSec": 620
-  },
-  {
-    "kind": "Landmark",
-    "title": "Popocatepetl",
-    "subtitle": "Cholula · Volcano climbed by Diego de Ordaz to get the first glimpse of Te",
-    "cityId": "cholula-mexico",
-    "tab": "places",
-    "episodeId": "mexica-228ddd8b57",
-    "timestampSec": 620
-  },
-  {
-    "kind": "City",
-    "title": "Milan, Italy",
-    "subtitle": "1 episodes · 5 books · 0 places",
-    "cityId": "milan-italy",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Milan in the News: Violence and Demonstrations",
-    "subtitle": "Only A Bag: An Italy Travel Podcast · Milan",
-    "cityId": "milan-italy",
-    "tab": "episodes",
-    "episodeId": "only-a-fde40b5849"
-  },
-  {
-    "kind": "Book",
-    "title": "Die schwarzen Brüder",
-    "subtitle": "Set in Milan · Kurt Held",
-    "cityId": "milan-italy",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Foucault's Pendulum",
-    "subtitle": "Set in Milan · Umberto Eco",
-    "cityId": "milan-italy",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "La fille du tambour-major",
-    "subtitle": "Set in Milan · Jacques Offenbach",
-    "cityId": "milan-italy",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Numero Zero",
-    "subtitle": "Set in Milan · Umberto Eco",
-    "cityId": "milan-italy",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Charterhouse of Parma",
-    "subtitle": "Set in Milan · Stendhal",
-    "cityId": "milan-italy",
-    "tab": "books"
-  },
-  {
-    "kind": "City",
-    "title": "Naples, Italy",
-    "subtitle": "1 episodes · 0 books · 28 places",
-    "cityId": "naples-italy",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "344. Naples - Where Pizza Is Just the Beginning [from the Vault]",
-    "subtitle": "Untold Italy · Naples",
-    "cityId": "naples-italy",
-    "tab": "episodes",
-    "episodeId": "untold-33a7060c31"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Baia (Submerged Archaeological Park)",
-    "subtitle": "Naples · Ancient Roman luxury resort 10 miles west of Naples with half of",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 3432
-  },
-  {
-    "kind": "Landmark",
-    "title": "Calata San Francesco",
-    "subtitle": "Naples · Scenic historic stairway winding from Vomero down to the seaside",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2434
-  },
-  {
-    "kind": "Landmark",
-    "title": "Castel Nuovo",
-    "subtitle": "Naples · Medieval castle built in 1279 featuring a grand throne room (Hal",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2579
-  },
-  {
-    "kind": "Landmark",
-    "title": "Castel Sant'Elmo",
-    "subtitle": "Naples · Hilltop castle in Vomero ideal for enjoying a coffee or spritz w",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2306
-  },
-  {
-    "kind": "Landmark",
-    "title": "Certosa di San Martino",
-    "subtitle": "Naples · Historic hilltop convent in Vomero housing notable art and a mus",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2297
-  },
-  {
-    "kind": "Landmark",
-    "title": "Chiaia",
-    "subtitle": "Naples · Upscale coastal neighborhood ('Beverly Hills of Naples') known f",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2450
-  },
-  {
-    "kind": "Landmark",
-    "title": "Complesso Monumentale di Sant'Anna dei Lombardi",
-    "subtitle": "Naples · Must-see church complex featuring Giorgio Vasari's frescoed sacr",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2872
-  },
-  {
-    "kind": "Landmark",
-    "title": "Hypogeum Cristallini",
-    "subtitle": "Naples · 2,300-year-old ancient Greek underground burial tombs in Rione S",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 1369
+    "episodeId": "truly--c73e6f2388"
   },
   {
     "kind": "Food",
-    "title": "Isabella De Cham Pizza Fritta",
-    "subtitle": "Naples · Guest's favorite eatery in Naples, run by an all-women team know",
-    "cityId": "naples-italy",
+    "title": "Chirase Restaurante",
+    "subtitle": "Vico Equense · Seafood restaurant right next to the Vico Equense train station ",
+    "cityId": "vico-equense-italy",
     "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 1853
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 481
   },
   {
     "kind": "Landmark",
-    "title": "Jago Museum",
-    "subtitle": "Naples · Contemporary marble sculpture museum by artist Jago housed insid",
-    "cityId": "naples-italy",
+    "title": "Church of Santissima Annunziata",
+    "subtitle": "Vico Equense · Clifftop cathedral and the town's most famous spot for taking su",
+    "cityId": "vico-equense-italy",
     "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 1604
-  },
-  {
-    "kind": "Landmark",
-    "title": "Materdei Metro Station",
-    "subtitle": "Naples · Metro Art Station on the edge of Rione Sanità showcasing works b",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2086
-  },
-  {
-    "kind": "Landmark",
-    "title": "Municipio Metro Station",
-    "subtitle": "Naples · Metro station built around the foundations of Castel Nuovo and t",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2055
-  },
-  {
-    "kind": "Landmark",
-    "title": "National Archaeological Museum of Naples (MANN)",
-    "subtitle": "Naples · World-class museum housing the artifacts excavated from Pompeii.",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 996
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 587
   },
   {
     "kind": "Food",
-    "title": "Pasticceria Poppella",
-    "subtitle": "Naples · Historic Neapolitan pastry shop in Rione Sanità famous for inven",
-    "cityId": "naples-italy",
+    "title": "Gabrielle Gelateria",
+    "subtitle": "Vico Equense · Renowned gelateria awarded three cones by the Gambero Rosso food",
+    "cityId": "vico-equense-italy",
     "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 1872
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1495
+  },
+  {
+    "kind": "Food",
+    "title": "Giutino, University of Pizza",
+    "subtitle": "Vico Equense · Famous large, family-friendly restaurant where pizza by the mete",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 380
+  },
+  {
+    "kind": "Food",
+    "title": "Grand Cafe Zerilli",
+    "subtitle": "Vico Equense · Friendly cafe right on the main roundabout; go-to breakfast spot",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1463
+  },
+  {
+    "kind": "Landmark",
+    "title": "Naples Underground Tunnels",
+    "subtitle": "Vico Equense · Guided tunnel walking tour in Naples described as a highlight de",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1795
   },
   {
     "kind": "Landmark",
     "title": "Pompeii",
-    "subtitle": "Naples · Famed ancient Roman ruins near Naples, frequently visited as an ",
-    "cityId": "naples-italy",
+    "subtitle": "Vico Equense · Must-see archaeological ruins about 30 minutes away by train; be",
+    "cityId": "vico-equense-italy",
     "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 3400
-  },
-  {
-    "kind": "Landmark",
-    "title": "Rione Sanità",
-    "subtitle": "Naples · Revitalized historic neighborhood whose catacombs and cultural s",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 1068
-  },
-  {
-    "kind": "Landmark",
-    "title": "Toledo Metro Station",
-    "subtitle": "Naples · Naples Metro Art Station voted the most beautiful subway station",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 1987
-  },
-  {
-    "kind": "Landmark",
-    "title": "Università Metro Station",
-    "subtitle": "Naples · Digipop-themed Metro Art Station with bright colors, LED quotes,",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 1995
-  },
-  {
-    "kind": "Landmark",
-    "title": "Villa Floridiana",
-    "subtitle": "Naples · Former villa turned public park and gardens in Vomero overlookin",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2338
-  },
-  {
-    "kind": "Landmark",
-    "title": "Vomero",
-    "subtitle": "Naples · Upscale hilltop neighborhood with wide tree-lined boulevards, ou",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2243
-  },
-  {
-    "kind": "Landmark",
-    "title": "Castel dell'Ovo",
-    "subtitle": "Naples · Iconic seaside castle along the waterfront walk.",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2574
-  },
-  {
-    "kind": "Landmark",
-    "title": "Herculaneum",
-    "subtitle": "Naples · Well-preserved ancient Roman archaeological site near Naples.",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 3416
-  },
-  {
-    "kind": "Landmark",
-    "title": "Pedamentina",
-    "subtitle": "Naples · Historic pedestrian staircase descending from Castel Sant'Elmo d",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2315
-  },
-  {
-    "kind": "Landmark",
-    "title": "Piazza Bellini",
-    "subtitle": "Naples · Square where visitors can see ancient Greek ruins alongside Roma",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 754
-  },
-  {
-    "kind": "Landmark",
-    "title": "Piazza del Plebiscito",
-    "subtitle": "Naples · Grand royal square connecting Chiaia, the Bourbon Tunnel entranc",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2556
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1696
   },
   {
     "kind": "Food",
-    "title": "Pizzeria Tre Santi",
-    "subtitle": "Naples · Popular, Instagram-famous pizza spot located down the street fro",
-    "cityId": "naples-italy",
+    "title": "Taramia Restaurante",
+    "subtitle": "Vico Equense · Splurge dining spot with outdoor balcony seating; highly recomme",
+    "cityId": "vico-equense-italy",
     "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 1842
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1362
+  },
+  {
+    "kind": "Food",
+    "title": "Terasa Delfonso",
+    "subtitle": "Vico Equense · Alfresco restaurant with spectacular views near a local school; ",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1318
+  },
+  {
+    "kind": "Gear",
+    "title": "Umbrella (for sun shade)",
+    "subtitle": "Vico Equense · Recommended to pack when visiting Pompeii in summer due to inten",
+    "cityId": "vico-equense-italy",
+    "tab": "places",
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1704
   },
   {
     "kind": "Landmark",
-    "title": "Spaccanapoli",
-    "subtitle": "Naples · Historic street where the host sampled memorable fresh buffalo m",
-    "cityId": "naples-italy",
+    "title": "Blue Grotto (Capri)",
+    "subtitle": "Vico Equense · Famous sea cave on Capri accessible via small rowboats depending",
+    "cityId": "vico-equense-italy",
     "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 852
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1836
   },
   {
     "kind": "Landmark",
-    "title": "Spanish Quarter (Quartieri Spagnoli)",
-    "subtitle": "Naples · Lively, chaotic historic neighborhood famous for street life and",
-    "cityId": "naples-italy",
+    "title": "Lattari Hills",
+    "subtitle": "Vico Equense · Nearby hills known for hiking and local farms producing aged Pro",
+    "cityId": "vico-equense-italy",
     "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 727
+    "episodeId": "truly--c73e6f2388",
+    "timestampSec": 1188
+  },
+  {
+    "kind": "City",
+    "title": "Wādī Mūsá, Jordan",
+    "subtitle": "1 episodes · 0 books · 9 places",
+    "cityId": "wadi-musa-jordan",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Petra, Jordan: Walking the Siq to the Treasury and Beyond | Thanksgiving Best Of",
+    "subtitle": "Pure Life Podcast: Japan Travel & Immersive Escapes · Wādī Mūsá",
+    "cityId": "wadi-musa-jordan",
+    "tab": "episodes",
+    "episodeId": "pure-l-e7f5ceff29"
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Siq",
+    "subtitle": "Wādī Mūsá · Surreal, colorful narrow canyon formed by tectonic plates, featu",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 951
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Treasury (Al-Khazneh)",
+    "subtitle": "Wādī Mūsá · Breathtaking 130-foot-tall rock-carved facade featured in Indian",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1066
+  },
+  {
+    "kind": "Landmark",
+    "title": "Byzantine Church",
+    "subtitle": "Wādī Mūsá · Historic ruin passed along the camel ride route near the Roman r",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1473
+  },
+  {
+    "kind": "Landmark",
+    "title": "Colonnaded Street",
+    "subtitle": "Wādī Mūsá · Pillared avenue among the old Roman ruins at the end of the main",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1401
+  },
+  {
+    "kind": "Food",
+    "title": "Hideaways",
+    "subtitle": "Wādī Mūsá · Restaurant in Eilat where the hosts had dinner the night before ",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 492
+  },
+  {
+    "kind": "Landmark",
+    "title": "Petra Theater",
+    "subtitle": "Wādī Mūsá · Ancient theater opening onto a plaza with nearby caves and shops",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1271
+  },
+  {
+    "kind": "Landmark",
+    "title": "Petra Visitor's Center",
+    "subtitle": "Wādī Mūsá · Ultra-modern park entrance building where tickets are arranged b",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 814
+  },
+  {
+    "kind": "Landmark",
+    "title": "Street of Facades",
+    "subtitle": "Wādī Mūsá · Winding stretch lined with carved rock facades that the hosts tr",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1388
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Monastery (Ad Deir)",
+    "subtitle": "Wādī Mūsá · Hilltop monument in Petra recommended for visitors staying overn",
+    "cityId": "wadi-musa-jordan",
+    "tab": "places",
+    "episodeId": "pure-l-e7f5ceff29",
+    "timestampSec": 1771
+  },
+  {
+    "kind": "City",
+    "title": "Izumo, Japan",
+    "subtitle": "1 episodes · 0 books · 2 places",
+    "cityId": "izumo-japan",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Why you GOTTA go to IZUMO TAISHA",
+    "subtitle": "Japan Station · Izumo",
+    "cityId": "izumo-japan",
+    "tab": "episodes",
+    "episodeId": "japan--0095a61867"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Izumo Taisha",
+    "subtitle": "Izumo · One of Japan's most famous Shinto shrines, known for its ancient",
+    "cityId": "izumo-japan",
+    "tab": "places",
+    "episodeId": "japan--0095a61867",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Izumo Taishakyo Mission of Hawaii",
+    "subtitle": "Izumo · Discussed as an overseas branch associated with Izumo Taisha.",
+    "cityId": "izumo-japan",
+    "tab": "places",
+    "episodeId": "japan--0095a61867",
+    "timestampSec": 752
+  },
+  {
+    "kind": "City",
+    "title": "Florence, Italy",
+    "subtitle": "1 episodes · 0 books · 0 places",
+    "cityId": "florence-italy",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Yankee Go Home—Do Italians Want Americans to Stay Home?",
+    "subtitle": "Only A Bag: An Italy Travel Podcast · Florence",
+    "cityId": "florence-italy",
+    "tab": "episodes",
+    "episodeId": "only-a-9756407fec"
   }
 ]

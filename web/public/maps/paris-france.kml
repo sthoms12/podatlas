@@ -25,6 +25,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Paris Catacombs</name>
+      <description>[Landmark] Recommended by 2 shows. Featured in a recounting of visiting the illegal sections of the catacombs with street artist Codex Urbanus. (The Earful Tower: Paris @ 11:41)</description>
+      <Point>
+        <coordinates>2.33229,48.83374,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Latin Quarter</name>
       <description>[Landmark] Parisian neighborhood featured on The Earful Tower's walking tours. (The Earful Tower: Paris @ 19:15)</description>
       <Point>
@@ -74,6 +81,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Danico</name>
+      <description>[Food] Cocktail bar rated among the top 30 bars in the world, located in a lively neighborhood (6 Rue Vivienne, 75002). (The Earful Tower: Paris @ 07:26)</description>
+      <Point>
+        <coordinates>2.33929,48.86712,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Gare du Nord</name>
       <description>[Landmark] Europe's busiest train station, featuring Jacques Ignace Hittorff's 1864 facade with 23 statues representing connected cities and daylight-lit underground levels. (Join Us in France @ 45:44)</description>
       <Point>
@@ -81,10 +95,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Grand Rex</name>
+      <description>[Landmark] Europe's largest non-IMAX movie screen, also hosting concerts and orchestra-led films with a great 2,000-person atmosphere (1 Bd Poissonnière, 75002). (The Earful Tower: Paris @ 02:17)</description>
+      <Point>
+        <coordinates>2.34765,48.87053,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>La Bellevilloise</name>
       <description>[Landmark] Historic former workers' co-op turned cultural venue and concert space in Ménilmontant featuring a rooftop bar with Paris skyline views. (Join Us in France @ 06:02)</description>
       <Point>
         <coordinates>2.392,48.86834,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La fée verte</name>
+      <description>[Food] Authentic spot to drink absinthe, described as the real deal and worth a visit (108 Rue de la Roquette, 75011). (The Earful Tower: Paris @ 09:44)</description>
+      <Point>
+        <coordinates>2.37805,48.85675,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -109,10 +137,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Musée de Minéralogie</name>
+      <description>[Landmark] Hosted the 'Codex on the Rocks' street art exhibition by Codex Urbanus; described as a fascinating hidden gem of a museum. (The Earful Tower: Paris @ 00:00)</description>
+      <Point>
+        <coordinates>2.33946,48.84539,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Ménilmontant</name>
       <description>[Landmark] Calm, village-like eastern Paris neighborhood known for two- and three-story houses, street art, and local bars. (Join Us in France @ 11:18)</description>
       <Point>
         <coordinates>2.38335,48.8667,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Notre Dame</name>
+      <description>[Landmark] Cathedral reopened to the public for tower climbs after the fire (6 Parvis Notre-Dame, 75004). (The Earful Tower: Paris @ 05:25)</description>
+      <Point>
+        <coordinates>2.35005,48.85294,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -193,6 +235,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Beaugrenelle</name>
+      <description>[Landmark] A large shopping mall near the Seine that includes a cinema. (The Earful Tower: Paris @ 13:08)</description>
+      <Point>
+        <coordinates>2.28588,48.84647,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Bobino</name>
       <description>[Landmark] Prestigious music hall in Montparnasse where Piaf snagged a headlining spot in 1937. (The French Culture Podcast (by Paris Unlocked) @ 59:19)</description>
       <Point>
@@ -207,10 +256,31 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Café du Commerce</name>
+      <description>[Food] Located at 51 Rue du Commerce in the 15th arrondissement. (The Earful Tower: Paris @ 07:39)</description>
+      <Point>
+        <coordinates>2.34705,48.88472,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Canal Saint-Martin</name>
       <description>[Landmark] Popular canal district about a 20-minute walk from the Parc des Buttes-Chaumont. (Join Us in France @ 26:24)</description>
       <Point>
         <coordinates>2.36717,48.86896,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cognacq-Jay Museum</name>
+      <description>[Landmark] 18th-century art collection from La Samaritaine's founder, though not the hosts' top pick for small museums in the area (8 Rue Elzevir, 75003). (The Earful Tower: Paris @ 11:06)</description>
+      <Point>
+        <coordinates>2.36168,48.85812,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Comédie-Française</name>
+      <description>[Landmark] Historic theater the host is looking forward to visiting soon. (The Earful Tower: Paris @ 15:48)</description>
+      <Point>
+        <coordinates>2.3352,48.8643,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -249,10 +319,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Le Marais</name>
+      <description>[Landmark] Neighborhood featured in The Earful Tower walking tours. (The Earful Tower: Paris @ 15:53)</description>
+      <Point>
+        <coordinates>2.36074,48.86038,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Marais</name>
       <description>[Landmark] Paris neighborhood featured on The Earful Tower walking tours. (The Earful Tower: Paris @ 05:26)</description>
       <Point>
         <coordinates>2.36074,48.86038,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Marché Grenelle</name>
+      <description>[Food] Market on Boulevard de Grenelle located between the Dupleix and La Motte-Picquet Metro stations. (The Earful Tower: Paris @ 09:33)</description>
+      <Point>
+        <coordinates>2.29452,48.85008,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -298,17 +382,17 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Paris Catacombs</name>
-      <description>[Landmark] Mentioned in passing while discussing landmarks near the 14th and 15th arrondissements. (Join Us in France @ 45:40)</description>
-      <Point>
-        <coordinates>2.33229,48.83374,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Pigalle</name>
       <description>[Landmark] Parisian district once notorious for its seedy cabarets and vibrant LGBTQ+ nightlife where Piaf built her early chanson réaliste repertoire. (The French Culture Podcast (by Paris Unlocked) @ 03:13)</description>
       <Point>
         <coordinates>2.33809,48.8823,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rue du Commerce</name>
+      <description>[Landmark] A major shopping street featuring boutiques and a Sunday flea market. (The Earful Tower: Paris @ 11:28)</description>
+      <Point>
+        <coordinates>2.29447,48.84538,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

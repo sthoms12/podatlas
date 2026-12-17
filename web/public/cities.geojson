@@ -21,9 +21,9 @@
           "Food",
           "Travel"
         ],
-        "episodeCount": 14,
+        "episodeCount": 17,
         "bookCount": 5,
-        "placeCount": 62
+        "placeCount": 75
       }
     },
     {
@@ -45,9 +45,9 @@
           "Food",
           "Culture"
         ],
-        "episodeCount": 14,
+        "episodeCount": 17,
         "bookCount": 7,
-        "placeCount": 64
+        "placeCount": 78
       }
     },
     {
@@ -111,9 +111,9 @@
         "categories": [
           "Food"
         ],
-        "episodeCount": 4,
+        "episodeCount": 5,
         "bookCount": 3,
-        "placeCount": 5
+        "placeCount": 6
       }
     },
     {
@@ -362,6 +362,28 @@
         "episodeCount": 2,
         "bookCount": 3,
         "placeCount": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.049,
+          35.1495
+        ]
+      },
+      "properties": {
+        "id": "memphis-usa",
+        "name": "Memphis",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 2,
+        "bookCount": 3,
+        "placeCount": 4
       }
     },
     {
@@ -898,6 +920,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.2463,
+          43.7792
+        ]
+      },
+      "properties": {
+        "id": "florence-italy",
+        "name": "Florence",
+        "country": "Italy",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -8.2962,
           41.4444
         ]
@@ -957,6 +1001,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.7667,
+          35.3667
+        ]
+      },
+      "properties": {
+        "id": "izumo-japan",
+        "name": "Izumo",
+        "country": "Japan",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 2
       }
     },
     {
@@ -1220,28 +1286,6 @@
         ],
         "episodeCount": 1,
         "bookCount": 1,
-        "placeCount": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.049,
-          35.1495
-        ]
-      },
-      "properties": {
-        "id": "memphis-usa",
-        "name": "Memphis",
-        "country": "USA",
-        "primaryCategory": "Food",
-        "categories": [
-          "Food"
-        ],
-        "episodeCount": 1,
-        "bookCount": 3,
         "placeCount": 2
       }
     },

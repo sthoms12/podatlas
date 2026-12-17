@@ -542,6 +542,135 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-ea-87cc717f91",
+      "show": "The Earful Tower: Paris",
+      "title": "The 15th arrondissement of Paris (with a local)",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/15th_Final.mp3?dest-id=505794",
+      "durationSec": 1898,
+      "publishedAt": "2026-08-09",
+      "summary": "Local content creator Gaby Hafner highlights favorite spots in Paris's 15th arrondissement, covering dining options like Café du Commerce and Sang Bong Lo as well as local shopping hubs like Marché Grenelle, Rue du Commerce, and Beaugrenelle.",
+      "mentions": [
+        {
+          "sec": 340,
+          "type": "place",
+          "label": "Sang Bong Lo"
+        },
+        {
+          "sec": 459,
+          "type": "place",
+          "label": "Café du Commerce"
+        },
+        {
+          "sec": 573,
+          "type": "place",
+          "label": "Marché Grenelle"
+        },
+        {
+          "sec": 688,
+          "type": "place",
+          "label": "Rue du Commerce"
+        },
+        {
+          "sec": 788,
+          "type": "place",
+          "label": "Beaugrenelle"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-ea-a159a4fa21",
+      "show": "The Earful Tower: Paris",
+      "title": "Street art, a hidden gem of a Paris museum, and the forbidden catacombs",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/H_Episode_FINAL.mp3?dest-id=505794",
+      "durationSec": 2072,
+      "publishedAt": "2026-08-17",
+      "summary": "Explore Paris's lesser-known cultural side with a visit to the Musée de Minéralogie for Codex Urbanus's street art exhibition and a look inside the forbidden sections of the Paris Catacombs.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Musée de Minéralogie"
+        },
+        {
+          "sec": 701,
+          "type": "place",
+          "label": "Paris Catacombs"
+        },
+        {
+          "sec": 953,
+          "type": "place",
+          "label": "Le Marais"
+        },
+        {
+          "sec": 953,
+          "type": "place",
+          "label": "Montmartre"
+        },
+        {
+          "sec": 953,
+          "type": "place",
+          "label": "Latin Quarter"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-ea-f97c3dcbb5",
+      "show": "The Earful Tower: Paris",
+      "title": "Ten things to do in Paris in 2026 (Bucket List Update)",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/Bucket_List_update.mp3?dest-id=505794",
+      "durationSec": 1531,
+      "publishedAt": "2026-08-24",
+      "summary": "The hosts review their 2026 Paris bucket list progress, sharing tips on climbing the newly reopened Notre Dame, catching a show at the Grand Rex, and sipping cocktails or absinthe at standout bars like Danico and La Fée Verte. They also give candid takes on smaller museums and upcoming cultural stops around the city.",
+      "mentions": [
+        {
+          "sec": 948,
+          "type": "book",
+          "label": "The Count of Monte Cristo"
+        },
+        {
+          "sec": 137,
+          "type": "place",
+          "label": "Grand Rex"
+        },
+        {
+          "sec": 325,
+          "type": "place",
+          "label": "Notre Dame"
+        },
+        {
+          "sec": 446,
+          "type": "place",
+          "label": "Danico"
+        },
+        {
+          "sec": 584,
+          "type": "place",
+          "label": "La fée verte"
+        },
+        {
+          "sec": 666,
+          "type": "place",
+          "label": "Cognacq-Jay Museum"
+        },
+        {
+          "sec": 823,
+          "type": "place",
+          "label": "Beefbar"
+        },
+        {
+          "sec": 948,
+          "type": "place",
+          "label": "Comédie-Française"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -561,6 +690,24 @@
         "The Earful Tower: Paris"
       ],
       "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "The Count of Monte Cristo",
+      "author": "Alexandre Dumas",
+      "isbn": null,
+      "openLibraryKey": "/works/OL20201553W",
+      "episodeId": "the-ea-f97c3dcbb5",
+      "show": "The Earful Tower: Paris",
+      "timestampSec": 948,
+      "quote": "The host mentions plugging away at reading the French classic.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "wikidataId": "Q191838",
       "source": "podcast"
     },
     {
@@ -595,22 +742,6 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [],
       "wikidataId": "Q180736",
-      "source": "wikidata"
-    },
-    {
-      "title": "The Count of Monte Cristo",
-      "author": "Alexandre Dumas",
-      "isbn": null,
-      "openLibraryKey": "/works/OL15197048W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Paris (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q191838",
       "source": "wikidata"
     },
     {
@@ -673,7 +804,7 @@
       "lat": 48.88546,
       "lon": 2.33915,
       "endorsement": "strong_rec",
-      "mentionCount": 3,
+      "mentionCount": 4,
       "uniqueShowCount": 2,
       "mentionedByShows": [
         "The French Culture Podcast (by Paris Unlocked)",
@@ -727,6 +858,27 @@
       "source": "podcast"
     },
     {
+      "name": "Paris Catacombs",
+      "type": "Landmark",
+      "note": "Featured in a recounting of visiting the illegal sections of the catacombs with street artist Codex Urbanus.",
+      "episodeId": "the-ea-a159a4fa21",
+      "timestampSec": 701,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.83374,
+      "lon": 2.33229,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "Join Us in France",
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Latin Quarter",
       "type": "Landmark",
       "note": "Parisian neighborhood featured on The Earful Tower's walking tours.",
@@ -736,7 +888,7 @@
       "lat": 48.8486,
       "lon": 2.34252,
       "endorsement": "strong_rec",
-      "mentionCount": 2,
+      "mentionCount": 3,
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Earful Tower: Paris"
@@ -867,6 +1019,26 @@
       "source": "podcast"
     },
     {
+      "name": "Danico",
+      "type": "Food",
+      "note": "Cocktail bar rated among the top 30 bars in the world, located in a lively neighborhood (6 Rue Vivienne, 75002).",
+      "episodeId": "the-ea-f97c3dcbb5",
+      "timestampSec": 446,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.86712,
+      "lon": 2.33929,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Gare du Nord",
       "type": "Landmark",
       "note": "Europe's busiest train station, featuring Jacques Ignace Hittorff's 1864 facade with 23 statues representing connected cities and daylight-lit underground levels.",
@@ -887,6 +1059,26 @@
       "source": "podcast"
     },
     {
+      "name": "Grand Rex",
+      "type": "Landmark",
+      "note": "Europe's largest non-IMAX movie screen, also hosting concerts and orchestra-led films with a great 2,000-person atmosphere (1 Bd Poissonnière, 75002).",
+      "episodeId": "the-ea-f97c3dcbb5",
+      "timestampSec": 137,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.87053,
+      "lon": 2.34765,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "La Bellevilloise",
       "type": "Landmark",
       "note": "Historic former workers' co-op turned cultural venue and concert space in Ménilmontant featuring a rooftop bar with Paris skyline views.",
@@ -900,6 +1092,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "La fée verte",
+      "type": "Food",
+      "note": "Authentic spot to drink absinthe, described as the real deal and worth a visit (108 Rue de la Roquette, 75011).",
+      "episodeId": "the-ea-f97c3dcbb5",
+      "timestampSec": 584,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.85675,
+      "lon": 2.37805,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -967,6 +1179,26 @@
       "source": "podcast"
     },
     {
+      "name": "Musée de Minéralogie",
+      "type": "Landmark",
+      "note": "Hosted the 'Codex on the Rocks' street art exhibition by Codex Urbanus; described as a fascinating hidden gem of a museum.",
+      "episodeId": "the-ea-a159a4fa21",
+      "timestampSec": 0,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.84539,
+      "lon": 2.33946,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Ménilmontant",
       "type": "Landmark",
       "note": "Calm, village-like eastern Paris neighborhood known for two- and three-story houses, street art, and local bars.",
@@ -980,6 +1212,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Notre Dame",
+      "type": "Landmark",
+      "note": "Cathedral reopened to the public for tower climbs after the fire (6 Parvis Notre-Dame, 75004).",
+      "episodeId": "the-ea-f97c3dcbb5",
+      "timestampSec": 325,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.85294,
+      "lon": 2.35005,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -1327,6 +1579,46 @@
       "source": "podcast"
     },
     {
+      "name": "Beaugrenelle",
+      "type": "Landmark",
+      "note": "A large shopping mall near the Seine that includes a cinema.",
+      "episodeId": "the-ea-87cc717f91",
+      "timestampSec": 788,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.84647,
+      "lon": 2.28588,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Beefbar",
+      "type": "Food",
+      "note": "Paris restaurant not yet visited by the hosts, though its sister location in Gordes was praised for cocktails (5 Rue Marbeuf, 75008).",
+      "episodeId": "the-ea-f97c3dcbb5",
+      "timestampSec": 823,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Bobino",
       "type": "Landmark",
       "note": "Prestigious music hall in Montparnasse where Piaf snagged a headlining spot in 1937.",
@@ -1367,6 +1659,26 @@
       "source": "podcast"
     },
     {
+      "name": "Café du Commerce",
+      "type": "Food",
+      "note": "Located at 51 Rue du Commerce in the 15th arrondissement.",
+      "episodeId": "the-ea-87cc717f91",
+      "timestampSec": 459,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.88472,
+      "lon": 2.34705,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Canal Saint-Martin",
       "type": "Landmark",
       "note": "Popular canal district about a 20-minute walk from the Parc des Buttes-Chaumont.",
@@ -1380,6 +1692,46 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cognacq-Jay Museum",
+      "type": "Landmark",
+      "note": "18th-century art collection from La Samaritaine's founder, though not the hosts' top pick for small museums in the area (8 Rue Elzevir, 75003).",
+      "episodeId": "the-ea-f97c3dcbb5",
+      "timestampSec": 666,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.85812,
+      "lon": 2.36168,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Comédie-Française",
+      "type": "Landmark",
+      "note": "Historic theater the host is looking forward to visiting soon.",
+      "episodeId": "the-ea-f97c3dcbb5",
+      "timestampSec": 948,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.8643,
+      "lon": 2.3352,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -1567,6 +1919,26 @@
       "source": "podcast"
     },
     {
+      "name": "Le Marais",
+      "type": "Landmark",
+      "note": "Neighborhood featured in The Earful Tower walking tours.",
+      "episodeId": "the-ea-a159a4fa21",
+      "timestampSec": 953,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.86038,
+      "lon": 2.36074,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Le Saut du Crapaud",
       "type": "Food",
       "note": "Visited for lunch during the episode",
@@ -1615,6 +1987,26 @@
       "show": "The Earful Tower: Paris",
       "lat": 48.86038,
       "lon": 2.36074,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Marché Grenelle",
+      "type": "Food",
+      "note": "Market on Boulevard de Grenelle located between the Dupleix and La Motte-Picquet Metro stations.",
+      "episodeId": "the-ea-87cc717f91",
+      "timestampSec": 573,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.85008,
+      "lon": 2.29452,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1767,26 +2159,6 @@
       "source": "podcast"
     },
     {
-      "name": "Paris Catacombs",
-      "type": "Landmark",
-      "note": "Mentioned in passing while discussing landmarks near the 14th and 15th arrondissements.",
-      "episodeId": "join-u-a8b3cab618",
-      "timestampSec": 2740,
-      "show": "Join Us in France",
-      "lat": 48.83374,
-      "lon": 2.33229,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Join Us in France"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Pigalle",
       "type": "Landmark",
       "note": "Parisian district once notorious for its seedy cabarets and vibrant LGBTQ+ nightlife where Piaf built her early chanson réaliste repertoire.",
@@ -1800,6 +2172,46 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rue du Commerce",
+      "type": "Landmark",
+      "note": "A major shopping street featuring boutiques and a Sunday flea market.",
+      "episodeId": "the-ea-87cc717f91",
+      "timestampSec": 688,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.84538,
+      "lon": 2.29447,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sang Bong Lo",
+      "type": "Food",
+      "note": "Located at 8 Rue Viala in the 15th arrondissement.",
+      "episodeId": "the-ea-87cc717f91",
+      "timestampSec": 340,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
       ],
       "isUnesco": false,
       "unescoId": null,

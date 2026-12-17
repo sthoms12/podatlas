@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Florence, Italy Podcast Playlist</title>
+    <link>https://podatlas.app/city/florence-italy</link>
+    <atom:link href="https://podatlas.app/feeds/florence-italy.xml" rel="self" type="application/rss+xml" />
+    <description>Historic Renaissance city grappling with overtourism and local attitudes toward visitors.</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic Renaissance city grappling with overtourism and local attitudes toward visitors.</itunes:summary>
+    <item>
+      <title>Only A Bag: An Italy Travel Podcast — Yankee Go Home—Do Italians Want Americans to Stay Home?</title>
+      <guid isPermaLink="false">podatlas:florence-italy:only-a-9756407fec</guid>
+      <link>https://podatlas.app/city/florence-italy</link>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Only A Bag: An Italy Travel Podcast: This episode addresses concerns over whether Florence locals resent American tourists, inspired by 'Yankee Go Home' stickers seen around the city. It also examines the negative impacts of overtourism across Europe and discusses what travelers can do about it.</description>
+      <itunes:author>Only A Bag: An Italy Travel Podcast</itunes:author>
+      <itunes:duration>2831</itunes:duration>
+      <itunes:summary>This episode addresses concerns over whether Florence locals resent American tourists, inspired by 'Yankee Go Home' stickers seen around the city. It also examines the negative impacts of overtourism across Europe and discusses what travelers can do about it.</itunes:summary>
+      <enclosure url="https://anchor.fm/s/5e033dac/podcast/play/127012107/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2F7dfa54d4-4670-996e-2783-bc0b8865754e.m4a" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

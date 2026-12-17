@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Izumo, Japan Podcast Playlist</title>
+    <link>https://podatlas.app/city/izumo-japan</link>
+    <atom:link href="https://podatlas.app/feeds/izumo-japan.xml" rel="self" type="application/rss+xml" />
+    <description>Home to one of Japan's oldest and most famous Shinto shrines</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Home to one of Japan's oldest and most famous Shinto shrines</itunes:summary>
+    <item>
+      <title>Japan Station — Why you GOTTA go to IZUMO TAISHA</title>
+      <guid isPermaLink="false">podatlas:izumo-japan:japan--0095a61867</guid>
+      <link>https://podatlas.app/city/izumo-japan</link>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Japan Station: Explore the origins, architecture, and mythology of Izumo Taisha, including its ancient 48-meter height, the Kamiari Festival, and its reputation as a famous matchmaking shrine.
+
+Mentioned:
+• [00:00] Izumo Taisha (place)
+• [12:32] Izumo Taishakyo Mission of Hawaii (place)</description>
+      <itunes:author>Japan Station</itunes:author>
+      <itunes:duration>2734</itunes:duration>
+      <itunes:summary>Explore the origins, architecture, and mythology of Izumo Taisha, including its ancient 48-meter height, the Kamiari Festival, and its reputation as a famous matchmaking shrine.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/japanstation/JS_234_-_Why_you_gotta_visit_IZUMO_TAISHA_PR.mp3?dest-id=837902" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

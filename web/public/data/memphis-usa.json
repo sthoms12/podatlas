@@ -29,6 +29,29 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "gravy-2c5c0e1da9",
+      "show": "Gravy",
+      "title": "The Piggly Wiggly Way: A Memphis Story",
+      "category": "Food",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG2603203389.mp3",
+      "durationSec": 1551,
+      "publishedAt": "2026-08-05",
+      "summary": "Food and history enthusiasts learn how Clarence Saunders revolutionized modern grocery shopping in Memphis in 1916 with the patented self-service Piggly Wiggly system, explored through a visit to the city's Pink Palace Museum.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Pink Palace Museum"
+        },
+        {
+          "sec": 255,
+          "type": "place",
+          "label": "Piggly Wiggly"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -111,6 +134,46 @@
       "show": "Gravy",
       "lat": null,
       "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Piggly Wiggly",
+      "type": "Food",
+      "note": "Historic self-service grocery store chain founded in Memphis in 1916, still operating under local franchisees primarily in the South.",
+      "episodeId": "gravy-2c5c0e1da9",
+      "timestampSec": 255,
+      "show": "Gravy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pink Palace Museum",
+      "type": "Landmark",
+      "note": "Memphis museum visited to explore exhibits and history on how Piggly Wiggly transformed grocery shopping.",
+      "episodeId": "gravy-2c5c0e1da9",
+      "timestampSec": 0,
+      "show": "Gravy",
+      "lat": 35.12534,
+      "lon": -89.95936,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

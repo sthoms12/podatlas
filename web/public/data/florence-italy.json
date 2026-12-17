@@ -1,0 +1,25 @@
+{
+  "id": "florence-italy",
+  "name": "Florence",
+  "country": "Italy",
+  "lat": 43.7792,
+  "lon": 11.2463,
+  "primaryCategory": "Travel",
+  "tagline": "Historic Renaissance city grappling with overtourism and local attitudes toward visitors.",
+  "episodes": [
+    {
+      "id": "only-a-9756407fec",
+      "show": "Only A Bag: An Italy Travel Podcast",
+      "title": "Yankee Go Home—Do Italians Want Americans to Stay Home?",
+      "category": "Travel",
+      "audioUrl": "https://anchor.fm/s/5e033dac/podcast/play/127012107/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2F7dfa54d4-4670-996e-2783-bc0b8865754e.m4a",
+      "durationSec": 2831,
+      "publishedAt": "2026-10-09",
+      "summary": "This episode addresses concerns over whether Florence locals resent American tourists, inspired by 'Yankee Go Home' stickers seen around the city. It also examines the negative impacts of overtourism across Europe and discusses what travelers can do about it.",
+      "mentions": [],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": []
+}
