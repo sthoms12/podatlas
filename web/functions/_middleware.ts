@@ -1,3 +1,15 @@
+import { fetchWall, wallToHtml } from '@submitator/badges';
+
+interface HTMLRewriterElement {
+  setInnerContent: (content: string, options?: { html?: boolean }) => void;
+  remove: () => void;
+}
+
+declare class HTMLRewriter {
+  on(selector: string, handlers: { element?: (element: HTMLRewriterElement) => void }): HTMLRewriter;
+  transform(response: Response): Response;
+}
+
 interface PagesContext {
   request: Request;
   env: {
@@ -7,6 +19,8 @@ interface PagesContext {
   };
   next: () => Promise<Response>;
 }
+
+const SUBMITATOR_PROJECT_ID = 'b79e7068-86a3-4167-8e1c-98891efc3bcc';
 
 const LINK_HEADER =
   '</llms.txt>; rel="describedby"; type="text/plain", ' +
@@ -197,14 +211,35 @@ export async function onRequest(context: PagesContext): Promise<Response> {
   if (contentType.includes('text/html')) {
     const headers = new Headers(response.headers);
     headers.set('Vary', 'Accept');
-    if (pathname === '/' || pathname === '/index.html') {
+    const isHomepage = pathname === '/' || pathname === '/index.html';
+    if (isHomepage) {
       headers.set('Link', LINK_HEADER);
+      headers.set('Cache-Control', 'public, max-age=0, must-revalidate');
     }
-    return new Response(response.body, {
+
+    const htmlResponse = new Response(response.body, {
       status: response.status,
       statusText: response.statusText,
       headers,
     });
+
+    if (isHomepage && request.method === 'GET' && response.ok && typeof HTMLRewriter !== 'undefined') {
+      const wall = await fetchWall({ project: SUBMITATOR_PROJECT_ID, framework: 'astro' });
+      const badgesHtml = wallToHtml(wall);
+      return new HTMLRewriter()
+        .on('[data-submitator-badges-slot]', {
+          element(element) {
+            if (badgesHtml) {
+              element.setInnerContent(badgesHtml, { html: true });
+            } else {
+              element.remove();
+            }
+          },
+        })
+        .transform(htmlResponse);
+    }
+
+    return htmlResponse;
   }
   return response;
 }

@@ -1,4 +1,5 @@
 ---
+import { SubmitatorBadges } from '@submitator/badges/astro';
 import type { CitiesGeoJSON, CityData } from '../types/podatlas';
 import { CATEGORY_COLORS } from '../lib/format';
 import { loadAllCountriesSync, loadAllShowsSync } from '../lib/staticData';
@@ -235,6 +236,14 @@ const demoMention = demoEpisode?.mentions[0];
           </a>
         </div>
       </div>
+
+      <footer
+        aria-label="Featured on"
+        data-submitator-badges-slot
+        class="pt-2 border-t border-stone-200/60"
+      >
+        <SubmitatorBadges project="b79e7068-86a3-4167-8e1c-98891efc3bcc" />
+      </footer>
     </div>
   </div>
 </aside>
