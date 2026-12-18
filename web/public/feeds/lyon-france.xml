@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Lyon, France Podcast Playlist</title>
+    <link>https://podatlas.app/city/lyon-france</link>
+    <atom:link href="https://podatlas.app/feeds/lyon-france.xml" rel="self" type="application/rss+xml" />
+    <description>Gastronomic capital of silk history, Roman ruins, and secret traboules</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Gastronomic capital of silk history, Roman ruins, and secret traboules</itunes:summary>
+    <item>
+      <title>Join Us in France — Lyon Travel Guide: Secret Passageways and Food Specialties</title>
+      <guid isPermaLink="false">podatlas:lyon-france:join-u-730f205e65</guid>
+      <link>https://podatlas.app/city/lyon-france</link>
+      <pubDate>Sun, 16 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Join Us in France: Host Annie Sargent and local French teacher Mikayla Sibner explore Lyon's distinct neighborhoods, from the Roman ruins and basilica on Fourvière Hill to the medieval traboule passageways of Vieux Lyon and the silk-weaving heritage of Croix-Rousse. Listeners also learn practical public transit tips and must-try Lyonnais dishes like quenelle, salade lyonnaise, and praline-filled praluline.
+
+Mentioned:
+• [34:57] I Am the Little Prince / Je Suis Le Petit Prince (book)
+• [10:45] Vieux Lyon (place)
+• [10:53] Presqu'île (place)
+• [11:06] Part-Dieu (place)
+• [11:27] Basilica of Notre-Dame de Fourvière (place)
+• [12:08] Lugdunum Museum &amp; Roman Theatres (place)
+• [20:10] Les Traboules (place)
+• [24:54] Lyon Cathedral (Cathédrale Saint-Jean) (place)
+• [25:31] Gadagne Clock (place)
+• [26:25] Oingt (place)
+• [27:15] Pérouges (place)
+• [27:32] Musée du Cinéma et de la Miniature (place)
+• [29:04] Lumière Museum (place)
+• [30:02] Paul Bocuse Restaurant (place)
+• [30:27] Palais de Justice (place)
+• [31:32] Musée de la Résistance (place)
+• [32:34] Le Mur des Canuts (place)
+• [34:05] Les Fresques Lyonnais (place)
+• [36:09] Croix-Rousse (place)
+• [39:29] Maison des Canuts (place)
+• [40:04] Maison des Soieries (place)
+• [43:30] Bateaux Lyonnais (place)
+• [45:49] Musée des Confluences (place)
+• [47:20] Les Halles Paul Bocuse (place)
+• [48:47] Salade Lyonnaise (place)
+• [48:57] Quenelle de Lyon (place)
+• [49:04] Saucisson brioché (place)
+• [49:25] Œufs en meurette (place)
+• [49:34] Cervelle de canut (place)
+• [50:02] Rue Mercière (place)
+• [50:22] Praluline (Pralus) (place)
+• [53:12] L'Hermitage de Montsandre (place)</description>
+      <itunes:author>Join Us in France</itunes:author>
+      <itunes:duration>3477</itunes:duration>
+      <itunes:summary>Host Annie Sargent and local French teacher Mikayla Sibner explore Lyon's distinct neighborhoods, from the Roman ruins and basilica on Fourvière Hill to the medieval traboule passageways of Vieux Lyon and the silk-weaving heritage of Croix-Rousse. Listeners also learn practical public transit tips and must-try Lyonnais dishes like quenelle, salade lyonnaise, and praline-filled praluline.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/611_Visiting_Lyon_and_Pardon_My_Learning_with_Mikayla_Sibner.mp3?dest-id=177531" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

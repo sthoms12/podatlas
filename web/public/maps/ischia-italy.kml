@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Ischia, Italy</name>
+    <description>Volcanic green island famed for thermal spas, sandy beaches, and historic castles</description>
+    <Placemark>
+      <name>Castello Aragonese</name>
+      <description>[Landmark] Iconic medieval sea castle on Ischia connected to the island by a causeway. (Untold Italy @ 15:41)</description>
+      <Point>
+        <coordinates>13.96519,40.73202,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Michelangelo</name>
+      <description>[Food] Restaurant on Capri where guest Holly Starr met her husband. (Untold Italy @ 03:45)</description>
+      <Point>
+        <coordinates>13.95944,40.72767,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

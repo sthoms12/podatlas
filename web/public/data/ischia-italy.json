@@ -1,0 +1,327 @@
+{
+  "id": "ischia-italy",
+  "name": "Ischia",
+  "country": "Italy",
+  "lat": 40.7379,
+  "lon": 13.9486,
+  "primaryCategory": "Travel",
+  "tagline": "Volcanic green island famed for thermal spas, sandy beaches, and historic castles",
+  "episodes": [
+    {
+      "id": "untold-ec020a70d4",
+      "show": "Untold Italy",
+      "title": "343. Ischia and Procida - Two Islands, One Perfect Light [From the Vault]",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/api.spreaker.com/download/episode/75297080/ep343_untold_italy_ischia_and_procida_261_rerun_master.mp3",
+      "durationSec": 2658,
+      "publishedAt": "2026-09-25",
+      "summary": "Travelers learn how Ischia and Procida offer relaxed, authentic alternatives to Capri in the Bay of Naples, featuring distinct volcanic landscapes, sandy beaches, and rich local traditions. The episode highlights Ischia's thermal spas, botanical gardens, agriculture, and rabbit cuisine alongside Procida's pastel harbor of Corricella, lemon pastries, and bike-friendly streets.",
+      "mentions": [
+        {
+          "sec": 225,
+          "type": "place",
+          "label": "Michelangelo"
+        },
+        {
+          "sec": 736,
+          "type": "place",
+          "label": "Bay of Sorgeto"
+        },
+        {
+          "sec": 829,
+          "type": "place",
+          "label": "Negombo Thermal Park"
+        },
+        {
+          "sec": 861,
+          "type": "place",
+          "label": "Regina Isabella"
+        },
+        {
+          "sec": 941,
+          "type": "place",
+          "label": "Castello Aragonese"
+        },
+        {
+          "sec": 1082,
+          "type": "place",
+          "label": "Forio"
+        },
+        {
+          "sec": 1102,
+          "type": "place",
+          "label": "Sant'Angelo"
+        },
+        {
+          "sec": 1233,
+          "type": "place",
+          "label": "Giardini La Mortella"
+        },
+        {
+          "sec": 1370,
+          "type": "place",
+          "label": "Lacco Ameno"
+        },
+        {
+          "sec": 1600,
+          "type": "place",
+          "label": "Corricella"
+        },
+        {
+          "sec": 1931,
+          "type": "place",
+          "label": "Poseidon Thermal Gardens"
+        },
+        {
+          "sec": 2467,
+          "type": "place",
+          "label": "Giardino di Capri"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Bay of Sorgeto",
+      "type": "Landmark",
+      "note": "Free coastal hot springs on Ischia where visitors can swim in warm thermal seawater.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 736,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Castello Aragonese",
+      "type": "Landmark",
+      "note": "Iconic medieval sea castle on Ischia connected to the island by a causeway.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 941,
+      "show": "Untold Italy",
+      "lat": 40.73202,
+      "lon": 13.96519,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Corricella",
+      "type": "Landmark",
+      "note": "Walkable fishing harbor on Procida famous for its pastel-painted houses and seaside restaurants.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 1600,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Giardini La Mortella",
+      "type": "Landmark",
+      "note": "Five-acre manicured botanical gardens in Forio, Ischia, that also host concerts.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 1233,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lacco Ameno",
+      "type": "Landmark",
+      "note": "Elegant area in Ischia known for independent boutiques, artisan jewelry, and thermal skincare products.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 1370,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Negombo Thermal Park",
+      "type": "Landmark",
+      "note": "Thermal park on Ischia featuring around 20 pools at varying temperatures.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 829,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Regina Isabella",
+      "type": "Landmark",
+      "note": "Splurge hotel on Ischia offering thermal spa treatments and a 36-degree outdoor thermal pool.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 861,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sant'Angelo",
+      "type": "Landmark",
+      "note": "Picturesque, boutique-style Mediterranean fishing village on Ischia.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 1102,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Forio",
+      "type": "Landmark",
+      "note": "Relaxed commune on Ischia home to botanical gardens and beaches.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 1082,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Giardino di Capri",
+      "type": "Food",
+      "note": "Holly Starr's cooking school and farm-to-table food experience on Capri.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 2467,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Michelangelo",
+      "type": "Food",
+      "note": "Restaurant on Capri where guest Holly Starr met her husband.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 225,
+      "show": "Untold Italy",
+      "lat": 40.72767,
+      "lon": 13.95944,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Poseidon Thermal Gardens",
+      "type": "Landmark",
+      "note": "Popular thermal park on Ischia that operates seasonally until early October.",
+      "episodeId": "untold-ec020a70d4",
+      "timestampSec": 1931,
+      "show": "Untold Italy",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

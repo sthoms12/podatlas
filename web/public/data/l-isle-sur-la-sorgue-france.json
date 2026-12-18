@@ -1,0 +1,252 @@
+{
+  "id": "l-isle-sur-la-sorgue-france",
+  "name": "L'Isle-sur-la-Sorgue",
+  "country": "France",
+  "lat": 43.9197,
+  "lon": 5.0514,
+  "primaryCategory": "Travel",
+  "tagline": "Scenic town in Provence",
+  "episodes": [
+    {
+      "id": "the-ea-c0b022b228",
+      "show": "The Earful Tower: Paris",
+      "title": "How to spend the perfect weekend in Provence",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/Perfect_weekend_in_Provence.mp3?dest-id=505794",
+      "durationSec": 1936,
+      "publishedAt": "2026-11-16",
+      "summary": "A weekend itinerary through Provence featuring the towns of L'Isle-sur-la-Sorgue, Gordes, and Avignon, highlighting local restaurants, hotel accommodations, a historic stone village, and Ridley Scott's winery.",
+      "mentions": [
+        {
+          "sec": 223,
+          "type": "place",
+          "label": "Isle des Leos"
+        },
+        {
+          "sec": 478,
+          "type": "place",
+          "label": "The Village de Bories"
+        },
+        {
+          "sec": 518,
+          "type": "place",
+          "label": "The Mas des Infermieres"
+        },
+        {
+          "sec": 740,
+          "type": "place",
+          "label": "Umami"
+        },
+        {
+          "sec": 740,
+          "type": "place",
+          "label": "Vivier"
+        },
+        {
+          "sec": 740,
+          "type": "place",
+          "label": "La Roue"
+        },
+        {
+          "sec": 740,
+          "type": "place",
+          "label": "Polpette"
+        },
+        {
+          "sec": 740,
+          "type": "place",
+          "label": "Honoré"
+        },
+        {
+          "sec": 863,
+          "type": "place",
+          "label": "Beef Bar"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Beef Bar",
+      "type": "Food",
+      "note": "Restaurant in Gordes",
+      "episodeId": "the-ea-c0b022b228",
+      "timestampSec": 863,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Honoré",
+      "type": "Food",
+      "note": "Restaurant in L'Isle-sur-la-Sorgue",
+      "episodeId": "the-ea-c0b022b228",
+      "timestampSec": 740,
+      "show": "The Earful Tower: Paris",
+      "lat": 43.91841,
+      "lon": 5.05438,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Isle des Leos",
+      "type": "Landmark",
+      "note": "Hotel in L'Isle-sur-la-Sorgue",
+      "episodeId": "the-ea-c0b022b228",
+      "timestampSec": 223,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "La Roue",
+      "type": "Food",
+      "note": "Restaurant in L'Isle-sur-la-Sorgue",
+      "episodeId": "the-ea-c0b022b228",
+      "timestampSec": 740,
+      "show": "The Earful Tower: Paris",
+      "lat": 43.91801,
+      "lon": 5.04978,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Polpette",
+      "type": "Food",
+      "note": "Restaurant in L'Isle-sur-la-Sorgue",
+      "episodeId": "the-ea-c0b022b228",
+      "timestampSec": 740,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Mas des Infermieres",
+      "type": "Food",
+      "note": "Winery owned by Ridley Scott",
+      "episodeId": "the-ea-c0b022b228",
+      "timestampSec": 518,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Village de Bories",
+      "type": "Landmark",
+      "note": "Historic site mentioned near Gordes",
+      "episodeId": "the-ea-c0b022b228",
+      "timestampSec": 478,
+      "show": "The Earful Tower: Paris",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Umami",
+      "type": "Food",
+      "note": "Restaurant in L'Isle-sur-la-Sorgue",
+      "episodeId": "the-ea-c0b022b228",
+      "timestampSec": 740,
+      "show": "The Earful Tower: Paris",
+      "lat": 43.91903,
+      "lon": 5.05049,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Vivier",
+      "type": "Food",
+      "note": "Restaurant in L'Isle-sur-la-Sorgue",
+      "episodeId": "the-ea-c0b022b228",
+      "timestampSec": 740,
+      "show": "The Earful Tower: Paris",
+      "lat": 43.92572,
+      "lon": 5.06377,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

@@ -11,6 +11,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>SoHo</name>
+      <description>[Landmark] Neighborhood south of Houston Street known for extraordinary architecture, bustling weekend sidewalks, and historic character. (The Bowery Boys @ 12:38)</description>
+      <Point>
+        <coordinates>-73.99875,40.72288,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Carroll Gardens</name>
       <description>[Landmark] Historic Brooklyn neighborhood famed for its 19th-century brownstones and time-travel-like streetscape. (The Bowery Boys @ 00:00)</description>
       <Point>
@@ -25,10 +32,10 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>SoHo</name>
-      <description>[Landmark] Neighborhood south of Houston Street known for extraordinary architecture, bustling weekend sidewalks, and historic character. (The Bowery Boys @ 12:38)</description>
+      <name>Statue of Liberty</name>
+      <description>[Landmark] [UNESCO World Heritage] Iconic monument gifted by France and dedicated on October 28, 1886, after overcoming years of resistance and pedestal fundraising delays. (The Bowery Boys @ 00:00)</description>
       <Point>
-        <coordinates>-73.99875,40.72288,0</coordinates>
+        <coordinates>-74.04472,40.68944,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -123,6 +130,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>The Astor House</name>
+      <description>[Landmark] One of the first luxury hotels in the United States, opened in 1836 by John Jacob Astor, which set the rules for New York City hotel stays. (The Bowery Boys @ 10:49)</description>
+      <Point>
+        <coordinates>-73.91129,40.77308,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Tweed Courthouse</name>
       <description>[Landmark] Originally called the New York County Courthouse; a historic structure behind City Hall famous as the center of Boss Tweed's Gilded Age corruption and preserved as a beloved landmark since the 1980s. (The Bowery Boys @ 06:00)</description>
       <Point>
@@ -207,6 +221,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Chelsea Market</name>
+      <description>[Food] Located in the historic Nabisco Factory site, once a center of American cookie and cracker making. (The Bowery Boys @ 43:37)</description>
+      <Point>
+        <coordinates>-74.0049,40.74205,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>City Hall</name>
       <description>[Landmark] Referenced as the area near A.T. Stewart's original Marble Palace store. (The Bowery Boys @ 13:24)</description>
       <Point>
@@ -270,6 +291,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Five Points</name>
+      <description>[Landmark] Notorious 19th-century neighborhood where rival street gang combatants fought. (The Bowery Boys @ 00:00)</description>
+      <Point>
+        <coordinates>-73.99903,40.71571,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Flatbush</name>
       <description>[Landmark] Brooklyn neighborhood featured in an 1896 newspaper ghost story involving a disturbing cellar artifact. (The Bowery Boys @ 37:54)</description>
       <Point>
@@ -312,6 +340,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>High Line</name>
+      <description>[Landmark] Popular modern walkway running through the historic Nabisco cookie-making area. (The Bowery Boys @ 43:37)</description>
+      <Point>
+        <coordinates>-74.00795,40.74115,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Macy’s Department Store</name>
       <description>[Landmark] The historic department store in Manhattan where the Thanksgiving Day Parade traditionally terminates. (The Bowery Boys @ 13:27)</description>
       <Point>
@@ -340,6 +375,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Meatpacking District</name>
+      <description>[Landmark] Late 19th-century meat processing neighborhood that was also home to the sweet-smelling Nabisco ovens. (The Bowery Boys @ 43:37)</description>
+      <Point>
+        <coordinates>-74.00807,40.7408,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Morrisania</name>
+      <description>[Landmark] Gouverneur Morris's historic family estate, located in what is now the South Bronx. (The Bowery Boys @ 05:52)</description>
+      <Point>
+        <coordinates>-73.90653,40.82927,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>New York City Hall</name>
       <description>[Landmark] Historic civic landmark located directly in front of the Tweed Courthouse. (The Bowery Boys @ 00:00)</description>
       <Point>
@@ -361,6 +410,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>South Bronx</name>
+      <description>[Landmark] Modern-day New York City area where the Morris family estate of Morrisania was located. (The Bowery Boys @ 05:52)</description>
+      <Point>
+        <coordinates>-73.90748,40.82976,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>South Brooklyn</name>
       <description>[Landmark] Historical name for the area south of Atlantic Street when Brooklyn was an independent city. (The Bowery Boys @ 17:56)</description>
       <Point>
@@ -368,17 +424,17 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Statue of Liberty</name>
-      <description>[Landmark] [UNESCO World Heritage] Iconic monument that even has its own classic ghost story. (The Bowery Boys @ 35:34)</description>
-      <Point>
-        <coordinates>-74.04472,40.68944,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Studio 54</name>
       <description>[Landmark] Mentioned as a famous cultural touchstone of 1970s New York City. (The Bowery Boys @ 13:23)</description>
       <Point>
         <coordinates>-73.98378,40.76435,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Bowery</name>
+      <description>[Landmark] Historic neighborhood explored in the context of the 1840s and the Bowery Boys street gang. (The Bowery Boys @ 36:30)</description>
+      <Point>
+        <coordinates>-73.98712,40.73034,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -407,6 +463,13 @@
       <description>[Landmark] Location of a haunting involving an old mansion with a padlocked room. (The Bowery Boys @ 26:38)</description>
       <Point>
         <coordinates>-73.97542,40.78705,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Washington Market</name>
+      <description>[Landmark] West side market area connected to the real-life story of William Poole. (The Bowery Boys @ 15:45)</description>
+      <Point>
+        <coordinates>-74.0116,40.71703,0</coordinates>
       </Point>
     </Placemark>
   </Document>

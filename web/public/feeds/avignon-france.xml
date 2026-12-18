@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Avignon, France Podcast Playlist</title>
+    <link>https://podatlas.app/city/avignon-france</link>
+    <atom:link href="https://podatlas.app/feeds/avignon-france.xml" rel="self" type="application/rss+xml" />
+    <description>A walled Provençal city ideal for slow-paced cultural immersion, market cooking, and regional day trips.</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>A walled Provençal city ideal for slow-paced cultural immersion, market cooking, and regional day trips.</itunes:summary>
+    <item>
+      <title>Join Us in France — Learning French Later in Life: A Couple's Avignon Immersion</title>
+      <guid isPermaLink="false">podatlas:avignon-france:join-u-7b999c21a9</guid>
+      <link>https://podatlas.app/city/avignon-france</link>
+      <pubDate>Sun, 30 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Join Us in France: Longtime travelers Nan and Marty share how they structured a three-month French immersion stay in Avignon, embracing two-hour lunches, local market cooking at Les Halles, and cycling along the Rhône. Listeners learn practical tips for navigating Provençal rhythms, avoiding tourist traps, and discovering nearby historic landmarks and hidden villages.
+
+Mentioned:
+• [19:51] Michelin Atlas (book)
+• [20:51] Les Halles (Avignon) (place)
+• [21:24] La Mirande (place)
+• [24:17] Pont du Gard (place)
+• [24:55] Abbaye de Montmajour (place)
+• [25:01] Abbaye de Fontfroide (place)
+• [25:52] Palais des Papes (place)
+• [26:14] Île de la Barthelasse (place)
+• [26:52] Châteauneuf-du-Pape (place)
+• [49:28] Grotte de Niaux (place)
+• [54:58] Le Puy du Fou (place)
+• [57:36] Earplugs (gear)
+• [58:18] K3 La Base (Lorient) (place)
+• [58:30] French Submarine Le Flore (place)
+• [58:37] Poul-Fetan Breton Village (place)</description>
+      <itunes:author>Join Us in France</itunes:author>
+      <itunes:duration>3813</itunes:duration>
+      <itunes:summary>Longtime travelers Nan and Marty share how they structured a three-month French immersion stay in Avignon, embracing two-hour lunches, local market cooking at Les Halles, and cycling along the Rhône. Listeners learn practical tips for navigating Provençal rhythms, avoiding tourist traps, and discovering nearby historic landmarks and hidden villages.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/613_Tips_for_learning_French_with_Nan_and_Marty_Deniston.mp3?dest-id=177531" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

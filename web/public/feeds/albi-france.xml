@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Albi, France Podcast Playlist</title>
+    <link>https://podatlas.app/city/albi-france</link>
+    <atom:link href="https://podatlas.app/feeds/albi-france.xml" rel="self" type="application/rss+xml" />
+    <description>Historic Occitan city and birthplace of naval explorer Comte de Lapérouse</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic Occitan city and birthplace of naval explorer Comte de Lapérouse</itunes:summary>
+    <item>
+      <title>Join Us in France — Jean-François de Galaup, Comte de Lapérouse: France's Greatest Explorer You've Never Heard Of</title>
+      <guid isPermaLink="false">podatlas:albi-france:join-u-c0f116a3af</guid>
+      <link>https://podatlas.app/city/albi-france</link>
+      <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Join Us in France: History and travel fans learn the story of Albi-born 18th-century naval explorer Jean-François de Galaup, Comte de Lapérouse, from his North American and Pacific expeditions to his mysterious 1788 shipwreck. The hosts also highlight his Albi roots and recommend visiting the city's Lapérouse Museum, Old Bridge, and Saint-Salvy cloister.
+
+Mentioned:
+• [05:06] Château du Gô (place)
+• [23:40] Bibliothèque Richelieu (place)
+• [31:06] Bay of Lapérouse (Maui) (place)
+• [39:32] Lapérouse Museum (place)
+• [39:37] Old Bridge in Albi (Pont Vieux) (place)
+• [39:44] Albi Cathedral (place)
+• [46:22] Albi Market (place)
+• [46:24] Saint-Salvy Church and Cloister (place)
+• [46:35] Naval Museum in Paris (Musée National de la Marine) (place)
+• [47:00] Musée de l'Homme (place)</description>
+      <itunes:author>Join Us in France</itunes:author>
+      <itunes:duration>3430</itunes:duration>
+      <itunes:summary>History and travel fans learn the story of Albi-born 18th-century naval explorer Jean-François de Galaup, Comte de Lapérouse, from his North American and Pacific expeditions to his mysterious 1788 shipwreck. The hosts also highlight his Albi roots and recommend visiting the city's Lapérouse Museum, Old Bridge, and Saint-Salvy cloister.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/614_Jean_Francois_de_Galaup_Comte_de_Laprouse_with_Elyse_Sept_6.mp3?dest-id=177531" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

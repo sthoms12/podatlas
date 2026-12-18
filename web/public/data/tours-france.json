@@ -1,0 +1,542 @@
+{
+  "id": "tours-france",
+  "name": "Tours",
+  "country": "France",
+  "lat": 47.3948,
+  "lon": 0.704,
+  "primaryCategory": "Travel",
+  "tagline": "Loire Valley hub for French immersion and chateau day trips",
+  "episodes": [
+    {
+      "id": "join-u-8e8832b6b1",
+      "show": "Join Us in France",
+      "title": "Loire Valley Chateaux (Plus a Month of French Lessons in Tours), Episode 615",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/615_How_to_combine_a_French_language_school_with_a_Loire_Valley_adventure_Sept_13.mp3?dest-id=177531",
+      "durationSec": 3774,
+      "publishedAt": "2026-09-13",
+      "summary": "Travelers learn what it is like to spend a month taking intensive French classes in Tours while living like a local, shopping at neighborhood markets, and navigating the Loire Valley by bus and train. The episode highlights riverside walks, seasonal guinguettes, affordable restaurants, and historic chateaux and towns including Loches, Azay-le-Rideau, Chinon, Blois, and Angers.",
+      "mentions": [
+        {
+          "sec": 1031,
+          "type": "place",
+          "label": "La Scaletta"
+        },
+        {
+          "sec": 1102,
+          "type": "place",
+          "label": "Chateau de Villandry"
+        },
+        {
+          "sec": 1169,
+          "type": "place",
+          "label": "Place Plumereau"
+        },
+        {
+          "sec": 1205,
+          "type": "place",
+          "label": "Chenonceau"
+        },
+        {
+          "sec": 1205,
+          "type": "place",
+          "label": "Amboise"
+        },
+        {
+          "sec": 1205,
+          "type": "place",
+          "label": "Clos Luce"
+        },
+        {
+          "sec": 1215,
+          "type": "place",
+          "label": "Loches"
+        },
+        {
+          "sec": 1352,
+          "type": "place",
+          "label": "Rochecorbon Guinguette"
+        },
+        {
+          "sec": 1466,
+          "type": "place",
+          "label": "Chateau d'Azay-le-Rideau"
+        },
+        {
+          "sec": 1623,
+          "type": "place",
+          "label": "Fortress of Chinon"
+        },
+        {
+          "sec": 1835,
+          "type": "place",
+          "label": "Chateau de Blois"
+        },
+        {
+          "sec": 1915,
+          "type": "place",
+          "label": "The Tapestry of the Apocalypse"
+        },
+        {
+          "sec": 2354,
+          "type": "place",
+          "label": "Dagobert"
+        },
+        {
+          "sec": 2354,
+          "type": "place",
+          "label": "Le Chien Fou"
+        },
+        {
+          "sec": 2365,
+          "type": "place",
+          "label": "Les Gens Heureux"
+        },
+        {
+          "sec": 2371,
+          "type": "place",
+          "label": "Moom Thai"
+        },
+        {
+          "sec": 2408,
+          "type": "place",
+          "label": "Les Halles"
+        },
+        {
+          "sec": 2425,
+          "type": "place",
+          "label": "Rue Colbert"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Claire d'Albe",
+      "author": "Cottin",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Tours (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q2975140",
+      "source": "wikidata"
+    },
+    {
+      "title": "Lettres de madame de G***",
+      "author": "Unknown Author",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Tours (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q123579761",
+      "source": "wikidata"
+    },
+    {
+      "title": "Mémoires d'un touriste",
+      "author": "Stendhal",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Tours (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3333075",
+      "source": "wikidata"
+    },
+    {
+      "title": "Ollivier",
+      "author": "Jacques Cazotte",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Tours (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q123193867",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Chateau d'Azay-le-Rideau",
+      "type": "Landmark",
+      "note": "Compact, romantic chateau accessible by train and bus, offering free French tours you sign up for on arrival and a serene wooded walking path out back.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1466,
+      "show": "Join Us in France",
+      "lat": 47.25905,
+      "lon": 0.46576,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chateau de Blois",
+      "type": "Landmark",
+      "note": "Imposing chateau built into rock with dramatic royal history including Louis XII, Catherine de Medici, Joan of Arc, and the assassination of the Duke of Guise.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1835,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Dagobert",
+      "type": "Food",
+      "note": "Restaurant in Tours that Rowena enjoyed during her month-long stay.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 2354,
+      "show": "Join Us in France",
+      "lat": 47.39431,
+      "lon": 0.68002,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fortress of Chinon",
+      "type": "Landmark",
+      "note": "Cliffside fortress tied to Henry II, Eleanor of Aquitaine, and Joan of Arc, overlooking a quaint wine-making village with an elevator option up the hill.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1623,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "La Scaletta",
+      "type": "Food",
+      "note": "Wonderful Italian restaurant in the wine village of Vouvray, also featured in an upcoming Eva Longoria food documentary.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1031,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Le Chien Fou",
+      "type": "Food",
+      "note": "Restaurant in Tours recommended by Rowena.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 2354,
+      "show": "Join Us in France",
+      "lat": 47.39387,
+      "lon": 0.67915,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Les Gens Heureux",
+      "type": "Food",
+      "note": "Tours restaurant enjoyed by Rowena; Annie notes its charming name meaning 'Happy People.'",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 2365,
+      "show": "Join Us in France",
+      "lat": 47.39462,
+      "lon": 0.6844,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Loches",
+      "type": "Landmark",
+      "note": "Cobblestoned medieval village and chateau with a fairy-tale feel, featuring a copy of the controversial painting of royal mistress Agnes Sorel.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1215,
+      "show": "Join Us in France",
+      "lat": 47.28893,
+      "lon": 0.55494,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Moom Thai",
+      "type": "Food",
+      "note": "Thai restaurant in Tours that Rowena found so good she ate there twice.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 2371,
+      "show": "Join Us in France",
+      "lat": 47.38999,
+      "lon": 0.69466,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rochecorbon Guinguette",
+      "type": "Food",
+      "note": "Lively seasonal riverside spot about 3 km from Tours with picnic benches, petanque courts, dancing, wine, beer, and light snacks.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1352,
+      "show": "Join Us in France",
+      "lat": 47.40577,
+      "lon": 0.7438,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rue Colbert",
+      "type": "Landmark",
+      "note": "Street in Tours lined with affordable mom-and-pop sit-down and takeout restaurants.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 2425,
+      "show": "Join Us in France",
+      "lat": 47.39616,
+      "lon": 0.69222,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Tapestry of the Apocalypse",
+      "type": "Landmark",
+      "note": "Extraordinary 14th-century medieval tapestry collection in Angers depicting the Book of Revelations; sit on the benches so your eyes adjust to the dim lighting.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1915,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Amboise",
+      "type": "Landmark",
+      "note": "Loire Valley chateau Rowena visited on a previous trip.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1205,
+      "show": "Join Us in France",
+      "lat": 47.38147,
+      "lon": 0.68715,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chateau de Villandry",
+      "type": "Landmark",
+      "note": "Loire Valley chateau Rowena visited via a language-school carpool when rainy weather prevented biking.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1102,
+      "show": "Join Us in France",
+      "lat": 47.34057,
+      "lon": 0.51461,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chenonceau",
+      "type": "Landmark",
+      "note": "Famous Loire Valley chateau Rowena visited during an earlier 2023 trip.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1205,
+      "show": "Join Us in France",
+      "lat": 47.3493,
+      "lon": 0.6778,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Clos Luce",
+      "type": "Landmark",
+      "note": "Loire Valley chateau Rowena visited on a previous trip.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1205,
+      "show": "Join Us in France",
+      "lat": 47.34691,
+      "lon": 0.6765,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Les Halles",
+      "type": "Food",
+      "note": "Market area in Tours located a 15-minute walk from Rowena's apartment.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 2408,
+      "show": "Join Us in France",
+      "lat": 47.39183,
+      "lon": 0.68083,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Place Plumereau",
+      "type": "Landmark",
+      "note": "The central square in Tours, noted as a filming spot for Eva Longoria's food series.",
+      "episodeId": "join-u-8e8832b6b1",
+      "timestampSec": 1169,
+      "show": "Join Us in France",
+      "lat": 47.39444,
+      "lon": 0.68173,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

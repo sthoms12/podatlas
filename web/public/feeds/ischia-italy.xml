@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Ischia, Italy Podcast Playlist</title>
+    <link>https://podatlas.app/city/ischia-italy</link>
+    <atom:link href="https://podatlas.app/feeds/ischia-italy.xml" rel="self" type="application/rss+xml" />
+    <description>Volcanic green island famed for thermal spas, sandy beaches, and historic castles</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Volcanic green island famed for thermal spas, sandy beaches, and historic castles</itunes:summary>
+    <item>
+      <title>Untold Italy — 343. Ischia and Procida - Two Islands, One Perfect Light [From the Vault]</title>
+      <guid isPermaLink="false">podatlas:ischia-italy:untold-ec020a70d4</guid>
+      <link>https://podatlas.app/city/ischia-italy</link>
+      <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Untold Italy: Travelers learn how Ischia and Procida offer relaxed, authentic alternatives to Capri in the Bay of Naples, featuring distinct volcanic landscapes, sandy beaches, and rich local traditions. The episode highlights Ischia's thermal spas, botanical gardens, agriculture, and rabbit cuisine alongside Procida's pastel harbor of Corricella, lemon pastries, and bike-friendly streets.
+
+Mentioned:
+• [03:45] Michelangelo (place)
+• [12:16] Bay of Sorgeto (place)
+• [13:49] Negombo Thermal Park (place)
+• [14:21] Regina Isabella (place)
+• [15:41] Castello Aragonese (place)
+• [18:02] Forio (place)
+• [18:22] Sant'Angelo (place)
+• [20:33] Giardini La Mortella (place)
+• [22:50] Lacco Ameno (place)
+• [26:40] Corricella (place)
+• [32:11] Poseidon Thermal Gardens (place)
+• [41:07] Giardino di Capri (place)</description>
+      <itunes:author>Untold Italy</itunes:author>
+      <itunes:duration>2658</itunes:duration>
+      <itunes:summary>Travelers learn how Ischia and Procida offer relaxed, authentic alternatives to Capri in the Bay of Naples, featuring distinct volcanic landscapes, sandy beaches, and rich local traditions. The episode highlights Ischia's thermal spas, botanical gardens, agriculture, and rabbit cuisine alongside Procida's pastel harbor of Corricella, lemon pastries, and bike-friendly streets.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/prfx.byspotify.com/e/api.spreaker.com/download/episode/75297080/ep343_untold_italy_ischia_and_procida_261_rerun_master.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

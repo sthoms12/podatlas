@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Tours, France Podcast Playlist</title>
+    <link>https://podatlas.app/city/tours-france</link>
+    <atom:link href="https://podatlas.app/feeds/tours-france.xml" rel="self" type="application/rss+xml" />
+    <description>Loire Valley hub for French immersion and chateau day trips</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Loire Valley hub for French immersion and chateau day trips</itunes:summary>
+    <item>
+      <title>Join Us in France — Loire Valley Chateaux (Plus a Month of French Lessons in Tours), Episode 615</title>
+      <guid isPermaLink="false">podatlas:tours-france:join-u-8e8832b6b1</guid>
+      <link>https://podatlas.app/city/tours-france</link>
+      <pubDate>Sun, 13 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Join Us in France: Travelers learn what it is like to spend a month taking intensive French classes in Tours while living like a local, shopping at neighborhood markets, and navigating the Loire Valley by bus and train. The episode highlights riverside walks, seasonal guinguettes, affordable restaurants, and historic chateaux and towns including Loches, Azay-le-Rideau, Chinon, Blois, and Angers.
+
+Mentioned:
+• [17:11] La Scaletta (place)
+• [18:22] Chateau de Villandry (place)
+• [19:29] Place Plumereau (place)
+• [20:05] Chenonceau (place)
+• [20:05] Amboise (place)
+• [20:05] Clos Luce (place)
+• [20:15] Loches (place)
+• [22:32] Rochecorbon Guinguette (place)
+• [24:26] Chateau d'Azay-le-Rideau (place)
+• [27:03] Fortress of Chinon (place)
+• [30:35] Chateau de Blois (place)
+• [31:55] The Tapestry of the Apocalypse (place)
+• [39:14] Dagobert (place)
+• [39:14] Le Chien Fou (place)
+• [39:25] Les Gens Heureux (place)
+• [39:31] Moom Thai (place)
+• [40:08] Les Halles (place)
+• [40:25] Rue Colbert (place)</description>
+      <itunes:author>Join Us in France</itunes:author>
+      <itunes:duration>3774</itunes:duration>
+      <itunes:summary>Travelers learn what it is like to spend a month taking intensive French classes in Tours while living like a local, shopping at neighborhood markets, and navigating the Loire Valley by bus and train. The episode highlights riverside walks, seasonal guinguettes, affordable restaurants, and historic chateaux and towns including Loches, Azay-le-Rideau, Chinon, Blois, and Angers.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/615_How_to_combine_a_French_language_school_with_a_Loire_Valley_adventure_Sept_13.mp3?dest-id=177531" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

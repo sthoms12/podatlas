@@ -626,9 +626,171 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-bo-06758857d6",
+      "show": "The Bowery Boys",
+      "title": "The Gossip Game: The Man Who Blackmailed the Gilded Age",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/935c3020-6b2b-4c6b-b197-02908e62c863/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=935c3020-6b2b-4c6b-b197-02908e62c863&feed=mkeh0Frc",
+      "durationSec": 3576,
+      "publishedAt": "2026-08-14",
+      "summary": "Listeners learn about Gilded Age New York's elite social scene and Town Topics, an early gossip publication. The episode details how publisher William D'Alton Mann used scandalous secrets to blackmail members of New York's high society.",
+      "mentions": [],
+      "source": "podcast"
+    },
+    {
+      "id": "the-bo-a262ff2b42",
+      "show": "The Bowery Boys",
+      "title": "#495 Gouverneur Morris: The Thrilling Adventures of a Founding Father",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/f32b33ea-67d1-4b1f-8e9d-8bd3d73df7ae/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=f32b33ea-67d1-4b1f-8e9d-8bd3d73df7ae&feed=mkeh0Frc",
+      "durationSec": 3854,
+      "publishedAt": "2026-11-06",
+      "summary": "Explore Founding Father Gouverneur Morris's ties to New York City, from his family's Morrisania estate in the South Bronx to his late-in-life role shaping Manhattan's 1811 street grid and the Erie Canal. Hosted with historian Scott S. Greenberger, the episode highlights Morris's contributions to the U.S. Constitution, his anti-slavery stance, and his dramatic experiences during the American and French Revolutions.",
+      "mentions": [
+        {
+          "sec": 352,
+          "type": "place",
+          "label": "Morrisania"
+        },
+        {
+          "sec": 352,
+          "type": "place",
+          "label": "South Bronx"
+        },
+        {
+          "sec": 902,
+          "type": "place",
+          "label": "Erie Canal"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-bo-bf1a3b8ef2",
+      "show": "The Bowery Boys",
+      "title": "#498 The Drama Beneath the Statue of Liberty",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/4b91296d-aba7-42ee-bc33-cc307b7680c4/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=4b91296d-aba7-42ee-bc33-cc307b7680c4&feed=mkeh0Frc",
+      "durationSec": 3154,
+      "publishedAt": "2026-12-18",
+      "summary": "This episode explores the dramatic history behind the Statue of Liberty's arrival in New York City, detailing the post-Civil War skepticism and stalled fundraising for its pedestal. Listeners learn how a newspaper publisher's innovative campaign finally secured the funds needed to erect the iconic monument on its island.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Statue of Liberty"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-bo-cadb05c905",
+      "show": "The Bowery Boys",
+      "title": "#490 The Murder of Bill the Butcher",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/952dcb31-a069-4d80-8009-677f5248e546/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=952dcb31-a069-4d80-8009-677f5248e546&feed=mkeh0Frc",
+      "durationSec": 2969,
+      "publishedAt": "2026-07-17",
+      "summary": "Discover the true 19th-century New York City history behind William 'Bill the Butcher' Poole and the Bowery Boys street gang. The episode traces their rivalries and political ties across historic areas including Five Points, Washington Market, SoHo, and the Bowery.",
+      "mentions": [
+        {
+          "sec": 945,
+          "type": "book",
+          "label": "The Gangs of New York"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Stanwyx Hall"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Five Points"
+        },
+        {
+          "sec": 945,
+          "type": "place",
+          "label": "Washington Market"
+        },
+        {
+          "sec": 945,
+          "type": "place",
+          "label": "SoHo"
+        },
+        {
+          "sec": 2190,
+          "type": "place",
+          "label": "The Bowery"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "the-bo-cd777918df",
+      "show": "The Bowery Boys",
+      "title": "#491 Adventures in Old New York",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/86d8f05b-68cc-4686-bcf0-f52d874bf9ef/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=86d8f05b-68cc-4686-bcf0-f52d874bf9ef&feed=mkeh0Frc",
+      "durationSec": 4458,
+      "publishedAt": "2026-07-31",
+      "summary": "History fans learn about New York City's past through three iconic stories: the pioneering 1836 Astor House luxury hotel, the scandalous Gilded Age Haymarket dance hall, and the Meatpacking District's Nabisco Factory where famous American desserts originated.",
+      "mentions": [
+        {
+          "sec": 649,
+          "type": "place",
+          "label": "The Astor House"
+        },
+        {
+          "sec": 1581,
+          "type": "place",
+          "label": "The Haymarket"
+        },
+        {
+          "sec": 2617,
+          "type": "place",
+          "label": "The Nabisco Factory"
+        },
+        {
+          "sec": 2617,
+          "type": "place",
+          "label": "Meatpacking District"
+        },
+        {
+          "sec": 2617,
+          "type": "place",
+          "label": "High Line"
+        },
+        {
+          "sec": 2617,
+          "type": "place",
+          "label": "Chelsea Market"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
+    {
+      "title": "The Gangs of New York",
+      "author": "Herbert Asbury",
+      "isbn": null,
+      "openLibraryKey": "/works/OL3419979W",
+      "episodeId": "the-bo-cadb05c905",
+      "show": "The Bowery Boys",
+      "timestampSec": 945,
+      "quote": "Loosely adapted into the Martin Scorsese film Gangs of New York, which features a fictionalized version of Bill the Butcher.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
     {
       "title": "Around the World in Eighty Days",
       "author": "Jules Verne",
@@ -733,6 +895,26 @@
       "source": "podcast"
     },
     {
+      "name": "SoHo",
+      "type": "Landmark",
+      "note": "Neighborhood south of Houston Street known for extraordinary architecture, bustling weekend sidewalks, and historic character.",
+      "episodeId": "the-bo-c1aa446897",
+      "timestampSec": 758,
+      "show": "The Bowery Boys",
+      "lat": 40.72288,
+      "lon": -73.99875,
+      "endorsement": "strong_rec",
+      "mentionCount": 3,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Carroll Gardens",
       "type": "Landmark",
       "note": "Historic Brooklyn neighborhood famed for its 19th-century brownstones and time-travel-like streetscape.",
@@ -773,23 +955,23 @@
       "source": "podcast"
     },
     {
-      "name": "SoHo",
+      "name": "Statue of Liberty",
       "type": "Landmark",
-      "note": "Neighborhood south of Houston Street known for extraordinary architecture, bustling weekend sidewalks, and historic character.",
-      "episodeId": "the-bo-c1aa446897",
-      "timestampSec": 758,
+      "note": "Iconic monument gifted by France and dedicated on October 28, 1886, after overcoming years of resistance and pedestal fundraising delays.",
+      "episodeId": "the-bo-bf1a3b8ef2",
+      "timestampSec": 0,
       "show": "The Bowery Boys",
-      "lat": 40.72288,
-      "lon": -73.99875,
+      "lat": 40.68944,
+      "lon": -74.04472,
       "endorsement": "strong_rec",
       "mentionCount": 2,
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Bowery Boys"
       ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
+      "isUnesco": true,
+      "unescoId": "307",
+      "unescoName": "Statue of Liberty",
       "source": "podcast"
     },
     {
@@ -1113,11 +1295,71 @@
       "source": "podcast"
     },
     {
+      "name": "The Astor House",
+      "type": "Landmark",
+      "note": "One of the first luxury hotels in the United States, opened in 1836 by John Jacob Astor, which set the rules for New York City hotel stays.",
+      "episodeId": "the-bo-cd777918df",
+      "timestampSec": 649,
+      "show": "The Bowery Boys",
+      "lat": 40.77308,
+      "lon": -73.91129,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "The Brooklyn Seltzer Boys",
       "type": "Food",
       "note": "Legacy seltzer business dating back to the 1950s that bottles New York drinking water in vintage soda siphons at its Cypress Hills factory.",
       "episodeId": "the-bo-79f372f558",
       "timestampSec": 1852,
+      "show": "The Bowery Boys",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Haymarket",
+      "type": "Landmark",
+      "note": "A scandalous Gilded Age dance hall and bawdy entertainment spot in New York's turn-of-the-century theater district.",
+      "episodeId": "the-bo-cd777918df",
+      "timestampSec": 1581,
+      "show": "The Bowery Boys",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Nabisco Factory",
+      "type": "Landmark",
+      "note": "Formerly the National Baking Company in the Meatpacking District, where two major manufactured American desserts were born.",
+      "episodeId": "the-bo-cd777918df",
+      "timestampSec": 2617,
       "show": "The Bowery Boys",
       "lat": null,
       "lon": null,
@@ -1493,6 +1735,26 @@
       "source": "podcast"
     },
     {
+      "name": "Chelsea Market",
+      "type": "Food",
+      "note": "Located in the historic Nabisco Factory site, once a center of American cookie and cracker making.",
+      "episodeId": "the-bo-cd777918df",
+      "timestampSec": 2617,
+      "show": "The Bowery Boys",
+      "lat": 40.74205,
+      "lon": -74.0049,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "City Hall",
       "type": "Landmark",
       "note": "Referenced as the area near A.T. Stewart's original Marble Palace store.",
@@ -1613,6 +1875,26 @@
       "source": "podcast"
     },
     {
+      "name": "Erie Canal",
+      "type": "Landmark",
+      "note": "Historic New York waterway whose creation frequently brings up Gouverneur Morris's legacy.",
+      "episodeId": "the-bo-a262ff2b42",
+      "timestampSec": 902,
+      "show": "The Bowery Boys",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Farley Building (Moynihan Station)",
       "type": "Landmark",
       "note": "Historic McKim, Mead & White stone building across from Penn Station that houses Moynihan Station.",
@@ -1661,6 +1943,26 @@
       "show": "The Bowery Boys",
       "lat": 40.70767,
       "lon": -74.00927,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Five Points",
+      "type": "Landmark",
+      "note": "Notorious 19th-century neighborhood where rival street gang combatants fought.",
+      "episodeId": "the-bo-cadb05c905",
+      "timestampSec": 0,
+      "show": "The Bowery Boys",
+      "lat": 40.71571,
+      "lon": -73.99903,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1813,6 +2115,26 @@
       "source": "podcast"
     },
     {
+      "name": "High Line",
+      "type": "Landmark",
+      "note": "Popular modern walkway running through the historic Nabisco cookie-making area.",
+      "episodeId": "the-bo-cd777918df",
+      "timestampSec": 2617,
+      "show": "The Bowery Boys",
+      "lat": 40.74115,
+      "lon": -74.00795,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Macy’s Department Store",
       "type": "Landmark",
       "note": "The historic department store in Manhattan where the Thanksgiving Day Parade traditionally terminates.",
@@ -1913,6 +2235,26 @@
       "source": "podcast"
     },
     {
+      "name": "Meatpacking District",
+      "type": "Landmark",
+      "note": "Late 19th-century meat processing neighborhood that was also home to the sweet-smelling Nabisco ovens.",
+      "episodeId": "the-bo-cd777918df",
+      "timestampSec": 2617,
+      "show": "The Bowery Boys",
+      "lat": 40.7408,
+      "lon": -74.00807,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Momofuku Ko",
       "type": "Food",
       "note": "New York restaurant where Chase Sinzer came up in the hospitality industry.",
@@ -1926,6 +2268,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Morrisania",
+      "type": "Landmark",
+      "note": "Gouverneur Morris's historic family estate, located in what is now the South Bronx.",
+      "episodeId": "the-bo-a262ff2b42",
+      "timestampSec": 352,
+      "show": "The Bowery Boys",
+      "lat": 40.82927,
+      "lon": -73.90653,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -2033,6 +2395,26 @@
       "source": "podcast"
     },
     {
+      "name": "South Bronx",
+      "type": "Landmark",
+      "note": "Modern-day New York City area where the Morris family estate of Morrisania was located.",
+      "episodeId": "the-bo-a262ff2b42",
+      "timestampSec": 352,
+      "show": "The Bowery Boys",
+      "lat": 40.82976,
+      "lon": -73.90748,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "South Brooklyn",
       "type": "Landmark",
       "note": "Historical name for the area south of Atlantic Street when Brooklyn was an independent city.",
@@ -2073,23 +2455,23 @@
       "source": "podcast"
     },
     {
-      "name": "Statue of Liberty",
+      "name": "Stanwyx Hall",
       "type": "Landmark",
-      "note": "Iconic monument that even has its own classic ghost story.",
-      "episodeId": "the-bo-9dfe179307",
-      "timestampSec": 2134,
+      "note": "Site of an 1855 shootout involving William Poole, across from New York's most elegant hotel at the time.",
+      "episodeId": "the-bo-cadb05c905",
+      "timestampSec": 0,
       "show": "The Bowery Boys",
-      "lat": 40.68944,
-      "lon": -74.04472,
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Bowery Boys"
       ],
-      "isUnesco": true,
-      "unescoId": "307",
-      "unescoName": "Statue of Liberty",
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
       "source": "podcast"
     },
     {
@@ -2121,6 +2503,26 @@
       "show": "The Bowery Boys",
       "lat": 40.76435,
       "lon": -73.98378,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Bowery",
+      "type": "Landmark",
+      "note": "Historic neighborhood explored in the context of the 1840s and the Bowery Boys street gang.",
+      "episodeId": "the-bo-cadb05c905",
+      "timestampSec": 2190,
+      "show": "The Bowery Boys",
+      "lat": 40.73034,
+      "lon": -73.98712,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -2201,6 +2603,26 @@
       "show": "The Bowery Boys",
       "lat": 40.78705,
       "lon": -73.97542,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Washington Market",
+      "type": "Landmark",
+      "note": "West side market area connected to the real-life story of William Poole.",
+      "episodeId": "the-bo-cadb05c905",
+      "timestampSec": 945,
+      "show": "The Bowery Boys",
+      "lat": 40.71703,
+      "lon": -74.0116,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

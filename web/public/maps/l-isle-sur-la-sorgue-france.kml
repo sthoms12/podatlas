@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — L'Isle-sur-la-Sorgue, France</name>
+    <description>Scenic town in Provence</description>
+    <Placemark>
+      <name>Honoré</name>
+      <description>[Food] Restaurant in L'Isle-sur-la-Sorgue (The Earful Tower: Paris @ 12:20)</description>
+      <Point>
+        <coordinates>5.05438,43.91841,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Roue</name>
+      <description>[Food] Restaurant in L'Isle-sur-la-Sorgue (The Earful Tower: Paris @ 12:20)</description>
+      <Point>
+        <coordinates>5.04978,43.91801,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Umami</name>
+      <description>[Food] Restaurant in L'Isle-sur-la-Sorgue (The Earful Tower: Paris @ 12:20)</description>
+      <Point>
+        <coordinates>5.05049,43.91903,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Vivier</name>
+      <description>[Food] Restaurant in L'Isle-sur-la-Sorgue (The Earful Tower: Paris @ 12:20)</description>
+      <Point>
+        <coordinates>5.06377,43.92572,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

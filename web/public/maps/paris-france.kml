@@ -39,6 +39,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>The Marais</name>
+      <description>[Landmark] Parisian neighborhood featured on The Earful Tower's walking tours. (The Earful Tower: Paris @ 19:15)</description>
+      <Point>
+        <coordinates>2.35802,48.8578,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>12th arrondissement</name>
       <description>[Landmark] Parisian neighborhood featured in the episode and praised by local residents. (The Earful Tower: Paris @ 02:19)</description>
       <Point>
@@ -92,6 +99,13 @@
       <description>[Landmark] Europe's busiest train station, featuring Jacques Ignace Hittorff's 1864 facade with 23 statues representing connected cities and daylight-lit underground levels. (Join Us in France @ 45:44)</description>
       <Point>
         <coordinates>2.35721,48.87957,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Grand Palais</name>
+      <description>[Landmark] Featured Paris landmark covered with eight (or nine) entertaining, informative, and practical facts. (The Earful Tower: Paris @ 00:00)</description>
+      <Point>
+        <coordinates>2.31222,48.86616,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -207,10 +221,17 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>The Marais</name>
-      <description>[Landmark] Parisian neighborhood featured on The Earful Tower's walking tours. (The Earful Tower: Paris @ 19:15)</description>
+      <name>Ground Control</name>
+      <description>[Landmark] Famed Parisian cultural venue and gathering space highlighted in the episode. (The Earful Tower: Paris @ 04:33)</description>
       <Point>
-        <coordinates>2.35802,48.8578,0</coordinates>
+        <coordinates>2.38116,48.84333,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Le Marais</name>
+      <description>[Landmark] Historic Paris neighborhood featured in The Earful Tower's walking tours. (The Earful Tower: Paris @ 06:59)</description>
+      <Point>
+        <coordinates>2.36074,48.86038,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -249,6 +270,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Bois de Boulogne</name>
+      <description>[Landmark] Major park and outdoor space featured in the 16th arrondissement. (The Earful Tower: Paris @ 12:35)</description>
+      <Point>
+        <coordinates>2.24826,48.86409,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Bon Marché department store</name>
       <description>[Landmark] Department store mentioned during the episode. (The Earful Tower: Paris @ 10:44)</description>
       <Point>
@@ -267,6 +295,13 @@
       <description>[Landmark] Popular canal district about a 20-minute walk from the Parc des Buttes-Chaumont. (Join Us in France @ 26:24)</description>
       <Point>
         <coordinates>2.36717,48.86896,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cité de l'Architecture et du Patrimoine</name>
+      <description>[Landmark] Museum and cultural institution discussed in the episode. (The Earful Tower: Paris @ 09:17)</description>
+      <Point>
+        <coordinates>2.28898,48.86289,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -291,10 +326,10 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Ground Control</name>
-      <description>[Landmark] Venue on Avenue Daumesnil mentioned in the episode. (The Earful Tower: Paris @ 13:45)</description>
+      <name>Fondation Louis Vuitton</name>
+      <description>[Landmark] Art museum and cultural landmark located in the park area. (The Earful Tower: Paris @ 12:54)</description>
       <Point>
-        <coordinates>2.38116,48.84333,0</coordinates>
+        <coordinates>2.26334,48.87665,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -312,17 +347,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Jardin d'Acclimatation</name>
+      <description>[Landmark] Park and outdoor attraction mentioned in the episode. (The Earful Tower: Paris @ 13:21)</description>
+      <Point>
+        <coordinates>2.26489,48.8781,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jardin du Ranelagh</name>
+      <description>[Landmark] Neighborhood park highlighted under parks and outdoor spaces. (The Earful Tower: Paris @ 13:46)</description>
+      <Point>
+        <coordinates>2.26917,48.85921,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>La Java</name>
       <description>[Landmark] Belleville cabaret and café near where Piaf grew up and sang early in her career. (The French Culture Podcast (by Paris Unlocked) @ 22:56)</description>
       <Point>
         <coordinates>2.37362,48.87131,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Le Marais</name>
-      <description>[Landmark] Neighborhood featured in The Earful Tower walking tours. (The Earful Tower: Paris @ 15:53)</description>
-      <Point>
-        <coordinates>2.36074,48.86038,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -347,10 +389,31 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Musée Clemenceau</name>
+      <description>[Landmark] Historic museum highlighted in the 16th arrondissement. (The Earful Tower: Paris @ 11:35)</description>
+      <Point>
+        <coordinates>2.28514,48.85919,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Musée d'Art Moderne de Paris</name>
+      <description>[Landmark] Modern art museum highlighted among the district's museums and culture. (The Earful Tower: Paris @ 10:02)</description>
+      <Point>
+        <coordinates>2.29786,48.86431,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Musée d’Orsay</name>
       <description>[Landmark] Notable Paris museum located in the seventh arrondissement. (Gravy @ 10:00)</description>
       <Point>
         <coordinates>2.32658,48.85992,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Musée Marmottan Monet</name>
+      <description>[Landmark] Museum discussed in the episode's museums and culture roundup. (The Earful Tower: Paris @ 11:10)</description>
+      <Point>
+        <coordinates>2.26726,48.85941,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -375,6 +438,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Palais de Tokyo</name>
+      <description>[Landmark] Contemporary art center mentioned in the museums and culture section. (The Earful Tower: Paris @ 10:35)</description>
+      <Point>
+        <coordinates>2.29652,48.86399,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Palais Galliera</name>
+      <description>[Landmark] Fashion museum mentioned among the 16th arrondissement's cultural sites. (The Earful Tower: Paris @ 10:53)</description>
+      <Point>
+        <coordinates>2.29651,48.8657,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Parc André Citroën</name>
       <description>[Landmark] Notable green space located in the 15th arrondissement. (Join Us in France @ 45:54)</description>
       <Point>
@@ -382,10 +459,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Passy Cemetery</name>
+      <description>[Landmark] Meeting spot for the episode and featured cultural site in the 16th arrondissement. (The Earful Tower: Paris @ 05:09)</description>
+      <Point>
+        <coordinates>2.28509,48.86248,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Pigalle</name>
       <description>[Landmark] Parisian district once notorious for its seedy cabarets and vibrant LGBTQ+ nightlife where Piaf built her early chanson réaliste repertoire. (The French Culture Podcast (by Paris Unlocked) @ 03:13)</description>
       <Point>
         <coordinates>2.33809,48.8823,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Point Éphémère</name>
+      <description>[Landmark] Cultural venue mentioned during the museums and culture segment. (The Earful Tower: Paris @ 11:53)</description>
+      <Point>
+        <coordinates>2.36857,48.88152,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -421,6 +512,20 @@
       <description>[Landmark] Local performance venue near Ménilmontant hosting plays and Sunday Brazilian samba concerts. (Join Us in France @ 27:33)</description>
       <Point>
         <coordinates>2.39171,48.87003,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Trocadéro</name>
+      <description>[Landmark] Cultural landmark and area mentioned in the 16th arrondissement. (The Earful Tower: Paris @ 09:06)</description>
+      <Point>
+        <coordinates>2.28719,48.86304,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Élysée Palace</name>
+      <description>[Landmark] Landmark mentioned in the neighborhoods and landmarks segment. (The Earful Tower: Paris @ 15:57)</description>
+      <Point>
+        <coordinates>2.31607,48.87037,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

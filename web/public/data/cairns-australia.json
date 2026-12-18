@@ -1,0 +1,515 @@
+{
+  "id": "cairns-australia",
+  "name": "Cairns",
+  "country": "Australia",
+  "lat": -16.9237,
+  "lon": 145.7661,
+  "primaryCategory": "History",
+  "tagline": "Starting point of the historic Cairns Railway and Kuranda Scenic Railway",
+  "episodes": [
+    {
+      "id": "queens-bf39766cf5",
+      "show": "The Queensland Rail History Podcast",
+      "title": "Mini Ep 5 - What happened to the Kuranda Tourist and Grandstand trains?",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1823610/episodes/17907250-mini-ep-5-what-happened-to-the-kuranda-tourist-and-grandstand-trains.mp3",
+      "durationSec": 1551,
+      "publishedAt": "2025-09-25",
+      "summary": "History and travel enthusiasts learn about the early 20th-century origins of the Kuranda Scenic Railway, including the 1913 observation carriage plans for Barron Falls and the 1930s Grandstand Train with outward-facing seats.",
+      "mentions": [
+        {
+          "sec": 913,
+          "type": "place",
+          "label": "Kuranda Scenic Railway"
+        },
+        {
+          "sec": 222,
+          "type": "place",
+          "label": "Barron Falls"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "travel-3815db87de",
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "title": "Tropical North Queensland: Our Top 5 Stay & Play Favourites!",
+      "category": "Travel",
+      "audioUrl": "https://www.buzzsprout.com/591940/episodes/18187594-tropical-north-queensland-our-top-5-stay-play-favourites.mp3",
+      "durationSec": 2489,
+      "publishedAt": "2025-11-14",
+      "summary": "The Feel Good Family counts down their top five family-friendly stay-and-play picks across Tropical North Queensland, spanning off-grid farm camps, beachfront caravan parks, and resort-style stays from Cairns and Palm Cove up to Mossman and the Daintree. Listeners get practical camping rates, wildlife safety tips, and standout experiences including barramundi fishing, rainforest hikes, and outer Great Barrier Reef tours.",
+      "mentions": [
+        {
+          "sec": 324,
+          "type": "place",
+          "label": "Newell Beach Farm Stay"
+        },
+        {
+          "sec": 542,
+          "type": "place",
+          "label": "Daintree Rainforest and Cape Tribulation"
+        },
+        {
+          "sec": 580,
+          "type": "place",
+          "label": "Daintree Ice Cream Company"
+        },
+        {
+          "sec": 592,
+          "type": "place",
+          "label": "Daintree Tea Company"
+        },
+        {
+          "sec": 612,
+          "type": "place",
+          "label": "Magic Botanical Boardwalk"
+        },
+        {
+          "sec": 687,
+          "type": "place",
+          "label": "Cape Tribulation Safari Lodge Cafe"
+        },
+        {
+          "sec": 701,
+          "type": "place",
+          "label": "Ellis Beach Oceanfront Holiday Park"
+        },
+        {
+          "sec": 768,
+          "type": "gear",
+          "label": "Nakie Hammocks"
+        },
+        {
+          "sec": 809,
+          "type": "place",
+          "label": "Ellis Beach Bar and Grill"
+        },
+        {
+          "sec": 847,
+          "type": "place",
+          "label": "Hook-A-Barra"
+        },
+        {
+          "sec": 878,
+          "type": "place",
+          "label": "Captain Cook Highway"
+        },
+        {
+          "sec": 993,
+          "type": "place",
+          "label": "BIG4 Ingenia Holidays Cairns Coconut"
+        },
+        {
+          "sec": 1252,
+          "type": "place",
+          "label": "Creeks Edge Park Mossman"
+        },
+        {
+          "sec": 1454,
+          "type": "gear",
+          "label": "Sublue Electric Scooter"
+        },
+        {
+          "sec": 1688,
+          "type": "place",
+          "label": "NRMA Palm Cove Holiday Park"
+        },
+        {
+          "sec": 1881,
+          "type": "place",
+          "label": "Palm Cove Pier"
+        },
+        {
+          "sec": 1901,
+          "type": "place",
+          "label": "Great Barrier Reef with Reef Magic"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "BIG4 Ingenia Holidays Cairns Coconut",
+      "type": "Landmark",
+      "note": "Pet-friendly resort-style caravan park under 10 minutes from Cairns CBD featuring multiple pools, splash park, mini golf, cinemas, and a dog agility park.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 993,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cape Tribulation Safari Lodge Cafe",
+      "type": "Food",
+      "note": "Great lunch spot in Cape Tribulation praised for its Spanish mackerel tacos.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 687,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Captain Cook Highway",
+      "type": "Landmark",
+      "note": "Breathtaking coastal drive between Palm Cove, Ellis Beach, and the Daintree.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 878,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": -16.85828,
+      "lon": 145.72796,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Creeks Edge Park Mossman",
+      "type": "Landmark",
+      "note": "Small, peaceful cattle-farm camp bordering the Daintree Rainforest with a crystal-clear swimming creek and guided access to a private waterfall hike.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 1252,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Daintree Ice Cream Company",
+      "type": "Food",
+      "note": "Recommended tropical ice cream stop while exploring the Daintree.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 580,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Daintree Rainforest and Cape Tribulation",
+      "type": "Landmark",
+      "note": "World Heritage-listed oldest rainforest in the world where the reef meets the rainforest, accessible via the Daintree River ferry.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 542,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Daintree Tea Company",
+      "type": "Food",
+      "note": "Local tea plantation where visitors can watch tea harvesting and buy fresh Daintree tea and honey.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 592,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ellis Beach Bar and Grill",
+      "type": "Food",
+      "note": "Popular dining spot right across from Ellis Beach Holiday Park; busy on weekends so arrive early or book ahead.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 809,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ellis Beach Oceanfront Holiday Park",
+      "type": "Landmark",
+      "note": "Pet-friendly caravan park on a patrolled, palm-lined beach where campers can sleep right on the sand.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 701,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Great Barrier Reef with Reef Magic",
+      "type": "Landmark",
+      "note": "Hosts' number one play experience: a full-day outer reef trip from Cairns to a pontoon on Moore Reef with snorkeling gear, stinger suits, semi-submersible boat, buffet lunch, and marine biologists.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 1901,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hook-A-Barra",
+      "type": "Landmark",
+      "note": "Catch-and-release barramundi fishing farm near Mossman that provides all gear and beginner-friendly coaching.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 847,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kuranda Scenic Railway",
+      "type": "Landmark",
+      "note": "Historic tourist railway experience evolving from the original Cairns Railway Tourist train; listeners are encouraged to book tickets today.",
+      "episodeId": "queens-bf39766cf5",
+      "timestampSec": 913,
+      "show": "The Queensland Rail History Podcast",
+      "lat": -16.9257,
+      "lon": 145.77116,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Queensland Rail History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Magic Botanical Boardwalk",
+      "type": "Landmark",
+      "note": "Favourite Daintree rainforest boardwalk with a good chance of spotting wild cassowaries.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 612,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Nakie Hammocks",
+      "type": "Gear",
+      "note": "Travel hammocks strung between beachfront palm trees and rainforest creeks by the hosts.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 768,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Newell Beach Farm Stay",
+      "type": "Landmark",
+      "note": "Off-grid, pet- and family-friendly farm camping around a barramundi-stocked dam with mountain views, five minutes from Newell Beach.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 324,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "NRMA Palm Cove Holiday Park",
+      "type": "Landmark",
+      "note": "Hosts' number one stay in Tropical North Queensland, featuring manicured tropical grounds, a resort pool, and direct access to Palm Cove beachfront.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 1688,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Palm Cove Pier",
+      "type": "Landmark",
+      "note": "Scenic pier directly in front of the holiday park noted as one of the best fishing spots in northern Queensland.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 1881,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sublue Electric Scooter",
+      "type": "Gear",
+      "note": "Family-friendly underwater sea scooter used for gliding through freshwater creeks and snorkeling on the reef.",
+      "episodeId": "travel-3815db87de",
+      "timestampSec": 1454,
+      "show": "Travel Australia Podcast by The Feel Good Family",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Travel Australia Podcast by The Feel Good Family"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Barron Falls",
+      "type": "Landmark",
+      "note": "Popular scenic destination along the Cairns Railway that drove a rapid increase in tourist traffic in 1913.",
+      "episodeId": "queens-bf39766cf5",
+      "timestampSec": 222,
+      "show": "The Queensland Rail History Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Queensland Rail History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

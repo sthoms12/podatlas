@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Tours, France</name>
+    <description>Loire Valley hub for French immersion and chateau day trips</description>
+    <Placemark>
+      <name>Chateau d'Azay-le-Rideau</name>
+      <description>[Landmark] Compact, romantic chateau accessible by train and bus, offering free French tours you sign up for on arrival and a serene wooded walking path out back. (Join Us in France @ 24:26)</description>
+      <Point>
+        <coordinates>0.46576,47.25905,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dagobert</name>
+      <description>[Food] Restaurant in Tours that Rowena enjoyed during her month-long stay. (Join Us in France @ 39:14)</description>
+      <Point>
+        <coordinates>0.68002,47.39431,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Le Chien Fou</name>
+      <description>[Food] Restaurant in Tours recommended by Rowena. (Join Us in France @ 39:14)</description>
+      <Point>
+        <coordinates>0.67915,47.39387,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Les Gens Heureux</name>
+      <description>[Food] Tours restaurant enjoyed by Rowena; Annie notes its charming name meaning 'Happy People.' (Join Us in France @ 39:25)</description>
+      <Point>
+        <coordinates>0.6844,47.39462,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Loches</name>
+      <description>[Landmark] Cobblestoned medieval village and chateau with a fairy-tale feel, featuring a copy of the controversial painting of royal mistress Agnes Sorel. (Join Us in France @ 20:15)</description>
+      <Point>
+        <coordinates>0.55494,47.28893,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Moom Thai</name>
+      <description>[Food] Thai restaurant in Tours that Rowena found so good she ate there twice. (Join Us in France @ 39:31)</description>
+      <Point>
+        <coordinates>0.69466,47.38999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rochecorbon Guinguette</name>
+      <description>[Food] Lively seasonal riverside spot about 3 km from Tours with picnic benches, petanque courts, dancing, wine, beer, and light snacks. (Join Us in France @ 22:32)</description>
+      <Point>
+        <coordinates>0.7438,47.40577,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rue Colbert</name>
+      <description>[Landmark] Street in Tours lined with affordable mom-and-pop sit-down and takeout restaurants. (Join Us in France @ 40:25)</description>
+      <Point>
+        <coordinates>0.69222,47.39616,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Amboise</name>
+      <description>[Landmark] Loire Valley chateau Rowena visited on a previous trip. (Join Us in France @ 20:05)</description>
+      <Point>
+        <coordinates>0.68715,47.38147,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chateau de Villandry</name>
+      <description>[Landmark] Loire Valley chateau Rowena visited via a language-school carpool when rainy weather prevented biking. (Join Us in France @ 18:22)</description>
+      <Point>
+        <coordinates>0.51461,47.34057,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chenonceau</name>
+      <description>[Landmark] Famous Loire Valley chateau Rowena visited during an earlier 2023 trip. (Join Us in France @ 20:05)</description>
+      <Point>
+        <coordinates>0.6778,47.3493,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Clos Luce</name>
+      <description>[Landmark] Loire Valley chateau Rowena visited on a previous trip. (Join Us in France @ 20:05)</description>
+      <Point>
+        <coordinates>0.6765,47.34691,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Les Halles</name>
+      <description>[Food] Market area in Tours located a 15-minute walk from Rowena's apartment. (Join Us in France @ 40:08)</description>
+      <Point>
+        <coordinates>0.68083,47.39183,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Place Plumereau</name>
+      <description>[Landmark] The central square in Tours, noted as a filming spot for Eva Longoria's food series. (Join Us in France @ 19:29)</description>
+      <Point>
+        <coordinates>0.68173,47.39444,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

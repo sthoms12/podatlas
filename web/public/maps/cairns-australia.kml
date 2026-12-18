@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Cairns, Australia</name>
+    <description>Starting point of the historic Cairns Railway and Kuranda Scenic Railway</description>
+    <Placemark>
+      <name>Captain Cook Highway</name>
+      <description>[Landmark] Breathtaking coastal drive between Palm Cove, Ellis Beach, and the Daintree. (Travel Australia Podcast by The Feel Good Family @ 14:38)</description>
+      <Point>
+        <coordinates>145.72796,-16.85828,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kuranda Scenic Railway</name>
+      <description>[Landmark] Historic tourist railway experience evolving from the original Cairns Railway Tourist train; listeners are encouraged to book tickets today. (The Queensland Rail History Podcast @ 15:13)</description>
+      <Point>
+        <coordinates>145.77116,-16.9257,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

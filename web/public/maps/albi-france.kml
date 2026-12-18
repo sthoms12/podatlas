@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Albi, France</name>
+    <description>Historic Occitan city and birthplace of naval explorer Comte de Lapérouse</description>
+    <Placemark>
+      <name>Lapérouse Museum</name>
+      <description>[Landmark] Small but worthwhile museum in Albi featuring old globes, astrolabes, maps, ship cross-sections, and artifacts from Lapérouse's life; a larger museum is planned. (Join Us in France @ 39:32)</description>
+      <Point>
+        <coordinates>2.14556,43.93284,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Albi Cathedral</name>
+      <description>[Landmark] Iconic landmark in Albi's UNESCO World Heritage center, visible in a scenic view from the Old Bridge and museum area. (Join Us in France @ 39:44)</description>
+      <Point>
+        <coordinates>2.14256,43.92852,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Château du Gô</name>
+      <description>[Landmark] Lapérouse's birthplace on the outer edge of Albi's city center, now converted into a bed and breakfast (Chambres d'Hôte). (Join Us in France @ 05:06)</description>
+      <Point>
+        <coordinates>2.16195,43.95029,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

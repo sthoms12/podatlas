@@ -21,9 +21,9 @@
           "Food",
           "Travel"
         ],
-        "episodeCount": 17,
-        "bookCount": 5,
-        "placeCount": 75
+        "episodeCount": 22,
+        "bookCount": 6,
+        "placeCount": 88
       }
     },
     {
@@ -45,9 +45,9 @@
           "Food",
           "Culture"
         ],
-        "episodeCount": 17,
-        "bookCount": 7,
-        "placeCount": 78
+        "episodeCount": 21,
+        "bookCount": 9,
+        "placeCount": 98
       }
     },
     {
@@ -205,6 +205,29 @@
         "episodeCount": 3,
         "bookCount": 6,
         "placeCount": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.7661,
+          -16.9237
+        ]
+      },
+      "properties": {
+        "id": "cairns-australia",
+        "name": "Cairns",
+        "country": "Australia",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Travel"
+        ],
+        "episodeCount": 2,
+        "bookCount": 0,
+        "placeCount": 19
       }
     },
     {
@@ -502,6 +525,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.148,
+          43.9298
+        ]
+      },
+      "properties": {
+        "id": "albi-france",
+        "name": "Albi",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           23.7278,
           37.9838
         ]
@@ -517,6 +562,28 @@
         "episodeCount": 1,
         "bookCount": 5,
         "placeCount": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8089,
+          43.9483
+        ]
+      },
+      "properties": {
+        "id": "avignon-france",
+        "name": "Avignon",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 14
       }
     },
     {
@@ -1008,6 +1075,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.9486,
+          40.7379
+        ]
+      },
+      "properties": {
+        "id": "ischia-italy",
+        "name": "Ischia",
+        "country": "Italy",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           132.7667,
           35.3667
         ]
@@ -1067,6 +1156,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0514,
+          43.9197
+        ]
+      },
+      "properties": {
+        "id": "l-isle-sur-la-sorgue-france",
+        "name": "L'Isle-sur-la-Sorgue",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 9
       }
     },
     {
@@ -1243,6 +1354,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8479,
+          45.7491
+        ]
+      },
+      "properties": {
+        "id": "lyon-france",
+        "name": "Lyon",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 6,
+        "placeCount": 31
       }
     },
     {
@@ -1683,6 +1816,28 @@
         "episodeCount": 1,
         "bookCount": 5,
         "placeCount": 39
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.704,
+          47.3948
+        ]
+      },
+      "properties": {
+        "id": "tours-france",
+        "name": "Tours",
+        "country": "France",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 4,
+        "placeCount": 18
       }
     },
     {

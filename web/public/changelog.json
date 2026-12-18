@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-18",
+    "kind": "data",
+    "title": "Added Lyon, France, Avignon, France, Tours, France +4 more",
+    "summary": "Automated pipeline refresh added 7 new cities, 17 new episodes, 18 books, 146 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Lyon, France",
+        "href": "/city/lyon-france"
+      },
+      {
+        "label": "Avignon, France",
+        "href": "/city/avignon-france"
+      },
+      {
+        "label": "Tours, France",
+        "href": "/city/tours-france"
+      },
+      {
+        "label": "Albi, France",
+        "href": "/city/albi-france"
+      },
+      {
+        "label": "Cairns, Australia",
+        "href": "/city/cairns-australia"
+      },
+      {
+        "label": "L'Isle-sur-la-Sorgue, France",
+        "href": "/city/l-isle-sur-la-sorgue-france"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "kind": "data",
     "title": "Added Izumo, Japan, Florence, Italy",

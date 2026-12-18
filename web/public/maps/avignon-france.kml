@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Avignon, France</name>
+    <description>A walled Provençal city ideal for slow-paced cultural immersion, market cooking, and regional day trips.</description>
+    <Placemark>
+      <name>Châteauneuf-du-Pape</name>
+      <description>[Food] Renowned wine area near Avignon with wineries housed in scenic châteaux. (Join Us in France @ 26:52)</description>
+      <Point>
+        <coordinates>4.87577,44.00538,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Mirande</name>
+      <description>[Food] Upscale hotel in Avignon featuring an old underground medieval kitchen that hosts cooking classes in French. (Join Us in France @ 21:24)</description>
+      <Point>
+        <coordinates>4.80771,43.95009,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Les Halles (Avignon)</name>
+      <description>[Food] Indoor food market where the guests bought ingredients for local dishes like cassoulet and took a cooking class. (Join Us in France @ 20:51)</description>
+      <Point>
+        <coordinates>4.81027,43.94764,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Palais des Papes</name>
+      <description>[Landmark] Iconic papal palace in Avignon offering sweeping views across the Rhône to Villeneuve-lès-Avignon. (Join Us in France @ 25:52)</description>
+      <Point>
+        <coordinates>4.80769,43.95071,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Île de la Barthelasse</name>
+      <description>[Landmark] Large natural island in the Rhône River between Avignon and Villeneuve-lès-Avignon, popular with locals for weekend bike rides. (Join Us in France @ 26:14)</description>
+      <Point>
+        <coordinates>4.83745,43.97069,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pont du Gard</name>
+      <description>[Landmark] [UNESCO World Heritage] Famous Roman aqueduct near Uzès, about a 35-minute drive from Avignon. (Join Us in France @ 24:17)</description>
+      <Point>
+        <coordinates>4.53528,43.94722,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

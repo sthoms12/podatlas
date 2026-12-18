@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Cairns, Australia Podcast Playlist</title>
+    <link>https://podatlas.app/city/cairns-australia</link>
+    <atom:link href="https://podatlas.app/feeds/cairns-australia.xml" rel="self" type="application/rss+xml" />
+    <description>Starting point of the historic Cairns Railway and Kuranda Scenic Railway</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Starting point of the historic Cairns Railway and Kuranda Scenic Railway</itunes:summary>
+    <item>
+      <title>The Queensland Rail History Podcast — Mini Ep 5 - What happened to the Kuranda Tourist and Grandstand trains?</title>
+      <guid isPermaLink="false">podatlas:cairns-australia:queens-bf39766cf5</guid>
+      <link>https://podatlas.app/city/cairns-australia</link>
+      <pubDate>Thu, 25 Sep 2025 00:00:00 +0000</pubDate>
+      <description>The Queensland Rail History Podcast: History and travel enthusiasts learn about the early 20th-century origins of the Kuranda Scenic Railway, including the 1913 observation carriage plans for Barron Falls and the 1930s Grandstand Train with outward-facing seats.
+
+Mentioned:
+• [15:13] Kuranda Scenic Railway (place)
+• [03:42] Barron Falls (place)</description>
+      <itunes:author>The Queensland Rail History Podcast</itunes:author>
+      <itunes:duration>1551</itunes:duration>
+      <itunes:summary>History and travel enthusiasts learn about the early 20th-century origins of the Kuranda Scenic Railway, including the 1913 observation carriage plans for Barron Falls and the 1930s Grandstand Train with outward-facing seats.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1823610/episodes/17907250-mini-ep-5-what-happened-to-the-kuranda-tourist-and-grandstand-trains.mp3" length="0" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Travel Australia Podcast by The Feel Good Family — Tropical North Queensland: Our Top 5 Stay &amp; Play Favourites!</title>
+      <guid isPermaLink="false">podatlas:cairns-australia:travel-3815db87de</guid>
+      <link>https://podatlas.app/city/cairns-australia</link>
+      <pubDate>Fri, 14 Nov 2025 00:00:00 +0000</pubDate>
+      <description>Travel Australia Podcast by The Feel Good Family: The Feel Good Family counts down their top five family-friendly stay-and-play picks across Tropical North Queensland, spanning off-grid farm camps, beachfront caravan parks, and resort-style stays from Cairns and Palm Cove up to Mossman and the Daintree. Listeners get practical camping rates, wildlife safety tips, and standout experiences including barramundi fishing, rainforest hikes, and outer Great Barrier Reef tours.
+
+Mentioned:
+• [05:24] Newell Beach Farm Stay (place)
+• [09:02] Daintree Rainforest and Cape Tribulation (place)
+• [09:40] Daintree Ice Cream Company (place)
+• [09:52] Daintree Tea Company (place)
+• [10:12] Magic Botanical Boardwalk (place)
+• [11:27] Cape Tribulation Safari Lodge Cafe (place)
+• [11:41] Ellis Beach Oceanfront Holiday Park (place)
+• [12:48] Nakie Hammocks (gear)
+• [13:29] Ellis Beach Bar and Grill (place)
+• [14:07] Hook-A-Barra (place)
+• [14:38] Captain Cook Highway (place)
+• [16:33] BIG4 Ingenia Holidays Cairns Coconut (place)
+• [20:52] Creeks Edge Park Mossman (place)
+• [24:14] Sublue Electric Scooter (gear)
+• [28:08] NRMA Palm Cove Holiday Park (place)
+• [31:21] Palm Cove Pier (place)
+• [31:41] Great Barrier Reef with Reef Magic (place)</description>
+      <itunes:author>Travel Australia Podcast by The Feel Good Family</itunes:author>
+      <itunes:duration>2489</itunes:duration>
+      <itunes:summary>The Feel Good Family counts down their top five family-friendly stay-and-play picks across Tropical North Queensland, spanning off-grid farm camps, beachfront caravan parks, and resort-style stays from Cairns and Palm Cove up to Mossman and the Daintree. Listeners get practical camping rates, wildlife safety tips, and standout experiences including barramundi fishing, rainforest hikes, and outer Great Barrier Reef tours.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/591940/episodes/18187594-tropical-north-queensland-our-top-5-stay-play-favourites.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,465 @@
+{
+  "id": "avignon-france",
+  "name": "Avignon",
+  "country": "France",
+  "lat": 43.9483,
+  "lon": 4.8089,
+  "primaryCategory": "Travel",
+  "tagline": "A walled Provençal city ideal for slow-paced cultural immersion, market cooking, and regional day trips.",
+  "episodes": [
+    {
+      "id": "join-u-7b999c21a9",
+      "show": "Join Us in France",
+      "title": "Learning French Later in Life: A Couple's Avignon Immersion",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/613_Tips_for_learning_French_with_Nan_and_Marty_Deniston.mp3?dest-id=177531",
+      "durationSec": 3813,
+      "publishedAt": "2026-08-30",
+      "summary": "Longtime travelers Nan and Marty share how they structured a three-month French immersion stay in Avignon, embracing two-hour lunches, local market cooking at Les Halles, and cycling along the Rhône. Listeners learn practical tips for navigating Provençal rhythms, avoiding tourist traps, and discovering nearby historic landmarks and hidden villages.",
+      "mentions": [
+        {
+          "sec": 1191,
+          "type": "book",
+          "label": "Michelin Atlas"
+        },
+        {
+          "sec": 1251,
+          "type": "place",
+          "label": "Les Halles (Avignon)"
+        },
+        {
+          "sec": 1284,
+          "type": "place",
+          "label": "La Mirande"
+        },
+        {
+          "sec": 1457,
+          "type": "place",
+          "label": "Pont du Gard"
+        },
+        {
+          "sec": 1495,
+          "type": "place",
+          "label": "Abbaye de Montmajour"
+        },
+        {
+          "sec": 1501,
+          "type": "place",
+          "label": "Abbaye de Fontfroide"
+        },
+        {
+          "sec": 1552,
+          "type": "place",
+          "label": "Palais des Papes"
+        },
+        {
+          "sec": 1574,
+          "type": "place",
+          "label": "Île de la Barthelasse"
+        },
+        {
+          "sec": 1612,
+          "type": "place",
+          "label": "Châteauneuf-du-Pape"
+        },
+        {
+          "sec": 2968,
+          "type": "place",
+          "label": "Grotte de Niaux"
+        },
+        {
+          "sec": 3298,
+          "type": "place",
+          "label": "Le Puy du Fou"
+        },
+        {
+          "sec": 3456,
+          "type": "gear",
+          "label": "Earplugs"
+        },
+        {
+          "sec": 3498,
+          "type": "place",
+          "label": "K3 La Base (Lorient)"
+        },
+        {
+          "sec": 3510,
+          "type": "place",
+          "label": "French Submarine Le Flore"
+        },
+        {
+          "sec": 3517,
+          "type": "place",
+          "label": "Poul-Fetan Breton Village"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Michelin Atlas",
+      "author": "Michelin Travel Publications",
+      "isbn": null,
+      "openLibraryKey": "/works/OL8195785W",
+      "episodeId": "join-u-7b999c21a9",
+      "show": "Join Us in France",
+      "timestampSec": 1191,
+      "quote": "I actually brought my Michelin atlas, that is my Bible. And I studied the night before the roads, for the scenic routes.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Antonin",
+      "author": "Henri Bosco",
+      "isbn": null,
+      "openLibraryKey": "/works/OL7548716W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Avignon (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q16033277",
+      "source": "wikidata"
+    },
+    {
+      "title": "Enfans de Loyola",
+      "author": "Unknown Author",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Avignon (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q123914945",
+      "source": "wikidata"
+    },
+    {
+      "title": "Mémoires d'un touriste",
+      "author": "Stendhal",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Avignon (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3333075",
+      "source": "wikidata"
+    },
+    {
+      "title": "Sans Famille",
+      "author": "Hector Malot",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1544844W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Avignon (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1570068",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Abbaye de Fontfroide",
+      "type": "Landmark",
+      "note": "Beautiful historic monastery in southern France highlighted as a favorite visit.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 1501,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Abbaye de Montmajour",
+      "type": "Landmark",
+      "note": "Historic monastery located just outside Arles that was a highlight of their regional excursions.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 1495,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Châteauneuf-du-Pape",
+      "type": "Food",
+      "note": "Renowned wine area near Avignon with wineries housed in scenic châteaux.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 1612,
+      "show": "Join Us in France",
+      "lat": 44.00538,
+      "lon": 4.87577,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Earplugs",
+      "type": "Gear",
+      "note": "Recommended for attending Brittany's loud bagpipe performances at the Festival des Cornouailles in Quimper.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 3456,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "French Submarine Le Flore",
+      "type": "Landmark",
+      "note": "Historic French submarine museum attraction in Lorient that the host really enjoyed touring.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 3510,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Grotte de Niaux",
+      "type": "Landmark",
+      "note": "Prehistoric cave in the Pyrenees near Foix described as an incredible visit.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 2968,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "K3 La Base (Lorient)",
+      "type": "Landmark",
+      "note": "Impressive World War II German U-boat submarine base in Lorient; host says the tour is not to be missed.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 3498,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "La Mirande",
+      "type": "Food",
+      "note": "Upscale hotel in Avignon featuring an old underground medieval kitchen that hosts cooking classes in French.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 1284,
+      "show": "Join Us in France",
+      "lat": 43.95009,
+      "lon": 4.80771,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Le Puy du Fou",
+      "type": "Landmark",
+      "note": "Historical theme park in Pays de la Loire featuring spectacular live-action shows like Le Mime et l'Étoile, though performances are in French.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 3298,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Les Halles (Avignon)",
+      "type": "Food",
+      "note": "Indoor food market where the guests bought ingredients for local dishes like cassoulet and took a cooking class.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 1251,
+      "show": "Join Us in France",
+      "lat": 43.94764,
+      "lon": 4.81027,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Palais des Papes",
+      "type": "Landmark",
+      "note": "Iconic papal palace in Avignon offering sweeping views across the Rhône to Villeneuve-lès-Avignon.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 1552,
+      "show": "Join Us in France",
+      "lat": 43.95071,
+      "lon": 4.80769,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Poul-Fetan Breton Village",
+      "type": "Landmark",
+      "note": "Restored historic village reproducing 19th-century rural life in Brittany.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 3517,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Île de la Barthelasse",
+      "type": "Landmark",
+      "note": "Large natural island in the Rhône River between Avignon and Villeneuve-lès-Avignon, popular with locals for weekend bike rides.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 1574,
+      "show": "Join Us in France",
+      "lat": 43.97069,
+      "lon": 4.83745,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pont du Gard",
+      "type": "Landmark",
+      "note": "Famous Roman aqueduct near Uzès, about a 35-minute drive from Avignon.",
+      "episodeId": "join-u-7b999c21a9",
+      "timestampSec": 1457,
+      "show": "Join Us in France",
+      "lat": 43.94722,
+      "lon": 4.53528,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": true,
+      "unescoId": "344",
+      "unescoName": "Pont du Gard (Roman Aqueduct)",
+      "source": "podcast"
+    }
+  ]
+}

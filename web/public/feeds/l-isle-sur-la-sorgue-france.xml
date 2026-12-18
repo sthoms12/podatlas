@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: L'Isle-sur-la-Sorgue, France Podcast Playlist</title>
+    <link>https://podatlas.app/city/l-isle-sur-la-sorgue-france</link>
+    <atom:link href="https://podatlas.app/feeds/l-isle-sur-la-sorgue-france.xml" rel="self" type="application/rss+xml" />
+    <description>Scenic town in Provence</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Scenic town in Provence</itunes:summary>
+    <item>
+      <title>The Earful Tower: Paris — How to spend the perfect weekend in Provence</title>
+      <guid isPermaLink="false">podatlas:l-isle-sur-la-sorgue-france:the-ea-c0b022b228</guid>
+      <link>https://podatlas.app/city/l-isle-sur-la-sorgue-france</link>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The Earful Tower: Paris: A weekend itinerary through Provence featuring the towns of L'Isle-sur-la-Sorgue, Gordes, and Avignon, highlighting local restaurants, hotel accommodations, a historic stone village, and Ridley Scott's winery.
+
+Mentioned:
+• [03:43] Isle des Leos (place)
+• [07:58] The Village de Bories (place)
+• [08:38] The Mas des Infermieres (place)
+• [12:20] Umami (place)
+• [12:20] Vivier (place)
+• [12:20] La Roue (place)
+• [12:20] Polpette (place)
+• [12:20] Honoré (place)
+• [14:23] Beef Bar (place)</description>
+      <itunes:author>The Earful Tower: Paris</itunes:author>
+      <itunes:duration>1936</itunes:duration>
+      <itunes:summary>A weekend itinerary through Provence featuring the towns of L'Isle-sur-la-Sorgue, Gordes, and Avignon, highlighting local restaurants, hotel accommodations, a historic stone village, and Ridley Scott's winery.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/Perfect_weekend_in_Provence.mp3?dest-id=505794" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

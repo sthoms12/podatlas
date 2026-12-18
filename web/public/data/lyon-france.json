@@ -1,0 +1,906 @@
+{
+  "id": "lyon-france",
+  "name": "Lyon",
+  "country": "France",
+  "lat": 45.7491,
+  "lon": 4.8479,
+  "primaryCategory": "Travel",
+  "tagline": "Gastronomic capital of silk history, Roman ruins, and secret traboules",
+  "episodes": [
+    {
+      "id": "join-u-730f205e65",
+      "show": "Join Us in France",
+      "title": "Lyon Travel Guide: Secret Passageways and Food Specialties",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/611_Visiting_Lyon_and_Pardon_My_Learning_with_Mikayla_Sibner.mp3?dest-id=177531",
+      "durationSec": 3477,
+      "publishedAt": "2026-08-16",
+      "summary": "Host Annie Sargent and local French teacher Mikayla Sibner explore Lyon's distinct neighborhoods, from the Roman ruins and basilica on Fourvière Hill to the medieval traboule passageways of Vieux Lyon and the silk-weaving heritage of Croix-Rousse. Listeners also learn practical public transit tips and must-try Lyonnais dishes like quenelle, salade lyonnaise, and praline-filled praluline.",
+      "mentions": [
+        {
+          "sec": 2097,
+          "type": "book",
+          "label": "I Am the Little Prince / Je Suis Le Petit Prince"
+        },
+        {
+          "sec": 645,
+          "type": "place",
+          "label": "Vieux Lyon"
+        },
+        {
+          "sec": 653,
+          "type": "place",
+          "label": "Presqu'île"
+        },
+        {
+          "sec": 666,
+          "type": "place",
+          "label": "Part-Dieu"
+        },
+        {
+          "sec": 687,
+          "type": "place",
+          "label": "Basilica of Notre-Dame de Fourvière"
+        },
+        {
+          "sec": 728,
+          "type": "place",
+          "label": "Lugdunum Museum & Roman Theatres"
+        },
+        {
+          "sec": 1210,
+          "type": "place",
+          "label": "Les Traboules"
+        },
+        {
+          "sec": 1494,
+          "type": "place",
+          "label": "Lyon Cathedral (Cathédrale Saint-Jean)"
+        },
+        {
+          "sec": 1531,
+          "type": "place",
+          "label": "Gadagne Clock"
+        },
+        {
+          "sec": 1585,
+          "type": "place",
+          "label": "Oingt"
+        },
+        {
+          "sec": 1635,
+          "type": "place",
+          "label": "Pérouges"
+        },
+        {
+          "sec": 1652,
+          "type": "place",
+          "label": "Musée du Cinéma et de la Miniature"
+        },
+        {
+          "sec": 1744,
+          "type": "place",
+          "label": "Lumière Museum"
+        },
+        {
+          "sec": 1802,
+          "type": "place",
+          "label": "Paul Bocuse Restaurant"
+        },
+        {
+          "sec": 1827,
+          "type": "place",
+          "label": "Palais de Justice"
+        },
+        {
+          "sec": 1892,
+          "type": "place",
+          "label": "Musée de la Résistance"
+        },
+        {
+          "sec": 1954,
+          "type": "place",
+          "label": "Le Mur des Canuts"
+        },
+        {
+          "sec": 2045,
+          "type": "place",
+          "label": "Les Fresques Lyonnais"
+        },
+        {
+          "sec": 2169,
+          "type": "place",
+          "label": "Croix-Rousse"
+        },
+        {
+          "sec": 2369,
+          "type": "place",
+          "label": "Maison des Canuts"
+        },
+        {
+          "sec": 2404,
+          "type": "place",
+          "label": "Maison des Soieries"
+        },
+        {
+          "sec": 2610,
+          "type": "place",
+          "label": "Bateaux Lyonnais"
+        },
+        {
+          "sec": 2749,
+          "type": "place",
+          "label": "Musée des Confluences"
+        },
+        {
+          "sec": 2840,
+          "type": "place",
+          "label": "Les Halles Paul Bocuse"
+        },
+        {
+          "sec": 2927,
+          "type": "place",
+          "label": "Salade Lyonnaise"
+        },
+        {
+          "sec": 2937,
+          "type": "place",
+          "label": "Quenelle de Lyon"
+        },
+        {
+          "sec": 2944,
+          "type": "place",
+          "label": "Saucisson brioché"
+        },
+        {
+          "sec": 2965,
+          "type": "place",
+          "label": "Œufs en meurette"
+        },
+        {
+          "sec": 2974,
+          "type": "place",
+          "label": "Cervelle de canut"
+        },
+        {
+          "sec": 3002,
+          "type": "place",
+          "label": "Rue Mercière"
+        },
+        {
+          "sec": 3022,
+          "type": "place",
+          "label": "Praluline (Pralus)"
+        },
+        {
+          "sec": 3192,
+          "type": "place",
+          "label": "L'Hermitage de Montsandre"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "I Am the Little Prince / Je Suis Le Petit Prince",
+      "author": "Antoine de Saint-Exupéry",
+      "isbn": null,
+      "openLibraryKey": "/works/OL7990828W",
+      "episodeId": "join-u-730f205e65",
+      "show": "Join Us in France",
+      "timestampSec": 2097,
+      "quote": "Mentioned while recognizing famous Lyonnais figures painted on Les Fresques Lyonnais mural.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Black Notice",
+      "author": "Patricia Cornwell",
+      "isbn": null,
+      "openLibraryKey": "/works/OL15134437W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lyon (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q2932609",
+      "source": "wikidata"
+    },
+    {
+      "title": "Justine",
+      "author": "Marquis de Sade",
+      "isbn": null,
+      "openLibraryKey": "/works/OL962240W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lyon (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1329470",
+      "source": "wikidata"
+    },
+    {
+      "title": "Le Gone du Chaâba",
+      "author": "Azouz Begag",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1726448W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lyon (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q301192",
+      "source": "wikidata"
+    },
+    {
+      "title": "Mémoires d'un touriste",
+      "author": "Stendhal",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lyon (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q3333075",
+      "source": "wikidata"
+    },
+    {
+      "title": "Sans Famille",
+      "author": "Hector Malot",
+      "isbn": null,
+      "openLibraryKey": "/works/OL1544844W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Lyon (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1570068",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Basilica of Notre-Dame de Fourvière",
+      "type": "Landmark",
+      "note": "Opulent 19th-century hilltop basilica covered in gold and mosaics with sweeping views over Lyon.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 687,
+      "show": "Join Us in France",
+      "lat": 45.76228,
+      "lon": 4.82259,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bateaux Lyonnais",
+      "type": "Landmark",
+      "note": "Pleasant river cruise company offering sightseeing and meal cruises past the confluence of the Rhône and Saône.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2610,
+      "show": "Join Us in France",
+      "lat": 45.76094,
+      "lon": 4.83075,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Croix-Rousse",
+      "type": "Landmark",
+      "note": "Hilltop neighborhood known for high-ceilinged silk weavers' buildings, funicular access, and mosaic street art.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2169,
+      "show": "Join Us in France",
+      "lat": 45.7745,
+      "lon": 4.83187,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Le Mur des Canuts",
+      "type": "Landmark",
+      "note": "Impressive giant trompe l'œil mural depicting a lively street extension in the silk-weavers' district.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 1954,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Les Fresques Lyonnais",
+      "type": "Landmark",
+      "note": "Riverside mural showcasing famous figures from Lyon such as Paul Bocuse, the Lumière brothers, and Saint-Exupéry.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2045,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Les Halles Paul Bocuse",
+      "type": "Food",
+      "note": "Famous upscale indoor food hall featuring artisanal Lyonnais specialties at high prices.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2840,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Les Traboules",
+      "type": "Landmark",
+      "note": "Historic secret passageways cutting through buildings and courtyards between streets in Vieux Lyon and Croix-Rousse.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 1210,
+      "show": "Join Us in France",
+      "lat": 45.78652,
+      "lon": 4.89418,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lugdunum Museum & Roman Theatres",
+      "type": "Landmark",
+      "note": "Antiquities museum and open-air Roman amphitheater atop Fourvière Hill; worth visiting for Roman history or summer concerts.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 728,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lumière Museum",
+      "type": "Landmark",
+      "note": "Located in the Lumière brothers' home in the 8th district, chronicling the invention and evolution of cinema in Lyon.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 1744,
+      "show": "Join Us in France",
+      "lat": 45.74509,
+      "lon": 4.87062,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lyon Cathedral (Cathédrale Saint-Jean)",
+      "type": "Landmark",
+      "note": "Beautiful cathedral in Vieux Lyon featuring an astronomical clock that chimes several times a day.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 1494,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Maison des Canuts",
+      "type": "Landmark",
+      "note": "Museum dedicated to Lyon's silk industry featuring antique looms and a Jacquard machine demonstration.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2369,
+      "show": "Join Us in France",
+      "lat": 45.77711,
+      "lon": 4.83368,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Maison des Soieries",
+      "type": "Landmark",
+      "note": "Silk workshop preserved in an unrenovated apartment with motorized Jacquard looms used until 2001.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2404,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Musée de la Résistance",
+      "type": "Landmark",
+      "note": "Riverfront museum in the 7th district detailing WWII history and Lyon's pivotal role in the French Resistance.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 1892,
+      "show": "Join Us in France",
+      "lat": 45.70007,
+      "lon": 4.88455,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Musée des Confluences",
+      "type": "Landmark",
+      "note": "Modern museum with engaging permanent and temporary exhibitions; recommended overall, though skip the cafeteria sandwiches.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2749,
+      "show": "Join Us in France",
+      "lat": 45.73268,
+      "lon": 4.81816,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Musée du Cinéma et de la Miniature",
+      "type": "Landmark",
+      "note": "Fun museum in Vieux Lyon showcasing movie sets, costumes, props, and an animatronic alien from Aliens.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 1652,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Oingt",
+      "type": "Landmark",
+      "note": "Preserved medieval stone village in the Beaujolais region; highly recommended as a driving day trip from Lyon.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 1585,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Praluline (Pralus)",
+      "type": "Food",
+      "note": "Delicious pink praline brioche specialty; recommended to buy in a protective metal tin at the airport to bring home.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 3022,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Quenelle de Lyon",
+      "type": "Food",
+      "note": "Classic Lyonnais culinary specialty highlighted as very nice.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2937,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rue Mercière",
+      "type": "Food",
+      "note": "Famous pedestrian street lined with restaurants for easy dining choices.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 3002,
+      "show": "Join Us in France",
+      "lat": 45.7626,
+      "lon": 4.83275,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Salade Lyonnaise",
+      "type": "Food",
+      "note": "Traditional local salad topped with croutons, lardons, and a poached egg.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2927,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Vieux Lyon",
+      "type": "Landmark",
+      "note": "UNESCO World Heritage medieval neighborhood with colorful buildings, cobblestone streets, bouchons, and traboules.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 645,
+      "show": "Join Us in France",
+      "lat": 45.7625,
+      "lon": 4.82686,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cervelle de canut",
+      "type": "Food",
+      "note": "Traditional Lyonnais soft cheese dip flavored with chives and herbs.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2974,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Gadagne Clock",
+      "type": "Landmark",
+      "note": "Glass-encased clock in Vieux Lyon where little figures emerge and dance on the hour.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 1531,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "L'Hermitage de Montsandre",
+      "type": "Landmark",
+      "note": "Incredible site visited on a French-language guided tour during a language retreat.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 3192,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Palais de Justice",
+      "type": "Landmark",
+      "note": "Courthouse in Vieux Lyon famous for its impressive 24-column facade and historic WWII-era trials.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 1827,
+      "show": "Join Us in France",
+      "lat": 45.76189,
+      "lon": 4.82801,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Part-Dieu",
+      "type": "Landmark",
+      "note": "Lyon's modern business district located on the east side of the rivers.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 666,
+      "show": "Join Us in France",
+      "lat": 45.75787,
+      "lon": 4.8556,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Paul Bocuse Restaurant",
+      "type": "Food",
+      "note": "Noted as being located near the Lumière Museum premises.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 1802,
+      "show": "Join Us in France",
+      "lat": 45.81563,
+      "lon": 4.84753,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Presqu'île",
+      "type": "Landmark",
+      "note": "Central peninsula between the Rhône and Saône rivers featuring L'Hôtel de Ville and Paris-style Haussmannian architecture.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 653,
+      "show": "Join Us in France",
+      "lat": 45.80837,
+      "lon": 4.94258,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pérouges",
+      "type": "Landmark",
+      "note": "Preserved medieval stone village near Lyon.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 1635,
+      "show": "Join Us in France",
+      "lat": 45.82301,
+      "lon": 4.87527,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Saucisson brioché",
+      "type": "Food",
+      "note": "Rich Lyonnais specialty made of sausage baked inside buttery brioche.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2944,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Œufs en meurette",
+      "type": "Food",
+      "note": "Eggs poached in red wine sauce; described as an acquired taste.",
+      "episodeId": "join-u-730f205e65",
+      "timestampSec": 2965,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

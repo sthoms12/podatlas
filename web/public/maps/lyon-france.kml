@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Lyon, France</name>
+    <description>Gastronomic capital of silk history, Roman ruins, and secret traboules</description>
+    <Placemark>
+      <name>Basilica of Notre-Dame de Fourvière</name>
+      <description>[Landmark] Opulent 19th-century hilltop basilica covered in gold and mosaics with sweeping views over Lyon. (Join Us in France @ 11:27)</description>
+      <Point>
+        <coordinates>4.82259,45.76228,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bateaux Lyonnais</name>
+      <description>[Landmark] Pleasant river cruise company offering sightseeing and meal cruises past the confluence of the Rhône and Saône. (Join Us in France @ 43:30)</description>
+      <Point>
+        <coordinates>4.83075,45.76094,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Croix-Rousse</name>
+      <description>[Landmark] Hilltop neighborhood known for high-ceilinged silk weavers' buildings, funicular access, and mosaic street art. (Join Us in France @ 36:09)</description>
+      <Point>
+        <coordinates>4.83187,45.7745,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Les Traboules</name>
+      <description>[Landmark] Historic secret passageways cutting through buildings and courtyards between streets in Vieux Lyon and Croix-Rousse. (Join Us in France @ 20:10)</description>
+      <Point>
+        <coordinates>4.89418,45.78652,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lumière Museum</name>
+      <description>[Landmark] Located in the Lumière brothers' home in the 8th district, chronicling the invention and evolution of cinema in Lyon. (Join Us in France @ 29:04)</description>
+      <Point>
+        <coordinates>4.87062,45.74509,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Maison des Canuts</name>
+      <description>[Landmark] Museum dedicated to Lyon's silk industry featuring antique looms and a Jacquard machine demonstration. (Join Us in France @ 39:29)</description>
+      <Point>
+        <coordinates>4.83368,45.77711,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Musée de la Résistance</name>
+      <description>[Landmark] Riverfront museum in the 7th district detailing WWII history and Lyon's pivotal role in the French Resistance. (Join Us in France @ 31:32)</description>
+      <Point>
+        <coordinates>4.88455,45.70007,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Musée des Confluences</name>
+      <description>[Landmark] Modern museum with engaging permanent and temporary exhibitions; recommended overall, though skip the cafeteria sandwiches. (Join Us in France @ 45:49)</description>
+      <Point>
+        <coordinates>4.81816,45.73268,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rue Mercière</name>
+      <description>[Food] Famous pedestrian street lined with restaurants for easy dining choices. (Join Us in France @ 50:02)</description>
+      <Point>
+        <coordinates>4.83275,45.7626,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Vieux Lyon</name>
+      <description>[Landmark] UNESCO World Heritage medieval neighborhood with colorful buildings, cobblestone streets, bouchons, and traboules. (Join Us in France @ 10:45)</description>
+      <Point>
+        <coordinates>4.82686,45.7625,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Palais de Justice</name>
+      <description>[Landmark] Courthouse in Vieux Lyon famous for its impressive 24-column facade and historic WWII-era trials. (Join Us in France @ 30:27)</description>
+      <Point>
+        <coordinates>4.82801,45.76189,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Part-Dieu</name>
+      <description>[Landmark] Lyon's modern business district located on the east side of the rivers. (Join Us in France @ 11:06)</description>
+      <Point>
+        <coordinates>4.8556,45.75787,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paul Bocuse Restaurant</name>
+      <description>[Food] Noted as being located near the Lumière Museum premises. (Join Us in France @ 30:02)</description>
+      <Point>
+        <coordinates>4.84753,45.81563,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Presqu'île</name>
+      <description>[Landmark] Central peninsula between the Rhône and Saône rivers featuring L'Hôtel de Ville and Paris-style Haussmannian architecture. (Join Us in France @ 10:53)</description>
+      <Point>
+        <coordinates>4.94258,45.80837,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pérouges</name>
+      <description>[Landmark] Preserved medieval stone village near Lyon. (Join Us in France @ 27:15)</description>
+      <Point>
+        <coordinates>4.87527,45.82301,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

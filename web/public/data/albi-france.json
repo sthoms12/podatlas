@@ -1,0 +1,277 @@
+{
+  "id": "albi-france",
+  "name": "Albi",
+  "country": "France",
+  "lat": 43.9298,
+  "lon": 2.148,
+  "primaryCategory": "Travel",
+  "tagline": "Historic Occitan city and birthplace of naval explorer Comte de Lapérouse",
+  "episodes": [
+    {
+      "id": "join-u-c0f116a3af",
+      "show": "Join Us in France",
+      "title": "Jean-François de Galaup, Comte de Lapérouse: France's Greatest Explorer You've Never Heard Of",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/joinusinfrance/614_Jean_Francois_de_Galaup_Comte_de_Laprouse_with_Elyse_Sept_6.mp3?dest-id=177531",
+      "durationSec": 3430,
+      "publishedAt": "2026-09-06",
+      "summary": "History and travel fans learn the story of Albi-born 18th-century naval explorer Jean-François de Galaup, Comte de Lapérouse, from his North American and Pacific expeditions to his mysterious 1788 shipwreck. The hosts also highlight his Albi roots and recommend visiting the city's Lapérouse Museum, Old Bridge, and Saint-Salvy cloister.",
+      "mentions": [
+        {
+          "sec": 306,
+          "type": "place",
+          "label": "Château du Gô"
+        },
+        {
+          "sec": 1420,
+          "type": "place",
+          "label": "Bibliothèque Richelieu"
+        },
+        {
+          "sec": 1866,
+          "type": "place",
+          "label": "Bay of Lapérouse (Maui)"
+        },
+        {
+          "sec": 2372,
+          "type": "place",
+          "label": "Lapérouse Museum"
+        },
+        {
+          "sec": 2377,
+          "type": "place",
+          "label": "Old Bridge in Albi (Pont Vieux)"
+        },
+        {
+          "sec": 2384,
+          "type": "place",
+          "label": "Albi Cathedral"
+        },
+        {
+          "sec": 2782,
+          "type": "place",
+          "label": "Albi Market"
+        },
+        {
+          "sec": 2784,
+          "type": "place",
+          "label": "Saint-Salvy Church and Cloister"
+        },
+        {
+          "sec": 2795,
+          "type": "place",
+          "label": "Naval Museum in Paris (Musée National de la Marine)"
+        },
+        {
+          "sec": 2820,
+          "type": "place",
+          "label": "Musée de l'Homme"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Lapérouse Museum",
+      "type": "Landmark",
+      "note": "Small but worthwhile museum in Albi featuring old globes, astrolabes, maps, ship cross-sections, and artifacts from Lapérouse's life; a larger museum is planned.",
+      "episodeId": "join-u-c0f116a3af",
+      "timestampSec": 2372,
+      "show": "Join Us in France",
+      "lat": 43.93284,
+      "lon": 2.14556,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Naval Museum in Paris (Musée National de la Marine)",
+      "type": "Landmark",
+      "note": "Renovated maritime museum at Trocadéro in Paris featuring exhibits including Jacques Cousteau; recommended as a two-hour visit.",
+      "episodeId": "join-u-c0f116a3af",
+      "timestampSec": 2795,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Old Bridge in Albi (Pont Vieux)",
+      "type": "Landmark",
+      "note": "Historic bridge across the Tarn River near the Lapérouse Museum, recommended for its beautiful views of the cathedral, basilica, and palace.",
+      "episodeId": "join-u-c0f116a3af",
+      "timestampSec": 2377,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Albi Cathedral",
+      "type": "Landmark",
+      "note": "Iconic landmark in Albi's UNESCO World Heritage center, visible in a scenic view from the Old Bridge and museum area.",
+      "episodeId": "join-u-c0f116a3af",
+      "timestampSec": 2384,
+      "show": "Join Us in France",
+      "lat": 43.92852,
+      "lon": 2.14256,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Albi Market",
+      "type": "Food",
+      "note": "Mentioned as a lovely local market to visit during a day trip to Albi.",
+      "episodeId": "join-u-c0f116a3af",
+      "timestampSec": 2782,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bay of Lapérouse (Maui)",
+      "type": "Landmark",
+      "note": "Bay on the island of Maui named after Lapérouse following his 1786 Pacific expedition.",
+      "episodeId": "join-u-c0f116a3af",
+      "timestampSec": 1866,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bibliothèque Richelieu",
+      "type": "Landmark",
+      "note": "Historic library in Paris noted for displaying wonderful antique maps from the era of exploration.",
+      "episodeId": "join-u-c0f116a3af",
+      "timestampSec": 1420,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Château du Gô",
+      "type": "Landmark",
+      "note": "Lapérouse's birthplace on the outer edge of Albi's city center, now converted into a bed and breakfast (Chambres d'Hôte).",
+      "episodeId": "join-u-c0f116a3af",
+      "timestampSec": 306,
+      "show": "Join Us in France",
+      "lat": 43.95029,
+      "lon": 2.16195,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Musée de l'Homme",
+      "type": "Landmark",
+      "note": "Museum at Trocadéro in Paris located right beside the Naval Museum entrance.",
+      "episodeId": "join-u-c0f116a3af",
+      "timestampSec": 2820,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Saint-Salvy Church and Cloister",
+      "type": "Landmark",
+      "note": "Church in Albi where the hosts note the church interior is modest, but the adjacent cloister is well worth seeing.",
+      "episodeId": "join-u-c0f116a3af",
+      "timestampSec": 2784,
+      "show": "Join Us in France",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}
