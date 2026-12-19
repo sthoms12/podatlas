@@ -13,6 +13,21 @@ const cities = loadAllCitiesSync();
 const countries = loadAllCountriesSync();
 const shows = loadAllShowsSync();
 
+const validCityIds = new Set(cities.map((c) => c.id));
+const validCountrySlugs = new Set(countries.map((c) => c.slug));
+const validShowSlugs = new Set(shows.map((s) => s.slug));
+
+function isValidLinkHref(href: string): boolean {
+  const match = href.match(/^\/(city|country|show)\/([^#?]+)/);
+  if (!match) return true;
+  const [, kind, rawSlug] = match;
+  const slug = decodeURIComponent(rawSlug || '');
+  if (kind === 'city') return validCityIds.has(slug);
+  if (kind === 'country') return validCountrySlugs.has(slug);
+  if (kind === 'show') return validShowSlugs.has(slug);
+  return true;
+}
+
 const totalEpisodes = cities.reduce((sum, c) => sum + c.episodes.length, 0);
 const totalBooks = cities.reduce((sum, c) => sum + c.books.length, 0);
 const totalPlaces = cities.reduce((sum, c) => sum + c.placesAndGear.length, 0);
@@ -131,19 +146,22 @@ const jsonLd: Record<string, unknown>[] = [
                 </h2>
                 <p class="text-sm text-stone-600 leading-relaxed">{entry.summary}</p>
 
-                {entry.links && entry.links.length > 0 && (
-                  <div class="flex flex-wrap gap-2 pt-1">
-                    {entry.links.map((link) => (
-                      <a
-                        href={link.href}
-                        class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-stone-50 border border-stone-200/90 hover:border-sky-400 hover:text-sky-700 text-xs font-medium text-stone-700 transition"
-                      >
-                        <span>{link.label}</span>
-                        <span aria-hidden="true">→</span>
-                      </a>
-                    ))}
-                  </div>
-                )}
+                {(() => {
+                  const validLinks = (entry.links ?? []).filter((link) => isValidLinkHref(link.href));
+                  return validLinks.length > 0 && (
+                    <div class="flex flex-wrap gap-2 pt-1">
+                      {validLinks.map((link) => (
+                        <a
+                          href={link.href}
+                          class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-stone-50 border border-stone-200/90 hover:border-sky-400 hover:text-sky-700 text-xs font-medium text-stone-700 transition"
+                        >
+                          <span>{link.label}</span>
+                          <span aria-hidden="true">→</span>
+                        </a>
+                      ))}
+                    </div>
+                  );
+                })()}
               </article>
             );
           })

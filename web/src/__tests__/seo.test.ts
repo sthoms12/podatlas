@@ -80,6 +80,11 @@ describe('SEO data integrity', () => {
       'https://podatlas.app/books',
       'https://podatlas.app/road-trip-podcasts',
       'https://podatlas.app/gear',
+      'https://podatlas.app/compare',
+      'https://podatlas.app/compare/city-podcast-apps',
+      'https://podatlas.app/compare/travel-podcast-apps',
+      'https://podatlas.app/compare/history-podcast-apps',
+      'https://podatlas.app/compare/food-podcast-apps',
       'https://podatlas.app/changelog',
     ]) {
       expect(locs.has(core), `Missing core hub in sitemap: ${core}`).toBe(true);
@@ -135,7 +140,7 @@ describe('SEO data integrity', () => {
     expect(broken, `Broken internal links found:\n${broken.join('\n')}`).toEqual([]);
   });
 
-  it('enforces noindex on 404, JSON-LD on hub pages, rel="sponsored" on affiliate links, non-thin show pages, and trailing slash on BreadcrumbList root', () => {
+  it('enforces noindex on 404, sitewide Organization JSON-LD, no deprecated FAQPage, rel="sponsored" on affiliate links, non-thin show pages, and trailing slash on BreadcrumbList root', () => {
     const distDir = path.resolve(process.cwd(), 'dist');
     const htmlFiles = walkHtmlFiles(distDir);
     if (htmlFiles.length === 0) return;
@@ -151,6 +156,11 @@ describe('SEO data integrity', () => {
       'travel-podcasts.html',
       'food-podcasts.html',
       'gear.html',
+      'compare.html',
+      'compare/city-podcast-apps.html',
+      'compare/travel-podcast-apps.html',
+      'compare/history-podcast-apps.html',
+      'compare/food-podcast-apps.html',
     ]) {
       const html = fs.readFileSync(path.join(distDir, hub), 'utf-8');
       expect(html, `${hub} missing JSON-LD`).toContain('application/ld+json');
@@ -159,9 +169,25 @@ describe('SEO data integrity', () => {
     const missingSponsored: string[] = [];
     const badBreadcrumbRoot: string[] = [];
     const thinShowPages: string[] = [];
+    const missingOrganization: string[] = [];
+    const deprecatedFaqPage: string[] = [];
+    const leakedPersonalInfo: string[] = [];
+
     for (const file of htmlFiles) {
       const html = fs.readFileSync(file, 'utf-8');
       const rel = path.relative(distDir, file);
+      if (rel !== '404.html' && !html.includes('"@type":"Organization"')) {
+        missingOrganization.push(rel);
+      }
+      if (html.includes('"@type":"FAQPage"')) {
+        deprecatedFaqPage.push(rel);
+      }
+      for (const ldMatch of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)) {
+        const ldBody = ldMatch[1];
+        if (/github\.com\/sthoms|@gmail\.com/i.test(ldBody)) {
+          leakedPersonalInfo.push(rel);
+        }
+      }
       for (const match of html.matchAll(/<a\b[^>]*href="https:\/\/(?:www\.)?(?:amazon\.com|bookshop\.org|viator\.com)[^"]*"[^>]*>/gi)) {
         const tag = match[0];
         if (!/rel="[^"]*\bsponsored\b[^"]*"/i.test(tag)) {
@@ -184,6 +210,9 @@ describe('SEO data integrity', () => {
         }
       }
     }
+    expect(missingOrganization, `Indexable pages missing Organization JSON-LD:\n${missingOrganization.slice(0, 5).join('\n')}`).toEqual([]);
+    expect(deprecatedFaqPage, `Pages still emitting deprecated FAQPage JSON-LD:\n${deprecatedFaqPage.slice(0, 5).join('\n')}`).toEqual([]);
+    expect(leakedPersonalInfo, `Personal info found in JSON-LD:\n${leakedPersonalInfo.slice(0, 5).join('\n')}`).toEqual([]);
     expect(missingSponsored, `Affiliate links missing rel="sponsored":\n${missingSponsored.slice(0, 5).join('\n')}`).toEqual([]);
     expect(badBreadcrumbRoot, `BreadcrumbList root missing trailing slash:\n${badBreadcrumbRoot.slice(0, 5).join('\n')}`).toEqual([]);
     expect(thinShowPages, `Thin show pages (<180 words):\n${thinShowPages.join('\n')}`).toEqual([]);

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildCityFaqs, buildCountryFaqs, buildFaqJsonLd } from '../lib/faq';
+import { buildCityFaqs, buildCountryFaqs } from '../lib/faq';
 import type { CityData } from '../types/podatlas';
 import type { CountrySummary } from '../lib/staticData';
 
@@ -48,8 +48,8 @@ const SAMPLE_CITY: CityData = {
   ],
 };
 
-describe('programmatic FAQ & FAQPage JSON-LD builders', () => {
-  it('builds 3 city FAQs citing shows, books, and geocoded landmarks', () => {
+describe('programmatic visible Q&A builders', () => {
+  it('builds 3 city Q&A items citing shows, books, and geocoded landmarks', () => {
     const faqs = buildCityFaqs(SAMPLE_CITY);
     expect(faqs).toHaveLength(3);
     expect(faqs[0].question).toContain('podcasts about Rome, Italy');
@@ -60,7 +60,7 @@ describe('programmatic FAQ & FAQPage JSON-LD builders', () => {
     expect(faqs[2].answer).toContain('1 geocoded landmarks');
   });
 
-  it('builds 3 country FAQs and valid FAQPage JSON-LD', () => {
+  it('builds 3 country Q&A items citing shows, books, and cities', () => {
     const country: CountrySummary = {
       slug: 'italy',
       name: 'Italy',
@@ -74,11 +74,7 @@ describe('programmatic FAQ & FAQPage JSON-LD builders', () => {
     const faqs = buildCountryFaqs(country);
     expect(faqs).toHaveLength(3);
     expect(faqs[0].question).toContain('podcasts about Italy');
+    expect(faqs[1].answer).toContain('"SPQR" by Mary Beard');
     expect(faqs[2].answer).toContain('Rome');
-
-    const schema = buildFaqJsonLd(faqs) as { '@type': string; mainEntity: Array<{ '@type': string }> };
-    expect(schema['@type']).toBe('FAQPage');
-    expect(schema.mainEntity).toHaveLength(3);
-    expect(schema.mainEntity[0]['@type']).toBe('Question');
   });
 });

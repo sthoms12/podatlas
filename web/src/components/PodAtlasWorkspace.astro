@@ -6,7 +6,6 @@ import CityDrawer from './CityDrawer.astro';
 import WelcomeDrawer from './WelcomeDrawer.astro';
 import AudioPlayer from './AudioPlayer.astro';
 import TripPackModal from './TripPackModal.astro';
-import { buildCityFaqs, buildFaqJsonLd } from '../lib/faq';
 import { fitMetaDescription, fitTitle } from '../lib/format';
 import { slugify } from '../lib/staticData';
 import type { CitiesGeoJSON, CityData } from '../types/podatlas';
@@ -49,17 +48,23 @@ const jsonLd: Record<string, unknown>[] = isWelcome
         '@context': 'https://schema.org',
         '@type': 'WebSite',
         name: 'PodAtlas',
-        url: siteOrigin,
+        url: `${siteOrigin}/`,
         description,
+        publisher: {
+          '@id': `${siteOrigin}/#organization`,
+        },
       },
       {
         '@context': 'https://schema.org',
         '@type': 'WebApplication',
         name: 'PodAtlas',
-        url: siteOrigin,
+        url: `${siteOrigin}/`,
         applicationCategory: 'TravelApplication',
         operatingSystem: 'Web',
         description,
+        publisher: {
+          '@id': `${siteOrigin}/#organization`,
+        },
         offers: {
           '@type': 'Offer',
           price: '0',
@@ -155,7 +160,6 @@ const jsonLd: Record<string, unknown>[] = isWelcome
             },
           ]
         : []),
-      buildFaqJsonLd(buildCityFaqs(city)),
     ];
 ---
 

@@ -1,0 +1,341 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { COMPARISON_GUIDES, type ComparisonGuide } from '../../lib/comparisons';
+import { fitMetaDescription } from '../../lib/format';
+import {
+  loadAllCitiesSync,
+  loadAllShowsSync,
+  loadCategorySummarySync,
+} from '../../lib/staticData';
+
+export function getStaticPaths() {
+  return COMPARISON_GUIDES.map((guide) => ({
+    params: { slug: guide.slug },
+    props: { guide },
+  }));
+}
+
+interface Props {
+  guide: ComparisonGuide;
+}
+
+const { guide } = Astro.props;
+const siteOrigin = Astro.site?.toString().replace(/\/+$/, '') || 'https://podatlas.app';
+const canonicalPath = `/compare/${guide.slug}`;
+const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
+
+const allCities = loadAllCitiesSync();
+const allShows = loadAllShowsSync();
+const categorySummary = guide.category ? loadCategorySummarySync(guide.category) : null;
+
+const featuredCities = categorySummary
+  ? categorySummary.cities.slice(0, 6)
+  : allCities.slice(0, 6);
+const featuredShows = categorySummary
+  ? categorySummary.shows.slice(0, 6)
+  : allShows.slice(0, 6);
+const episodeCount = categorySummary
+  ? categorySummary.episodes.length
+  : allCities.reduce((sum, c) => sum + c.episodes.length, 0);
+const bookCount = categorySummary
+  ? categorySummary.books.length
+  : allCities.reduce((sum, c) => sum + c.books.length, 0);
+const cityCount = categorySummary ? categorySummary.cities.length : allCities.length;
+const showCount = categorySummary ? categorySummary.shows.length : allShows.length;
+
+const description = fitMetaDescription(guide.description, 155);
+const otherGuides = COMPARISON_GUIDES.filter((g) => g.slug !== guide.slug);
+
+const jsonLd: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'PodAtlas World Map', item: `${siteOrigin}/` },
+      { '@type': 'ListItem', position: 2, name: 'Compare', item: `${siteOrigin}/compare` },
+      { '@type': 'ListItem', position: 3, name: guide.shortLabel, item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: guide.headline,
+    numberOfItems: guide.matrix.length,
+    itemListElement: guide.matrix.map((row, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      item: {
+        '@type': 'SoftwareApplication',
+        name: row.tool,
+        applicationCategory: 'TravelApplication',
+        description: row.bestFor,
+      },
+    })),
+  },
+];
+
+const hubLinks = [
+  { href: '/history-podcasts', label: 'History', active: false },
+  { href: '/travel-podcasts', label: 'Travel', active: false },
+  { href: '/food-podcasts', label: 'Food', active: false },
+  { href: '/books', label: 'Top Books', active: false },
+  { href: '/road-trip-podcasts', label: 'Road Trips', active: false },
+  { href: '/gear', label: 'Gear', active: false },
+  { href: '/compare', label: 'Compare', active: true },
+];
+---
+
+<Layout title={guide.title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
+  <div class="min-h-dvh bg-[#faf9f6] text-stone-900">
+    <header class="sticky top-0 z-30 border-b border-stone-200/90 bg-white/95 backdrop-blur">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+        <a href="/" class="flex items-center gap-2 group shrink-0">
+          <div
+            class="w-8 h-8 rounded-xl bg-stone-900 text-[#faf9f6] flex items-center justify-center shadow-xs group-hover:bg-sky-700 transition"
+          >
+            <svg
+              class="w-4 h-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              ></path>
+            </svg>
+          </div>
+          <span class="font-serif font-semibold text-base text-stone-900 tracking-tight">
+            PodAtlas
+          </span>
+        </a>
+        <nav aria-label="PodAtlas hubs" class="flex items-center gap-1.5 overflow-x-auto text-xs">
+          {
+            hubLinks.map((link) => (
+              <a
+                href={link.href}
+                aria-current={link.active ? 'page' : undefined}
+                class:list={[
+                  'px-2.5 py-1.5 rounded-lg font-medium whitespace-nowrap transition',
+                  link.active
+                    ? 'bg-stone-900 text-white'
+                    : 'text-stone-600 hover:bg-stone-100 hover:text-stone-900',
+                ]}
+              >
+                {link.label}
+              </a>
+            ))
+          }
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-10">
+      <nav aria-label="Breadcrumb" class="text-xs text-stone-500 flex items-center gap-1.5">
+        <a href="/" class="hover:text-sky-700 transition">PodAtlas World Map</a>
+        <span aria-hidden="true">/</span>
+        <a href="/compare" class="hover:text-sky-700 transition">Compare</a>
+        <span aria-hidden="true">/</span>
+        <span class="text-stone-800 font-medium">{guide.shortLabel}</span>
+      </nav>
+
+      <section class="space-y-4">
+        <div class="text-xs font-semibold uppercase tracking-widest text-sky-700">
+          {guide.eyebrow}
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-900 tracking-tight leading-tight">
+          {guide.headline}
+        </h1>
+        <p class="text-base text-stone-600 max-w-3xl leading-relaxed">{guide.intro}</p>
+        <div class="flex flex-wrap items-center gap-2 pt-1 text-xs">
+          <span class="px-3 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 font-medium">
+            {episodeCount} indexed episodes
+          </span>
+          <span class="px-3 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 font-medium">
+            {showCount} shows
+          </span>
+          <span class="px-3 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 font-medium">
+            {cityCount} cities
+          </span>
+          <span class="px-3 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 font-medium">
+            {bookCount} verified books
+          </span>
+          <a
+            href={guide.hubHref}
+            class="px-3.5 py-1.5 rounded-full bg-stone-900 text-white hover:bg-sky-700 font-semibold transition"
+          >
+            Open {guide.hubLabel} →
+          </a>
+        </div>
+      </section>
+
+      <!-- Side-by-Side Comparison Matrix -->
+      <section class="space-y-3">
+        <h2 class="font-serif text-2xl font-semibold text-stone-900">
+          Side-by-Side Feature Comparison
+        </h2>
+        <div class="overflow-x-auto rounded-2xl border border-stone-200/90 bg-white">
+          <table class="w-full text-left text-sm border-collapse">
+            <thead>
+              <tr class="border-b border-stone-200 bg-stone-50/80 text-xs uppercase tracking-wider text-stone-500">
+                <th class="py-3.5 px-4 font-semibold">Tool</th>
+                <th class="py-3.5 px-4 font-semibold">Pricing</th>
+                <th class="py-3.5 px-4 font-semibold">Geographic Discovery</th>
+                <th class="py-3.5 px-4 font-semibold">Timestamped Places &amp; Books</th>
+                <th class="py-3.5 px-4 font-semibold">Exports</th>
+                <th class="py-3.5 px-4 font-semibold">Best For</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-stone-200/70">
+              {
+                guide.matrix.map((row) => (
+                  <tr class={row.isPodAtlas ? 'bg-sky-50/50' : ''}>
+                    <td class="py-3.5 px-4 font-semibold text-stone-900 whitespace-nowrap">
+                      {row.tool}
+                      {row.isPodAtlas && (
+                        <span class="ml-1.5 inline-block px-1.5 py-0.5 rounded text-[10px] font-semibold bg-sky-700 text-white">
+                          This site
+                        </span>
+                      )}
+                    </td>
+                    <td class="py-3.5 px-4 text-stone-700">{row.pricing}</td>
+                    <td class="py-3.5 px-4 text-stone-700">{row.mapDiscovery}</td>
+                    <td class="py-3.5 px-4 text-stone-700">{row.timestampedRefs}</td>
+                    <td class="py-3.5 px-4 text-stone-700">{row.exports}</td>
+                    <td class="py-3.5 px-4 text-stone-600">{row.bestFor}</td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Honest Alternative Breakdowns -->
+      <section class="space-y-4">
+        <h2 class="font-serif text-2xl font-semibold text-stone-900">
+          When to Choose PodAtlas vs. Each Alternative
+        </h2>
+        <div class="grid gap-4">
+          {
+            guide.alternatives.map((alt) => (
+              <article class="rounded-2xl bg-white border border-stone-200/90 p-5 space-y-3">
+                <div>
+                  <h3 class="font-serif text-lg font-semibold text-stone-900">
+                    PodAtlas vs. {alt.name}
+                  </h3>
+                  <p class="text-sm text-stone-600 mt-1">{alt.summary}</p>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-3 pt-1 text-sm">
+                  <div class="rounded-xl bg-stone-50 border border-stone-200/70 p-3.5">
+                    <div class="text-[11px] font-semibold uppercase tracking-wider text-stone-500">
+                      Where {alt.name} wins
+                    </div>
+                    <p class="text-stone-700 mt-1 leading-relaxed">{alt.whereItWins}</p>
+                  </div>
+                  <div class="rounded-xl bg-sky-50/60 border border-sky-200/70 p-3.5">
+                    <div class="text-[11px] font-semibold uppercase tracking-wider text-sky-800">
+                      Where PodAtlas wins
+                    </div>
+                    <p class="text-stone-800 mt-1 leading-relaxed">{alt.wherePodAtlasWins}</p>
+                  </div>
+                </div>
+              </article>
+            ))
+          }
+        </div>
+      </section>
+
+      <!-- Live PodAtlas Examples -->
+      <section class="rounded-2xl bg-white border border-stone-200/90 p-6 space-y-5">
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 class="font-serif text-2xl font-semibold text-stone-900">
+            Try Live Examples on PodAtlas
+          </h2>
+          <a href={guide.hubHref} class="text-xs font-semibold text-sky-700 hover:underline">
+            Explore all in {guide.hubLabel} →
+          </a>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div class="space-y-2">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-stone-500">
+              Mapped Cities
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              {
+                featuredCities.map((city) => (
+                  <a
+                    href={`/city/${encodeURIComponent(city.id)}`}
+                    class="px-3 py-1.5 rounded-full bg-stone-50 border border-stone-200 hover:border-sky-400 hover:text-sky-700 text-xs font-medium text-stone-800 transition"
+                  >
+                    {city.name}, {city.country}
+                  </a>
+                ))
+              }
+            </div>
+          </div>
+          <div class="space-y-2">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-stone-500">
+              Indexed Shows
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              {
+                featuredShows.map((show) => (
+                  <a
+                    href={`/show/${encodeURIComponent(show.slug)}`}
+                    class="px-3 py-1.5 rounded-full bg-stone-50 border border-stone-200 hover:border-sky-400 hover:text-sky-700 text-xs font-medium text-stone-800 transition"
+                  >
+                    {show.name}
+                  </a>
+                ))
+              }
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visible On-Page Q&A -->
+      <section class="space-y-4">
+        <h2 class="font-serif text-2xl font-semibold text-stone-900">
+          Common Questions
+        </h2>
+        <dl class="space-y-3">
+          {
+            guide.faqs.map((faq) => (
+              <div class="rounded-2xl bg-white border border-stone-200/90 px-5 py-4">
+                <dt class="text-sm font-semibold text-stone-900">{faq.question}</dt>
+                <dd class="text-sm text-stone-600 mt-1.5 leading-relaxed">{faq.answer}</dd>
+              </div>
+            ))
+          }
+        </dl>
+      </section>
+
+      <!-- Other Comparisons -->
+      <section class="pt-4 border-t border-stone-200/80 space-y-3">
+        <h2 class="text-xs font-semibold uppercase tracking-wider text-stone-500">
+          More Podcast App Comparisons
+        </h2>
+        <div class="grid sm:grid-cols-3 gap-3">
+          {
+            otherGuides.map((other) => (
+              <a
+                href={`/compare/${other.slug}`}
+                class="rounded-xl bg-white border border-stone-200/90 p-4 hover:border-sky-400 transition"
+              >
+                <div class="text-xs font-semibold text-sky-700">{other.shortLabel}</div>
+                <div class="text-sm font-semibold text-stone-900 mt-1 leading-snug">
+                  {other.headline}
+                </div>
+              </a>
+            ))
+          }
+        </div>
+      </section>
+    </main>
+  </div>
+</Layout>

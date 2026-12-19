@@ -1,0 +1,214 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { COMPARISON_GUIDES } from '../../lib/comparisons';
+import { fitMetaDescription } from '../../lib/format';
+import {
+  loadAllCitiesSync,
+  loadAllCountriesSync,
+  loadAllShowsSync,
+} from '../../lib/staticData';
+
+const cities = loadAllCitiesSync();
+const countries = loadAllCountriesSync();
+const shows = loadAllShowsSync();
+const totalEpisodes = cities.reduce((sum, c) => sum + c.episodes.length, 0);
+const totalBooks = cities.reduce((sum, c) => sum + c.books.length, 0);
+const totalPlaces = cities.reduce((sum, c) => sum + c.placesAndGear.length, 0);
+
+const siteOrigin = Astro.site?.toString().replace(/\/+$/, '') || 'https://podatlas.app';
+const canonicalPath = '/compare';
+const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
+
+const title = 'PodAtlas vs. Podcast Apps & Audio Guides | PodAtlas';
+const description = fitMetaDescription(
+  `Compare PodAtlas (${cities.length} cities, ${shows.length} shows, ${totalEpisodes} episodes) against Apple Podcasts, Spotify, VoiceMap, Listen Notes, and Eater maps.`,
+  155
+);
+
+const jsonLd: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'PodAtlas World Map', item: `${siteOrigin}/` },
+      { '@type': 'ListItem', position: 2, name: 'Compare', item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'PodAtlas Podcast App & Audio Guide Comparisons',
+    numberOfItems: COMPARISON_GUIDES.length,
+    itemListElement: COMPARISON_GUIDES.map((guide, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      item: {
+        '@type': 'WebPage',
+        name: guide.headline,
+        description: guide.description,
+        url: new URL(`/compare/${guide.slug}`, `${siteOrigin}/`).toString(),
+      },
+    })),
+  },
+];
+
+const hubLinks = [
+  { href: '/history-podcasts', label: 'History', active: false },
+  { href: '/travel-podcasts', label: 'Travel', active: false },
+  { href: '/food-podcasts', label: 'Food', active: false },
+  { href: '/books', label: 'Top Books', active: false },
+  { href: '/road-trip-podcasts', label: 'Road Trips', active: false },
+  { href: '/gear', label: 'Gear', active: false },
+  { href: '/compare', label: 'Compare', active: true },
+];
+---
+
+<Layout title={title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd}>
+  <div class="min-h-dvh bg-[#faf9f6] text-stone-900">
+    <header class="sticky top-0 z-30 border-b border-stone-200/90 bg-white/95 backdrop-blur">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+        <a href="/" class="flex items-center gap-2 group shrink-0">
+          <div
+            class="w-8 h-8 rounded-xl bg-stone-900 text-[#faf9f6] flex items-center justify-center shadow-xs group-hover:bg-sky-700 transition"
+          >
+            <svg
+              class="w-4 h-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20"></path>
+              <path
+                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              ></path>
+            </svg>
+          </div>
+          <span class="font-serif font-semibold text-base text-stone-900 tracking-tight">
+            PodAtlas
+          </span>
+        </a>
+        <nav aria-label="PodAtlas hubs" class="flex items-center gap-1.5 overflow-x-auto text-xs">
+          {
+            hubLinks.map((link) => (
+              <a
+                href={link.href}
+                aria-current={link.active ? 'page' : undefined}
+                class:list={[
+                  'px-2.5 py-1.5 rounded-lg font-medium whitespace-nowrap transition',
+                  link.active
+                    ? 'bg-stone-900 text-white'
+                    : 'text-stone-600 hover:bg-stone-100 hover:text-stone-900',
+                ]}
+              >
+                {link.label}
+              </a>
+            ))
+          }
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-10">
+      <nav aria-label="Breadcrumb" class="text-xs text-stone-500 flex items-center gap-1.5">
+        <a href="/" class="hover:text-sky-700 transition">PodAtlas World Map</a>
+        <span aria-hidden="true">/</span>
+        <span class="text-stone-800 font-medium">Compare</span>
+      </nav>
+
+      <section class="space-y-4">
+        <div class="text-xs font-semibold uppercase tracking-widest text-sky-700">
+          Podcast App &amp; Audio Guide Comparisons
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-900 tracking-tight leading-tight">
+          How PodAtlas Compares to Podcast Apps &amp; Travel Audio Guides
+        </h1>
+        <p class="text-base text-stone-600 max-w-3xl leading-relaxed">
+          PodAtlas is a free, map-first podcast index covering <strong>{cities.length} cities</strong> across{' '}
+          <strong>{countries.length} countries</strong>, <strong>{shows.length} independent shows</strong>,{' '}
+          <strong>{totalEpisodes} episodes</strong>, <strong>{totalBooks} verified books</strong>, and{' '}
+          <strong>{totalPlaces} landmarks, restaurants, and gear picks</strong>. Explore our side-by-side
+          guides below to see where PodAtlas fits alongside your mobile podcast player or walking-tour app.
+        </p>
+      </section>
+
+      <section class="grid sm:grid-cols-2 gap-4">
+        {
+          COMPARISON_GUIDES.map((guide) => (
+            <a
+              href={`/compare/${guide.slug}`}
+              class="group rounded-2xl bg-white border border-stone-200/90 p-6 hover:border-sky-400 hover:shadow-sm transition flex flex-col justify-between gap-4"
+            >
+              <div class="space-y-2">
+                <div class="text-[11px] font-semibold uppercase tracking-wider text-sky-700">
+                  {guide.eyebrow}
+                </div>
+                <h2 class="font-serif text-xl font-semibold text-stone-900 group-hover:text-sky-800 transition">
+                  {guide.headline}
+                </h2>
+                <p class="text-sm text-stone-600 leading-relaxed">{guide.description}</p>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-stone-100 text-xs font-semibold text-stone-700 group-hover:text-sky-700">
+                <span>Read comparison ({guide.matrix.length} tools)</span>
+                <span aria-hidden="true">→</span>
+              </div>
+            </a>
+          ))
+        }
+      </section>
+
+      <section class="rounded-2xl bg-white border border-stone-200/90 p-6 space-y-4">
+        <h2 class="font-serif text-2xl font-semibold text-stone-900">
+          Why Listeners Pair PodAtlas With Their Podcast App
+        </h2>
+        <div class="grid sm:grid-cols-3 gap-4 text-sm">
+          <div class="space-y-1">
+            <h3 class="font-semibold text-stone-900">Geography first, not show charts</h3>
+            <p class="text-stone-600 leading-relaxed">
+              Spin the 3D globe or pick a country to see episodes from multiple independent shows covering the same city.
+            </p>
+          </div>
+          <div class="space-y-1">
+            <h3 class="font-semibold text-stone-900">Timestamped books &amp; spots</h3>
+            <p class="text-stone-600 leading-relaxed">
+              Every mentioned book, restaurant, and landmark is linked to the exact second it appears on air.
+            </p>
+          </div>
+          <div class="space-y-1">
+            <h3 class="font-semibold text-stone-900">Open RSS &amp; KML exports</h3>
+            <p class="text-stone-600 leading-relaxed">
+              No lock-in: subscribe to any city RSS feed in Apple Podcasts or Overcast, and import KML pins into Google My Maps.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="space-y-4">
+        <h2 class="font-serif text-2xl font-semibold text-stone-900">
+          Common Questions About PodAtlas vs. Alternatives
+        </h2>
+        <dl class="space-y-3">
+          <div class="rounded-2xl bg-white border border-stone-200/90 px-5 py-4">
+            <dt class="text-sm font-semibold text-stone-900">
+              Is PodAtlas free to use without creating an account?
+            </dt>
+            <dd class="text-sm text-stone-600 mt-1.5 leading-relaxed">
+              Yes. Every interactive 3D Story Map, city guide, book leaderboard, RSS playlist feed, and Google My Maps KML export on PodAtlas is free with no login wall.
+            </dd>
+          </div>
+          <div class="rounded-2xl bg-white border border-stone-200/90 px-5 py-4">
+            <dt class="text-sm font-semibold text-stone-900">
+              Should I switch away from Apple Podcasts, Spotify, or Overcast?
+            </dt>
+            <dd class="text-sm text-stone-600 mt-1.5 leading-relaxed">
+              No. PodAtlas is built as a geographic discovery and reference companion. Use PodAtlas to find destination episodes, inspect mentioned books and landmarks, and export a city RSS feed directly into your preferred podcast player.
+            </dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+  </div>
+</Layout>

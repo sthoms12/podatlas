@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import { buildAmazonUrl } from '../config/monetization';
 import { fitMetaDescription, formatTime } from '../lib/format';
-import { buildFaqJsonLd, buildGearFaqs } from '../lib/faq';
+import { buildGearFaqs } from '../lib/faq';
 import { loadAllGearSync } from '../lib/staticData';
 
 const gearItems = loadAllGearSync();
@@ -45,7 +45,6 @@ const jsonLd: Record<string, unknown>[] = [
       },
     })),
   },
-  buildFaqJsonLd(faqs),
 ];
 ---
 
@@ -194,26 +193,18 @@ const jsonLd: Record<string, unknown>[] = [
 
       <section class="space-y-4">
         <h2 class="font-serif text-2xl font-semibold text-stone-900">
-          Frequently Asked Questions About Podcast Travel Gear
+          Common Questions About Podcast Travel Gear
         </h2>
-        <div class="space-y-2.5">
+        <dl class="space-y-3">
           {
             faqs.map((faq) => (
-              <details class="group rounded-2xl bg-white border border-stone-200/90 px-5 py-4">
-                <summary class="flex items-center justify-between gap-3 text-sm font-semibold text-stone-900 cursor-pointer list-none">
-                  <span>{faq.question}</span>
-                  <span
-                    class="text-stone-500 group-open:rotate-180 transition-transform shrink-0"
-                    aria-hidden="true"
-                  >
-                    ▾
-                  </span>
-                </summary>
-                <p class="text-sm text-stone-600 mt-2.5 leading-relaxed">{faq.answer}</p>
-              </details>
+              <div class="rounded-2xl bg-white border border-stone-200/90 px-5 py-4">
+                <dt class="text-sm font-semibold text-stone-900">{faq.question}</dt>
+                <dd class="text-sm text-stone-600 mt-1.5 leading-relaxed">{faq.answer}</dd>
+              </div>
             ))
           }
-        </div>
+        </dl>
       </section>
     </main>
   </div>

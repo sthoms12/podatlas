@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { COMPARISON_SLUGS } from '../lib/comparisons';
 import {
   loadAllCitiesSync,
   loadAllCountriesSync,
@@ -48,6 +49,12 @@ export const GET: APIRoute = ({ site }) => {
     { loc: `${baseUrl}/books`, lastmod: siteLastmod, priority: '0.9' },
     { loc: `${baseUrl}/road-trip-podcasts`, lastmod: siteLastmod, priority: '0.9' },
     { loc: `${baseUrl}/gear`, lastmod: siteLastmod, priority: '0.8' },
+    { loc: `${baseUrl}/compare`, lastmod: siteLastmod, priority: '0.8' },
+    ...COMPARISON_SLUGS.map((slug) => ({
+      loc: `${baseUrl}/compare/${slug}`,
+      lastmod: siteLastmod,
+      priority: '0.8',
+    })),
     { loc: `${baseUrl}/changelog`, lastmod: changelogDate, priority: '0.6' },
     ...countries.map((c) => ({
       loc: `${baseUrl}/country/${encodeURIComponent(c.slug)}`,

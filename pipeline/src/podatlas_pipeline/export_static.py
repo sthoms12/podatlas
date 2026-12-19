@@ -471,6 +471,11 @@ def build_sitemap_xml(cities: list[CityData], base_url: str) -> str:
         f"  <url><loc>{escape(clean_base)}/books</loc><lastmod>{site_lastmod}</lastmod><priority>0.9</priority></url>",
         f"  <url><loc>{escape(clean_base)}/road-trip-podcasts</loc><lastmod>{site_lastmod}</lastmod><priority>0.9</priority></url>",
         f"  <url><loc>{escape(clean_base)}/gear</loc><lastmod>{site_lastmod}</lastmod><priority>0.8</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/compare</loc><lastmod>{site_lastmod}</lastmod><priority>0.8</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/compare/city-podcast-apps</loc><lastmod>{site_lastmod}</lastmod><priority>0.8</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/compare/travel-podcast-apps</loc><lastmod>{site_lastmod}</lastmod><priority>0.8</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/compare/history-podcast-apps</loc><lastmod>{site_lastmod}</lastmod><priority>0.8</priority></url>",
+        f"  <url><loc>{escape(clean_base)}/compare/food-podcast-apps</loc><lastmod>{site_lastmod}</lastmod><priority>0.8</priority></url>",
         f"  <url><loc>{escape(clean_base)}/changelog</loc><lastmod>{site_lastmod}</lastmod><priority>0.6</priority></url>",
     ]
 

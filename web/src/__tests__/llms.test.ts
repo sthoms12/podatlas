@@ -46,6 +46,11 @@ describe('GET /llms.txt', () => {
     expect(body).toContain('https://podatlas.app/gear');
     expect(body).toContain('https://podatlas.app/books');
     expect(body).toContain('https://podatlas.app/road-trip-podcasts');
+    expect(body).toContain('https://podatlas.app/compare');
+    expect(body).toContain('https://podatlas.app/compare/city-podcast-apps');
+    expect(body).toContain('https://podatlas.app/compare/travel-podcast-apps');
+    expect(body).toContain('https://podatlas.app/compare/history-podcast-apps');
+    expect(body).toContain('https://podatlas.app/compare/food-podcast-apps');
     expect(body).toContain('https://podatlas.app/changelog');
     expect(body).toContain('https://podatlas.app/sitemap.xml');
 

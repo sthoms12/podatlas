@@ -1,6 +1,7 @@
 ---
 import { ClientRouter } from 'astro:transitions';
 import '../index.css';
+import { buildOrganizationJsonLd } from '../lib/schema';
 
 interface Props {
   title: string;
@@ -24,7 +25,10 @@ const resolvedPath =
 const canonicalUrl = new URL(resolvedPath, `${siteOrigin}/`).toString();
 const fullRssUrl = rssUrl ? new URL(rssUrl, `${siteOrigin}/`).toString() : null;
 const ogImageUrl = `${siteOrigin}/og-image.jpg`;
-const jsonLdEntries = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+const pageJsonLdEntries = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+const jsonLdEntries = noindex
+  ? pageJsonLdEntries
+  : [buildOrganizationJsonLd(siteOrigin), ...pageJsonLdEntries];
 ---
 
 <!doctype html>

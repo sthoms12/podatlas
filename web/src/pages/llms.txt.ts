@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { COMPARISON_GUIDES } from '../lib/comparisons';
 import {
   loadAllCitiesSync,
   loadAllCountriesSync,
@@ -34,6 +35,10 @@ export const GET: APIRoute = ({ site }) => {
     `- [Best Travel Gear on Podcasts](${baseUrl}/gear): Field-tested travel gear recommended on air by podcast hosts with episode timestamps.`,
     `- [Best Travel & History Books on Podcasts](${baseUrl}/books): Global leaderboard of books recommended across indexed podcasts, ranked by cross-show consensus.`,
     `- [Road Trip & Flight Podcast Queue Builder](${baseUrl}/road-trip-podcasts): Build a custom 1, 2, 4, or 8-hour driving or flight podcast playlist with downloadable RSS feeds.`,
+    `- [PodAtlas vs. Podcast Apps & Audio Guides](${baseUrl}/compare): Side-by-side comparisons of PodAtlas against Apple Podcasts, Spotify, VoiceMap, Listen Notes, History Hit, and Eater maps.`,
+    ...COMPARISON_GUIDES.map(
+      (guide) => `- [${guide.headline}](${baseUrl}/compare/${guide.slug}): ${guide.description}`
+    ),
     `- [Changelog](${baseUrl}/changelog): Recent cities, shows, episodes, books, and product updates added to PodAtlas.`,
     `- [XML Sitemap](${baseUrl}/sitemap.xml): Complete list of all indexed country, city, and podcast show pages.`,
     `- [Cities GeoJSON](${baseUrl}/cities.geojson): Geographic coordinates and summary counts for all indexed cities.`,
