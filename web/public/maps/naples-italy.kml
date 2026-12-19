@@ -4,10 +4,24 @@
     <name>PodAtlas Pins — Naples, Italy</name>
     <description>Vibrant southern metropolis of millennia-old ruins, art-filled metro stations, and world-class street food</description>
     <Placemark>
+      <name>Castel dell'Ovo</name>
+      <description>[Landmark] Recommended by 2 shows. Historic seaside castle in downtown Naples tied to the legend of the siren Parthenope. (Truly Expat Travel @ 25:23)</description>
+      <Point>
+        <coordinates>14.24803,40.82774,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Calata San Francesco</name>
       <description>[Landmark] Scenic historic stairway winding from Vomero down to the seaside in Chiaia with dramatic Mediterranean views. (Untold Italy @ 40:34)</description>
       <Point>
         <coordinates>14.22444,40.84111,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Campi Flegrei</name>
+      <description>[Landmark] Volcanic region just outside Naples steeped in Greek and Roman mythology, also a top day-trip recommendation. (Truly Expat Travel @ 09:20)</description>
+      <Point>
+        <coordinates>14.14023,40.82746,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -25,6 +39,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Castello Aragonese (Castello di Baia)</name>
+      <description>[Landmark] A 500-year-old castle sitting atop Julius Caesar's villa that displays statuary recovered from the sunken city. (Truly Expat Travel @ 20:39)</description>
+      <Point>
+        <coordinates>14.08032,40.8111,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Certosa di San Martino</name>
       <description>[Landmark] Historic hilltop convent in Vomero housing notable art and a museum. (Untold Italy @ 38:17)</description>
       <Point>
@@ -39,10 +60,31 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Ischia</name>
+      <description>[Landmark] A calmer, less crowded island alternative to Capri in high season, famous for its thermal baths and saunas. (Truly Expat Travel @ 26:55)</description>
+      <Point>
+        <coordinates>13.94712,40.73421,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Jago Museum</name>
       <description>[Landmark] Contemporary marble sculpture museum by artist Jago housed inside a restored deconsecrated church in Rione Sanità. (Untold Italy @ 26:44)</description>
       <Point>
         <coordinates>14.25604,40.85641,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mozzarella di Bufala</name>
+      <description>[Food] Local buffalo mozzarella that doesn't travel well and tastes completely different when eaten fresh in the Naples area. (Truly Expat Travel @ 23:07)</description>
+      <Point>
+        <coordinates>14.37301,40.86416,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Museo Archeologico Nazionale di Napoli</name>
+      <description>[Landmark] Essential museum housing artifacts from Pompeii, Herculaneum, and ancient Naples. (Truly Expat Travel @ 26:23)</description>
+      <Point>
+        <coordinates>14.25115,40.85361,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -57,6 +99,13 @@
       <description>[Landmark] [UNESCO World Heritage] Famed ancient Roman ruins near Naples, frequently visited as an excursion. (Untold Italy @ 56:40)</description>
       <Point>
         <coordinates>14.48611,40.75111,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Procida</name>
+      <description>[Landmark] A smaller island day trip via ferry known for colorful fishermen's houses and the ancient Mycenaean hub of Vivara. (Truly Expat Travel @ 27:06)</description>
+      <Point>
+        <coordinates>14.02391,40.765,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -81,17 +130,17 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Castel dell'Ovo</name>
-      <description>[Landmark] Iconic seaside castle along the waterfront walk. (Untold Italy @ 42:54)</description>
-      <Point>
-        <coordinates>14.24803,40.82774,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Herculaneum</name>
       <description>[Landmark] [UNESCO World Heritage] Well-preserved ancient Roman archaeological site near Naples. (Untold Italy @ 56:56)</description>
       <Point>
         <coordinates>14.34698,40.80604,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lago d'Averno</name>
+      <description>[Landmark] A volcanic crater lake once considered an entryway to Hades and linked to ancient naval channels. (Truly Expat Travel @ 11:00)</description>
+      <Point>
+        <coordinates>14.07644,40.83884,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

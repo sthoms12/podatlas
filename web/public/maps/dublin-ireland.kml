@@ -25,6 +25,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Drumanagh Promontory Fort</name>
+      <description>[Landmark] Scenic coastal headland between Loughshinny and Rush featuring Iron Age earthworks, a deep ditch, and an early 19th-century Martello tower, popular for walks and sea air. (Amplify Archaeology Podcast @ 04:26)</description>
+      <Point>
+        <coordinates>-6.07867,53.5407,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Glasnevin Cemetery</name>
       <description>[Landmark] Ireland's unofficial national cemetery, featuring Victorian watchtowers, Daniel O'Connell's round tower, and graves of James Clarence Mangan, Rosa Mulholland, and Roger Casement. (Three Castles Burning @ 01:00)</description>
       <Point>
@@ -148,6 +155,13 @@
       <description>[Food] Pub on Thomas Street named in commemoration of Dean Jonathan Swift. (Three Castles Burning @ 23:24)</description>
       <Point>
         <coordinates>-6.28108,53.3433,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Swords Castle</name>
+      <description>[Landmark] Historic site in North County Dublin where archaeologist Christine Baker led community archaeology excavations. (Amplify Archaeology Podcast @ 10:55)</description>
+      <Point>
+        <coordinates>-6.22001,53.45987,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

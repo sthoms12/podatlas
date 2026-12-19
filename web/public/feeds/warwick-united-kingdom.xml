@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Warwick, United Kingdom Podcast Playlist</title>
+    <link>https://podatlas.app/city/warwick-united-kingdom</link>
+    <atom:link href="https://podatlas.app/feeds/warwick-united-kingdom.xml" rel="self" type="application/rss+xml" />
+    <description>Historic county town of medieval castles and Tudor tombs</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic county town of medieval castles and Tudor tombs</itunes:summary>
+    <item>
+      <title>The Tudor History &amp; Travel Show — Guardians of History: Secrets of the Beauchamp Chapel (Full Episode)</title>
+      <guid isPermaLink="false">podatlas:warwick-united-kingdom:the-tu-5197723271</guid>
+      <link>https://podatlas.app/city/warwick-united-kingdom</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Tudor History &amp; Travel Show: Listeners explore the Beauchamp Chapel inside St. Mary's Church in Warwick with church historian Tim Clark, uncovering its exquisite 15th-century stained glass and architectural storytelling. The episode traces the intertwined histories of the Beauchamp and Dudley families through the magnificent tombs of Richard Beauchamp, Ambrose Dudley, Robert Dudley, and his young son.
+
+Mentioned:
+• [02:27] Beauchamp Chapel (place)
+• [02:27] Collegiate Church of St. Mary, Warwick (place)
+• [11:04] Warwick Castle (place)
+• [11:29] Lord Leycester Hospital (place)
+• [07:35] Henry VII Chapel, Westminster Abbey (place)
+• [123:18] Charlecote Park (place)
+• [123:18] Baddesley Clinton (place)
+• [15:24] Elmley Castle (place)
+• [16:13] Blacklow Hill (place)
+• [97:24] St Martin's Church, Stamford (place)</description>
+      <itunes:author>The Tudor History &amp; Travel Show</itunes:author>
+      <itunes:duration>7680</itunes:duration>
+      <itunes:summary>Listeners explore the Beauchamp Chapel inside St. Mary's Church in Warwick with church historian Tim Clark, uncovering its exquisite 15th-century stained glass and architectural storytelling. The episode traces the intertwined histories of the Beauchamp and Dudley families through the magnificent tombs of Richard Beauchamp, Ambrose Dudley, Robert Dudley, and his young son.</itunes:summary>
+      <enclosure url="https://episodes.castos.com/644b7bd726c9a3-77746600/2714945/c1e-xj0xmhkpv37cr8nm5-0vvow5nqavvx-5wpysq.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

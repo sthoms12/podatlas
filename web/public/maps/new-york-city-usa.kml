@@ -4,10 +4,24 @@
     <name>PodAtlas Pins — New York City, USA</name>
     <description>Historic hub of door-to-door seltzer delivery and classic soda fountain egg creams</description>
     <Placemark>
+      <name>Harlem</name>
+      <description>[Landmark] Recommended by 2 shows. Neighborhood built in part by early 20th-century Caribbean immigrants who helped ignite the Harlem Renaissance and New Negro movement. (Strictly Facts: A Guide to Caribbean History and Culture @ 23:26)</description>
+      <Point>
+        <coordinates>-73.94547,40.80786,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Broadway</name>
       <description>[Landmark] Recommended by 2 shows. Mid-19th-century hub for grand department stores, hotels, retail, and entertainment in SoHo. (The Bowery Boys @ 23:36)</description>
       <Point>
         <coordinates>-73.94274,40.83682,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Flatbush</name>
+      <description>[Landmark] Recommended by 2 shows. Established Brooklyn Caribbean neighborhood where locals and visitors can easily find authentic Caribbean foods like doubles and tea. (Strictly Facts: A Guide to Caribbean History and Culture @ 20:02)</description>
+      <Point>
+        <coordinates>-73.95903,40.65205,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -43,6 +57,13 @@
       <description>[Landmark] Brooklyn neighborhood highlighted alongside Cobble Hill and Carroll Gardens for its 19th-century rowhouses and 1960s rebranding. (The Bowery Boys @ 00:00)</description>
       <Point>
         <coordinates>-73.98417,40.68563,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Brooklyn</name>
+      <description>[Landmark] Borough where diverse Black diasporic communities converged and where New York's Caribbean community eventually centered. (Strictly Facts: A Guide to Caribbean History and Culture @ 05:01)</description>
+      <Point>
+        <coordinates>-73.94972,40.6526,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -120,6 +141,13 @@
       <description>[Food] One of the most talked-about restaurants in New York, co-founded by Chase Sinzer and chef Joshua Pinsky. (This Is TASTE @ 00:00)</description>
       <Point>
         <coordinates>-73.98971,40.73082,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Schomburg Center for Research in Black Culture</name>
+      <description>[Landmark] Essential Harlem archive and research center holding historic Caribbean mutual aid society records. (Strictly Facts: A Guide to Caribbean History and Culture @ 05:44)</description>
+      <Point>
+        <coordinates>-73.94099,40.81465,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -298,13 +326,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Flatbush</name>
-      <description>[Landmark] Brooklyn neighborhood featured in an 1896 newspaper ghost story involving a disturbing cellar artifact. (The Bowery Boys @ 37:54)</description>
-      <Point>
-        <coordinates>-73.95903,40.65205,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Flushing Meeting House</name>
       <description>[Landmark] Historic site in an old Dutch village tied to a sighting of three dancing ghosts. (The Bowery Boys @ 42:31)</description>
       <Point>
@@ -323,13 +344,6 @@
       <description>[Landmark] New York City neighborhood where Mamie Fish was raised in the 1850s. (The Bowery Boys @ 10:37)</description>
       <Point>
         <coordinates>-73.98592,40.73795,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Harlem</name>
-      <description>[Landmark] Manhattan neighborhood home to Harry Houdini's former brownstone. (The Bowery Boys @ 61:37)</description>
-      <Point>
-        <coordinates>-73.94547,40.80786,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

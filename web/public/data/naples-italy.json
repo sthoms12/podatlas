@@ -159,10 +159,148 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "truly--939e4a39e7",
+      "show": "Truly Expat Travel",
+      "title": "Is Naples Safe? Sunken Roman City, Best Food & Day Trips in Naples, Italy",
+      "category": "Travel",
+      "audioUrl": "https://www.buzzsprout.com/2469401/episodes/20095535-is-naples-safe-sunken-roman-city-best-food-day-trips-in-naples-italy.mp3",
+      "durationSec": 2512,
+      "publishedAt": "2026-11-10",
+      "summary": "Tour operator and historian Joseph explains why Naples' reputation for danger is overstated, sharing how travelers can explore its multi-layered underground ruins and the sunken Roman harbor of Portus Julius. He also highlights must-try Neapolitan foods, local Vesuvian wines, and quieter island day trips like Ischia and Procida.",
+      "mentions": [
+        {
+          "sec": 2290,
+          "type": "book",
+          "label": "Herculaneum; Italy's buried treasure"
+        },
+        {
+          "sec": 497,
+          "type": "place",
+          "label": "Neapolitan Pizza"
+        },
+        {
+          "sec": 560,
+          "type": "place",
+          "label": "Campi Flegrei"
+        },
+        {
+          "sec": 592,
+          "type": "place",
+          "label": "Cumae (Temple of Apollo)"
+        },
+        {
+          "sec": 660,
+          "type": "place",
+          "label": "Lago d'Averno"
+        },
+        {
+          "sec": 1129,
+          "type": "place",
+          "label": "Portus Julius (Sunken Roman City)"
+        },
+        {
+          "sec": 1239,
+          "type": "place",
+          "label": "Castello Aragonese (Castello di Baia)"
+        },
+        {
+          "sec": 1387,
+          "type": "place",
+          "label": "Mozzarella di Bufala"
+        },
+        {
+          "sec": 1427,
+          "type": "place",
+          "label": "San Marzano Tomatoes"
+        },
+        {
+          "sec": 1438,
+          "type": "place",
+          "label": "Lacrima Christi Wine"
+        },
+        {
+          "sec": 1458,
+          "type": "place",
+          "label": "Falanghina Wine"
+        },
+        {
+          "sec": 1523,
+          "type": "place",
+          "label": "Castel dell'Ovo"
+        },
+        {
+          "sec": 1541,
+          "type": "place",
+          "label": "Galleria Umberto & Piazza del Plebiscito"
+        },
+        {
+          "sec": 1558,
+          "type": "place",
+          "label": "Naples Underground"
+        },
+        {
+          "sec": 1583,
+          "type": "place",
+          "label": "Museo Archeologico Nazionale di Napoli"
+        },
+        {
+          "sec": 1615,
+          "type": "place",
+          "label": "Ischia"
+        },
+        {
+          "sec": 1626,
+          "type": "place",
+          "label": "Procida"
+        }
+      ],
+      "source": "podcast"
     }
   ],
-  "books": [],
+  "books": [
+    {
+      "title": "Herculaneum; Italy's buried treasure",
+      "author": "Joseph Jay Deiss",
+      "isbn": null,
+      "openLibraryKey": "/works/OL3517980W",
+      "episodeId": "truly--939e4a39e7",
+      "show": "Truly Expat Travel",
+      "timestampSec": 2290,
+      "quote": "Guest offers a free bonus chapter about Narni and its underground town.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    }
+  ],
   "placesAndGear": [
+    {
+      "name": "Castel dell'Ovo",
+      "type": "Landmark",
+      "note": "Historic seaside castle in downtown Naples tied to the legend of the siren Parthenope.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1523,
+      "show": "Truly Expat Travel",
+      "lat": 40.82774,
+      "lon": 14.24803,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "Untold Italy",
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
     {
       "name": "Baia (Submerged Archaeological Park)",
       "type": "Landmark",
@@ -204,6 +342,26 @@
       "source": "podcast"
     },
     {
+      "name": "Campi Flegrei",
+      "type": "Landmark",
+      "note": "Volcanic region just outside Naples steeped in Greek and Roman mythology, also a top day-trip recommendation.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 560,
+      "show": "Truly Expat Travel",
+      "lat": 40.82746,
+      "lon": 14.14023,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Castel Nuovo",
       "type": "Landmark",
       "note": "Medieval castle built in 1279 featuring a grand throne room (Hall of the Barons) tied to King Ferrante's ruthless history and underground archaeological ruins.",
@@ -237,6 +395,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Castello Aragonese (Castello di Baia)",
+      "type": "Landmark",
+      "note": "A 500-year-old castle sitting atop Julius Caesar's villa that displays statuary recovered from the sunken city.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1239,
+      "show": "Truly Expat Travel",
+      "lat": 40.8111,
+      "lon": 14.08032,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -304,6 +482,66 @@
       "source": "podcast"
     },
     {
+      "name": "Cumae (Temple of Apollo)",
+      "type": "Landmark",
+      "note": "The oldest Greek colony in the West, home to the Temple of Apollo and the oldest Roman amphitheater nearby.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 592,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Falanghina Wine",
+      "type": "Food",
+      "note": "A local white wine from outside Naples related to the ancient Falernian wine drunk by Julius Caesar.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1458,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Galleria Umberto & Piazza del Plebiscito",
+      "type": "Landmark",
+      "note": "Grand downtown landmarks showcasing Naples' Bourbon-era architecture.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1541,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Hypogeum Cristallini",
       "type": "Landmark",
       "note": "2,300-year-old ancient Greek underground burial tombs in Rione Sanità featuring preserved frescoes and painted stone beds, opened to the public in 2022.",
@@ -344,6 +582,26 @@
       "source": "podcast"
     },
     {
+      "name": "Ischia",
+      "type": "Landmark",
+      "note": "A calmer, less crowded island alternative to Capri in high season, famous for its thermal baths and saunas.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1615,
+      "show": "Truly Expat Travel",
+      "lat": 40.73421,
+      "lon": 13.94712,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Jago Museum",
       "type": "Landmark",
       "note": "Contemporary marble sculpture museum by artist Jago housed inside a restored deconsecrated church in Rione Sanità.",
@@ -357,6 +615,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lacrima Christi Wine",
+      "type": "Food",
+      "note": "A bold red wine cultivated on the slopes of Vesuvius, recommended paired with pasta ragu.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1438,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -384,6 +662,26 @@
       "source": "podcast"
     },
     {
+      "name": "Mozzarella di Bufala",
+      "type": "Food",
+      "note": "Local buffalo mozzarella that doesn't travel well and tastes completely different when eaten fresh in the Naples area.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1387,
+      "show": "Truly Expat Travel",
+      "lat": 40.86416,
+      "lon": 14.37301,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Municipio Metro Station",
       "type": "Landmark",
       "note": "Metro station built around the foundations of Castel Nuovo and the ruins of a 3rd-century BC harbor discovered during excavation.",
@@ -404,6 +702,46 @@
       "source": "podcast"
     },
     {
+      "name": "Museo Archeologico Nazionale di Napoli",
+      "type": "Landmark",
+      "note": "Essential museum housing artifacts from Pompeii, Herculaneum, and ancient Naples.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1583,
+      "show": "Truly Expat Travel",
+      "lat": 40.85361,
+      "lon": 14.25115,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Naples Underground",
+      "type": "Landmark",
+      "note": "One of Europe's largest underground complexes featuring Paleo-Christian, Roman, and Greek Agora levels beneath modern streets.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1558,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "National Archaeological Museum of Naples (MANN)",
       "type": "Landmark",
       "note": "World-class museum housing the artifacts excavated from Pompeii.",
@@ -417,6 +755,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Neapolitan Pizza",
+      "type": "Food",
+      "note": "Modern pizza was invented in Naples; Joseph insists eating it locally is an unmatched experience.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 497,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -464,6 +822,46 @@
       "source": "podcast"
     },
     {
+      "name": "Portus Julius (Sunken Roman City)",
+      "type": "Landmark",
+      "note": "Submerged ancient Roman military harbor and villas in the Bay of Naples that visitors can snorkel or dive over.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1129,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Procida",
+      "type": "Landmark",
+      "note": "A smaller island day trip via ferry known for colorful fishermen's houses and the ancient Mycenaean hub of Vivara.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1626,
+      "show": "Truly Expat Travel",
+      "lat": 40.765,
+      "lon": 14.02391,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Rione Sanità",
       "type": "Landmark",
       "note": "Revitalized historic neighborhood whose catacombs and cultural sites are run by the local youth cooperative La Paranza.",
@@ -477,6 +875,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Untold Italy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "San Marzano Tomatoes",
+      "type": "Food",
+      "note": "Local tomatoes grown on the volcanic slopes of Mount Vesuvius.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 1427,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -564,26 +982,6 @@
       "source": "podcast"
     },
     {
-      "name": "Castel dell'Ovo",
-      "type": "Landmark",
-      "note": "Iconic seaside castle along the waterfront walk.",
-      "episodeId": "untold-33a7060c31",
-      "timestampSec": 2574,
-      "show": "Untold Italy",
-      "lat": 40.82774,
-      "lon": 14.24803,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Untold Italy"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Herculaneum",
       "type": "Landmark",
       "note": "Well-preserved ancient Roman archaeological site near Naples.",
@@ -601,6 +999,26 @@
       "isUnesco": true,
       "unescoId": "829",
       "unescoName": "Archaeological Areas of Pompei, Herculaneum and Torre Annunziata",
+      "source": "podcast"
+    },
+    {
+      "name": "Lago d'Averno",
+      "type": "Landmark",
+      "note": "A volcanic crater lake once considered an entryway to Hades and linked to ancient naval channels.",
+      "episodeId": "truly--939e4a39e7",
+      "timestampSec": 660,
+      "show": "Truly Expat Travel",
+      "lat": 40.83884,
+      "lon": 14.07644,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
       "source": "podcast"
     },
     {

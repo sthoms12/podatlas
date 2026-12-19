@@ -38,5 +38,12 @@
         <coordinates>28.96508,41.03504,0</coordinates>
       </Point>
     </Placemark>
+    <Placemark>
+      <name>Walls of Constantinople</name>
+      <description>[Landmark] Ancient fortifications on the outskirts of modern Istanbul whose eventual fall marked the end of the Byzantine Empire. (Fall of Civilizations @ 00:00)</description>
+      <Point>
+        <coordinates>28.93787,41.03222,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>

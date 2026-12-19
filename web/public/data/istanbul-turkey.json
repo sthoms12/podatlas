@@ -62,6 +62,24 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "fall-o-2ec6d4bb38",
+      "show": "Fall of Civilizations",
+      "title": "11. Byzantium - Last of the Romans",
+      "category": "History",
+      "audioUrl": "https://traffic.megaphone.fm/APO9925196791.mp3",
+      "durationSec": 12450,
+      "publishedAt": "2020-07-14",
+      "summary": "Traces the thousand-year survival of the Byzantine Empire centered in Constantinople, modern-day Istanbul, exploring how the city bridged two continents and preserved Rome's legacy before its famous walls fell.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Walls of Constantinople"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -261,6 +279,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Ottoman History Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Walls of Constantinople",
+      "type": "Landmark",
+      "note": "Ancient fortifications on the outskirts of modern Istanbul whose eventual fall marked the end of the Byzantine Empire.",
+      "episodeId": "fall-o-2ec6d4bb38",
+      "timestampSec": 0,
+      "show": "Fall of Civilizations",
+      "lat": 41.03222,
+      "lon": 28.93787,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Fall of Civilizations"
       ],
       "isUnesco": false,
       "unescoId": null,

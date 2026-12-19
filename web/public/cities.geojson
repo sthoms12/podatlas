@@ -21,9 +21,9 @@
           "Food",
           "Travel"
         ],
-        "episodeCount": 22,
-        "bookCount": 6,
-        "placeCount": 88
+        "episodeCount": 23,
+        "bookCount": 8,
+        "placeCount": 92
       }
     },
     {
@@ -45,9 +45,9 @@
           "Food",
           "Culture"
         ],
-        "episodeCount": 21,
+        "episodeCount": 22,
         "bookCount": 9,
-        "placeCount": 98
+        "placeCount": 103
       }
     },
     {
@@ -89,9 +89,9 @@
         "categories": [
           "Culture"
         ],
-        "episodeCount": 6,
+        "episodeCount": 7,
         "bookCount": 5,
-        "placeCount": 19
+        "placeCount": 31
       }
     },
     {
@@ -133,9 +133,31 @@
         "categories": [
           "History"
         ],
-        "episodeCount": 4,
+        "episodeCount": 5,
         "bookCount": 11,
-        "placeCount": 43
+        "placeCount": 45
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9784,
+          41.0082
+        ]
+      },
+      "properties": {
+        "id": "istanbul-turkey",
+        "name": "Istanbul",
+        "country": "Turkey",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 3,
+        "bookCount": 5,
+        "placeCount": 7
       }
     },
     {
@@ -280,28 +302,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.9784,
-          41.0082
-        ]
-      },
-      "properties": {
-        "id": "istanbul-turkey",
-        "name": "Istanbul",
-        "country": "Turkey",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 2,
-        "bookCount": 5,
-        "placeCount": 6
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -9.1393,
           38.7223
         ]
@@ -407,6 +407,28 @@
         "episodeCount": 2,
         "bookCount": 3,
         "placeCount": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2681,
+          40.8522
+        ]
+      },
+      "properties": {
+        "id": "naples-italy",
+        "name": "Naples",
+        "country": "Italy",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 2,
+        "bookCount": 1,
+        "placeCount": 43
       }
     },
     {
@@ -899,6 +921,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          9.485,
+          24.5553
+        ]
+      },
+      "properties": {
+        "id": "djanet-algeria",
+        "name": "Djanet",
+        "country": "Algeria",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -78.8986,
           35.994
         ]
@@ -1317,6 +1361,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.2437,
+          34.0522
+        ]
+      },
+      "properties": {
+        "id": "los-angeles-usa",
+        "name": "Los Angeles",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -101.8552,
           33.5779
         ]
@@ -1515,28 +1581,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          14.2681,
-          40.8522
-        ]
-      },
-      "properties": {
-        "id": "naples-italy",
-        "name": "Naples",
-        "country": "Italy",
-        "primaryCategory": "Travel",
-        "categories": [
-          "Travel"
-        ],
-        "episodeCount": 1,
-        "bookCount": 0,
-        "placeCount": 28
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -34.8553,
           -8.0089
         ]
@@ -1552,6 +1596,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.611,
+          41.1485
+        ]
+      },
+      "properties": {
+        "id": "porto-portugal",
+        "name": "Porto",
+        "country": "Portugal",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 1
       }
     },
     {
@@ -1948,6 +2014,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5833,
+          52.2833
+        ]
+      },
+      "properties": {
+        "id": "warwick-united-kingdom",
+        "name": "Warwick",
+        "country": "United Kingdom",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 10
       }
     },
     {

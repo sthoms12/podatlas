@@ -177,6 +177,79 @@
       "summary": "This episode explores how rhythm specialist and children's music pioneer Ella Jenkins' childhood in Chicago launched her career and shaped her trailblazing path through the civil rights era.",
       "mentions": [],
       "source": "podcast"
+    },
+    {
+      "id": "curiou-0be01e163e",
+      "show": "Curious City (WBEZ)",
+      "title": "What happened to Chicago’s Native American neighborhood?",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/d005232f-523c-4ea1-a808-ff2066447cca/CC_Native_American_Enclave_Rerun.mp3",
+      "durationSec": 1028,
+      "publishedAt": "2026-11-25",
+      "summary": "Explore the mid-20th-century history of Chicago’s Uptown neighborhood, which grew into a vital Native American enclave following federal relocation policies. Listeners learn how grassroots community centers, day labor networks, and local businesses sustained urban Indigenous families before gentrification and factory closures dispersed the neighborhood nucleus.",
+      "mentions": [
+        {
+          "sec": 74,
+          "type": "place",
+          "label": "Uptown"
+        },
+        {
+          "sec": 49,
+          "type": "place",
+          "label": "Humboldt Park"
+        },
+        {
+          "sec": 49,
+          "type": "place",
+          "label": "West Ridge"
+        },
+        {
+          "sec": 362,
+          "type": "place",
+          "label": "Union Station"
+        },
+        {
+          "sec": 368,
+          "type": "place",
+          "label": "Old Post Office"
+        },
+        {
+          "sec": 462,
+          "type": "place",
+          "label": "American Indian Center (AIC)"
+        },
+        {
+          "sec": 686,
+          "type": "place",
+          "label": "St. Augustine's Center for American Indians"
+        },
+        {
+          "sec": 798,
+          "type": "place",
+          "label": "G. Joe's"
+        },
+        {
+          "sec": 803,
+          "type": "place",
+          "label": "Goldblatt's"
+        },
+        {
+          "sec": 995,
+          "type": "place",
+          "label": "Kateri Center"
+        },
+        {
+          "sec": 1012,
+          "type": "place",
+          "label": "North Center"
+        },
+        {
+          "sec": 1019,
+          "type": "place",
+          "label": "Schiller Woods Forest Preserve"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -263,11 +336,51 @@
   ],
   "placesAndGear": [
     {
+      "name": "American Indian Center (AIC)",
+      "type": "Landmark",
+      "note": "Founded in 1953 near Wilson Avenue to help Native families transition to urban life; continues to serve as a cultural focal point hosting elder luncheons and powwows.",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 462,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "CTA Holiday Train",
       "type": "Landmark",
       "note": "A festive Chicago Transit Authority train decorated with 62,000 lights, cinnamon-scented cars, elves handing out candy canes, and Santa riding an open-air flatbed sleigh from late November through Christmas.",
       "episodeId": "curiou-c6d44ce9ed",
       "timestampSec": 59,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "G. Joe's",
+      "type": "Food",
+      "note": "Uptown pizza spot where Native workers and families frequently went for a slice; praised as still serving 'the best pizza in the world.'",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 798,
       "show": "Curious City (WBEZ)",
       "lat": null,
       "lon": null,
@@ -291,6 +404,26 @@
       "show": "Curious City (WBEZ)",
       "lat": null,
       "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Uptown",
+      "type": "Landmark",
+      "note": "North Side Chicago neighborhood that served as the central hub for Native American families migrating to the city during the mid-20th century.",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 74,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.96663,
+      "lon": -87.65555,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -443,6 +576,46 @@
       "source": "podcast"
     },
     {
+      "name": "Goldblatt's",
+      "type": "Landmark",
+      "note": "Former department store at the corner of Broadway and Lawrence in Uptown where residents bought clothing and essentials.",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 803,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.80836,
+      "lon": -87.6656,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Humboldt Park",
+      "type": "Landmark",
+      "note": "Chicago neighborhood noted for its vibrant Puerto Rican community.",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 49,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.90279,
+      "lon": -87.72091,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Hyde Park",
       "type": "Landmark",
       "note": "Southside neighborhood noted for multi-generational White Sox fan loyalty.",
@@ -451,6 +624,26 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.79445,
       "lon": -87.59392,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kateri Center",
+      "type": "Landmark",
+      "note": "Native American Catholic church in the North Center neighborhood that hosts elder luncheons and language circles.",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 995,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -563,11 +756,91 @@
       "source": "podcast"
     },
     {
+      "name": "North Center",
+      "type": "Landmark",
+      "note": "Chicago neighborhood where the Kateri Center offers community space for Indigenous language circles.",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 1012,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.95418,
+      "lon": -87.67909,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Old Post Office",
+      "type": "Landmark",
+      "note": "Downtown building that formerly housed the Bureau of Indian Affairs' Chicago relocation office on its top floor.",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 368,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.87557,
+      "lon": -87.63869,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Rose Hill Cemetery",
       "type": "Landmark",
       "note": "North Side cemetery incorporated within Chicago's 40th Ward, noted for city coordination and proposed commuter bike lanes.",
       "episodeId": "curiou-5644113906",
       "timestampSec": 727,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Schiller Woods Forest Preserve",
+      "type": "Landmark",
+      "note": "Forest preserve where the American Indian Center regularly hosts community powwows.",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 1019,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St. Augustine's Center for American Indians",
+      "type": "Landmark",
+      "note": "Historic Uptown organization that provided food boxes, welfare navigation, and the Buju Niji Drop-In Center for Native families.",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 686,
       "show": "Curious City (WBEZ)",
       "lat": null,
       "lon": null,
@@ -631,6 +904,46 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.86559,
       "lon": -87.67535,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Union Station",
+      "type": "Landmark",
+      "note": "Historic Chicago rail hub where Native Americans arriving via federal relocation buses first entered the city.",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 362,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.8787,
+      "lon": -87.64041,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "West Ridge",
+      "type": "Landmark",
+      "note": "Chicago neighborhood noted for its South Asian population.",
+      "episodeId": "curiou-0be01e163e",
+      "timestampSec": 49,
+      "show": "Curious City (WBEZ)",
+      "lat": 42.00355,
+      "lon": -87.69624,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

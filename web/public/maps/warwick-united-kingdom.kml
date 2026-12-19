@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Warwick, United Kingdom</name>
+    <description>Historic county town of medieval castles and Tudor tombs</description>
+    <Placemark>
+      <name>Baddesley Clinton</name>
+      <description>[Landmark] National Trust property within half an hour of Warwick recommended as very well worth visiting. (The Tudor History &amp; Travel Show @ 123:18)</description>
+      <Point>
+        <coordinates>-1.7088,52.34101,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Charlecote Park</name>
+      <description>[Landmark] National Trust property near Warwick recommended as very well worth visiting. (The Tudor History &amp; Travel Show @ 123:18)</description>
+      <Point>
+        <coordinates>-1.62213,52.20533,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Collegiate Church of St. Mary, Warwick</name>
+      <description>[Landmark] Parish church in the centre of Warwick housing the Beauchamp Chapel as well as the 14th-century chancel tomb of Thomas Beauchamp and Catherine Mortimer. (The Tudor History &amp; Travel Show @ 02:27)</description>
+      <Point>
+        <coordinates>-1.58801,52.28228,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lord Leycester Hospital</name>
+      <description>[Landmark] Historic Warwick building with a Beauchamp-rebuilt chapel, recommended alongside St. Mary's and the castle. (The Tudor History &amp; Travel Show @ 11:29)</description>
+      <Point>
+        <coordinates>-1.59046,52.28015,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Warwick Castle</name>
+      <description>[Landmark] Magnificent medieval castle rebuilt by the Beauchamps with twin towers and a great gatehouse, recommended to pair with a visit to St. Mary's. (The Tudor History &amp; Travel Show @ 11:04)</description>
+      <Point>
+        <coordinates>-1.58734,52.27798,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Blacklow Hill</name>
+      <description>[Landmark] Site three miles outside Warwick where Piers Gaveston was executed. (The Tudor History &amp; Travel Show @ 16:13)</description>
+      <Point>
+        <coordinates>-1.57811,52.30528,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

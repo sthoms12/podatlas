@@ -1,0 +1,102 @@
+{
+  "id": "djanet-algeria",
+  "name": "Djanet",
+  "country": "Algeria",
+  "lat": 24.5553,
+  "lon": 9.485,
+  "primaryCategory": "Travel",
+  "tagline": "Gateway to the sandstone canyons and prehistoric rock art of Tassili n’Ajjer",
+  "episodes": [
+    {
+      "id": "amateu-fff1319353",
+      "show": "Amateur Traveler",
+      "title": "AT#1017 - Travel to Southern Algeria",
+      "category": "Travel",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/pscrb.fm/rss/p/mgln.ai/e/485/traffic.megaphone.fm/GLSS6090220194.mp3?updated=1733860626",
+      "durationSec": 3131,
+      "publishedAt": "2026-10-10",
+      "summary": "Travelers learn how to combine a stay in Algiers and nearby Tipasa with a multi-day trek from Djanet into southern Algeria's Tassili n’Ajjer National Park. The episode highlights the region's dramatic sandstone formations, canyons, lava fields, ancient cypress trees, and prehistoric rock art.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Tassili n’Ajjer National Park"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Tipasa"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Sifar"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Tassili n’Ajjer National Park",
+      "type": "Landmark",
+      "note": "Sahara national park featured for a five-day, four-night trek among sandstone formations, narrow canyons, black lava fields, ancient cypress trees, and prehistoric rock paintings and carvings.",
+      "episodeId": "amateu-fff1319353",
+      "timestampSec": 0,
+      "show": "Amateur Traveler",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Amateur Traveler"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sifar",
+      "type": "Landmark",
+      "note": "Site of ancient rock art reached during the trek through Tassili n’Ajjer National Park.",
+      "episodeId": "amateu-fff1319353",
+      "timestampSec": 0,
+      "show": "Amateur Traveler",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Amateur Traveler"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tipasa",
+      "type": "Landmark",
+      "note": "Roman ruins visited as part of the itinerary around Algiers.",
+      "episodeId": "amateu-fff1319353",
+      "timestampSec": 0,
+      "show": "Amateur Traveler",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Amateur Traveler"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

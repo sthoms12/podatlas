@@ -1,0 +1,52 @@
+{
+  "id": "porto-portugal",
+  "name": "Porto",
+  "country": "Portugal",
+  "lat": 41.1485,
+  "lon": -8.611,
+  "primaryCategory": "Food",
+  "tagline": "Historic home of port wine and cellar lodges",
+  "episodes": [
+    {
+      "id": "bbc-fo-a2f57d040b",
+      "show": "The Food Programme (BBC)",
+      "title": "Pass the Port",
+      "category": "Food",
+      "audioUrl": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr7h6z.mp3",
+      "durationSec": 2548,
+      "publishedAt": "2026-12-18",
+      "summary": "Food and history fans explore Porto's port wine culture, learning how the fortified wine is produced, paired with desserts, and served with tonic as a summer cocktail. The episode also visits a historic port lodge and traces the Anglo-Portuguese history behind Britain's appetite for port.",
+      "mentions": [
+        {
+          "sec": 1041,
+          "type": "place",
+          "label": "Cockburn's Port Lodge"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Cockburn's Port Lodge",
+      "type": "Landmark",
+      "note": "Historic port lodge where the host joins a banquet amongst vast wine barrels.",
+      "episodeId": "bbc-fo-a2f57d040b",
+      "timestampSec": 1041,
+      "show": "The Food Programme (BBC)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Food Programme (BBC)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

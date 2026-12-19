@@ -34,6 +34,111 @@
   },
   {
     "kind": "City",
+    "title": "Albi, France",
+    "subtitle": "1 episodes · 0 books · 10 places",
+    "cityId": "albi-france",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Jean-François de Galaup, Comte de Lapérouse: France's Greatest Explorer You've Never Heard Of",
+    "subtitle": "Join Us in France · Albi",
+    "cityId": "albi-france",
+    "tab": "episodes",
+    "episodeId": "join-u-c0f116a3af"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lapérouse Museum",
+    "subtitle": "Albi · Small but worthwhile museum in Albi featuring old globes, astrol",
+    "cityId": "albi-france",
+    "tab": "places",
+    "episodeId": "join-u-c0f116a3af",
+    "timestampSec": 2372
+  },
+  {
+    "kind": "Landmark",
+    "title": "Naval Museum in Paris (Musée National de la Marine)",
+    "subtitle": "Albi · Renovated maritime museum at Trocadéro in Paris featuring exhibi",
+    "cityId": "albi-france",
+    "tab": "places",
+    "episodeId": "join-u-c0f116a3af",
+    "timestampSec": 2795
+  },
+  {
+    "kind": "Landmark",
+    "title": "Old Bridge in Albi (Pont Vieux)",
+    "subtitle": "Albi · Historic bridge across the Tarn River near the Lapérouse Museum,",
+    "cityId": "albi-france",
+    "tab": "places",
+    "episodeId": "join-u-c0f116a3af",
+    "timestampSec": 2377
+  },
+  {
+    "kind": "Landmark",
+    "title": "Albi Cathedral",
+    "subtitle": "Albi · Iconic landmark in Albi's UNESCO World Heritage center, visible ",
+    "cityId": "albi-france",
+    "tab": "places",
+    "episodeId": "join-u-c0f116a3af",
+    "timestampSec": 2384
+  },
+  {
+    "kind": "Food",
+    "title": "Albi Market",
+    "subtitle": "Albi · Mentioned as a lovely local market to visit during a day trip to",
+    "cityId": "albi-france",
+    "tab": "places",
+    "episodeId": "join-u-c0f116a3af",
+    "timestampSec": 2782
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bay of Lapérouse (Maui)",
+    "subtitle": "Albi · Bay on the island of Maui named after Lapérouse following his 17",
+    "cityId": "albi-france",
+    "tab": "places",
+    "episodeId": "join-u-c0f116a3af",
+    "timestampSec": 1866
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bibliothèque Richelieu",
+    "subtitle": "Albi · Historic library in Paris noted for displaying wonderful antique",
+    "cityId": "albi-france",
+    "tab": "places",
+    "episodeId": "join-u-c0f116a3af",
+    "timestampSec": 1420
+  },
+  {
+    "kind": "Landmark",
+    "title": "Château du Gô",
+    "subtitle": "Albi · Lapérouse's birthplace on the outer edge of Albi's city center, ",
+    "cityId": "albi-france",
+    "tab": "places",
+    "episodeId": "join-u-c0f116a3af",
+    "timestampSec": 306
+  },
+  {
+    "kind": "Landmark",
+    "title": "Musée de l'Homme",
+    "subtitle": "Albi · Museum at Trocadéro in Paris located right beside the Naval Muse",
+    "cityId": "albi-france",
+    "tab": "places",
+    "episodeId": "join-u-c0f116a3af",
+    "timestampSec": 2820
+  },
+  {
+    "kind": "Landmark",
+    "title": "Saint-Salvy Church and Cloister",
+    "subtitle": "Albi · Church in Albi where the hosts note the church interior is modes",
+    "cityId": "albi-france",
+    "tab": "places",
+    "episodeId": "join-u-c0f116a3af",
+    "timestampSec": 2784
+  },
+  {
+    "kind": "City",
     "title": "Athens, Greece",
     "subtitle": "1 episodes · 5 books · 10 places",
     "cityId": "athens-greece",
@@ -171,6 +276,184 @@
     "tab": "places",
     "episodeId": "unpack-61d18c8849",
     "timestampSec": 996
+  },
+  {
+    "kind": "City",
+    "title": "Avignon, France",
+    "subtitle": "1 episodes · 5 books · 14 places",
+    "cityId": "avignon-france",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Learning French Later in Life: A Couple's Avignon Immersion",
+    "subtitle": "Join Us in France · Avignon",
+    "cityId": "avignon-france",
+    "tab": "episodes",
+    "episodeId": "join-u-7b999c21a9"
+  },
+  {
+    "kind": "Book",
+    "title": "Michelin Atlas",
+    "subtitle": "Michelin Travel Publications · Avignon",
+    "cityId": "avignon-france",
+    "tab": "books",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 1191
+  },
+  {
+    "kind": "Book",
+    "title": "Antonin",
+    "subtitle": "Set in Avignon · Henri Bosco",
+    "cityId": "avignon-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Enfans de Loyola",
+    "subtitle": "Set in Avignon · Unknown Author",
+    "cityId": "avignon-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Mémoires d'un touriste",
+    "subtitle": "Set in Avignon · Stendhal",
+    "cityId": "avignon-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Sans Famille",
+    "subtitle": "Set in Avignon · Hector Malot",
+    "cityId": "avignon-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Abbaye de Fontfroide",
+    "subtitle": "Avignon · Beautiful historic monastery in southern France highlighted as a",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 1501
+  },
+  {
+    "kind": "Landmark",
+    "title": "Abbaye de Montmajour",
+    "subtitle": "Avignon · Historic monastery located just outside Arles that was a highlig",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 1495
+  },
+  {
+    "kind": "Food",
+    "title": "Châteauneuf-du-Pape",
+    "subtitle": "Avignon · Renowned wine area near Avignon with wineries housed in scenic c",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 1612
+  },
+  {
+    "kind": "Gear",
+    "title": "Earplugs",
+    "subtitle": "Avignon · Recommended for attending Brittany's loud bagpipe performances a",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 3456
+  },
+  {
+    "kind": "Landmark",
+    "title": "French Submarine Le Flore",
+    "subtitle": "Avignon · Historic French submarine museum attraction in Lorient that the ",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 3510
+  },
+  {
+    "kind": "Landmark",
+    "title": "Grotte de Niaux",
+    "subtitle": "Avignon · Prehistoric cave in the Pyrenees near Foix described as an incre",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 2968
+  },
+  {
+    "kind": "Landmark",
+    "title": "K3 La Base (Lorient)",
+    "subtitle": "Avignon · Impressive World War II German U-boat submarine base in Lorient;",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 3498
+  },
+  {
+    "kind": "Food",
+    "title": "La Mirande",
+    "subtitle": "Avignon · Upscale hotel in Avignon featuring an old underground medieval k",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 1284
+  },
+  {
+    "kind": "Landmark",
+    "title": "Le Puy du Fou",
+    "subtitle": "Avignon · Historical theme park in Pays de la Loire featuring spectacular ",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 3298
+  },
+  {
+    "kind": "Food",
+    "title": "Les Halles (Avignon)",
+    "subtitle": "Avignon · Indoor food market where the guests bought ingredients for local",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 1251
+  },
+  {
+    "kind": "Landmark",
+    "title": "Palais des Papes",
+    "subtitle": "Avignon · Iconic papal palace in Avignon offering sweeping views across th",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 1552
+  },
+  {
+    "kind": "Landmark",
+    "title": "Poul-Fetan Breton Village",
+    "subtitle": "Avignon · Restored historic village reproducing 19th-century rural life in",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 3517
+  },
+  {
+    "kind": "Landmark",
+    "title": "Île de la Barthelasse",
+    "subtitle": "Avignon · Large natural island in the Rhône River between Avignon and Vill",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 1574
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pont du Gard",
+    "subtitle": "Avignon · Famous Roman aqueduct near Uzès, about a 35-minute drive from Av",
+    "cityId": "avignon-france",
+    "tab": "places",
+    "episodeId": "join-u-7b999c21a9",
+    "timestampSec": 1457
   },
   {
     "kind": "City",
@@ -552,6 +835,200 @@
   },
   {
     "kind": "City",
+    "title": "Cairns, Australia",
+    "subtitle": "2 episodes · 0 books · 19 places",
+    "cityId": "cairns-australia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Mini Ep 5 - What happened to the Kuranda Tourist and Grandstand trains?",
+    "subtitle": "The Queensland Rail History Podcast · Cairns",
+    "cityId": "cairns-australia",
+    "tab": "episodes",
+    "episodeId": "queens-bf39766cf5"
+  },
+  {
+    "kind": "Episode",
+    "title": "Tropical North Queensland: Our Top 5 Stay & Play Favourites!",
+    "subtitle": "Travel Australia Podcast by The Feel Good Family · Cairns",
+    "cityId": "cairns-australia",
+    "tab": "episodes",
+    "episodeId": "travel-3815db87de"
+  },
+  {
+    "kind": "Landmark",
+    "title": "BIG4 Ingenia Holidays Cairns Coconut",
+    "subtitle": "Cairns · Pet-friendly resort-style caravan park under 10 minutes from Cai",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 993
+  },
+  {
+    "kind": "Food",
+    "title": "Cape Tribulation Safari Lodge Cafe",
+    "subtitle": "Cairns · Great lunch spot in Cape Tribulation praised for its Spanish mac",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 687
+  },
+  {
+    "kind": "Landmark",
+    "title": "Captain Cook Highway",
+    "subtitle": "Cairns · Breathtaking coastal drive between Palm Cove, Ellis Beach, and t",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 878
+  },
+  {
+    "kind": "Landmark",
+    "title": "Creeks Edge Park Mossman",
+    "subtitle": "Cairns · Small, peaceful cattle-farm camp bordering the Daintree Rainfore",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 1252
+  },
+  {
+    "kind": "Food",
+    "title": "Daintree Ice Cream Company",
+    "subtitle": "Cairns · Recommended tropical ice cream stop while exploring the Daintree",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 580
+  },
+  {
+    "kind": "Landmark",
+    "title": "Daintree Rainforest and Cape Tribulation",
+    "subtitle": "Cairns · World Heritage-listed oldest rainforest in the world where the r",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 542
+  },
+  {
+    "kind": "Food",
+    "title": "Daintree Tea Company",
+    "subtitle": "Cairns · Local tea plantation where visitors can watch tea harvesting and",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 592
+  },
+  {
+    "kind": "Food",
+    "title": "Ellis Beach Bar and Grill",
+    "subtitle": "Cairns · Popular dining spot right across from Ellis Beach Holiday Park; ",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 809
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ellis Beach Oceanfront Holiday Park",
+    "subtitle": "Cairns · Pet-friendly caravan park on a patrolled, palm-lined beach where",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 701
+  },
+  {
+    "kind": "Landmark",
+    "title": "Great Barrier Reef with Reef Magic",
+    "subtitle": "Cairns · Hosts' number one play experience: a full-day outer reef trip fr",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 1901
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hook-A-Barra",
+    "subtitle": "Cairns · Catch-and-release barramundi fishing farm near Mossman that prov",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 847
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kuranda Scenic Railway",
+    "subtitle": "Cairns · Historic tourist railway experience evolving from the original C",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "queens-bf39766cf5",
+    "timestampSec": 913
+  },
+  {
+    "kind": "Landmark",
+    "title": "Magic Botanical Boardwalk",
+    "subtitle": "Cairns · Favourite Daintree rainforest boardwalk with a good chance of sp",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 612
+  },
+  {
+    "kind": "Gear",
+    "title": "Nakie Hammocks",
+    "subtitle": "Cairns · Travel hammocks strung between beachfront palm trees and rainfor",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 768
+  },
+  {
+    "kind": "Landmark",
+    "title": "Newell Beach Farm Stay",
+    "subtitle": "Cairns · Off-grid, pet- and family-friendly farm camping around a barramu",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 324
+  },
+  {
+    "kind": "Landmark",
+    "title": "NRMA Palm Cove Holiday Park",
+    "subtitle": "Cairns · Hosts' number one stay in Tropical North Queensland, featuring m",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 1688
+  },
+  {
+    "kind": "Landmark",
+    "title": "Palm Cove Pier",
+    "subtitle": "Cairns · Scenic pier directly in front of the holiday park noted as one o",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 1881
+  },
+  {
+    "kind": "Gear",
+    "title": "Sublue Electric Scooter",
+    "subtitle": "Cairns · Family-friendly underwater sea scooter used for gliding through ",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "travel-3815db87de",
+    "timestampSec": 1454
+  },
+  {
+    "kind": "Landmark",
+    "title": "Barron Falls",
+    "subtitle": "Cairns · Popular scenic destination along the Cairns Railway that drove a",
+    "cityId": "cairns-australia",
+    "tab": "places",
+    "episodeId": "queens-bf39766cf5",
+    "timestampSec": 222
+  },
+  {
+    "kind": "City",
     "title": "Cairo, Egypt",
     "subtitle": "1 episodes · 5 books · 8 places",
     "cityId": "cairo-egypt",
@@ -856,7 +1333,7 @@
   {
     "kind": "City",
     "title": "Chicago, USA",
-    "subtitle": "6 episodes · 5 books · 19 places",
+    "subtitle": "7 episodes · 5 books · 31 places",
     "cityId": "chicago-usa",
     "tab": "episodes"
   },
@@ -909,6 +1386,14 @@
     "episodeId": "curiou-65bd192f25"
   },
   {
+    "kind": "Episode",
+    "title": "What happened to Chicago’s Native American neighborhood?",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-0be01e163e"
+  },
+  {
     "kind": "Book",
     "title": "Divergent",
     "subtitle": "Set in Chicago · Veronica Roth",
@@ -945,12 +1430,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "American Indian Center (AIC)",
+    "subtitle": "Chicago · Founded in 1953 near Wilson Avenue to help Native families trans",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 462
+  },
+  {
+    "kind": "Landmark",
     "title": "CTA Holiday Train",
     "subtitle": "Chicago · A festive Chicago Transit Authority train decorated with 62,000 ",
     "cityId": "chicago-usa",
     "tab": "places",
     "episodeId": "curiou-c6d44ce9ed",
     "timestampSec": 59
+  },
+  {
+    "kind": "Food",
+    "title": "G. Joe's",
+    "subtitle": "Chicago · Uptown pizza spot where Native workers and families frequently w",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 798
   },
   {
     "kind": "Gear",
@@ -960,6 +1463,15 @@
     "tab": "places",
     "episodeId": "curiou-c6d44ce9ed",
     "timestampSec": 687
+  },
+  {
+    "kind": "Landmark",
+    "title": "Uptown",
+    "subtitle": "Chicago · North Side Chicago neighborhood that served as the central hub f",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 74
   },
   {
     "kind": "Landmark",
@@ -1026,12 +1538,39 @@
   },
   {
     "kind": "Landmark",
+    "title": "Goldblatt's",
+    "subtitle": "Chicago · Former department store at the corner of Broadway and Lawrence i",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 803
+  },
+  {
+    "kind": "Landmark",
+    "title": "Humboldt Park",
+    "subtitle": "Chicago · Chicago neighborhood noted for its vibrant Puerto Rican communit",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 49
+  },
+  {
+    "kind": "Landmark",
     "title": "Hyde Park",
     "subtitle": "Chicago · Southside neighborhood noted for multi-generational White Sox fa",
     "cityId": "chicago-usa",
     "tab": "places",
     "episodeId": "curiou-ce4985bfee",
     "timestampSec": 814
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kateri Center",
+    "subtitle": "Chicago · Native American Catholic church in the North Center neighborhood",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 995
   },
   {
     "kind": "Landmark",
@@ -1080,12 +1619,48 @@
   },
   {
     "kind": "Landmark",
+    "title": "North Center",
+    "subtitle": "Chicago · Chicago neighborhood where the Kateri Center offers community sp",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 1012
+  },
+  {
+    "kind": "Landmark",
+    "title": "Old Post Office",
+    "subtitle": "Chicago · Downtown building that formerly housed the Bureau of Indian Affa",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 368
+  },
+  {
+    "kind": "Landmark",
     "title": "Rose Hill Cemetery",
     "subtitle": "Chicago · North Side cemetery incorporated within Chicago's 40th Ward, not",
     "cityId": "chicago-usa",
     "tab": "places",
     "episodeId": "curiou-5644113906",
     "timestampSec": 727
+  },
+  {
+    "kind": "Landmark",
+    "title": "Schiller Woods Forest Preserve",
+    "subtitle": "Chicago · Forest preserve where the American Indian Center regularly hosts",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 1019
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Augustine's Center for American Indians",
+    "subtitle": "Chicago · Historic Uptown organization that provided food boxes, welfare n",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 686
   },
   {
     "kind": "Landmark",
@@ -1113,6 +1688,24 @@
     "tab": "places",
     "episodeId": "curiou-ce4985bfee",
     "timestampSec": 320
+  },
+  {
+    "kind": "Landmark",
+    "title": "Union Station",
+    "subtitle": "Chicago · Historic Chicago rail hub where Native Americans arriving via fe",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 362
+  },
+  {
+    "kind": "Landmark",
+    "title": "West Ridge",
+    "subtitle": "Chicago · Chicago neighborhood noted for its South Asian population.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0be01e163e",
+    "timestampSec": 49
   },
   {
     "kind": "City",
@@ -1377,7 +1970,7 @@
   {
     "kind": "City",
     "title": "Dublin, Ireland",
-    "subtitle": "4 episodes · 11 books · 43 places",
+    "subtitle": "5 episodes · 11 books · 45 places",
     "cityId": "dublin-ireland",
     "tab": "episodes"
   },
@@ -1412,6 +2005,14 @@
     "cityId": "dublin-ireland",
     "tab": "episodes",
     "episodeId": "three--e0033d41ac"
+  },
+  {
+    "kind": "Episode",
+    "title": "Digging Drumanagh Amplify Archaeology Podcast",
+    "subtitle": "Amplify Archaeology Podcast · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "episodes",
+    "episodeId": "amplif-11b9829677"
   },
   {
     "kind": "Book",
@@ -1564,6 +2165,15 @@
     "tab": "places",
     "episodeId": "three--97a03bfe7b",
     "timestampSec": 1010
+  },
+  {
+    "kind": "Landmark",
+    "title": "Drumanagh Promontory Fort",
+    "subtitle": "Dublin · Scenic coastal headland between Loughshinny and Rush featuring I",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "amplif-11b9829677",
+    "timestampSec": 266
   },
   {
     "kind": "Landmark",
@@ -1870,6 +2480,15 @@
     "tab": "places",
     "episodeId": "three--b0e410e69e",
     "timestampSec": 1404
+  },
+  {
+    "kind": "Landmark",
+    "title": "Swords Castle",
+    "subtitle": "Dublin · Historic site in North County Dublin where archaeologist Christi",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "amplif-11b9829677",
+    "timestampSec": 655
   },
   {
     "kind": "Landmark",
@@ -2276,8 +2895,131 @@
   },
   {
     "kind": "City",
+    "title": "Ischia, Italy",
+    "subtitle": "1 episodes · 0 books · 12 places",
+    "cityId": "ischia-italy",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "343. Ischia and Procida - Two Islands, One Perfect Light [From the Vault]",
+    "subtitle": "Untold Italy · Ischia",
+    "cityId": "ischia-italy",
+    "tab": "episodes",
+    "episodeId": "untold-ec020a70d4"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bay of Sorgeto",
+    "subtitle": "Ischia · Free coastal hot springs on Ischia where visitors can swim in wa",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 736
+  },
+  {
+    "kind": "Landmark",
+    "title": "Castello Aragonese",
+    "subtitle": "Ischia · Iconic medieval sea castle on Ischia connected to the island by ",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 941
+  },
+  {
+    "kind": "Landmark",
+    "title": "Corricella",
+    "subtitle": "Ischia · Walkable fishing harbor on Procida famous for its pastel-painted",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 1600
+  },
+  {
+    "kind": "Landmark",
+    "title": "Giardini La Mortella",
+    "subtitle": "Ischia · Five-acre manicured botanical gardens in Forio, Ischia, that als",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 1233
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lacco Ameno",
+    "subtitle": "Ischia · Elegant area in Ischia known for independent boutiques, artisan ",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 1370
+  },
+  {
+    "kind": "Landmark",
+    "title": "Negombo Thermal Park",
+    "subtitle": "Ischia · Thermal park on Ischia featuring around 20 pools at varying temp",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 829
+  },
+  {
+    "kind": "Landmark",
+    "title": "Regina Isabella",
+    "subtitle": "Ischia · Splurge hotel on Ischia offering thermal spa treatments and a 36",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 861
+  },
+  {
+    "kind": "Landmark",
+    "title": "Sant'Angelo",
+    "subtitle": "Ischia · Picturesque, boutique-style Mediterranean fishing village on Isc",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 1102
+  },
+  {
+    "kind": "Landmark",
+    "title": "Forio",
+    "subtitle": "Ischia · Relaxed commune on Ischia home to botanical gardens and beaches.",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 1082
+  },
+  {
+    "kind": "Food",
+    "title": "Giardino di Capri",
+    "subtitle": "Ischia · Holly Starr's cooking school and farm-to-table food experience o",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 2467
+  },
+  {
+    "kind": "Food",
+    "title": "Michelangelo",
+    "subtitle": "Ischia · Restaurant on Capri where guest Holly Starr met her husband.",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 225
+  },
+  {
+    "kind": "Landmark",
+    "title": "Poseidon Thermal Gardens",
+    "subtitle": "Ischia · Popular thermal park on Ischia that operates seasonally until ea",
+    "cityId": "ischia-italy",
+    "tab": "places",
+    "episodeId": "untold-ec020a70d4",
+    "timestampSec": 1931
+  },
+  {
+    "kind": "City",
     "title": "Istanbul, Turkey",
-    "subtitle": "2 episodes · 5 books · 6 places",
+    "subtitle": "3 episodes · 5 books · 7 places",
     "cityId": "istanbul-turkey",
     "tab": "episodes"
   },
@@ -2296,6 +3038,14 @@
     "cityId": "istanbul-turkey",
     "tab": "episodes",
     "episodeId": "ottoma-2a95a674dd"
+  },
+  {
+    "kind": "Episode",
+    "title": "11. Byzantium - Last of the Romans",
+    "subtitle": "Fall of Civilizations · Istanbul",
+    "cityId": "istanbul-turkey",
+    "tab": "episodes",
+    "episodeId": "fall-o-2ec6d4bb38"
   },
   {
     "kind": "Book",
@@ -2384,6 +3134,15 @@
     "cityId": "istanbul-turkey",
     "tab": "places",
     "episodeId": "ottoma-a50c8e3657",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Walls of Constantinople",
+    "subtitle": "Istanbul · Ancient fortifications on the outskirts of modern Istanbul whose",
+    "cityId": "istanbul-turkey",
+    "tab": "places",
+    "episodeId": "fall-o-2ec6d4bb38",
     "timestampSec": 0
   },
   {
@@ -2578,6 +3337,102 @@
     "tab": "places",
     "episodeId": "ky-2",
     "timestampSec": 2410
+  },
+  {
+    "kind": "City",
+    "title": "L'Isle-sur-la-Sorgue, France",
+    "subtitle": "1 episodes · 0 books · 9 places",
+    "cityId": "l-isle-sur-la-sorgue-france",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "How to spend the perfect weekend in Provence",
+    "subtitle": "The Earful Tower: Paris · L'Isle-sur-la-Sorgue",
+    "cityId": "l-isle-sur-la-sorgue-france",
+    "tab": "episodes",
+    "episodeId": "the-ea-c0b022b228"
+  },
+  {
+    "kind": "Food",
+    "title": "Beef Bar",
+    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in Gordes",
+    "cityId": "l-isle-sur-la-sorgue-france",
+    "tab": "places",
+    "episodeId": "the-ea-c0b022b228",
+    "timestampSec": 863
+  },
+  {
+    "kind": "Food",
+    "title": "Honoré",
+    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in L'Isle-sur-la-Sorgue",
+    "cityId": "l-isle-sur-la-sorgue-france",
+    "tab": "places",
+    "episodeId": "the-ea-c0b022b228",
+    "timestampSec": 740
+  },
+  {
+    "kind": "Landmark",
+    "title": "Isle des Leos",
+    "subtitle": "L'Isle-sur-la-Sorgue · Hotel in L'Isle-sur-la-Sorgue",
+    "cityId": "l-isle-sur-la-sorgue-france",
+    "tab": "places",
+    "episodeId": "the-ea-c0b022b228",
+    "timestampSec": 223
+  },
+  {
+    "kind": "Food",
+    "title": "La Roue",
+    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in L'Isle-sur-la-Sorgue",
+    "cityId": "l-isle-sur-la-sorgue-france",
+    "tab": "places",
+    "episodeId": "the-ea-c0b022b228",
+    "timestampSec": 740
+  },
+  {
+    "kind": "Food",
+    "title": "Polpette",
+    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in L'Isle-sur-la-Sorgue",
+    "cityId": "l-isle-sur-la-sorgue-france",
+    "tab": "places",
+    "episodeId": "the-ea-c0b022b228",
+    "timestampSec": 740
+  },
+  {
+    "kind": "Food",
+    "title": "The Mas des Infermieres",
+    "subtitle": "L'Isle-sur-la-Sorgue · Winery owned by Ridley Scott",
+    "cityId": "l-isle-sur-la-sorgue-france",
+    "tab": "places",
+    "episodeId": "the-ea-c0b022b228",
+    "timestampSec": 518
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Village de Bories",
+    "subtitle": "L'Isle-sur-la-Sorgue · Historic site mentioned near Gordes",
+    "cityId": "l-isle-sur-la-sorgue-france",
+    "tab": "places",
+    "episodeId": "the-ea-c0b022b228",
+    "timestampSec": 478
+  },
+  {
+    "kind": "Food",
+    "title": "Umami",
+    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in L'Isle-sur-la-Sorgue",
+    "cityId": "l-isle-sur-la-sorgue-france",
+    "tab": "places",
+    "episodeId": "the-ea-c0b022b228",
+    "timestampSec": 740
+  },
+  {
+    "kind": "Food",
+    "title": "Vivier",
+    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in L'Isle-sur-la-Sorgue",
+    "cityId": "l-isle-sur-la-sorgue-france",
+    "tab": "places",
+    "episodeId": "the-ea-c0b022b228",
+    "timestampSec": 740
   },
   {
     "kind": "City",
@@ -3473,6 +4328,344 @@
     "tab": "places",
     "episodeId": "atlas--a9d3b7f03f",
     "timestampSec": 755
+  },
+  {
+    "kind": "City",
+    "title": "Lyon, France",
+    "subtitle": "1 episodes · 6 books · 31 places",
+    "cityId": "lyon-france",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Lyon Travel Guide: Secret Passageways and Food Specialties",
+    "subtitle": "Join Us in France · Lyon",
+    "cityId": "lyon-france",
+    "tab": "episodes",
+    "episodeId": "join-u-730f205e65"
+  },
+  {
+    "kind": "Book",
+    "title": "I Am the Little Prince / Je Suis Le Petit Prince",
+    "subtitle": "Antoine de Saint-Exupéry · Lyon",
+    "cityId": "lyon-france",
+    "tab": "books",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2097
+  },
+  {
+    "kind": "Book",
+    "title": "Black Notice",
+    "subtitle": "Set in Lyon · Patricia Cornwell",
+    "cityId": "lyon-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Justine",
+    "subtitle": "Set in Lyon · Marquis de Sade",
+    "cityId": "lyon-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Le Gone du Chaâba",
+    "subtitle": "Set in Lyon · Azouz Begag",
+    "cityId": "lyon-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Mémoires d'un touriste",
+    "subtitle": "Set in Lyon · Stendhal",
+    "cityId": "lyon-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Sans Famille",
+    "subtitle": "Set in Lyon · Hector Malot",
+    "cityId": "lyon-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Basilica of Notre-Dame de Fourvière",
+    "subtitle": "Lyon · Opulent 19th-century hilltop basilica covered in gold and mosaic",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 687
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bateaux Lyonnais",
+    "subtitle": "Lyon · Pleasant river cruise company offering sightseeing and meal crui",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2610
+  },
+  {
+    "kind": "Landmark",
+    "title": "Croix-Rousse",
+    "subtitle": "Lyon · Hilltop neighborhood known for high-ceilinged silk weavers' buil",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2169
+  },
+  {
+    "kind": "Landmark",
+    "title": "Le Mur des Canuts",
+    "subtitle": "Lyon · Impressive giant trompe l'œil mural depicting a lively street ex",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 1954
+  },
+  {
+    "kind": "Landmark",
+    "title": "Les Fresques Lyonnais",
+    "subtitle": "Lyon · Riverside mural showcasing famous figures from Lyon such as Paul",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2045
+  },
+  {
+    "kind": "Food",
+    "title": "Les Halles Paul Bocuse",
+    "subtitle": "Lyon · Famous upscale indoor food hall featuring artisanal Lyonnais spe",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2840
+  },
+  {
+    "kind": "Landmark",
+    "title": "Les Traboules",
+    "subtitle": "Lyon · Historic secret passageways cutting through buildings and courty",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 1210
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lugdunum Museum & Roman Theatres",
+    "subtitle": "Lyon · Antiquities museum and open-air Roman amphitheater atop Fourvièr",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 728
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lumière Museum",
+    "subtitle": "Lyon · Located in the Lumière brothers' home in the 8th district, chron",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 1744
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lyon Cathedral (Cathédrale Saint-Jean)",
+    "subtitle": "Lyon · Beautiful cathedral in Vieux Lyon featuring an astronomical cloc",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 1494
+  },
+  {
+    "kind": "Landmark",
+    "title": "Maison des Canuts",
+    "subtitle": "Lyon · Museum dedicated to Lyon's silk industry featuring antique looms",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2369
+  },
+  {
+    "kind": "Landmark",
+    "title": "Maison des Soieries",
+    "subtitle": "Lyon · Silk workshop preserved in an unrenovated apartment with motoriz",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2404
+  },
+  {
+    "kind": "Landmark",
+    "title": "Musée de la Résistance",
+    "subtitle": "Lyon · Riverfront museum in the 7th district detailing WWII history and",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 1892
+  },
+  {
+    "kind": "Landmark",
+    "title": "Musée des Confluences",
+    "subtitle": "Lyon · Modern museum with engaging permanent and temporary exhibitions;",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2749
+  },
+  {
+    "kind": "Landmark",
+    "title": "Musée du Cinéma et de la Miniature",
+    "subtitle": "Lyon · Fun museum in Vieux Lyon showcasing movie sets, costumes, props,",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 1652
+  },
+  {
+    "kind": "Landmark",
+    "title": "Oingt",
+    "subtitle": "Lyon · Preserved medieval stone village in the Beaujolais region; highl",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 1585
+  },
+  {
+    "kind": "Food",
+    "title": "Praluline (Pralus)",
+    "subtitle": "Lyon · Delicious pink praline brioche specialty; recommended to buy in ",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 3022
+  },
+  {
+    "kind": "Food",
+    "title": "Quenelle de Lyon",
+    "subtitle": "Lyon · Classic Lyonnais culinary specialty highlighted as very nice.",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2937
+  },
+  {
+    "kind": "Food",
+    "title": "Rue Mercière",
+    "subtitle": "Lyon · Famous pedestrian street lined with restaurants for easy dining ",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 3002
+  },
+  {
+    "kind": "Food",
+    "title": "Salade Lyonnaise",
+    "subtitle": "Lyon · Traditional local salad topped with croutons, lardons, and a poa",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2927
+  },
+  {
+    "kind": "Landmark",
+    "title": "Vieux Lyon",
+    "subtitle": "Lyon · UNESCO World Heritage medieval neighborhood with colorful buildi",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 645
+  },
+  {
+    "kind": "Food",
+    "title": "Cervelle de canut",
+    "subtitle": "Lyon · Traditional Lyonnais soft cheese dip flavored with chives and he",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2974
+  },
+  {
+    "kind": "Landmark",
+    "title": "Gadagne Clock",
+    "subtitle": "Lyon · Glass-encased clock in Vieux Lyon where little figures emerge an",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 1531
+  },
+  {
+    "kind": "Landmark",
+    "title": "L'Hermitage de Montsandre",
+    "subtitle": "Lyon · Incredible site visited on a French-language guided tour during ",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 3192
+  },
+  {
+    "kind": "Landmark",
+    "title": "Palais de Justice",
+    "subtitle": "Lyon · Courthouse in Vieux Lyon famous for its impressive 24-column fac",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 1827
+  },
+  {
+    "kind": "Landmark",
+    "title": "Part-Dieu",
+    "subtitle": "Lyon · Lyon's modern business district located on the east side of the ",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 666
+  },
+  {
+    "kind": "Food",
+    "title": "Paul Bocuse Restaurant",
+    "subtitle": "Lyon · Noted as being located near the Lumière Museum premises.",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 1802
+  },
+  {
+    "kind": "Landmark",
+    "title": "Presqu'île",
+    "subtitle": "Lyon · Central peninsula between the Rhône and Saône rivers featuring L",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 653
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pérouges",
+    "subtitle": "Lyon · Preserved medieval stone village near Lyon.",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 1635
+  },
+  {
+    "kind": "Food",
+    "title": "Saucisson brioché",
+    "subtitle": "Lyon · Rich Lyonnais specialty made of sausage baked inside buttery bri",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2944
+  },
+  {
+    "kind": "Food",
+    "title": "Œufs en meurette",
+    "subtitle": "Lyon · Eggs poached in red wine sauce; described as an acquired taste.",
+    "cityId": "lyon-france",
+    "tab": "places",
+    "episodeId": "join-u-730f205e65",
+    "timestampSec": 2965
   },
   {
     "kind": "City",
@@ -4759,7 +5952,7 @@
   {
     "kind": "City",
     "title": "Naples, Italy",
-    "subtitle": "1 episodes · 0 books · 28 places",
+    "subtitle": "2 episodes · 1 books · 43 places",
     "cityId": "naples-italy",
     "tab": "episodes"
   },
@@ -4770,6 +5963,32 @@
     "cityId": "naples-italy",
     "tab": "episodes",
     "episodeId": "untold-33a7060c31"
+  },
+  {
+    "kind": "Episode",
+    "title": "Is Naples Safe? Sunken Roman City, Best Food & Day Trips in Naples, Italy",
+    "subtitle": "Truly Expat Travel · Naples",
+    "cityId": "naples-italy",
+    "tab": "episodes",
+    "episodeId": "truly--939e4a39e7"
+  },
+  {
+    "kind": "Book",
+    "title": "Herculaneum; Italy's buried treasure",
+    "subtitle": "Joseph Jay Deiss · Naples",
+    "cityId": "naples-italy",
+    "tab": "books",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 2290
+  },
+  {
+    "kind": "Landmark",
+    "title": "Castel dell'Ovo",
+    "subtitle": "Naples · Historic seaside castle in downtown Naples tied to the legend of",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1523
   },
   {
     "kind": "Landmark",
@@ -4791,6 +6010,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Campi Flegrei",
+    "subtitle": "Naples · Volcanic region just outside Naples steeped in Greek and Roman m",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 560
+  },
+  {
+    "kind": "Landmark",
     "title": "Castel Nuovo",
     "subtitle": "Naples · Medieval castle built in 1279 featuring a grand throne room (Hal",
     "cityId": "naples-italy",
@@ -4806,6 +6034,15 @@
     "tab": "places",
     "episodeId": "untold-33a7060c31",
     "timestampSec": 2306
+  },
+  {
+    "kind": "Landmark",
+    "title": "Castello Aragonese (Castello di Baia)",
+    "subtitle": "Naples · A 500-year-old castle sitting atop Julius Caesar's villa that di",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1239
   },
   {
     "kind": "Landmark",
@@ -4836,6 +6073,33 @@
   },
   {
     "kind": "Landmark",
+    "title": "Cumae (Temple of Apollo)",
+    "subtitle": "Naples · The oldest Greek colony in the West, home to the Temple of Apoll",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 592
+  },
+  {
+    "kind": "Food",
+    "title": "Falanghina Wine",
+    "subtitle": "Naples · A local white wine from outside Naples related to the ancient Fa",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1458
+  },
+  {
+    "kind": "Landmark",
+    "title": "Galleria Umberto & Piazza del Plebiscito",
+    "subtitle": "Naples · Grand downtown landmarks showcasing Naples' Bourbon-era architec",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1541
+  },
+  {
+    "kind": "Landmark",
     "title": "Hypogeum Cristallini",
     "subtitle": "Naples · 2,300-year-old ancient Greek underground burial tombs in Rione S",
     "cityId": "naples-italy",
@@ -4854,12 +6118,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Ischia",
+    "subtitle": "Naples · A calmer, less crowded island alternative to Capri in high seaso",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1615
+  },
+  {
+    "kind": "Landmark",
     "title": "Jago Museum",
     "subtitle": "Naples · Contemporary marble sculpture museum by artist Jago housed insid",
     "cityId": "naples-italy",
     "tab": "places",
     "episodeId": "untold-33a7060c31",
     "timestampSec": 1604
+  },
+  {
+    "kind": "Food",
+    "title": "Lacrima Christi Wine",
+    "subtitle": "Naples · A bold red wine cultivated on the slopes of Vesuvius, recommende",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1438
   },
   {
     "kind": "Landmark",
@@ -4869,6 +6151,15 @@
     "tab": "places",
     "episodeId": "untold-33a7060c31",
     "timestampSec": 2086
+  },
+  {
+    "kind": "Food",
+    "title": "Mozzarella di Bufala",
+    "subtitle": "Naples · Local buffalo mozzarella that doesn't travel well and tastes com",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1387
   },
   {
     "kind": "Landmark",
@@ -4881,12 +6172,39 @@
   },
   {
     "kind": "Landmark",
+    "title": "Museo Archeologico Nazionale di Napoli",
+    "subtitle": "Naples · Essential museum housing artifacts from Pompeii, Herculaneum, an",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1583
+  },
+  {
+    "kind": "Landmark",
+    "title": "Naples Underground",
+    "subtitle": "Naples · One of Europe's largest underground complexes featuring Paleo-Ch",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1558
+  },
+  {
+    "kind": "Landmark",
     "title": "National Archaeological Museum of Naples (MANN)",
     "subtitle": "Naples · World-class museum housing the artifacts excavated from Pompeii.",
     "cityId": "naples-italy",
     "tab": "places",
     "episodeId": "untold-33a7060c31",
     "timestampSec": 996
+  },
+  {
+    "kind": "Food",
+    "title": "Neapolitan Pizza",
+    "subtitle": "Naples · Modern pizza was invented in Naples; Joseph insists eating it lo",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 497
   },
   {
     "kind": "Food",
@@ -4908,12 +6226,39 @@
   },
   {
     "kind": "Landmark",
+    "title": "Portus Julius (Sunken Roman City)",
+    "subtitle": "Naples · Submerged ancient Roman military harbor and villas in the Bay of",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1129
+  },
+  {
+    "kind": "Landmark",
+    "title": "Procida",
+    "subtitle": "Naples · A smaller island day trip via ferry known for colorful fishermen",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1626
+  },
+  {
+    "kind": "Landmark",
     "title": "Rione Sanità",
     "subtitle": "Naples · Revitalized historic neighborhood whose catacombs and cultural s",
     "cityId": "naples-italy",
     "tab": "places",
     "episodeId": "untold-33a7060c31",
     "timestampSec": 1068
+  },
+  {
+    "kind": "Food",
+    "title": "San Marzano Tomatoes",
+    "subtitle": "Naples · Local tomatoes grown on the volcanic slopes of Mount Vesuvius.",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 1427
   },
   {
     "kind": "Landmark",
@@ -4953,21 +6298,21 @@
   },
   {
     "kind": "Landmark",
-    "title": "Castel dell'Ovo",
-    "subtitle": "Naples · Iconic seaside castle along the waterfront walk.",
-    "cityId": "naples-italy",
-    "tab": "places",
-    "episodeId": "untold-33a7060c31",
-    "timestampSec": 2574
-  },
-  {
-    "kind": "Landmark",
     "title": "Herculaneum",
     "subtitle": "Naples · Well-preserved ancient Roman archaeological site near Naples.",
     "cityId": "naples-italy",
     "tab": "places",
     "episodeId": "untold-33a7060c31",
     "timestampSec": 3416
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lago d'Averno",
+    "subtitle": "Naples · A volcanic crater lake once considered an entryway to Hades and ",
+    "cityId": "naples-italy",
+    "tab": "places",
+    "episodeId": "truly--939e4a39e7",
+    "timestampSec": 660
   },
   {
     "kind": "Landmark",
@@ -5103,7 +6448,7 @@
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "22 episodes · 6 books · 88 places",
+    "subtitle": "23 episodes · 8 books · 92 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -5284,6 +6629,32 @@
     "episodeId": "the-bo-cd777918df"
   },
   {
+    "kind": "Episode",
+    "title": "How Caribbean Immigrants Built Safety Nets In New York with Dr. Tyesha Maddox",
+    "subtitle": "Strictly Facts: A Guide to Caribbean History and Culture · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "strict-d0bfd26da4"
+  },
+  {
+    "kind": "Book",
+    "title": "Brown girl, brownstones",
+    "subtitle": "Paule Marshall · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "books",
+    "episodeId": "strict-d0bfd26da4",
+    "timestampSec": 2605
+  },
+  {
+    "kind": "Book",
+    "title": "Blood relations",
+    "subtitle": "Irma Watkins-Owens · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "books",
+    "episodeId": "strict-d0bfd26da4",
+    "timestampSec": 1576
+  },
+  {
     "kind": "Book",
     "title": "The Gangs of New York",
     "subtitle": "Herbert Asbury · New York City",
@@ -5329,12 +6700,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Harlem",
+    "subtitle": "New York City · Neighborhood built in part by early 20th-century Caribbean immig",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "strict-d0bfd26da4",
+    "timestampSec": 1406
+  },
+  {
+    "kind": "Landmark",
     "title": "Broadway",
     "subtitle": "New York City · Mid-19th-century hub for grand department stores, hotels, retail",
     "cityId": "new-york-city-usa",
     "tab": "places",
     "episodeId": "the-bo-c1aa446897",
     "timestampSec": 1416
+  },
+  {
+    "kind": "Landmark",
+    "title": "Flatbush",
+    "subtitle": "New York City · Established Brooklyn Caribbean neighborhood where locals and vis",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "strict-d0bfd26da4",
+    "timestampSec": 1202
   },
   {
     "kind": "Landmark",
@@ -5374,12 +6763,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Antigua and Barbuda Progressive Society",
+    "subtitle": "New York City · Historic mutual aid organization that still owns its original bu",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "strict-d0bfd26da4",
+    "timestampSec": 1995
+  },
+  {
+    "kind": "Landmark",
     "title": "Boerum Hill",
     "subtitle": "New York City · Brooklyn neighborhood highlighted alongside Cobble Hill and Carr",
     "cityId": "new-york-city-usa",
     "tab": "places",
     "episodeId": "the-bo-829d6af9c3",
     "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Brooklyn",
+    "subtitle": "New York City · Borough where diverse Black diasporic communities converged and ",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "strict-d0bfd26da4",
+    "timestampSec": 301
   },
   {
     "kind": "Food",
@@ -5506,6 +6913,15 @@
     "tab": "places",
     "episodeId": "the-ur-b2758f411e",
     "timestampSec": 1070
+  },
+  {
+    "kind": "Landmark",
+    "title": "Schomburg Center for Research in Black Culture",
+    "subtitle": "New York City · Essential Harlem archive and research center holding historic Ca",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "strict-d0bfd26da4",
+    "timestampSec": 344
   },
   {
     "kind": "Food",
@@ -5824,15 +7240,6 @@
   },
   {
     "kind": "Landmark",
-    "title": "Flatbush",
-    "subtitle": "New York City · Brooklyn neighborhood featured in an 1896 newspaper ghost story ",
-    "cityId": "new-york-city-usa",
-    "tab": "places",
-    "episodeId": "the-bo-b119147896",
-    "timestampSec": 2274
-  },
-  {
-    "kind": "Landmark",
     "title": "Flushing Meeting House",
     "subtitle": "New York City · Historic site in an old Dutch village tied to a sighting of thre",
     "cityId": "new-york-city-usa",
@@ -5866,15 +7273,6 @@
     "tab": "places",
     "episodeId": "the-bo-2065fafe24",
     "timestampSec": 637
-  },
-  {
-    "kind": "Landmark",
-    "title": "Harlem",
-    "subtitle": "New York City · Manhattan neighborhood home to Harry Houdini's former brownstone",
-    "cityId": "new-york-city-usa",
-    "tab": "places",
-    "episodeId": "the-bo-b119147896",
-    "timestampSec": 3697
   },
   {
     "kind": "Landmark",
@@ -6028,6 +7426,15 @@
     "tab": "places",
     "episodeId": "the-bo-829d6af9c3",
     "timestampSec": 1076
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Lucia Benevolent Association",
+    "subtitle": "New York City · Century-old organization that relocated from Harlem to a permane",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "strict-d0bfd26da4",
+    "timestampSec": 2046
   },
   {
     "kind": "Landmark",
@@ -6191,7 +7598,7 @@
   {
     "kind": "City",
     "title": "Paris, France",
-    "subtitle": "21 episodes · 9 books · 98 places",
+    "subtitle": "22 episodes · 9 books · 103 places",
     "cityId": "paris-france",
     "tab": "episodes"
   },
@@ -6364,6 +7771,14 @@
     "episodeId": "the-ea-78e492294d"
   },
   {
+    "kind": "Episode",
+    "title": "Winging It On Location – Days 12 to 17 - UK + Paris: A 30k Step Day In Paris, 4 English Breakfasts in 4 Days + Thoughts on Home",
+    "subtitle": "Winging It Travel Podcast · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "wingin-b3bc18d356"
+  },
+  {
     "kind": "Book",
     "title": "Desert of the New",
     "subtitle": "Jay Swanson · Paris",
@@ -6456,12 +7871,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Notre Dame",
+    "subtitle": "Paris · Cathedral reopened to the public for tower climbs after the fire",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-f97c3dcbb5",
+    "timestampSec": 325
+  },
+  {
+    "kind": "Landmark",
     "title": "Père Lachaise Cemetery",
     "subtitle": "Paris · Famous hilltop cemetery accessible near Gambetta metro, offering",
     "cityId": "paris-france",
     "tab": "places",
     "episodeId": "join-u-b0c05d5436",
     "timestampSec": 291
+  },
+  {
+    "kind": "Landmark",
+    "title": "Canal Saint-Martin",
+    "subtitle": "Paris · Popular canal district about a 20-minute walk from the Parc des ",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "join-u-b0c05d5436",
+    "timestampSec": 1584
   },
   {
     "kind": "Landmark",
@@ -6645,15 +8078,6 @@
   },
   {
     "kind": "Landmark",
-    "title": "Notre Dame",
-    "subtitle": "Paris · Cathedral reopened to the public for tower climbs after the fire",
-    "cityId": "paris-france",
-    "tab": "places",
-    "episodeId": "the-ea-f97c3dcbb5",
-    "timestampSec": 325
-  },
-  {
-    "kind": "Landmark",
     "title": "Parc de Belleville",
     "subtitle": "Paris · Hilltop park with a belvedere viewpoint overlooking the Eiffel T",
     "cityId": "paris-france",
@@ -6759,6 +8183,15 @@
     "tab": "places",
     "episodeId": "the-ea-78e492294d",
     "timestampSec": 419
+  },
+  {
+    "kind": "Landmark",
+    "title": "10th arrondissement",
+    "subtitle": "Paris · Parisian neighborhood where the host stays and bases his explora",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "wingin-b3bc18d356",
+    "timestampSec": 301
   },
   {
     "kind": "Landmark",
@@ -6870,15 +8303,6 @@
   },
   {
     "kind": "Landmark",
-    "title": "Canal Saint-Martin",
-    "subtitle": "Paris · Popular canal district about a 20-minute walk from the Parc des ",
-    "cityId": "paris-france",
-    "tab": "places",
-    "episodeId": "join-u-b0c05d5436",
-    "timestampSec": 1584
-  },
-  {
-    "kind": "Landmark",
     "title": "Cité de l'Architecture et du Patrimoine",
     "subtitle": "Paris · Museum and cultural institution discussed in the episode.",
     "cityId": "paris-france",
@@ -6975,6 +8399,15 @@
     "tab": "places",
     "episodeId": "the-ea-0591aa6c19",
     "timestampSec": 801
+  },
+  {
+    "kind": "Landmark",
+    "title": "Jardin du Luxembourg",
+    "subtitle": "Paris · Major Parisian park visited as part of a 30,000-step walk across",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "wingin-b3bc18d356",
+    "timestampSec": 463
   },
   {
     "kind": "Landmark",
@@ -7149,6 +8582,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Palais Garnier",
+    "subtitle": "Paris · Historic Paris opera house visited while wandering through the c",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "wingin-b3bc18d356",
+    "timestampSec": 379
+  },
+  {
+    "kind": "Landmark",
     "title": "Parc André Citroën",
     "subtitle": "Paris · Notable green space located in the 15th arrondissement.",
     "cityId": "paris-france",
@@ -7173,6 +8615,15 @@
     "tab": "places",
     "episodeId": "the-fr-26e50b658e",
     "timestampSec": 193
+  },
+  {
+    "kind": "Landmark",
+    "title": "Place de la Madeleine",
+    "subtitle": "Paris · Notable Parisian square visited during a full day of sightseeing",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "wingin-b3bc18d356",
+    "timestampSec": 379
   },
   {
     "kind": "Landmark",
@@ -7209,6 +8660,15 @@
     "tab": "places",
     "episodeId": "the-ea-87cc717f91",
     "timestampSec": 340
+  },
+  {
+    "kind": "Landmark",
+    "title": "Seine",
+    "subtitle": "Paris · Central river in Paris walked along on the way to meet a friend ",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "wingin-b3bc18d356",
+    "timestampSec": 379
   },
   {
     "kind": "Food",
@@ -9137,6 +10597,211 @@
   },
   {
     "kind": "City",
+    "title": "Tours, France",
+    "subtitle": "1 episodes · 4 books · 18 places",
+    "cityId": "tours-france",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Loire Valley Chateaux (Plus a Month of French Lessons in Tours), Episode 615",
+    "subtitle": "Join Us in France · Tours",
+    "cityId": "tours-france",
+    "tab": "episodes",
+    "episodeId": "join-u-8e8832b6b1"
+  },
+  {
+    "kind": "Book",
+    "title": "Claire d'Albe",
+    "subtitle": "Set in Tours · Cottin",
+    "cityId": "tours-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Lettres de madame de G***",
+    "subtitle": "Set in Tours · Unknown Author",
+    "cityId": "tours-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Mémoires d'un touriste",
+    "subtitle": "Set in Tours · Stendhal",
+    "cityId": "tours-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Ollivier",
+    "subtitle": "Set in Tours · Jacques Cazotte",
+    "cityId": "tours-france",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chateau d'Azay-le-Rideau",
+    "subtitle": "Tours · Compact, romantic chateau accessible by train and bus, offering ",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1466
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chateau de Blois",
+    "subtitle": "Tours · Imposing chateau built into rock with dramatic royal history inc",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1835
+  },
+  {
+    "kind": "Food",
+    "title": "Dagobert",
+    "subtitle": "Tours · Restaurant in Tours that Rowena enjoyed during her month-long st",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 2354
+  },
+  {
+    "kind": "Landmark",
+    "title": "Fortress of Chinon",
+    "subtitle": "Tours · Cliffside fortress tied to Henry II, Eleanor of Aquitaine, and J",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1623
+  },
+  {
+    "kind": "Food",
+    "title": "La Scaletta",
+    "subtitle": "Tours · Wonderful Italian restaurant in the wine village of Vouvray, als",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1031
+  },
+  {
+    "kind": "Food",
+    "title": "Le Chien Fou",
+    "subtitle": "Tours · Restaurant in Tours recommended by Rowena.",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 2354
+  },
+  {
+    "kind": "Food",
+    "title": "Les Gens Heureux",
+    "subtitle": "Tours · Tours restaurant enjoyed by Rowena; Annie notes its charming nam",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 2365
+  },
+  {
+    "kind": "Landmark",
+    "title": "Loches",
+    "subtitle": "Tours · Cobblestoned medieval village and chateau with a fairy-tale feel",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1215
+  },
+  {
+    "kind": "Food",
+    "title": "Moom Thai",
+    "subtitle": "Tours · Thai restaurant in Tours that Rowena found so good she ate there",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 2371
+  },
+  {
+    "kind": "Food",
+    "title": "Rochecorbon Guinguette",
+    "subtitle": "Tours · Lively seasonal riverside spot about 3 km from Tours with picnic",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1352
+  },
+  {
+    "kind": "Landmark",
+    "title": "Rue Colbert",
+    "subtitle": "Tours · Street in Tours lined with affordable mom-and-pop sit-down and t",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 2425
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Tapestry of the Apocalypse",
+    "subtitle": "Tours · Extraordinary 14th-century medieval tapestry collection in Anger",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1915
+  },
+  {
+    "kind": "Landmark",
+    "title": "Amboise",
+    "subtitle": "Tours · Loire Valley chateau Rowena visited on a previous trip.",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1205
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chateau de Villandry",
+    "subtitle": "Tours · Loire Valley chateau Rowena visited via a language-school carpoo",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1102
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chenonceau",
+    "subtitle": "Tours · Famous Loire Valley chateau Rowena visited during an earlier 202",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1205
+  },
+  {
+    "kind": "Landmark",
+    "title": "Clos Luce",
+    "subtitle": "Tours · Loire Valley chateau Rowena visited on a previous trip.",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1205
+  },
+  {
+    "kind": "Food",
+    "title": "Les Halles",
+    "subtitle": "Tours · Market area in Tours located a 15-minute walk from Rowena's apar",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 2408
+  },
+  {
+    "kind": "Landmark",
+    "title": "Place Plumereau",
+    "subtitle": "Tours · The central square in Tours, noted as a filming spot for Eva Lon",
+    "cityId": "tours-france",
+    "tab": "places",
+    "episodeId": "join-u-8e8832b6b1",
+    "timestampSec": 1169
+  },
+  {
+    "kind": "City",
     "title": "Trabzon, Turkey",
     "subtitle": "2 episodes · 1 books · 0 places",
     "cityId": "trabzon-turkey",
@@ -9863,1241 +11528,223 @@
   },
   {
     "kind": "City",
-    "title": "Lyon, France",
-    "subtitle": "1 episodes · 6 books · 31 places",
-    "cityId": "lyon-france",
+    "title": "Djanet, Algeria",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "djanet-algeria",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Lyon Travel Guide: Secret Passageways and Food Specialties",
-    "subtitle": "Join Us in France · Lyon",
-    "cityId": "lyon-france",
+    "title": "AT#1017 - Travel to Southern Algeria",
+    "subtitle": "Amateur Traveler · Djanet",
+    "cityId": "djanet-algeria",
     "tab": "episodes",
-    "episodeId": "join-u-730f205e65"
-  },
-  {
-    "kind": "Book",
-    "title": "I Am the Little Prince / Je Suis Le Petit Prince",
-    "subtitle": "Antoine de Saint-Exupéry · Lyon",
-    "cityId": "lyon-france",
-    "tab": "books",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2097
-  },
-  {
-    "kind": "Book",
-    "title": "Black Notice",
-    "subtitle": "Set in Lyon · Patricia Cornwell",
-    "cityId": "lyon-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Justine",
-    "subtitle": "Set in Lyon · Marquis de Sade",
-    "cityId": "lyon-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Le Gone du Chaâba",
-    "subtitle": "Set in Lyon · Azouz Begag",
-    "cityId": "lyon-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Mémoires d'un touriste",
-    "subtitle": "Set in Lyon · Stendhal",
-    "cityId": "lyon-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Sans Famille",
-    "subtitle": "Set in Lyon · Hector Malot",
-    "cityId": "lyon-france",
-    "tab": "books"
+    "episodeId": "amateu-fff1319353"
   },
   {
     "kind": "Landmark",
-    "title": "Basilica of Notre-Dame de Fourvière",
-    "subtitle": "Lyon · Opulent 19th-century hilltop basilica covered in gold and mosaic",
-    "cityId": "lyon-france",
+    "title": "Tassili n’Ajjer National Park",
+    "subtitle": "Djanet · Sahara national park featured for a five-day, four-night trek am",
+    "cityId": "djanet-algeria",
     "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 687
+    "episodeId": "amateu-fff1319353",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
-    "title": "Bateaux Lyonnais",
-    "subtitle": "Lyon · Pleasant river cruise company offering sightseeing and meal crui",
-    "cityId": "lyon-france",
+    "title": "Sifar",
+    "subtitle": "Djanet · Site of ancient rock art reached during the trek through Tassili",
+    "cityId": "djanet-algeria",
     "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2610
+    "episodeId": "amateu-fff1319353",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
-    "title": "Croix-Rousse",
-    "subtitle": "Lyon · Hilltop neighborhood known for high-ceilinged silk weavers' buil",
-    "cityId": "lyon-france",
+    "title": "Tipasa",
+    "subtitle": "Djanet · Roman ruins visited as part of the itinerary around Algiers.",
+    "cityId": "djanet-algeria",
     "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2169
-  },
-  {
-    "kind": "Landmark",
-    "title": "Le Mur des Canuts",
-    "subtitle": "Lyon · Impressive giant trompe l'œil mural depicting a lively street ex",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 1954
-  },
-  {
-    "kind": "Landmark",
-    "title": "Les Fresques Lyonnais",
-    "subtitle": "Lyon · Riverside mural showcasing famous figures from Lyon such as Paul",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2045
-  },
-  {
-    "kind": "Food",
-    "title": "Les Halles Paul Bocuse",
-    "subtitle": "Lyon · Famous upscale indoor food hall featuring artisanal Lyonnais spe",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2840
-  },
-  {
-    "kind": "Landmark",
-    "title": "Les Traboules",
-    "subtitle": "Lyon · Historic secret passageways cutting through buildings and courty",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 1210
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lugdunum Museum & Roman Theatres",
-    "subtitle": "Lyon · Antiquities museum and open-air Roman amphitheater atop Fourvièr",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 728
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lumière Museum",
-    "subtitle": "Lyon · Located in the Lumière brothers' home in the 8th district, chron",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 1744
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lyon Cathedral (Cathédrale Saint-Jean)",
-    "subtitle": "Lyon · Beautiful cathedral in Vieux Lyon featuring an astronomical cloc",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 1494
-  },
-  {
-    "kind": "Landmark",
-    "title": "Maison des Canuts",
-    "subtitle": "Lyon · Museum dedicated to Lyon's silk industry featuring antique looms",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2369
-  },
-  {
-    "kind": "Landmark",
-    "title": "Maison des Soieries",
-    "subtitle": "Lyon · Silk workshop preserved in an unrenovated apartment with motoriz",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2404
-  },
-  {
-    "kind": "Landmark",
-    "title": "Musée de la Résistance",
-    "subtitle": "Lyon · Riverfront museum in the 7th district detailing WWII history and",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 1892
-  },
-  {
-    "kind": "Landmark",
-    "title": "Musée des Confluences",
-    "subtitle": "Lyon · Modern museum with engaging permanent and temporary exhibitions;",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2749
-  },
-  {
-    "kind": "Landmark",
-    "title": "Musée du Cinéma et de la Miniature",
-    "subtitle": "Lyon · Fun museum in Vieux Lyon showcasing movie sets, costumes, props,",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 1652
-  },
-  {
-    "kind": "Landmark",
-    "title": "Oingt",
-    "subtitle": "Lyon · Preserved medieval stone village in the Beaujolais region; highl",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 1585
-  },
-  {
-    "kind": "Food",
-    "title": "Praluline (Pralus)",
-    "subtitle": "Lyon · Delicious pink praline brioche specialty; recommended to buy in ",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 3022
-  },
-  {
-    "kind": "Food",
-    "title": "Quenelle de Lyon",
-    "subtitle": "Lyon · Classic Lyonnais culinary specialty highlighted as very nice.",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2937
-  },
-  {
-    "kind": "Food",
-    "title": "Rue Mercière",
-    "subtitle": "Lyon · Famous pedestrian street lined with restaurants for easy dining ",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 3002
-  },
-  {
-    "kind": "Food",
-    "title": "Salade Lyonnaise",
-    "subtitle": "Lyon · Traditional local salad topped with croutons, lardons, and a poa",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2927
-  },
-  {
-    "kind": "Landmark",
-    "title": "Vieux Lyon",
-    "subtitle": "Lyon · UNESCO World Heritage medieval neighborhood with colorful buildi",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 645
-  },
-  {
-    "kind": "Food",
-    "title": "Cervelle de canut",
-    "subtitle": "Lyon · Traditional Lyonnais soft cheese dip flavored with chives and he",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2974
-  },
-  {
-    "kind": "Landmark",
-    "title": "Gadagne Clock",
-    "subtitle": "Lyon · Glass-encased clock in Vieux Lyon where little figures emerge an",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 1531
-  },
-  {
-    "kind": "Landmark",
-    "title": "L'Hermitage de Montsandre",
-    "subtitle": "Lyon · Incredible site visited on a French-language guided tour during ",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 3192
-  },
-  {
-    "kind": "Landmark",
-    "title": "Palais de Justice",
-    "subtitle": "Lyon · Courthouse in Vieux Lyon famous for its impressive 24-column fac",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 1827
-  },
-  {
-    "kind": "Landmark",
-    "title": "Part-Dieu",
-    "subtitle": "Lyon · Lyon's modern business district located on the east side of the ",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 666
-  },
-  {
-    "kind": "Food",
-    "title": "Paul Bocuse Restaurant",
-    "subtitle": "Lyon · Noted as being located near the Lumière Museum premises.",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 1802
-  },
-  {
-    "kind": "Landmark",
-    "title": "Presqu'île",
-    "subtitle": "Lyon · Central peninsula between the Rhône and Saône rivers featuring L",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 653
-  },
-  {
-    "kind": "Landmark",
-    "title": "Pérouges",
-    "subtitle": "Lyon · Preserved medieval stone village near Lyon.",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 1635
-  },
-  {
-    "kind": "Food",
-    "title": "Saucisson brioché",
-    "subtitle": "Lyon · Rich Lyonnais specialty made of sausage baked inside buttery bri",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2944
-  },
-  {
-    "kind": "Food",
-    "title": "Œufs en meurette",
-    "subtitle": "Lyon · Eggs poached in red wine sauce; described as an acquired taste.",
-    "cityId": "lyon-france",
-    "tab": "places",
-    "episodeId": "join-u-730f205e65",
-    "timestampSec": 2965
+    "episodeId": "amateu-fff1319353",
+    "timestampSec": 0
   },
   {
     "kind": "City",
-    "title": "Avignon, France",
-    "subtitle": "1 episodes · 5 books · 14 places",
-    "cityId": "avignon-france",
+    "title": "Los Angeles, USA",
+    "subtitle": "1 episodes · 5 books · 0 places",
+    "cityId": "los-angeles-usa",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Learning French Later in Life: A Couple's Avignon Immersion",
-    "subtitle": "Join Us in France · Avignon",
-    "cityId": "avignon-france",
+    "title": "Route 66 Week: The Great LA Walk",
+    "subtitle": "The Atlas Obscura Podcast · Los Angeles",
+    "cityId": "los-angeles-usa",
     "tab": "episodes",
-    "episodeId": "join-u-7b999c21a9"
+    "episodeId": "atlas--2bae62b328"
   },
   {
     "kind": "Book",
-    "title": "Michelin Atlas",
-    "subtitle": "Michelin Travel Publications · Avignon",
-    "cityId": "avignon-france",
-    "tab": "books",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 1191
-  },
-  {
-    "kind": "Book",
-    "title": "Antonin",
-    "subtitle": "Set in Avignon · Henri Bosco",
-    "cityId": "avignon-france",
+    "title": "Flow My Tears, the Policeman Said",
+    "subtitle": "Set in Los Angeles · Philip K. Dick",
+    "cityId": "los-angeles-usa",
     "tab": "books"
   },
   {
     "kind": "Book",
-    "title": "Enfans de Loyola",
-    "subtitle": "Set in Avignon · Unknown Author",
-    "cityId": "avignon-france",
+    "title": "Ham on Rye",
+    "subtitle": "Set in Los Angeles · Charles Bukowski",
+    "cityId": "los-angeles-usa",
     "tab": "books"
   },
   {
     "kind": "Book",
-    "title": "Mémoires d'un touriste",
-    "subtitle": "Set in Avignon · Stendhal",
-    "cityId": "avignon-france",
+    "title": "I Am Legend",
+    "subtitle": "Set in Los Angeles · Richard Matheson",
+    "cityId": "los-angeles-usa",
     "tab": "books"
   },
   {
     "kind": "Book",
-    "title": "Sans Famille",
-    "subtitle": "Set in Avignon · Hector Malot",
-    "cityId": "avignon-france",
+    "title": "Snow Crash",
+    "subtitle": "Set in Los Angeles · Neal Stephenson",
+    "cityId": "los-angeles-usa",
     "tab": "books"
   },
   {
-    "kind": "Landmark",
-    "title": "Abbaye de Fontfroide",
-    "subtitle": "Avignon · Beautiful historic monastery in southern France highlighted as a",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 1501
-  },
-  {
-    "kind": "Landmark",
-    "title": "Abbaye de Montmajour",
-    "subtitle": "Avignon · Historic monastery located just outside Arles that was a highlig",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 1495
-  },
-  {
-    "kind": "Food",
-    "title": "Châteauneuf-du-Pape",
-    "subtitle": "Avignon · Renowned wine area near Avignon with wineries housed in scenic c",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 1612
-  },
-  {
-    "kind": "Gear",
-    "title": "Earplugs",
-    "subtitle": "Avignon · Recommended for attending Brittany's loud bagpipe performances a",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 3456
-  },
-  {
-    "kind": "Landmark",
-    "title": "French Submarine Le Flore",
-    "subtitle": "Avignon · Historic French submarine museum attraction in Lorient that the ",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 3510
-  },
-  {
-    "kind": "Landmark",
-    "title": "Grotte de Niaux",
-    "subtitle": "Avignon · Prehistoric cave in the Pyrenees near Foix described as an incre",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 2968
-  },
-  {
-    "kind": "Landmark",
-    "title": "K3 La Base (Lorient)",
-    "subtitle": "Avignon · Impressive World War II German U-boat submarine base in Lorient;",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 3498
-  },
-  {
-    "kind": "Food",
-    "title": "La Mirande",
-    "subtitle": "Avignon · Upscale hotel in Avignon featuring an old underground medieval k",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 1284
-  },
-  {
-    "kind": "Landmark",
-    "title": "Le Puy du Fou",
-    "subtitle": "Avignon · Historical theme park in Pays de la Loire featuring spectacular ",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 3298
-  },
-  {
-    "kind": "Food",
-    "title": "Les Halles (Avignon)",
-    "subtitle": "Avignon · Indoor food market where the guests bought ingredients for local",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 1251
-  },
-  {
-    "kind": "Landmark",
-    "title": "Palais des Papes",
-    "subtitle": "Avignon · Iconic papal palace in Avignon offering sweeping views across th",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 1552
-  },
-  {
-    "kind": "Landmark",
-    "title": "Poul-Fetan Breton Village",
-    "subtitle": "Avignon · Restored historic village reproducing 19th-century rural life in",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 3517
-  },
-  {
-    "kind": "Landmark",
-    "title": "Île de la Barthelasse",
-    "subtitle": "Avignon · Large natural island in the Rhône River between Avignon and Vill",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 1574
-  },
-  {
-    "kind": "Landmark",
-    "title": "Pont du Gard",
-    "subtitle": "Avignon · Famous Roman aqueduct near Uzès, about a 35-minute drive from Av",
-    "cityId": "avignon-france",
-    "tab": "places",
-    "episodeId": "join-u-7b999c21a9",
-    "timestampSec": 1457
+    "kind": "Book",
+    "title": "The Big Sleep",
+    "subtitle": "Set in Los Angeles · Raymond Chandler",
+    "cityId": "los-angeles-usa",
+    "tab": "books"
   },
   {
     "kind": "City",
-    "title": "Tours, France",
-    "subtitle": "1 episodes · 4 books · 18 places",
-    "cityId": "tours-france",
+    "title": "Porto, Portugal",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "porto-portugal",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Loire Valley Chateaux (Plus a Month of French Lessons in Tours), Episode 615",
-    "subtitle": "Join Us in France · Tours",
-    "cityId": "tours-france",
+    "title": "Pass the Port",
+    "subtitle": "The Food Programme (BBC) · Porto",
+    "cityId": "porto-portugal",
     "tab": "episodes",
-    "episodeId": "join-u-8e8832b6b1"
-  },
-  {
-    "kind": "Book",
-    "title": "Claire d'Albe",
-    "subtitle": "Set in Tours · Cottin",
-    "cityId": "tours-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Lettres de madame de G***",
-    "subtitle": "Set in Tours · Unknown Author",
-    "cityId": "tours-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Mémoires d'un touriste",
-    "subtitle": "Set in Tours · Stendhal",
-    "cityId": "tours-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Ollivier",
-    "subtitle": "Set in Tours · Jacques Cazotte",
-    "cityId": "tours-france",
-    "tab": "books"
+    "episodeId": "bbc-fo-a2f57d040b"
   },
   {
     "kind": "Landmark",
-    "title": "Chateau d'Azay-le-Rideau",
-    "subtitle": "Tours · Compact, romantic chateau accessible by train and bus, offering ",
-    "cityId": "tours-france",
+    "title": "Cockburn's Port Lodge",
+    "subtitle": "Porto · Historic port lodge where the host joins a banquet amongst vast ",
+    "cityId": "porto-portugal",
     "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1466
-  },
-  {
-    "kind": "Landmark",
-    "title": "Chateau de Blois",
-    "subtitle": "Tours · Imposing chateau built into rock with dramatic royal history inc",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1835
-  },
-  {
-    "kind": "Food",
-    "title": "Dagobert",
-    "subtitle": "Tours · Restaurant in Tours that Rowena enjoyed during her month-long st",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 2354
-  },
-  {
-    "kind": "Landmark",
-    "title": "Fortress of Chinon",
-    "subtitle": "Tours · Cliffside fortress tied to Henry II, Eleanor of Aquitaine, and J",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1623
-  },
-  {
-    "kind": "Food",
-    "title": "La Scaletta",
-    "subtitle": "Tours · Wonderful Italian restaurant in the wine village of Vouvray, als",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1031
-  },
-  {
-    "kind": "Food",
-    "title": "Le Chien Fou",
-    "subtitle": "Tours · Restaurant in Tours recommended by Rowena.",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 2354
-  },
-  {
-    "kind": "Food",
-    "title": "Les Gens Heureux",
-    "subtitle": "Tours · Tours restaurant enjoyed by Rowena; Annie notes its charming nam",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 2365
-  },
-  {
-    "kind": "Landmark",
-    "title": "Loches",
-    "subtitle": "Tours · Cobblestoned medieval village and chateau with a fairy-tale feel",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1215
-  },
-  {
-    "kind": "Food",
-    "title": "Moom Thai",
-    "subtitle": "Tours · Thai restaurant in Tours that Rowena found so good she ate there",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 2371
-  },
-  {
-    "kind": "Food",
-    "title": "Rochecorbon Guinguette",
-    "subtitle": "Tours · Lively seasonal riverside spot about 3 km from Tours with picnic",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1352
-  },
-  {
-    "kind": "Landmark",
-    "title": "Rue Colbert",
-    "subtitle": "Tours · Street in Tours lined with affordable mom-and-pop sit-down and t",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 2425
-  },
-  {
-    "kind": "Landmark",
-    "title": "The Tapestry of the Apocalypse",
-    "subtitle": "Tours · Extraordinary 14th-century medieval tapestry collection in Anger",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1915
-  },
-  {
-    "kind": "Landmark",
-    "title": "Amboise",
-    "subtitle": "Tours · Loire Valley chateau Rowena visited on a previous trip.",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1205
-  },
-  {
-    "kind": "Landmark",
-    "title": "Chateau de Villandry",
-    "subtitle": "Tours · Loire Valley chateau Rowena visited via a language-school carpoo",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1102
-  },
-  {
-    "kind": "Landmark",
-    "title": "Chenonceau",
-    "subtitle": "Tours · Famous Loire Valley chateau Rowena visited during an earlier 202",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1205
-  },
-  {
-    "kind": "Landmark",
-    "title": "Clos Luce",
-    "subtitle": "Tours · Loire Valley chateau Rowena visited on a previous trip.",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1205
-  },
-  {
-    "kind": "Food",
-    "title": "Les Halles",
-    "subtitle": "Tours · Market area in Tours located a 15-minute walk from Rowena's apar",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 2408
-  },
-  {
-    "kind": "Landmark",
-    "title": "Place Plumereau",
-    "subtitle": "Tours · The central square in Tours, noted as a filming spot for Eva Lon",
-    "cityId": "tours-france",
-    "tab": "places",
-    "episodeId": "join-u-8e8832b6b1",
-    "timestampSec": 1169
+    "episodeId": "bbc-fo-a2f57d040b",
+    "timestampSec": 1041
   },
   {
     "kind": "City",
-    "title": "Albi, France",
+    "title": "Warwick, United Kingdom",
     "subtitle": "1 episodes · 0 books · 10 places",
-    "cityId": "albi-france",
+    "cityId": "warwick-united-kingdom",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Jean-François de Galaup, Comte de Lapérouse: France's Greatest Explorer You've Never Heard Of",
-    "subtitle": "Join Us in France · Albi",
-    "cityId": "albi-france",
+    "title": "Guardians of History: Secrets of the Beauchamp Chapel (Full Episode)",
+    "subtitle": "The Tudor History & Travel Show · Warwick",
+    "cityId": "warwick-united-kingdom",
     "tab": "episodes",
-    "episodeId": "join-u-c0f116a3af"
+    "episodeId": "the-tu-5197723271"
   },
   {
     "kind": "Landmark",
-    "title": "Lapérouse Museum",
-    "subtitle": "Albi · Small but worthwhile museum in Albi featuring old globes, astrol",
-    "cityId": "albi-france",
+    "title": "Baddesley Clinton",
+    "subtitle": "Warwick · National Trust property within half an hour of Warwick recommend",
+    "cityId": "warwick-united-kingdom",
     "tab": "places",
-    "episodeId": "join-u-c0f116a3af",
-    "timestampSec": 2372
+    "episodeId": "the-tu-5197723271",
+    "timestampSec": 7398
   },
   {
     "kind": "Landmark",
-    "title": "Naval Museum in Paris (Musée National de la Marine)",
-    "subtitle": "Albi · Renovated maritime museum at Trocadéro in Paris featuring exhibi",
-    "cityId": "albi-france",
+    "title": "Beauchamp Chapel",
+    "subtitle": "Warwick · Called the jewel of Warwick; renowned for its 15th-century jewel",
+    "cityId": "warwick-united-kingdom",
     "tab": "places",
-    "episodeId": "join-u-c0f116a3af",
-    "timestampSec": 2795
+    "episodeId": "the-tu-5197723271",
+    "timestampSec": 147
   },
   {
     "kind": "Landmark",
-    "title": "Old Bridge in Albi (Pont Vieux)",
-    "subtitle": "Albi · Historic bridge across the Tarn River near the Lapérouse Museum,",
-    "cityId": "albi-france",
+    "title": "Charlecote Park",
+    "subtitle": "Warwick · National Trust property near Warwick recommended as very well wo",
+    "cityId": "warwick-united-kingdom",
     "tab": "places",
-    "episodeId": "join-u-c0f116a3af",
-    "timestampSec": 2377
+    "episodeId": "the-tu-5197723271",
+    "timestampSec": 7398
   },
   {
     "kind": "Landmark",
-    "title": "Albi Cathedral",
-    "subtitle": "Albi · Iconic landmark in Albi's UNESCO World Heritage center, visible ",
-    "cityId": "albi-france",
+    "title": "Collegiate Church of St. Mary, Warwick",
+    "subtitle": "Warwick · Parish church in the centre of Warwick housing the Beauchamp Cha",
+    "cityId": "warwick-united-kingdom",
     "tab": "places",
-    "episodeId": "join-u-c0f116a3af",
-    "timestampSec": 2384
-  },
-  {
-    "kind": "Food",
-    "title": "Albi Market",
-    "subtitle": "Albi · Mentioned as a lovely local market to visit during a day trip to",
-    "cityId": "albi-france",
-    "tab": "places",
-    "episodeId": "join-u-c0f116a3af",
-    "timestampSec": 2782
+    "episodeId": "the-tu-5197723271",
+    "timestampSec": 147
   },
   {
     "kind": "Landmark",
-    "title": "Bay of Lapérouse (Maui)",
-    "subtitle": "Albi · Bay on the island of Maui named after Lapérouse following his 17",
-    "cityId": "albi-france",
+    "title": "Henry VII Chapel, Westminster Abbey",
+    "subtitle": "Warwick · Mentioned by the host as one of her favorite lady chapels in the",
+    "cityId": "warwick-united-kingdom",
     "tab": "places",
-    "episodeId": "join-u-c0f116a3af",
-    "timestampSec": 1866
+    "episodeId": "the-tu-5197723271",
+    "timestampSec": 455
   },
   {
     "kind": "Landmark",
-    "title": "Bibliothèque Richelieu",
-    "subtitle": "Albi · Historic library in Paris noted for displaying wonderful antique",
-    "cityId": "albi-france",
+    "title": "Lord Leycester Hospital",
+    "subtitle": "Warwick · Historic Warwick building with a Beauchamp-rebuilt chapel, recom",
+    "cityId": "warwick-united-kingdom",
     "tab": "places",
-    "episodeId": "join-u-c0f116a3af",
-    "timestampSec": 1420
+    "episodeId": "the-tu-5197723271",
+    "timestampSec": 689
   },
   {
     "kind": "Landmark",
-    "title": "Château du Gô",
-    "subtitle": "Albi · Lapérouse's birthplace on the outer edge of Albi's city center, ",
-    "cityId": "albi-france",
+    "title": "Warwick Castle",
+    "subtitle": "Warwick · Magnificent medieval castle rebuilt by the Beauchamps with twin ",
+    "cityId": "warwick-united-kingdom",
     "tab": "places",
-    "episodeId": "join-u-c0f116a3af",
-    "timestampSec": 306
+    "episodeId": "the-tu-5197723271",
+    "timestampSec": 664
   },
   {
     "kind": "Landmark",
-    "title": "Musée de l'Homme",
-    "subtitle": "Albi · Museum at Trocadéro in Paris located right beside the Naval Muse",
-    "cityId": "albi-france",
+    "title": "Blacklow Hill",
+    "subtitle": "Warwick · Site three miles outside Warwick where Piers Gaveston was execut",
+    "cityId": "warwick-united-kingdom",
     "tab": "places",
-    "episodeId": "join-u-c0f116a3af",
-    "timestampSec": 2820
+    "episodeId": "the-tu-5197723271",
+    "timestampSec": 973
   },
   {
     "kind": "Landmark",
-    "title": "Saint-Salvy Church and Cloister",
-    "subtitle": "Albi · Church in Albi where the hosts note the church interior is modes",
-    "cityId": "albi-france",
+    "title": "Elmley Castle",
+    "subtitle": "Warwick · Ruined Worcestershire residence that served as the original powe",
+    "cityId": "warwick-united-kingdom",
     "tab": "places",
-    "episodeId": "join-u-c0f116a3af",
-    "timestampSec": 2784
-  },
-  {
-    "kind": "City",
-    "title": "Cairns, Australia",
-    "subtitle": "2 episodes · 0 books · 19 places",
-    "cityId": "cairns-australia",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Mini Ep 5 - What happened to the Kuranda Tourist and Grandstand trains?",
-    "subtitle": "The Queensland Rail History Podcast · Cairns",
-    "cityId": "cairns-australia",
-    "tab": "episodes",
-    "episodeId": "queens-bf39766cf5"
-  },
-  {
-    "kind": "Episode",
-    "title": "Tropical North Queensland: Our Top 5 Stay & Play Favourites!",
-    "subtitle": "Travel Australia Podcast by The Feel Good Family · Cairns",
-    "cityId": "cairns-australia",
-    "tab": "episodes",
-    "episodeId": "travel-3815db87de"
+    "episodeId": "the-tu-5197723271",
+    "timestampSec": 924
   },
   {
     "kind": "Landmark",
-    "title": "BIG4 Ingenia Holidays Cairns Coconut",
-    "subtitle": "Cairns · Pet-friendly resort-style caravan park under 10 minutes from Cai",
-    "cityId": "cairns-australia",
+    "title": "St Martin's Church, Stamford",
+    "subtitle": "Warwick · Location of the Cecil tomb crafted by the Cure workshop, similar",
+    "cityId": "warwick-united-kingdom",
     "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 993
-  },
-  {
-    "kind": "Food",
-    "title": "Cape Tribulation Safari Lodge Cafe",
-    "subtitle": "Cairns · Great lunch spot in Cape Tribulation praised for its Spanish mac",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 687
-  },
-  {
-    "kind": "Landmark",
-    "title": "Captain Cook Highway",
-    "subtitle": "Cairns · Breathtaking coastal drive between Palm Cove, Ellis Beach, and t",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 878
-  },
-  {
-    "kind": "Landmark",
-    "title": "Creeks Edge Park Mossman",
-    "subtitle": "Cairns · Small, peaceful cattle-farm camp bordering the Daintree Rainfore",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 1252
-  },
-  {
-    "kind": "Food",
-    "title": "Daintree Ice Cream Company",
-    "subtitle": "Cairns · Recommended tropical ice cream stop while exploring the Daintree",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 580
-  },
-  {
-    "kind": "Landmark",
-    "title": "Daintree Rainforest and Cape Tribulation",
-    "subtitle": "Cairns · World Heritage-listed oldest rainforest in the world where the r",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 542
-  },
-  {
-    "kind": "Food",
-    "title": "Daintree Tea Company",
-    "subtitle": "Cairns · Local tea plantation where visitors can watch tea harvesting and",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 592
-  },
-  {
-    "kind": "Food",
-    "title": "Ellis Beach Bar and Grill",
-    "subtitle": "Cairns · Popular dining spot right across from Ellis Beach Holiday Park; ",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 809
-  },
-  {
-    "kind": "Landmark",
-    "title": "Ellis Beach Oceanfront Holiday Park",
-    "subtitle": "Cairns · Pet-friendly caravan park on a patrolled, palm-lined beach where",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 701
-  },
-  {
-    "kind": "Landmark",
-    "title": "Great Barrier Reef with Reef Magic",
-    "subtitle": "Cairns · Hosts' number one play experience: a full-day outer reef trip fr",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 1901
-  },
-  {
-    "kind": "Landmark",
-    "title": "Hook-A-Barra",
-    "subtitle": "Cairns · Catch-and-release barramundi fishing farm near Mossman that prov",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 847
-  },
-  {
-    "kind": "Landmark",
-    "title": "Kuranda Scenic Railway",
-    "subtitle": "Cairns · Historic tourist railway experience evolving from the original C",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "queens-bf39766cf5",
-    "timestampSec": 913
-  },
-  {
-    "kind": "Landmark",
-    "title": "Magic Botanical Boardwalk",
-    "subtitle": "Cairns · Favourite Daintree rainforest boardwalk with a good chance of sp",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 612
-  },
-  {
-    "kind": "Gear",
-    "title": "Nakie Hammocks",
-    "subtitle": "Cairns · Travel hammocks strung between beachfront palm trees and rainfor",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 768
-  },
-  {
-    "kind": "Landmark",
-    "title": "Newell Beach Farm Stay",
-    "subtitle": "Cairns · Off-grid, pet- and family-friendly farm camping around a barramu",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 324
-  },
-  {
-    "kind": "Landmark",
-    "title": "NRMA Palm Cove Holiday Park",
-    "subtitle": "Cairns · Hosts' number one stay in Tropical North Queensland, featuring m",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 1688
-  },
-  {
-    "kind": "Landmark",
-    "title": "Palm Cove Pier",
-    "subtitle": "Cairns · Scenic pier directly in front of the holiday park noted as one o",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 1881
-  },
-  {
-    "kind": "Gear",
-    "title": "Sublue Electric Scooter",
-    "subtitle": "Cairns · Family-friendly underwater sea scooter used for gliding through ",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "travel-3815db87de",
-    "timestampSec": 1454
-  },
-  {
-    "kind": "Landmark",
-    "title": "Barron Falls",
-    "subtitle": "Cairns · Popular scenic destination along the Cairns Railway that drove a",
-    "cityId": "cairns-australia",
-    "tab": "places",
-    "episodeId": "queens-bf39766cf5",
-    "timestampSec": 222
-  },
-  {
-    "kind": "City",
-    "title": "L'Isle-sur-la-Sorgue, France",
-    "subtitle": "1 episodes · 0 books · 9 places",
-    "cityId": "l-isle-sur-la-sorgue-france",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "How to spend the perfect weekend in Provence",
-    "subtitle": "The Earful Tower: Paris · L'Isle-sur-la-Sorgue",
-    "cityId": "l-isle-sur-la-sorgue-france",
-    "tab": "episodes",
-    "episodeId": "the-ea-c0b022b228"
-  },
-  {
-    "kind": "Food",
-    "title": "Beef Bar",
-    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in Gordes",
-    "cityId": "l-isle-sur-la-sorgue-france",
-    "tab": "places",
-    "episodeId": "the-ea-c0b022b228",
-    "timestampSec": 863
-  },
-  {
-    "kind": "Food",
-    "title": "Honoré",
-    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in L'Isle-sur-la-Sorgue",
-    "cityId": "l-isle-sur-la-sorgue-france",
-    "tab": "places",
-    "episodeId": "the-ea-c0b022b228",
-    "timestampSec": 740
-  },
-  {
-    "kind": "Landmark",
-    "title": "Isle des Leos",
-    "subtitle": "L'Isle-sur-la-Sorgue · Hotel in L'Isle-sur-la-Sorgue",
-    "cityId": "l-isle-sur-la-sorgue-france",
-    "tab": "places",
-    "episodeId": "the-ea-c0b022b228",
-    "timestampSec": 223
-  },
-  {
-    "kind": "Food",
-    "title": "La Roue",
-    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in L'Isle-sur-la-Sorgue",
-    "cityId": "l-isle-sur-la-sorgue-france",
-    "tab": "places",
-    "episodeId": "the-ea-c0b022b228",
-    "timestampSec": 740
-  },
-  {
-    "kind": "Food",
-    "title": "Polpette",
-    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in L'Isle-sur-la-Sorgue",
-    "cityId": "l-isle-sur-la-sorgue-france",
-    "tab": "places",
-    "episodeId": "the-ea-c0b022b228",
-    "timestampSec": 740
-  },
-  {
-    "kind": "Food",
-    "title": "The Mas des Infermieres",
-    "subtitle": "L'Isle-sur-la-Sorgue · Winery owned by Ridley Scott",
-    "cityId": "l-isle-sur-la-sorgue-france",
-    "tab": "places",
-    "episodeId": "the-ea-c0b022b228",
-    "timestampSec": 518
-  },
-  {
-    "kind": "Landmark",
-    "title": "The Village de Bories",
-    "subtitle": "L'Isle-sur-la-Sorgue · Historic site mentioned near Gordes",
-    "cityId": "l-isle-sur-la-sorgue-france",
-    "tab": "places",
-    "episodeId": "the-ea-c0b022b228",
-    "timestampSec": 478
-  },
-  {
-    "kind": "Food",
-    "title": "Umami",
-    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in L'Isle-sur-la-Sorgue",
-    "cityId": "l-isle-sur-la-sorgue-france",
-    "tab": "places",
-    "episodeId": "the-ea-c0b022b228",
-    "timestampSec": 740
-  },
-  {
-    "kind": "Food",
-    "title": "Vivier",
-    "subtitle": "L'Isle-sur-la-Sorgue · Restaurant in L'Isle-sur-la-Sorgue",
-    "cityId": "l-isle-sur-la-sorgue-france",
-    "tab": "places",
-    "episodeId": "the-ea-c0b022b228",
-    "timestampSec": 740
-  },
-  {
-    "kind": "City",
-    "title": "Ischia, Italy",
-    "subtitle": "1 episodes · 0 books · 12 places",
-    "cityId": "ischia-italy",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "343. Ischia and Procida - Two Islands, One Perfect Light [From the Vault]",
-    "subtitle": "Untold Italy · Ischia",
-    "cityId": "ischia-italy",
-    "tab": "episodes",
-    "episodeId": "untold-ec020a70d4"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Bay of Sorgeto",
-    "subtitle": "Ischia · Free coastal hot springs on Ischia where visitors can swim in wa",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 736
-  },
-  {
-    "kind": "Landmark",
-    "title": "Castello Aragonese",
-    "subtitle": "Ischia · Iconic medieval sea castle on Ischia connected to the island by ",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 941
-  },
-  {
-    "kind": "Landmark",
-    "title": "Corricella",
-    "subtitle": "Ischia · Walkable fishing harbor on Procida famous for its pastel-painted",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 1600
-  },
-  {
-    "kind": "Landmark",
-    "title": "Giardini La Mortella",
-    "subtitle": "Ischia · Five-acre manicured botanical gardens in Forio, Ischia, that als",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 1233
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lacco Ameno",
-    "subtitle": "Ischia · Elegant area in Ischia known for independent boutiques, artisan ",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 1370
-  },
-  {
-    "kind": "Landmark",
-    "title": "Negombo Thermal Park",
-    "subtitle": "Ischia · Thermal park on Ischia featuring around 20 pools at varying temp",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 829
-  },
-  {
-    "kind": "Landmark",
-    "title": "Regina Isabella",
-    "subtitle": "Ischia · Splurge hotel on Ischia offering thermal spa treatments and a 36",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 861
-  },
-  {
-    "kind": "Landmark",
-    "title": "Sant'Angelo",
-    "subtitle": "Ischia · Picturesque, boutique-style Mediterranean fishing village on Isc",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 1102
-  },
-  {
-    "kind": "Landmark",
-    "title": "Forio",
-    "subtitle": "Ischia · Relaxed commune on Ischia home to botanical gardens and beaches.",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 1082
-  },
-  {
-    "kind": "Food",
-    "title": "Giardino di Capri",
-    "subtitle": "Ischia · Holly Starr's cooking school and farm-to-table food experience o",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 2467
-  },
-  {
-    "kind": "Food",
-    "title": "Michelangelo",
-    "subtitle": "Ischia · Restaurant on Capri where guest Holly Starr met her husband.",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 225
-  },
-  {
-    "kind": "Landmark",
-    "title": "Poseidon Thermal Gardens",
-    "subtitle": "Ischia · Popular thermal park on Ischia that operates seasonally until ea",
-    "cityId": "ischia-italy",
-    "tab": "places",
-    "episodeId": "untold-ec020a70d4",
-    "timestampSec": 1931
+    "episodeId": "the-tu-5197723271",
+    "timestampSec": 5844
   }
 ]

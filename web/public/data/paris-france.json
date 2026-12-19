@@ -883,6 +883,54 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "wingin-b3bc18d356",
+      "show": "Winging It Travel Podcast",
+      "title": "Winging It On Location – Days 12 to 17 - UK + Paris: A 30k Step Day In Paris, 4 English Breakfasts in 4 Days + Thoughts on Home",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/fad3637d-2dd4-4899-b896-ef3f3f0efa53.mp3",
+      "durationSec": 1499,
+      "publishedAt": "2026-08-24",
+      "summary": "The host wraps up a multi-country trip by revisiting his hometown of Norwich and exploring London and Wokingham over English breakfasts before spending a whirlwind few days in Paris. Travelers get an on-the-ground walking and running itinerary through Paris's 10th arrondissement, Canal Saint-Martin, and classic Left and Right Bank sights.",
+      "mentions": [
+        {
+          "sec": 301,
+          "type": "place",
+          "label": "10th arrondissement"
+        },
+        {
+          "sec": 379,
+          "type": "place",
+          "label": "Canal Saint-Martin"
+        },
+        {
+          "sec": 379,
+          "type": "place",
+          "label": "Palais Garnier"
+        },
+        {
+          "sec": 379,
+          "type": "place",
+          "label": "Place de la Madeleine"
+        },
+        {
+          "sec": 379,
+          "type": "place",
+          "label": "Seine"
+        },
+        {
+          "sec": 463,
+          "type": "place",
+          "label": "Jardin du Luxembourg"
+        },
+        {
+          "sec": 974,
+          "type": "place",
+          "label": "Notre-Dame"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -1085,6 +1133,27 @@
       "source": "podcast"
     },
     {
+      "name": "Notre Dame",
+      "type": "Landmark",
+      "note": "Cathedral reopened to the public for tower climbs after the fire (6 Parvis Notre-Dame, 75004).",
+      "episodeId": "the-ea-f97c3dcbb5",
+      "timestampSec": 325,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.85294,
+      "lon": 2.35005,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "The Earful Tower: Paris",
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Père Lachaise Cemetery",
       "type": "Landmark",
       "note": "Famous hilltop cemetery accessible near Gambetta metro, offering panoramic westward views toward the Eiffel Tower.",
@@ -1099,6 +1168,27 @@
       "mentionedByShows": [
         "The French Culture Podcast (by Paris Unlocked)",
         "Join Us in France"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Canal Saint-Martin",
+      "type": "Landmark",
+      "note": "Popular canal district about a 20-minute walk from the Parc des Buttes-Chaumont.",
+      "episodeId": "join-u-b0c05d5436",
+      "timestampSec": 1584,
+      "show": "Join Us in France",
+      "lat": 48.86896,
+      "lon": 2.36717,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "Join Us in France",
+        "Winging It Travel Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -1507,26 +1597,6 @@
       "source": "podcast"
     },
     {
-      "name": "Notre Dame",
-      "type": "Landmark",
-      "note": "Cathedral reopened to the public for tower climbs after the fire (6 Parvis Notre-Dame, 75004).",
-      "episodeId": "the-ea-f97c3dcbb5",
-      "timestampSec": 325,
-      "show": "The Earful Tower: Paris",
-      "lat": 48.85294,
-      "lon": 2.35005,
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "The Earful Tower: Paris"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Parc de Belleville",
       "type": "Landmark",
       "note": "Hilltop park with a belvedere viewpoint overlooking the Eiffel Tower and popular with locals on summer weekends.",
@@ -1760,6 +1830,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "10th arrondissement",
+      "type": "Landmark",
+      "note": "Parisian neighborhood where the host stays and bases his exploration of the city.",
+      "episodeId": "wingin-b3bc18d356",
+      "timestampSec": 301,
+      "show": "Winging It Travel Podcast",
+      "lat": 48.87622,
+      "lon": 2.35952,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -2007,26 +2097,6 @@
       "source": "podcast"
     },
     {
-      "name": "Canal Saint-Martin",
-      "type": "Landmark",
-      "note": "Popular canal district about a 20-minute walk from the Parc des Buttes-Chaumont.",
-      "episodeId": "join-u-b0c05d5436",
-      "timestampSec": 1584,
-      "show": "Join Us in France",
-      "lat": 48.86896,
-      "lon": 2.36717,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Join Us in France"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Cité de l'Architecture et du Patrimoine",
       "type": "Landmark",
       "note": "Museum and cultural institution discussed in the episode.",
@@ -2240,6 +2310,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Jardin du Luxembourg",
+      "type": "Landmark",
+      "note": "Major Parisian park visited as part of a 30,000-step walk across the city.",
+      "episodeId": "wingin-b3bc18d356",
+      "timestampSec": 463,
+      "show": "Winging It Travel Podcast",
+      "lat": 48.84672,
+      "lon": 2.33641,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -2627,6 +2717,26 @@
       "source": "podcast"
     },
     {
+      "name": "Palais Garnier",
+      "type": "Landmark",
+      "note": "Historic Paris opera house visited while wandering through the city.",
+      "episodeId": "wingin-b3bc18d356",
+      "timestampSec": 379,
+      "show": "Winging It Travel Podcast",
+      "lat": 48.87209,
+      "lon": 2.33233,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Parc André Citroën",
       "type": "Landmark",
       "note": "Notable green space located in the 15th arrondissement.",
@@ -2680,6 +2790,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Place de la Madeleine",
+      "type": "Landmark",
+      "note": "Notable Parisian square visited during a full day of sightseeing on foot.",
+      "episodeId": "wingin-b3bc18d356",
+      "timestampSec": 379,
+      "show": "Winging It Travel Podcast",
+      "lat": 48.86948,
+      "lon": 2.32454,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -2764,6 +2894,26 @@
       "isUnesco": false,
       "unescoId": null,
       "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Seine",
+      "type": "Landmark",
+      "note": "Central river in Paris walked along on the way to meet a friend for coffee.",
+      "episodeId": "wingin-b3bc18d356",
+      "timestampSec": 379,
+      "show": "Winging It Travel Podcast",
+      "lat": 48.8655,
+      "lon": 2.32114,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": true,
+      "unescoId": "600",
+      "unescoName": "Paris, Banks of the Seine",
       "source": "podcast"
     },
     {

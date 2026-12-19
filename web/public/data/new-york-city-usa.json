@@ -770,9 +770,98 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "strict-d0bfd26da4",
+      "show": "Strictly Facts: A Guide to Caribbean History and Culture",
+      "title": "How Caribbean Immigrants Built Safety Nets In New York with Dr. Tyesha Maddox",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1562981/episodes/19807214-how-caribbean-immigrants-built-safety-nets-in-new-york-with-dr-tyesha-maddox.mp3",
+      "durationSec": 2996,
+      "publishedAt": "2026-09-16",
+      "summary": "Listeners learn how late 19th- and early 20th-century Caribbean immigrants shaped New York City—from fueling the Harlem Renaissance to building vibrant enclaves in Brooklyn—through mutual aid societies and benevolent associations. The episode explores how these collective care organizations preserved cultural identity, fostered Black diasporic solidarity, and left lasting neighborhood landmarks.",
+      "mentions": [
+        {
+          "sec": 1576,
+          "type": "book",
+          "label": "Blood relations"
+        },
+        {
+          "sec": 2605,
+          "type": "book",
+          "label": "Brown girl, brownstones"
+        },
+        {
+          "sec": 301,
+          "type": "place",
+          "label": "Brooklyn"
+        },
+        {
+          "sec": 344,
+          "type": "place",
+          "label": "Schomburg Center for Research in Black Culture"
+        },
+        {
+          "sec": 1202,
+          "type": "place",
+          "label": "Flatbush"
+        },
+        {
+          "sec": 1406,
+          "type": "place",
+          "label": "Harlem"
+        },
+        {
+          "sec": 1995,
+          "type": "place",
+          "label": "Antigua and Barbuda Progressive Society"
+        },
+        {
+          "sec": 2046,
+          "type": "place",
+          "label": "St. Lucia Benevolent Association"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
+    {
+      "title": "Brown girl, brownstones",
+      "author": "Paule Marshall",
+      "isbn": null,
+      "openLibraryKey": "/works/OL15829612W",
+      "episodeId": "strict-d0bfd26da4",
+      "show": "Strictly Facts: A Guide to Caribbean History and Culture",
+      "timestampSec": 2605,
+      "quote": "A foundational Brooklyn novel depicting a Barbadian homeowners association that mirrors real-life Caribbean mutual aid societies.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Strictly Facts: A Guide to Caribbean History and Culture"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Blood relations",
+      "author": "Irma Watkins-Owens",
+      "isbn": null,
+      "openLibraryKey": "/works/OL2957014W",
+      "episodeId": "strict-d0bfd26da4",
+      "show": "Strictly Facts: A Guide to Caribbean History and Culture",
+      "timestampSec": 1576,
+      "quote": "Looks at a block in Harlem where Caribbean, African, and African American migrants came together to build the neighborhood.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Strictly Facts: A Guide to Caribbean History and Culture"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
     {
       "title": "The Gangs of New York",
       "author": "Herbert Asbury",
@@ -874,6 +963,27 @@
   ],
   "placesAndGear": [
     {
+      "name": "Harlem",
+      "type": "Landmark",
+      "note": "Neighborhood built in part by early 20th-century Caribbean immigrants who helped ignite the Harlem Renaissance and New Negro movement.",
+      "episodeId": "strict-d0bfd26da4",
+      "timestampSec": 1406,
+      "show": "Strictly Facts: A Guide to Caribbean History and Culture",
+      "lat": 40.80786,
+      "lon": -73.94547,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "The Bowery Boys",
+        "Strictly Facts: A Guide to Caribbean History and Culture"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Broadway",
       "type": "Landmark",
       "note": "Mid-19th-century hub for grand department stores, hotels, retail, and entertainment in SoHo.",
@@ -888,6 +998,27 @@
       "mentionedByShows": [
         "The Frommer's Travel Show",
         "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Flatbush",
+      "type": "Landmark",
+      "note": "Established Brooklyn Caribbean neighborhood where locals and visitors can easily find authentic Caribbean foods like doubles and tea.",
+      "episodeId": "strict-d0bfd26da4",
+      "timestampSec": 1202,
+      "show": "Strictly Facts: A Guide to Caribbean History and Culture",
+      "lat": 40.65205,
+      "lon": -73.95903,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "The Bowery Boys",
+        "Strictly Facts: A Guide to Caribbean History and Culture"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -975,6 +1106,26 @@
       "source": "podcast"
     },
     {
+      "name": "Antigua and Barbuda Progressive Society",
+      "type": "Landmark",
+      "note": "Historic mutual aid organization that still owns its original building on 123rd Street in Harlem, co-named after one of its founders.",
+      "episodeId": "strict-d0bfd26da4",
+      "timestampSec": 1995,
+      "show": "Strictly Facts: A Guide to Caribbean History and Culture",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Strictly Facts: A Guide to Caribbean History and Culture"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Boerum Hill",
       "type": "Landmark",
       "note": "Brooklyn neighborhood highlighted alongside Cobble Hill and Carroll Gardens for its 19th-century rowhouses and 1960s rebranding.",
@@ -988,6 +1139,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Brooklyn",
+      "type": "Landmark",
+      "note": "Borough where diverse Black diasporic communities converged and where New York's Caribbean community eventually centered.",
+      "episodeId": "strict-d0bfd26da4",
+      "timestampSec": 301,
+      "show": "Strictly Facts: A Guide to Caribbean History and Culture",
+      "lat": 40.6526,
+      "lon": -73.94972,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Strictly Facts: A Guide to Caribbean History and Culture"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -1268,6 +1439,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Schomburg Center for Research in Black Culture",
+      "type": "Landmark",
+      "note": "Essential Harlem archive and research center holding historic Caribbean mutual aid society records.",
+      "episodeId": "strict-d0bfd26da4",
+      "timestampSec": 344,
+      "show": "Strictly Facts: A Guide to Caribbean History and Culture",
+      "lat": 40.81465,
+      "lon": -73.94099,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Strictly Facts: A Guide to Caribbean History and Culture"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -1975,26 +2166,6 @@
       "source": "podcast"
     },
     {
-      "name": "Flatbush",
-      "type": "Landmark",
-      "note": "Brooklyn neighborhood featured in an 1896 newspaper ghost story involving a disturbing cellar artifact.",
-      "episodeId": "the-bo-b119147896",
-      "timestampSec": 2274,
-      "show": "The Bowery Boys",
-      "lat": 40.65205,
-      "lon": -73.95903,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "The Bowery Boys"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Flushing Meeting House",
       "type": "Landmark",
       "note": "Historic site in an old Dutch village tied to a sighting of three dancing ghosts.",
@@ -2063,26 +2234,6 @@
       "show": "The Bowery Boys",
       "lat": 40.73795,
       "lon": -73.98592,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "The Bowery Boys"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
-      "name": "Harlem",
-      "type": "Landmark",
-      "note": "Manhattan neighborhood home to Harry Houdini's former brownstone.",
-      "episodeId": "the-bo-b119147896",
-      "timestampSec": 3697,
-      "show": "The Bowery Boys",
-      "lat": 40.80786,
-      "lon": -73.94547,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -2428,6 +2579,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St. Lucia Benevolent Association",
+      "type": "Landmark",
+      "note": "Century-old organization that relocated from Harlem to a permanent house in Brooklyn alongside its membership.",
+      "episodeId": "strict-d0bfd26da4",
+      "timestampSec": 2046,
+      "show": "Strictly Facts: A Guide to Caribbean History and Culture",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Strictly Facts: A Guide to Caribbean History and Culture"
       ],
       "isUnesco": false,
       "unescoId": null,

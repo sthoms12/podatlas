@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Los Angeles, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/los-angeles-usa</link>
+    <atom:link href="https://podatlas.app/feeds/los-angeles-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Exploring the city on foot during The Great LA Walk</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Exploring the city on foot during The Great LA Walk</itunes:summary>
+    <item>
+      <title>The Atlas Obscura Podcast — Route 66 Week: The Great LA Walk</title>
+      <guid isPermaLink="false">podatlas:los-angeles-usa:atlas--2bae62b328</guid>
+      <link>https://podatlas.app/city/los-angeles-usa</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The Atlas Obscura Podcast: Listeners learn about The Great LA Walk, an annual event where hundreds of Angelenos come together to walk across Los Angeles and challenge the notion that nobody walks in the city, framed within a Route 66 series moving west from Oklahoma.</description>
+      <itunes:author>The Atlas Obscura Podcast</itunes:author>
+      <itunes:duration>1102</itunes:duration>
+      <itunes:summary>Listeners learn about The Great LA Walk, an annual event where hundreds of Angelenos come together to walk across Los Angeles and challenge the notion that nobody walks in the city, framed within a Route 66 series moving west from Oklahoma.</itunes:summary>
+      <enclosure url="https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/5c294edc-c147-416a-a4ea-dce7b040acbf/episodes/ce9fe849-eedd-478d-851c-c59bcfdf3639/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=5c294edc-c147-416a-a4ea-dce7b040acbf&amp;awEpisodeId=ce9fe849-eedd-478d-851c-c59bcfdf3639&amp;feed=xKJ93w_w" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

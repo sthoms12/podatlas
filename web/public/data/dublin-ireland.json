@@ -303,6 +303,29 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "amplif-11b9829677",
+      "show": "Amplify Archaeology Podcast",
+      "title": "Digging Drumanagh Amplify Archaeology Podcast",
+      "category": "History",
+      "audioUrl": "https://media.blubrry.com/3841396/media.blubrry.com/amplify_archaeology/content.blubrry.com/amplify_archaeology/Digging_Drumanagh_Amplify_Archaeology_Podcast.mp3",
+      "durationSec": 2832,
+      "publishedAt": "2025-02-07",
+      "summary": "Listeners discover the coastal headland of Drumanagh in North County Dublin, home to an early 19th-century Martello tower and a major Iron Age promontory fort. Excavations at the site have revealed fascinating evidence of craft industry and trade links between Iron Age Ireland and the Roman world.",
+      "mentions": [
+        {
+          "sec": 266,
+          "type": "place",
+          "label": "Drumanagh Promontory Fort"
+        },
+        {
+          "sec": 655,
+          "type": "place",
+          "label": "Swords Castle"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -630,6 +653,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Drumanagh Promontory Fort",
+      "type": "Landmark",
+      "note": "Scenic coastal headland between Loughshinny and Rush featuring Iron Age earthworks, a deep ditch, and an early 19th-century Martello tower, popular for walks and sea air.",
+      "episodeId": "amplif-11b9829677",
+      "timestampSec": 266,
+      "show": "Amplify Archaeology Podcast",
+      "lat": 53.5407,
+      "lon": -6.07867,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Amplify Archaeology Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -1310,6 +1353,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Swords Castle",
+      "type": "Landmark",
+      "note": "Historic site in North County Dublin where archaeologist Christine Baker led community archaeology excavations.",
+      "episodeId": "amplif-11b9829677",
+      "timestampSec": 655,
+      "show": "Amplify Archaeology Podcast",
+      "lat": 53.45987,
+      "lon": -6.22001,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Amplify Archaeology Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,

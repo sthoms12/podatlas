@@ -1,0 +1,277 @@
+{
+  "id": "warwick-united-kingdom",
+  "name": "Warwick",
+  "country": "United Kingdom",
+  "lat": 52.2833,
+  "lon": -1.5833,
+  "primaryCategory": "Travel",
+  "tagline": "Historic county town of medieval castles and Tudor tombs",
+  "episodes": [
+    {
+      "id": "the-tu-5197723271",
+      "show": "The Tudor History & Travel Show",
+      "title": "Guardians of History: Secrets of the Beauchamp Chapel (Full Episode)",
+      "category": "Travel",
+      "audioUrl": "https://episodes.castos.com/644b7bd726c9a3-77746600/2714945/c1e-xj0xmhkpv37cr8nm5-0vvow5nqavvx-5wpysq.mp3",
+      "durationSec": 7680,
+      "publishedAt": "2026-12-12",
+      "summary": "Listeners explore the Beauchamp Chapel inside St. Mary's Church in Warwick with church historian Tim Clark, uncovering its exquisite 15th-century stained glass and architectural storytelling. The episode traces the intertwined histories of the Beauchamp and Dudley families through the magnificent tombs of Richard Beauchamp, Ambrose Dudley, Robert Dudley, and his young son.",
+      "mentions": [
+        {
+          "sec": 147,
+          "type": "place",
+          "label": "Beauchamp Chapel"
+        },
+        {
+          "sec": 147,
+          "type": "place",
+          "label": "Collegiate Church of St. Mary, Warwick"
+        },
+        {
+          "sec": 664,
+          "type": "place",
+          "label": "Warwick Castle"
+        },
+        {
+          "sec": 689,
+          "type": "place",
+          "label": "Lord Leycester Hospital"
+        },
+        {
+          "sec": 455,
+          "type": "place",
+          "label": "Henry VII Chapel, Westminster Abbey"
+        },
+        {
+          "sec": 7398,
+          "type": "place",
+          "label": "Charlecote Park"
+        },
+        {
+          "sec": 7398,
+          "type": "place",
+          "label": "Baddesley Clinton"
+        },
+        {
+          "sec": 924,
+          "type": "place",
+          "label": "Elmley Castle"
+        },
+        {
+          "sec": 973,
+          "type": "place",
+          "label": "Blacklow Hill"
+        },
+        {
+          "sec": 5844,
+          "type": "place",
+          "label": "St Martin's Church, Stamford"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Baddesley Clinton",
+      "type": "Landmark",
+      "note": "National Trust property within half an hour of Warwick recommended as very well worth visiting.",
+      "episodeId": "the-tu-5197723271",
+      "timestampSec": 7398,
+      "show": "The Tudor History & Travel Show",
+      "lat": 52.34101,
+      "lon": -1.7088,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Beauchamp Chapel",
+      "type": "Landmark",
+      "note": "Called the jewel of Warwick; renowned for its 15th-century jeweled stained glass and the tombs of Richard Beauchamp and the Dudley family.",
+      "episodeId": "the-tu-5197723271",
+      "timestampSec": 147,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Charlecote Park",
+      "type": "Landmark",
+      "note": "National Trust property near Warwick recommended as very well worth visiting.",
+      "episodeId": "the-tu-5197723271",
+      "timestampSec": 7398,
+      "show": "The Tudor History & Travel Show",
+      "lat": 52.20533,
+      "lon": -1.62213,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Collegiate Church of St. Mary, Warwick",
+      "type": "Landmark",
+      "note": "Parish church in the centre of Warwick housing the Beauchamp Chapel as well as the 14th-century chancel tomb of Thomas Beauchamp and Catherine Mortimer.",
+      "episodeId": "the-tu-5197723271",
+      "timestampSec": 147,
+      "show": "The Tudor History & Travel Show",
+      "lat": 52.28228,
+      "lon": -1.58801,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Henry VII Chapel, Westminster Abbey",
+      "type": "Landmark",
+      "note": "Mentioned by the host as one of her favorite lady chapels in the country alongside the Beauchamp Chapel.",
+      "episodeId": "the-tu-5197723271",
+      "timestampSec": 455,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lord Leycester Hospital",
+      "type": "Landmark",
+      "note": "Historic Warwick building with a Beauchamp-rebuilt chapel, recommended alongside St. Mary's and the castle.",
+      "episodeId": "the-tu-5197723271",
+      "timestampSec": 689,
+      "show": "The Tudor History & Travel Show",
+      "lat": 52.28015,
+      "lon": -1.59046,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Warwick Castle",
+      "type": "Landmark",
+      "note": "Magnificent medieval castle rebuilt by the Beauchamps with twin towers and a great gatehouse, recommended to pair with a visit to St. Mary's.",
+      "episodeId": "the-tu-5197723271",
+      "timestampSec": 664,
+      "show": "The Tudor History & Travel Show",
+      "lat": 52.27798,
+      "lon": -1.58734,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Blacklow Hill",
+      "type": "Landmark",
+      "note": "Site three miles outside Warwick where Piers Gaveston was executed.",
+      "episodeId": "the-tu-5197723271",
+      "timestampSec": 973,
+      "show": "The Tudor History & Travel Show",
+      "lat": 52.30528,
+      "lon": -1.57811,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Elmley Castle",
+      "type": "Landmark",
+      "note": "Ruined Worcestershire residence that served as the original power base of the Beauchamp family.",
+      "episodeId": "the-tu-5197723271",
+      "timestampSec": 924,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St Martin's Church, Stamford",
+      "type": "Landmark",
+      "note": "Location of the Cecil tomb crafted by the Cure workshop, similar in style to Ambrose Dudley's tomb.",
+      "episodeId": "the-tu-5197723271",
+      "timestampSec": 5844,
+      "show": "The Tudor History & Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

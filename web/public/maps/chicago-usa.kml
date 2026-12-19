@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Chicago, USA</name>
     <description>Winding political wards and hidden unincorporated enclaves on the Southwest Side</description>
     <Placemark>
+      <name>Uptown</name>
+      <description>[Landmark] North Side Chicago neighborhood that served as the central hub for Native American families migrating to the city during the mid-20th century. (Curious City (WBEZ) @ 01:14)</description>
+      <Point>
+        <coordinates>-87.65555,41.96663,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Wrigley Field</name>
       <description>[Landmark] Iconic Northside ballpark of the Chicago Cubs (originally Wiegman Park), celebrated for its ivy-covered walls, hand-turned scoreboard, red marquee, and lively surrounding neighborhood bars. (Curious City (WBEZ) @ 03:01)</description>
       <Point>
@@ -36,6 +43,20 @@
       <description>[Landmark] The original CTA line where rail workers launched the holiday train tradition in 1992 to deliver charity food boxes. (Curious City (WBEZ) @ 08:45)</description>
       <Point>
         <coordinates>-87.80837,41.98143,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Goldblatt's</name>
+      <description>[Landmark] Former department store at the corner of Broadway and Lawrence in Uptown where residents bought clothing and essentials. (Curious City (WBEZ) @ 13:23)</description>
+      <Point>
+        <coordinates>-87.6656,41.80836,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Humboldt Park</name>
+      <description>[Landmark] Chicago neighborhood noted for its vibrant Puerto Rican community. (Curious City (WBEZ) @ 00:49)</description>
+      <Point>
+        <coordinates>-87.72091,41.90279,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -81,6 +102,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>North Center</name>
+      <description>[Landmark] Chicago neighborhood where the Kateri Center offers community space for Indigenous language circles. (Curious City (WBEZ) @ 16:52)</description>
+      <Point>
+        <coordinates>-87.67909,41.95418,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Old Post Office</name>
+      <description>[Landmark] Downtown building that formerly housed the Bureau of Indian Affairs' Chicago relocation office on its top floor. (Curious City (WBEZ) @ 06:08)</description>
+      <Point>
+        <coordinates>-87.63869,41.87557,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>The Loop</name>
       <description>[Landmark] Downtown Chicago's elevated train circuit where the CTA runs an unannounced test of the holiday train before Thanksgiving. (Curious City (WBEZ) @ 05:08)</description>
       <Point>
@@ -92,6 +127,20 @@
       <description>[Landmark] Westside area where the Chicago White Stockings (later the Cubs) played at their home stadium for over two decades before moving to the Northside. (Curious City (WBEZ) @ 05:20)</description>
       <Point>
         <coordinates>-87.67535,41.86559,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Union Station</name>
+      <description>[Landmark] Historic Chicago rail hub where Native Americans arriving via federal relocation buses first entered the city. (Curious City (WBEZ) @ 06:02)</description>
+      <Point>
+        <coordinates>-87.64041,41.8787,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>West Ridge</name>
+      <description>[Landmark] Chicago neighborhood noted for its South Asian population. (Curious City (WBEZ) @ 00:49)</description>
+      <Point>
+        <coordinates>-87.69624,42.00355,0</coordinates>
       </Point>
     </Placemark>
   </Document>

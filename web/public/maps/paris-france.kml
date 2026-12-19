@@ -18,10 +18,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Notre Dame</name>
+      <description>[Landmark] Recommended by 2 shows. Cathedral reopened to the public for tower climbs after the fire (6 Parvis Notre-Dame, 75004). (The Earful Tower: Paris @ 05:25)</description>
+      <Point>
+        <coordinates>2.35005,48.85294,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Père Lachaise Cemetery</name>
       <description>[Landmark] Recommended by 2 shows. Famous hilltop cemetery accessible near Gambetta metro, offering panoramic westward views toward the Eiffel Tower. (Join Us in France @ 04:51)</description>
       <Point>
         <coordinates>2.39401,48.86113,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Canal Saint-Martin</name>
+      <description>[Landmark] Recommended by 2 shows. Popular canal district about a 20-minute walk from the Parc des Buttes-Chaumont. (Join Us in France @ 26:24)</description>
+      <Point>
+        <coordinates>2.36717,48.86896,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -165,13 +179,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Notre Dame</name>
-      <description>[Landmark] Cathedral reopened to the public for tower climbs after the fire (6 Parvis Notre-Dame, 75004). (The Earful Tower: Paris @ 05:25)</description>
-      <Point>
-        <coordinates>2.35005,48.85294,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Parc de Belleville</name>
       <description>[Landmark] Hilltop park with a belvedere viewpoint overlooking the Eiffel Tower and popular with locals on summer weekends. (Join Us in France @ 12:14)</description>
       <Point>
@@ -235,6 +242,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>10th arrondissement</name>
+      <description>[Landmark] Parisian neighborhood where the host stays and bases his exploration of the city. (Winging It Travel Podcast @ 05:01)</description>
+      <Point>
+        <coordinates>2.35952,48.87622,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>16th Arrondissement</name>
       <description>[Landmark] Paris neighborhood where the guest stayed during her initial three-month rental. (Join Us in France @ 42:27)</description>
       <Point>
@@ -291,13 +305,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Canal Saint-Martin</name>
-      <description>[Landmark] Popular canal district about a 20-minute walk from the Parc des Buttes-Chaumont. (Join Us in France @ 26:24)</description>
-      <Point>
-        <coordinates>2.36717,48.86896,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Cité de l'Architecture et du Patrimoine</name>
       <description>[Landmark] Museum and cultural institution discussed in the episode. (The Earful Tower: Paris @ 09:17)</description>
       <Point>
@@ -351,6 +358,13 @@
       <description>[Landmark] Park and outdoor attraction mentioned in the episode. (The Earful Tower: Paris @ 13:21)</description>
       <Point>
         <coordinates>2.26489,48.8781,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jardin du Luxembourg</name>
+      <description>[Landmark] Major Parisian park visited as part of a 30,000-step walk across the city. (Winging It Travel Podcast @ 07:43)</description>
+      <Point>
+        <coordinates>2.33641,48.84672,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -452,6 +466,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Palais Garnier</name>
+      <description>[Landmark] Historic Paris opera house visited while wandering through the city. (Winging It Travel Podcast @ 06:19)</description>
+      <Point>
+        <coordinates>2.33233,48.87209,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Parc André Citroën</name>
       <description>[Landmark] Notable green space located in the 15th arrondissement. (Join Us in France @ 45:54)</description>
       <Point>
@@ -473,6 +494,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Place de la Madeleine</name>
+      <description>[Landmark] Notable Parisian square visited during a full day of sightseeing on foot. (Winging It Travel Podcast @ 06:19)</description>
+      <Point>
+        <coordinates>2.32454,48.86948,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Point Éphémère</name>
       <description>[Landmark] Cultural venue mentioned during the museums and culture segment. (The Earful Tower: Paris @ 11:53)</description>
       <Point>
@@ -484,6 +512,13 @@
       <description>[Landmark] A major shopping street featuring boutiques and a Sunday flea market. (The Earful Tower: Paris @ 11:28)</description>
       <Point>
         <coordinates>2.29447,48.84538,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Seine</name>
+      <description>[Landmark] [UNESCO World Heritage] Central river in Paris walked along on the way to meet a friend for coffee. (Winging It Travel Podcast @ 06:19)</description>
+      <Point>
+        <coordinates>2.32114,48.8655,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

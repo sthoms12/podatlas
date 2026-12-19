@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-19",
+    "kind": "data",
+    "title": "Added Djanet, Algeria, Los Angeles, USA, Porto, Portugal +1 more",
+    "summary": "Automated pipeline refresh added 4 new cities, 10 new episodes, 8 books, 53 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Djanet, Algeria",
+        "href": "/city/djanet-algeria"
+      },
+      {
+        "label": "Los Angeles, USA",
+        "href": "/city/los-angeles-usa"
+      },
+      {
+        "label": "Porto, Portugal",
+        "href": "/city/porto-portugal"
+      },
+      {
+        "label": "Warwick, United Kingdom",
+        "href": "/city/warwick-united-kingdom"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "kind": "data",
     "title": "Added Lyon, France, Avignon, France, Tours, France +4 more",
