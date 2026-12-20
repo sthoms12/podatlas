@@ -1,0 +1,77 @@
+{
+  "id": "beaufort-west-south-africa",
+  "name": "Beaufort West",
+  "country": "South Africa",
+  "lat": -32.3567,
+  "lon": 22.583,
+  "primaryCategory": "Travel",
+  "tagline": "Gateway to the Karoo National Park and birthplace of Prof. Chris Barnard.",
+  "episodes": [
+    {
+      "id": "road-t-0c870cf7a7",
+      "show": "Road Trip's Podcast: Travel in South Africa",
+      "title": "Chris Barnard and Beaufort West",
+      "category": "Travel",
+      "audioUrl": "https://www.buzzsprout.com/1860462/episodes/19646391-chris-barnard-and-beaufort-west.mp3",
+      "durationSec": 1639,
+      "publishedAt": "2026-08-14",
+      "summary": "Listeners learn about Beaufort West, a small Karoo town along the N1 highway that serves as an ideal overnight stop at the entrance to Karoo National Park and is famous as the birthplace of Prof. Chris Barnard.",
+      "mentions": [
+        {
+          "sec": 44,
+          "type": "place",
+          "label": "Karoo National Park"
+        },
+        {
+          "sec": 667,
+          "type": "place",
+          "label": "Chris Barnard's Birthplace House"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Karoo National Park",
+      "type": "Landmark",
+      "note": "Located right at the entrance of Beaufort West and praised as a fantastic park to visit.",
+      "episodeId": "road-t-0c870cf7a7",
+      "timestampSec": 44,
+      "show": "Road Trip's Podcast: Travel in South Africa",
+      "lat": -32.36343,
+      "lon": 22.54122,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Road Trip's Podcast: Travel in South Africa"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chris Barnard's Birthplace House",
+      "type": "Landmark",
+      "note": "The house in Beaufort West where Prof. Chris Barnard was born, featured in a viral Facebook post.",
+      "episodeId": "road-t-0c870cf7a7",
+      "timestampSec": 667,
+      "show": "Road Trip's Podcast: Travel in South Africa",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Road Trip's Podcast: Travel in South Africa"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

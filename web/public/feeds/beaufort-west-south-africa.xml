@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Beaufort West, South Africa Podcast Playlist</title>
+    <link>https://podatlas.app/city/beaufort-west-south-africa</link>
+    <atom:link href="https://podatlas.app/feeds/beaufort-west-south-africa.xml" rel="self" type="application/rss+xml" />
+    <description>Gateway to the Karoo National Park and birthplace of Prof. Chris Barnard.</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Gateway to the Karoo National Park and birthplace of Prof. Chris Barnard.</itunes:summary>
+    <item>
+      <title>Road Trip's Podcast: Travel in South Africa — Chris Barnard and Beaufort West</title>
+      <guid isPermaLink="false">podatlas:beaufort-west-south-africa:road-t-0c870cf7a7</guid>
+      <link>https://podatlas.app/city/beaufort-west-south-africa</link>
+      <pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Road Trip's Podcast: Travel in South Africa: Listeners learn about Beaufort West, a small Karoo town along the N1 highway that serves as an ideal overnight stop at the entrance to Karoo National Park and is famous as the birthplace of Prof. Chris Barnard.
+
+Mentioned:
+• [00:44] Karoo National Park (place)
+• [11:07] Chris Barnard's Birthplace House (place)</description>
+      <itunes:author>Road Trip's Podcast: Travel in South Africa</itunes:author>
+      <itunes:duration>1639</itunes:duration>
+      <itunes:summary>Listeners learn about Beaufort West, a small Karoo town along the N1 highway that serves as an ideal overnight stop at the entrance to Karoo National Park and is famous as the birthplace of Prof. Chris Barnard.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1860462/episodes/19646391-chris-barnard-and-beaufort-west.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

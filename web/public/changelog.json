@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-20",
+    "kind": "data",
+    "title": "Added Beaufort West, South Africa",
+    "summary": "Automated pipeline refresh added 1 new city, 3 new episodes, 1 book, 14 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Beaufort West, South Africa",
+        "href": "/city/beaufort-west-south-africa"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "kind": "data",
     "title": "Added Djanet, Algeria, Los Angeles, USA, Porto, Portugal +1 more",

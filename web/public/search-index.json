@@ -1333,7 +1333,7 @@
   {
     "kind": "City",
     "title": "Chicago, USA",
-    "subtitle": "7 episodes · 5 books · 31 places",
+    "subtitle": "8 episodes · 5 books · 42 places",
     "cityId": "chicago-usa",
     "tab": "episodes"
   },
@@ -1392,6 +1392,14 @@
     "cityId": "chicago-usa",
     "tab": "episodes",
     "episodeId": "curiou-0be01e163e"
+  },
+  {
+    "kind": "Episode",
+    "title": "Chicago with Children",
+    "subtitle": "Out Of Office: A Travel Podcast · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "out-of-3dee43102f"
   },
   {
     "kind": "Book",
@@ -1493,6 +1501,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "606 Trail",
+    "subtitle": "Chicago · Elevated park and trail featuring Bird Eyes public art.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "out-of-3dee43102f",
+    "timestampSec": 1994
+  },
+  {
+    "kind": "Landmark",
     "title": "Bridgeport",
     "subtitle": "Chicago · Southside neighborhood whose Irish-American community warmly wel",
     "cityId": "chicago-usa",
@@ -1537,6 +1554,51 @@
     "timestampSec": 188
   },
   {
+    "kind": "Food",
+    "title": "Devil Dawgs",
+    "subtitle": "Chicago · Hot dog spot in Chicago discussed during the family trip.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "out-of-3dee43102f",
+    "timestampSec": 761
+  },
+  {
+    "kind": "Food",
+    "title": "Doughnut Vault",
+    "subtitle": "Chicago · Popular Chicago doughnut spot mentioned.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "out-of-3dee43102f",
+    "timestampSec": 1085
+  },
+  {
+    "kind": "Landmark",
+    "title": "Field Museum",
+    "subtitle": "Chicago · Natural history museum noted for SUE the T. rex.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "out-of-3dee43102f",
+    "timestampSec": 1410
+  },
+  {
+    "kind": "Food",
+    "title": "Firecakes Donuts",
+    "subtitle": "Chicago · Chicago doughnut shop highlighted in the episode.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "out-of-3dee43102f",
+    "timestampSec": 996
+  },
+  {
+    "kind": "Food",
+    "title": "Giordano's",
+    "subtitle": "Chicago · Famous Chicago pizza chain featured in the food discussion.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "out-of-3dee43102f",
+    "timestampSec": 930
+  },
+  {
     "kind": "Landmark",
     "title": "Goldblatt's",
     "subtitle": "Chicago · Former department store at the corner of Broadway and Lawrence i",
@@ -1544,6 +1606,15 @@
     "tab": "places",
     "episodeId": "curiou-0be01e163e",
     "timestampSec": 803
+  },
+  {
+    "kind": "Landmark",
+    "title": "Griffin Museum of Science and Industry",
+    "subtitle": "Chicago · Science museum featuring the U-505 submarine and Swiss Jollyball",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "out-of-3dee43102f",
+    "timestampSec": 1600
   },
   {
     "kind": "Landmark",
@@ -1580,6 +1651,24 @@
     "tab": "places",
     "episodeId": "curiou-ce4985bfee",
     "timestampSec": 809
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lincoln Park Zoo",
+    "subtitle": "Chicago · Family-friendly zoo in Chicago's Lincoln Park.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "out-of-3dee43102f",
+    "timestampSec": 1332
+  },
+  {
+    "kind": "Landmark",
+    "title": "Maggie Daley Park",
+    "subtitle": "Chicago · Downtown park known for its expansive Play Garden for kids.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "out-of-3dee43102f",
+    "timestampSec": 1175
   },
   {
     "kind": "Landmark",
@@ -1625,6 +1714,15 @@
     "tab": "places",
     "episodeId": "curiou-0be01e163e",
     "timestampSec": 1012
+  },
+  {
+    "kind": "Landmark",
+    "title": "Obama Presidential Center",
+    "subtitle": "Chicago · Presidential center in Chicago discussed on the show.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "out-of-3dee43102f",
+    "timestampSec": 2314
   },
   {
     "kind": "Landmark",
@@ -1706,6 +1804,15 @@
     "tab": "places",
     "episodeId": "curiou-0be01e163e",
     "timestampSec": 49
+  },
+  {
+    "kind": "Food",
+    "title": "Williams Inn",
+    "subtitle": "Chicago · Chicago pizza restaurant mentioned on the episode.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "out-of-3dee43102f",
+    "timestampSec": 838
   },
   {
     "kind": "City",
@@ -1969,8 +2076,50 @@
   },
   {
     "kind": "City",
+    "title": "Djanet, Algeria",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "djanet-algeria",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "AT#1017 - Travel to Southern Algeria",
+    "subtitle": "Amateur Traveler · Djanet",
+    "cityId": "djanet-algeria",
+    "tab": "episodes",
+    "episodeId": "amateu-fff1319353"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tassili n’Ajjer National Park",
+    "subtitle": "Djanet · Sahara national park featured for a five-day, four-night trek am",
+    "cityId": "djanet-algeria",
+    "tab": "places",
+    "episodeId": "amateu-fff1319353",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Sifar",
+    "subtitle": "Djanet · Site of ancient rock art reached during the trek through Tassili",
+    "cityId": "djanet-algeria",
+    "tab": "places",
+    "episodeId": "amateu-fff1319353",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tipasa",
+    "subtitle": "Djanet · Roman ruins visited as part of the itinerary around Algiers.",
+    "cityId": "djanet-algeria",
+    "tab": "places",
+    "episodeId": "amateu-fff1319353",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
     "title": "Dublin, Ireland",
-    "subtitle": "5 episodes · 11 books · 45 places",
+    "subtitle": "6 episodes · 12 books · 46 places",
     "cityId": "dublin-ireland",
     "tab": "episodes"
   },
@@ -2015,6 +2164,14 @@
     "episodeId": "amplif-11b9829677"
   },
   {
+    "kind": "Episode",
+    "title": "Executioners: The Pierrepoint Family",
+    "subtitle": "Three Castles Burning · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "episodes",
+    "episodeId": "three--ca5ef88e49"
+  },
+  {
     "kind": "Book",
     "title": "This Modern Love",
     "subtitle": "Emma Gilleece · Dublin",
@@ -2031,6 +2188,15 @@
     "tab": "books",
     "episodeId": "three--e0033d41ac",
     "timestampSec": 2720
+  },
+  {
+    "kind": "Book",
+    "title": "Executioner, Pierrepoint",
+    "subtitle": "Albert Pierrepoint · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "books",
+    "episodeId": "three--ca5ef88e49",
+    "timestampSec": 0
   },
   {
     "kind": "Book",
@@ -2348,6 +2514,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Kilmainham Gaol",
+    "subtitle": "Dublin · Historic prison where Robert Emmet's death mask was made and whe",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--e0033d41ac",
+    "timestampSec": 299
+  },
+  {
+    "kind": "Landmark",
     "title": "Arbour Hill Cemetery",
     "subtitle": "Dublin · Dublin burial site of 1916 Rising leaders including Patrick Pear",
     "cityId": "dublin-ireland",
@@ -2420,15 +2595,6 @@
   },
   {
     "kind": "Landmark",
-    "title": "Kilmainham Gaol",
-    "subtitle": "Dublin · Historic prison where Robert Emmet's death mask was made and whe",
-    "cityId": "dublin-ireland",
-    "tab": "places",
-    "episodeId": "three--e0033d41ac",
-    "timestampSec": 299
-  },
-  {
-    "kind": "Landmark",
     "title": "Michael Mallin Park",
     "subtitle": "Dublin · Neighborhood park along the walk between Francis Street and Meat",
     "cityId": "dublin-ireland",
@@ -2444,6 +2610,15 @@
     "tab": "places",
     "episodeId": "three--97a03bfe7b",
     "timestampSec": 261
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mountjoy Prison",
+    "subtitle": "Dublin · Dublin prison connected to the Pierrepoint family's execution hi",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--ca5ef88e49",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -4262,6 +4437,56 @@
     "tab": "places",
     "episodeId": "gone-m-9494269023",
     "timestampSec": 221
+  },
+  {
+    "kind": "City",
+    "title": "Los Angeles, USA",
+    "subtitle": "1 episodes · 5 books · 0 places",
+    "cityId": "los-angeles-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Route 66 Week: The Great LA Walk",
+    "subtitle": "The Atlas Obscura Podcast · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "episodes",
+    "episodeId": "atlas--2bae62b328"
+  },
+  {
+    "kind": "Book",
+    "title": "Flow My Tears, the Policeman Said",
+    "subtitle": "Set in Los Angeles · Philip K. Dick",
+    "cityId": "los-angeles-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Ham on Rye",
+    "subtitle": "Set in Los Angeles · Charles Bukowski",
+    "cityId": "los-angeles-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "I Am Legend",
+    "subtitle": "Set in Los Angeles · Richard Matheson",
+    "cityId": "los-angeles-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Snow Crash",
+    "subtitle": "Set in Los Angeles · Neal Stephenson",
+    "cityId": "los-angeles-usa",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Big Sleep",
+    "subtitle": "Set in Los Angeles · Raymond Chandler",
+    "cityId": "los-angeles-usa",
+    "tab": "books"
   },
   {
     "kind": "City",
@@ -8780,6 +9005,30 @@
   },
   {
     "kind": "City",
+    "title": "Porto, Portugal",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "porto-portugal",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Pass the Port",
+    "subtitle": "The Food Programme (BBC) · Porto",
+    "cityId": "porto-portugal",
+    "tab": "episodes",
+    "episodeId": "bbc-fo-a2f57d040b"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cockburn's Port Lodge",
+    "subtitle": "Porto · Historic port lodge where the host joins a banquet amongst vast ",
+    "cityId": "porto-portugal",
+    "tab": "places",
+    "episodeId": "bbc-fo-a2f57d040b",
+    "timestampSec": 1041
+  },
+  {
+    "kind": "City",
     "title": "Prague, Czechia",
     "subtitle": "1 episodes · 6 books · 19 places",
     "cityId": "prague-czechia",
@@ -11528,122 +11777,6 @@
   },
   {
     "kind": "City",
-    "title": "Djanet, Algeria",
-    "subtitle": "1 episodes · 0 books · 3 places",
-    "cityId": "djanet-algeria",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "AT#1017 - Travel to Southern Algeria",
-    "subtitle": "Amateur Traveler · Djanet",
-    "cityId": "djanet-algeria",
-    "tab": "episodes",
-    "episodeId": "amateu-fff1319353"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Tassili n’Ajjer National Park",
-    "subtitle": "Djanet · Sahara national park featured for a five-day, four-night trek am",
-    "cityId": "djanet-algeria",
-    "tab": "places",
-    "episodeId": "amateu-fff1319353",
-    "timestampSec": 0
-  },
-  {
-    "kind": "Landmark",
-    "title": "Sifar",
-    "subtitle": "Djanet · Site of ancient rock art reached during the trek through Tassili",
-    "cityId": "djanet-algeria",
-    "tab": "places",
-    "episodeId": "amateu-fff1319353",
-    "timestampSec": 0
-  },
-  {
-    "kind": "Landmark",
-    "title": "Tipasa",
-    "subtitle": "Djanet · Roman ruins visited as part of the itinerary around Algiers.",
-    "cityId": "djanet-algeria",
-    "tab": "places",
-    "episodeId": "amateu-fff1319353",
-    "timestampSec": 0
-  },
-  {
-    "kind": "City",
-    "title": "Los Angeles, USA",
-    "subtitle": "1 episodes · 5 books · 0 places",
-    "cityId": "los-angeles-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Route 66 Week: The Great LA Walk",
-    "subtitle": "The Atlas Obscura Podcast · Los Angeles",
-    "cityId": "los-angeles-usa",
-    "tab": "episodes",
-    "episodeId": "atlas--2bae62b328"
-  },
-  {
-    "kind": "Book",
-    "title": "Flow My Tears, the Policeman Said",
-    "subtitle": "Set in Los Angeles · Philip K. Dick",
-    "cityId": "los-angeles-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Ham on Rye",
-    "subtitle": "Set in Los Angeles · Charles Bukowski",
-    "cityId": "los-angeles-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "I Am Legend",
-    "subtitle": "Set in Los Angeles · Richard Matheson",
-    "cityId": "los-angeles-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Snow Crash",
-    "subtitle": "Set in Los Angeles · Neal Stephenson",
-    "cityId": "los-angeles-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Big Sleep",
-    "subtitle": "Set in Los Angeles · Raymond Chandler",
-    "cityId": "los-angeles-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "City",
-    "title": "Porto, Portugal",
-    "subtitle": "1 episodes · 0 books · 1 places",
-    "cityId": "porto-portugal",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Pass the Port",
-    "subtitle": "The Food Programme (BBC) · Porto",
-    "cityId": "porto-portugal",
-    "tab": "episodes",
-    "episodeId": "bbc-fo-a2f57d040b"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Cockburn's Port Lodge",
-    "subtitle": "Porto · Historic port lodge where the host joins a banquet amongst vast ",
-    "cityId": "porto-portugal",
-    "tab": "places",
-    "episodeId": "bbc-fo-a2f57d040b",
-    "timestampSec": 1041
-  },
-  {
-    "kind": "City",
     "title": "Warwick, United Kingdom",
     "subtitle": "1 episodes · 0 books · 10 places",
     "cityId": "warwick-united-kingdom",
@@ -11746,5 +11879,38 @@
     "tab": "places",
     "episodeId": "the-tu-5197723271",
     "timestampSec": 5844
+  },
+  {
+    "kind": "City",
+    "title": "Beaufort West, South Africa",
+    "subtitle": "1 episodes · 0 books · 2 places",
+    "cityId": "beaufort-west-south-africa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Chris Barnard and Beaufort West",
+    "subtitle": "Road Trip's Podcast: Travel in South Africa · Beaufort West",
+    "cityId": "beaufort-west-south-africa",
+    "tab": "episodes",
+    "episodeId": "road-t-0c870cf7a7"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Karoo National Park",
+    "subtitle": "Beaufort West · Located right at the entrance of Beaufort West and praised as a ",
+    "cityId": "beaufort-west-south-africa",
+    "tab": "places",
+    "episodeId": "road-t-0c870cf7a7",
+    "timestampSec": 44
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chris Barnard's Birthplace House",
+    "subtitle": "Beaufort West · The house in Beaufort West where Prof. Chris Barnard was born, f",
+    "cityId": "beaufort-west-south-africa",
+    "tab": "places",
+    "episodeId": "road-t-0c870cf7a7",
+    "timestampSec": 667
   }
 ]

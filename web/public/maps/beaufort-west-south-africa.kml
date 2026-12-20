@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Beaufort West, South Africa</name>
+    <description>Gateway to the Karoo National Park and birthplace of Prof. Chris Barnard.</description>
+    <Placemark>
+      <name>Karoo National Park</name>
+      <description>[Landmark] Located right at the entrance of Beaufort West and praised as a fantastic park to visit. (Road Trip's Podcast: Travel in South Africa @ 00:44)</description>
+      <Point>
+        <coordinates>22.54122,-32.36343,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

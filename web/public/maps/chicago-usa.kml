@@ -25,6 +25,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>606 Trail</name>
+      <description>[Landmark] Elevated park and trail featuring Bird Eyes public art. (Out Of Office: A Travel Podcast @ 33:14)</description>
+      <Point>
+        <coordinates>-87.68597,41.91396,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Bridgeport</name>
       <description>[Landmark] Southside neighborhood whose Irish-American community warmly welcomed Charles Comiskey and helped establish the White Sox's Southside identity in 1900. (Curious City (WBEZ) @ 06:36)</description>
       <Point>
@@ -46,10 +53,52 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Devil Dawgs</name>
+      <description>[Food] Hot dog spot in Chicago discussed during the family trip. (Out Of Office: A Travel Podcast @ 12:41)</description>
+      <Point>
+        <coordinates>-87.65301,41.9398,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Doughnut Vault</name>
+      <description>[Food] Popular Chicago doughnut spot mentioned. (Out Of Office: A Travel Podcast @ 18:05)</description>
+      <Point>
+        <coordinates>-87.63539,41.88946,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Field Museum</name>
+      <description>[Landmark] Natural history museum noted for SUE the T. rex. (Out Of Office: A Travel Podcast @ 23:30)</description>
+      <Point>
+        <coordinates>-87.61689,41.86622,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Firecakes Donuts</name>
+      <description>[Food] Chicago doughnut shop highlighted in the episode. (Out Of Office: A Travel Podcast @ 16:36)</description>
+      <Point>
+        <coordinates>-87.63067,41.89017,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Giordano's</name>
+      <description>[Food] Famous Chicago pizza chain featured in the food discussion. (Out Of Office: A Travel Podcast @ 15:30)</description>
+      <Point>
+        <coordinates>-87.77554,41.9528,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Goldblatt's</name>
       <description>[Landmark] Former department store at the corner of Broadway and Lawrence in Uptown where residents bought clothing and essentials. (Curious City (WBEZ) @ 13:23)</description>
       <Point>
         <coordinates>-87.6656,41.80836,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Griffin Museum of Science and Industry</name>
+      <description>[Landmark] Science museum featuring the U-505 submarine and Swiss Jollyball exhibits. (Out Of Office: A Travel Podcast @ 26:40)</description>
+      <Point>
+        <coordinates>-87.58293,41.79075,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -71,6 +120,20 @@
       <description>[Landmark] Northside neighborhood located just blocks from Wrigley Field. (Curious City (WBEZ) @ 13:29)</description>
       <Point>
         <coordinates>-87.66804,41.93269,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lincoln Park Zoo</name>
+      <description>[Landmark] Family-friendly zoo in Chicago's Lincoln Park. (Out Of Office: A Travel Podcast @ 22:12)</description>
+      <Point>
+        <coordinates>-87.63377,41.92126,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Maggie Daley Park</name>
+      <description>[Landmark] Downtown park known for its expansive Play Garden for kids. (Out Of Office: A Travel Podcast @ 19:35)</description>
+      <Point>
+        <coordinates>-87.61873,41.88273,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -106,6 +169,13 @@
       <description>[Landmark] Chicago neighborhood where the Kateri Center offers community space for Indigenous language circles. (Curious City (WBEZ) @ 16:52)</description>
       <Point>
         <coordinates>-87.67909,41.95418,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Obama Presidential Center</name>
+      <description>[Landmark] Presidential center in Chicago discussed on the show. (Out Of Office: A Travel Podcast @ 38:34)</description>
+      <Point>
+        <coordinates>-87.58642,41.78641,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

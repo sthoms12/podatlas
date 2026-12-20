@@ -250,6 +250,74 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "out-of-3dee43102f",
+      "show": "Out Of Office: A Travel Podcast",
+      "title": "Chicago with Children",
+      "category": "Travel",
+      "audioUrl": "https://traffic.libsyn.com/secure/outofofficepod/Out_of_Office_Episode_235.mp3?dest-id=782160",
+      "durationSec": 2733,
+      "publishedAt": "2026-09-22",
+      "summary": "Kiernan shares highlights from a family trip to Chicago, covering kid-friendly spots like Maggie Daley Park, Lincoln Park Zoo, and major museums alongside local hot dogs, pizza, and doughnuts. The episode also touches on the Obama Presidential Center and the city's 606 Trail.",
+      "mentions": [
+        {
+          "sec": 761,
+          "type": "place",
+          "label": "Devil Dawgs"
+        },
+        {
+          "sec": 838,
+          "type": "place",
+          "label": "Williams Inn"
+        },
+        {
+          "sec": 930,
+          "type": "place",
+          "label": "Giordano's"
+        },
+        {
+          "sec": 996,
+          "type": "place",
+          "label": "Firecakes Donuts"
+        },
+        {
+          "sec": 1085,
+          "type": "place",
+          "label": "Doughnut Vault"
+        },
+        {
+          "sec": 1175,
+          "type": "place",
+          "label": "Maggie Daley Park"
+        },
+        {
+          "sec": 1332,
+          "type": "place",
+          "label": "Lincoln Park Zoo"
+        },
+        {
+          "sec": 1410,
+          "type": "place",
+          "label": "Field Museum"
+        },
+        {
+          "sec": 1600,
+          "type": "place",
+          "label": "Griffin Museum of Science and Industry"
+        },
+        {
+          "sec": 1994,
+          "type": "place",
+          "label": "606 Trail"
+        },
+        {
+          "sec": 2314,
+          "type": "place",
+          "label": "Obama Presidential Center"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -476,6 +544,26 @@
       "source": "podcast"
     },
     {
+      "name": "606 Trail",
+      "type": "Landmark",
+      "note": "Elevated park and trail featuring Bird Eyes public art.",
+      "episodeId": "out-of-3dee43102f",
+      "timestampSec": 1994,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 41.91396,
+      "lon": -87.68597,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Bridgeport",
       "type": "Landmark",
       "note": "Southside neighborhood whose Irish-American community warmly welcomed Charles Comiskey and helped establish the White Sox's Southside identity in 1900.",
@@ -576,6 +664,106 @@
       "source": "podcast"
     },
     {
+      "name": "Devil Dawgs",
+      "type": "Food",
+      "note": "Hot dog spot in Chicago discussed during the family trip.",
+      "episodeId": "out-of-3dee43102f",
+      "timestampSec": 761,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 41.9398,
+      "lon": -87.65301,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Doughnut Vault",
+      "type": "Food",
+      "note": "Popular Chicago doughnut spot mentioned.",
+      "episodeId": "out-of-3dee43102f",
+      "timestampSec": 1085,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 41.88946,
+      "lon": -87.63539,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Field Museum",
+      "type": "Landmark",
+      "note": "Natural history museum noted for SUE the T. rex.",
+      "episodeId": "out-of-3dee43102f",
+      "timestampSec": 1410,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 41.86622,
+      "lon": -87.61689,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Firecakes Donuts",
+      "type": "Food",
+      "note": "Chicago doughnut shop highlighted in the episode.",
+      "episodeId": "out-of-3dee43102f",
+      "timestampSec": 996,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 41.89017,
+      "lon": -87.63067,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Giordano's",
+      "type": "Food",
+      "note": "Famous Chicago pizza chain featured in the food discussion.",
+      "episodeId": "out-of-3dee43102f",
+      "timestampSec": 930,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 41.9528,
+      "lon": -87.77554,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Goldblatt's",
       "type": "Landmark",
       "note": "Former department store at the corner of Broadway and Lawrence in Uptown where residents bought clothing and essentials.",
@@ -589,6 +777,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Griffin Museum of Science and Industry",
+      "type": "Landmark",
+      "note": "Science museum featuring the U-505 submarine and Swiss Jollyball exhibits.",
+      "episodeId": "out-of-3dee43102f",
+      "timestampSec": 1600,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 41.79075,
+      "lon": -87.58293,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -669,6 +877,46 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lincoln Park Zoo",
+      "type": "Landmark",
+      "note": "Family-friendly zoo in Chicago's Lincoln Park.",
+      "episodeId": "out-of-3dee43102f",
+      "timestampSec": 1332,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 41.92126,
+      "lon": -87.63377,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Maggie Daley Park",
+      "type": "Landmark",
+      "note": "Downtown park known for its expansive Play Garden for kids.",
+      "episodeId": "out-of-3dee43102f",
+      "timestampSec": 1175,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 41.88273,
+      "lon": -87.61873,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -769,6 +1017,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Obama Presidential Center",
+      "type": "Landmark",
+      "note": "Presidential center in Chicago discussed on the show.",
+      "episodeId": "out-of-3dee43102f",
+      "timestampSec": 2314,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 41.78641,
+      "lon": -87.58642,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -949,6 +1217,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Williams Inn",
+      "type": "Food",
+      "note": "Chicago pizza restaurant mentioned on the episode.",
+      "episodeId": "out-of-3dee43102f",
+      "timestampSec": 838,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,

@@ -55,6 +55,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -87.65,
+          41.85
+        ]
+      },
+      "properties": {
+        "id": "chicago-usa",
+        "name": "Chicago",
+        "country": "USA",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture",
+          "Travel"
+        ],
+        "episodeCount": 8,
+        "bookCount": 5,
+        "placeCount": 42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -99.1332,
           19.4326
         ]
@@ -77,21 +100,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.65,
-          41.85
+          -6.2489,
+          53.3331
         ]
       },
       "properties": {
-        "id": "chicago-usa",
-        "name": "Chicago",
-        "country": "USA",
-        "primaryCategory": "Culture",
+        "id": "dublin-ireland",
+        "name": "Dublin",
+        "country": "Ireland",
+        "primaryCategory": "History",
         "categories": [
-          "Culture"
+          "History"
         ],
-        "episodeCount": 7,
-        "bookCount": 5,
-        "placeCount": 31
+        "episodeCount": 6,
+        "bookCount": 12,
+        "placeCount": 46
       }
     },
     {
@@ -114,28 +137,6 @@
         "episodeCount": 5,
         "bookCount": 3,
         "placeCount": 6
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.2489,
-          53.3331
-        ]
-      },
-      "properties": {
-        "id": "dublin-ireland",
-        "name": "Dublin",
-        "country": "Ireland",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 5,
-        "bookCount": 11,
-        "placeCount": 45
       }
     },
     {
@@ -628,6 +629,28 @@
         "episodeCount": 1,
         "bookCount": 1,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.583,
+          -32.3567
+        ]
+      },
+      "properties": {
+        "id": "beaufort-west-south-africa",
+        "name": "Beaufort West",
+        "country": "South Africa",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 2
       }
     },
     {

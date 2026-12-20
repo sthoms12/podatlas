@@ -95,6 +95,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Kilmainham Gaol</name>
+      <description>[Landmark] Historic prison where Robert Emmet's death mask was made and where tours explore transportation sentences to Australia. (Three Castles Burning @ 04:59)</description>
+      <Point>
+        <coordinates>-6.30957,53.34169,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Arbour Hill Cemetery</name>
       <description>[Landmark] Dublin burial site of 1916 Rising leaders including Patrick Pearse and James Connolly. (Three Castles Burning @ 48:33)</description>
       <Point>
@@ -130,10 +137,10 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Kilmainham Gaol</name>
-      <description>[Landmark] Historic prison where Robert Emmet's death mask was made and where tours explore transportation sentences to Australia. (Three Castles Burning @ 04:59)</description>
+      <name>Mountjoy Prison</name>
+      <description>[Landmark] Dublin prison connected to the Pierrepoint family's execution history (Three Castles Burning @ 00:00)</description>
       <Point>
-        <coordinates>-6.30957,53.34169,0</coordinates>
+        <coordinates>-6.26808,53.3619,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

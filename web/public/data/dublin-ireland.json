@@ -326,6 +326,34 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "three--ca5ef88e49",
+      "show": "Three Castles Burning",
+      "title": "Executioners: The Pierrepoint Family",
+      "category": "History",
+      "audioUrl": "https://traffic.libsyn.com/secure/threecastlesburning/Pierrepoint.mp3?dest-id=1696553",
+      "durationSec": 1992,
+      "publishedAt": "2026-08-22",
+      "summary": "History fans learn about the Pierrepoint family of executioners and the history of capital punishment in Ireland, focusing on Dublin sites during the War of Independence.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "book",
+          "label": "Executioner, Pierrepoint"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Kilmainham Gaol"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Mountjoy Prison"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -356,6 +384,24 @@
       "show": "Three Castles Burning",
       "timestampSec": 2720,
       "quote": "Mentioned as a classic in the Irish supernatural tradition about a cemetery that comes to life at night.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Executioner, Pierrepoint",
+      "author": "Albert Pierrepoint",
+      "isbn": null,
+      "openLibraryKey": "/works/OL813758W",
+      "episodeId": "three--ca5ef88e49",
+      "show": "Three Castles Burning",
+      "timestampSec": 0,
+      "quote": "Mentioned as the best-selling memoir penned by hangman Albert Pierrepoint",
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1060,6 +1106,26 @@
       "source": "podcast"
     },
     {
+      "name": "Kilmainham Gaol",
+      "type": "Landmark",
+      "note": "Historic prison where Robert Emmet's death mask was made and where tours explore transportation sentences to Australia.",
+      "episodeId": "three--e0033d41ac",
+      "timestampSec": 299,
+      "show": "Three Castles Burning",
+      "lat": 53.34169,
+      "lon": -6.30957,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Arbour Hill Cemetery",
       "type": "Landmark",
       "note": "Dublin burial site of 1916 Rising leaders including Patrick Pearse and James Connolly.",
@@ -1220,26 +1286,6 @@
       "source": "podcast"
     },
     {
-      "name": "Kilmainham Gaol",
-      "type": "Landmark",
-      "note": "Historic prison where Robert Emmet's death mask was made and where tours explore transportation sentences to Australia.",
-      "episodeId": "three--e0033d41ac",
-      "timestampSec": 299,
-      "show": "Three Castles Burning",
-      "lat": 53.34169,
-      "lon": -6.30957,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Three Castles Burning"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Michael Mallin Park",
       "type": "Landmark",
       "note": "Neighborhood park along the walk between Francis Street and Meath Street, featuring a mural of silk weaver and Irish Citizen Army leader Michael Mallin.",
@@ -1268,6 +1314,26 @@
       "show": "Three Castles Burning",
       "lat": null,
       "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mountjoy Prison",
+      "type": "Landmark",
+      "note": "Dublin prison connected to the Pierrepoint family's execution history",
+      "episodeId": "three--ca5ef88e49",
+      "timestampSec": 0,
+      "show": "Three Castles Burning",
+      "lat": 53.3619,
+      "lon": -6.26808,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
