@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-21",
+    "kind": "data",
+    "title": "Added Osaka, Japan, Rockland, USA, Varna, Bulgaria +1 more",
+    "summary": "Automated pipeline refresh added 4 new cities, 9 new episodes, 6 books, 66 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Osaka, Japan",
+        "href": "/city/osaka-japan"
+      },
+      {
+        "label": "Rockland, USA",
+        "href": "/city/rockland-usa"
+      },
+      {
+        "label": "Varna, Bulgaria",
+        "href": "/city/varna-bulgaria"
+      },
+      {
+        "label": "Norwich, United Kingdom",
+        "href": "/city/norwich-united-kingdom"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "kind": "data",
     "title": "Added Beaufort West, South Africa",

@@ -17,13 +17,13 @@
         "primaryCategory": "History",
         "categories": [
           "History",
-          "Culture",
           "Food",
+          "Culture",
           "Travel"
         ],
-        "episodeCount": 23,
+        "episodeCount": 24,
         "bookCount": 8,
-        "placeCount": 92
+        "placeCount": 95
       }
     },
     {
@@ -45,9 +45,9 @@
           "Food",
           "Culture"
         ],
-        "episodeCount": 22,
+        "episodeCount": 23,
         "bookCount": 9,
-        "placeCount": 103
+        "placeCount": 104
       }
     },
     {
@@ -68,9 +68,9 @@
           "Culture",
           "Travel"
         ],
-        "episodeCount": 8,
+        "episodeCount": 9,
         "bookCount": 5,
-        "placeCount": 42
+        "placeCount": 46
       }
     },
     {
@@ -90,7 +90,7 @@
         "categories": [
           "History"
         ],
-        "episodeCount": 8,
+        "episodeCount": 9,
         "bookCount": 5,
         "placeCount": 7
       }
@@ -183,6 +183,29 @@
         "episodeCount": 3,
         "bookCount": 3,
         "placeCount": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9633,
+          -37.814
+        ]
+      },
+      "properties": {
+        "id": "melbourne-australia",
+        "name": "Melbourne",
+        "country": "Australia",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Travel"
+        ],
+        "episodeCount": 3,
+        "bookCount": 3,
+        "placeCount": 13
       }
     },
     {
@@ -364,28 +387,6 @@
         "episodeCount": 2,
         "bookCount": 6,
         "placeCount": 31
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.9633,
-          -37.814
-        ]
-      },
-      "properties": {
-        "id": "melbourne-australia",
-        "name": "Melbourne",
-        "country": "Australia",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 2,
-        "bookCount": 3,
-        "placeCount": 13
       }
     },
     {
@@ -1604,6 +1605,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          1.2983,
+          52.6278
+        ]
+      },
+      "properties": {
+        "id": "norwich-united-kingdom",
+        "name": "Norwich",
+        "country": "United Kingdom",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 31
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -34.8553,
           -8.0089
         ]
@@ -1619,6 +1642,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5011,
+          34.6938
+        ]
+      },
+      "properties": {
+        "id": "osaka-japan",
+        "name": "Osaka",
+        "country": "Japan",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 5,
+        "placeCount": 15
       }
     },
     {
@@ -1729,6 +1774,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.9162,
+          42.1307
+        ]
+      },
+      "properties": {
+        "id": "rockland-usa",
+        "name": "Rockland",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 7
       }
     },
     {
@@ -1993,6 +2060,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9102,
+          43.2191
+        ]
+      },
+      "properties": {
+        "id": "varna-bulgaria",
+        "name": "Varna",
+        "country": "Bulgaria",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 1,
+        "placeCount": 5
       }
     },
     {

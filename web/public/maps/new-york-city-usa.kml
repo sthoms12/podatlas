@@ -235,6 +235,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Cello's Pizza</name>
+      <description>[Food] New York City spot visited and discussed by Aliza and Matt. (This Is TASTE @ 29:08)</description>
+      <Point>
+        <coordinates>-73.98818,40.72867,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Central Park</name>
       <description>[Landmark] Referenced in the atmospheric introduction setting a spooky autumn scene in New York. (The Bowery Boys @ 00:00)</description>
       <Point>
@@ -358,6 +365,13 @@
       <description>[Landmark] Popular modern walkway running through the historic Nabisco cookie-making area. (The Bowery Boys @ 43:37)</description>
       <Point>
         <coordinates>-74.00795,40.74115,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>LaRina</name>
+      <description>[Food] New York City restaurant visited and discussed by Aliza and Matt. (This Is TASTE @ 29:08)</description>
+      <Point>
+        <coordinates>-73.97042,40.69329,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Norwich, United Kingdom</name>
+    <description>Medieval lanes, historic pubs, and hidden English history along the River Wensum</description>
+    <Placemark>
+      <name>Adam &amp; Eve</name>
+      <description>[Food] 13th-century pub near the Cathedral and Tombland. (Winging It Travel Podcast @ 08:47)</description>
+      <Point>
+        <coordinates>1.30319,52.6338,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bishop's Bridge</name>
+      <description>[Landmark] Medieval bridge highlighted as a marvel of Norwich's history. (Winging It Travel Podcast @ 17:44)</description>
+      <Point>
+        <coordinates>1.30872,52.63242,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Elm Hill</name>
+      <description>[Landmark] Cobbled historic street once saved from being turned into a public swimming pool by a single vote. (Winging It Travel Podcast @ 03:43)</description>
+      <Point>
+        <coordinates>1.29698,52.63166,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion's Den</name>
+      <description>[Food] Recommended spot along the Riverside Walk offering coffee and a sauna. (Winging It Travel Podcast @ 08:00)</description>
+      <Point>
+        <coordinates>1.29427,52.62762,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>No. 33 Café</name>
+      <description>[Food] Recommended café with locations on Exchange Street and at Chapelfield Gardens. (Winging It Travel Podcast @ 10:10)</description>
+      <Point>
+        <coordinates>1.2938,52.63011,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Norwich Castle</name>
+      <description>[Landmark] Historical fortress overlooking the city. (Winging It Travel Podcast @ 19:55)</description>
+      <Point>
+        <coordinates>1.29604,52.6284,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Norwich Cathedral</name>
+      <description>[Landmark] Romanesque landmark at the heart of the city. (Winging It Travel Podcast @ 18:00)</description>
+      <Point>
+        <coordinates>1.30115,52.63198,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Norwich Market</name>
+      <description>[Food] Highlighted as a culinary delight in the center of Norwich. (Winging It Travel Podcast @ 19:03)</description>
+      <Point>
+        <coordinates>1.29284,52.62848,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Norwich Playhouse</name>
+      <description>[Landmark] Recommended cultural venue near St Andrew's and the Norwich Lanes. (Winging It Travel Podcast @ 10:10)</description>
+      <Point>
+        <coordinates>1.29424,52.63211,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Olive's</name>
+      <description>[Food] Recommended breakfast and brunch spot on Elm Hill. (Winging It Travel Podcast @ 09:54)</description>
+      <Point>
+        <coordinates>1.2976,52.63231,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ribs of Beef</name>
+      <description>[Food] Recommended historic pub near the Cathedral and Tombland. (Winging It Travel Podcast @ 08:47)</description>
+      <Point>
+        <coordinates>1.29716,52.63271,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Edith Cavell</name>
+      <description>[Food] Recommended pub in the Cathedral and Tombland area. (Winging It Travel Podcast @ 08:47)</description>
+      <Point>
+        <coordinates>1.29877,52.63119,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Grosvenor</name>
+      <description>[Food] Recommended spot for fish and chips in the Norwich Lanes area. (Winging It Travel Podcast @ 10:10)</description>
+      <Point>
+        <coordinates>1.29158,52.62998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Mischief</name>
+      <description>[Food] Recommended pub in the Cathedral and Tombland area. (Winging It Travel Podcast @ 08:47)</description>
+      <Point>
+        <coordinates>1.29667,52.63305,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Red Lion Bishopgate</name>
+      <description>[Food] Recommended riverside pub along the River Wensum walk. (Winging It Travel Podcast @ 08:00)</description>
+      <Point>
+        <coordinates>1.30839,52.63264,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Refectory</name>
+      <description>[Food] Recommended spot near Norwich Cathedral and Tombland for coffee and snacks. (Winging It Travel Podcast @ 08:47)</description>
+      <Point>
+        <coordinates>1.30103,52.63123,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tombland</name>
+      <description>[Landmark] Historic area described as the heart of Norwich. (Winging It Travel Podcast @ 18:17)</description>
+      <Point>
+        <coordinates>1.29865,52.63081,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Norwich Railway Station</name>
+      <description>[Landmark] Historic domed railway station serving as the start and end point of the walking tour. (Winging It Travel Podcast @ 02:17)</description>
+      <Point>
+        <coordinates>1.30679,52.62678,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Prince of Wales Road</name>
+      <description>[Landmark] Norwich's main nightlife strip. (Winging It Travel Podcast @ 20:13)</description>
+      <Point>
+        <coordinates>1.30257,52.62903,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>St Andrew's Plain</name>
+      <description>[Landmark] Civic landmark on the walking tour route. (Winging It Travel Podcast @ 18:46)</description>
+      <Point>
+        <coordinates>1.29586,52.63093,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Theatre Street</name>
+      <description>[Landmark] Cultural corridor featured on the walking tour. (Winging It Travel Podcast @ 19:38)</description>
+      <Point>
+        <coordinates>1.29046,52.62738,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

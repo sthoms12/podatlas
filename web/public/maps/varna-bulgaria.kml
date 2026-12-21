@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Varna, Bulgaria</name>
+    <description>Black Sea port home to the world's oldest processed gold and lush coastal parks</description>
+    <Placemark>
+      <name>Happy</name>
+      <description>[Food] Varna-founded restaurant serving sushi, burgers, and traditional Bulgarian dishes; Vladimir's go-to for family celebrations. (Unpacked by AFAR @ 06:18)</description>
+      <Point>
+        <coordinates>27.92029,43.20546,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Varna Archaeological Museum</name>
+      <description>[Landmark] Houses the Varna necropolis gold and grave reconstructions alongside Greek, Roman, medieval, and Orthodox icon collections. (Unpacked by AFAR @ 07:30)</description>
+      <Point>
+        <coordinates>27.91522,43.20756,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Varna Necropolis</name>
+      <description>[Landmark] Archaeological site containing the oldest known processed gold in the world. (Unpacked by AFAR @ 02:34)</description>
+      <Point>
+        <coordinates>27.87157,43.21445,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -142,6 +142,18 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "fall-o-44e5a57bbc",
+      "show": "Fall of Civilizations",
+      "title": "9. The Aztecs - A Clash of Worlds",
+      "category": "History",
+      "audioUrl": "https://traffic.megaphone.fm/APO4730499631.mp3",
+      "durationSec": 15287,
+      "publishedAt": "2019-12-16",
+      "summary": "History enthusiasts learn how the Aztecs rose to build one of the world's largest cities in the middle of a lake beneath modern Mexico City, exploring their poetry, songs, flower wars, and sudden collapse.",
+      "mentions": [],
+      "source": "podcast"
     }
   ],
   "books": [

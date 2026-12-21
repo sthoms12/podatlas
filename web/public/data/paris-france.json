@@ -931,6 +931,24 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-ea-ca1ed075e7",
+      "show": "The Earful Tower: Paris",
+      "title": "97 years in Paris with a local man who has seen it all",
+      "category": "Travel",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/theearfultower/michael_ruty_97b.mp3?dest-id=505794",
+      "durationSec": 2837,
+      "publishedAt": "2026-12-21",
+      "summary": "An interview with longtime Saint-Germain resident Michel Ruty reflecting on 97 years of life in Paris.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Saint-Germain"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -2865,6 +2883,26 @@
       "show": "The Earful Tower: Paris",
       "lat": 48.84538,
       "lon": 2.29447,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Saint-Germain",
+      "type": "Landmark",
+      "note": "Parisian neighborhood where guest Michel Ruty has been a longtime resident.",
+      "episodeId": "the-ea-ca1ed075e7",
+      "timestampSec": 0,
+      "show": "The Earful Tower: Paris",
+      "lat": 48.85655,
+      "lon": 2.33333,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

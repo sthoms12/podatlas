@@ -515,6 +515,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Saint-Germain</name>
+      <description>[Landmark] Parisian neighborhood where guest Michel Ruty has been a longtime resident. (The Earful Tower: Paris @ 00:00)</description>
+      <Point>
+        <coordinates>2.33333,48.85655,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Seine</name>
       <description>[Landmark] [UNESCO World Heritage] Central river in Paris walked along on the way to meet a friend for coffee. (Winging It Travel Podcast @ 06:19)</description>
       <Point>

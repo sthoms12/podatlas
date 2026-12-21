@@ -318,6 +318,44 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "curiou-a948cf066a",
+      "show": "Curious City (WBEZ)",
+      "title": "Chicago’s Japanese garden has a deep history that almost disappeared",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/cac5c242-a8ac-41c1-be33-bd824643a323/CC_Japanese_Garden_Podcast_FINAL.mp3",
+      "durationSec": 1260,
+      "publishedAt": "2026-11-18",
+      "summary": "Discover the resilient history of Chicago's Osaka Garden in Jackson Park, tracing its origins from the 1893 and 1933 World's Fairs through WWII internment and arson to its modern-day restoration. You also learn about Yoko Ono's permanent sculpture Sky Landing and how the garden serves as a cultural touchstone for Chicago's Japanese-American community.",
+      "mentions": [
+        {
+          "sec": 43,
+          "type": "place",
+          "label": "Osaka Garden"
+        },
+        {
+          "sec": 95,
+          "type": "place",
+          "label": "Obama Presidential Center"
+        },
+        {
+          "sec": 100,
+          "type": "place",
+          "label": "Jackson Park"
+        },
+        {
+          "sec": 793,
+          "type": "place",
+          "label": "Sky Landing"
+        },
+        {
+          "sec": 993,
+          "type": "place",
+          "label": "Wrigleyville"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -404,6 +442,27 @@
   ],
   "placesAndGear": [
     {
+      "name": "Obama Presidential Center",
+      "type": "Landmark",
+      "note": "Located directly across the street from the Osaka Garden, expected to bring more visitors to the area.",
+      "episodeId": "curiou-a948cf066a",
+      "timestampSec": 95,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.78641,
+      "lon": -87.58642,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast",
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "American Indian Center (AIC)",
       "type": "Landmark",
       "note": "Founded in 1953 near Wilson Avenue to help Native families transition to urban life; continues to serve as a cultural focal point hosting elder luncheons and powwows.",
@@ -464,6 +523,26 @@
       "source": "podcast"
     },
     {
+      "name": "Jackson Park",
+      "type": "Landmark",
+      "note": "South Side Chicago park featuring the Jackson Park Lagoon, 120 cherry trees planted in 2013, and the Osaka Garden.",
+      "episodeId": "curiou-a948cf066a",
+      "timestampSec": 100,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.7747,
+      "lon": -87.58035,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Layers and Gore-Tex",
       "type": "Gear",
       "note": "Recommended by the CTA Holiday Train's Santa for enduring Chicago's freezing December winds, rain, and snow.",
@@ -472,6 +551,46 @@
       "show": "Curious City (WBEZ)",
       "lat": null,
       "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Osaka Garden",
+      "type": "Landmark",
+      "note": "Serene Japanese garden in Jackson Park featuring a wooden bridge, koi, waterfall, lantern ceremonies, and roots dating back to the 1893 and 1933 World's Fairs.",
+      "episodeId": "curiou-a948cf066a",
+      "timestampSec": 43,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.7864,
+      "lon": -87.58272,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sky Landing",
+      "type": "Landmark",
+      "note": "Yoko Ono's 12-foot metal lotus sculpture and her only permanent art installation in North America, built on the site of the original 1893 Phoenix Pavilion.",
+      "episodeId": "curiou-a948cf066a",
+      "timestampSec": 793,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.78628,
+      "lon": -87.58313,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1024,26 +1143,6 @@
       "source": "podcast"
     },
     {
-      "name": "Obama Presidential Center",
-      "type": "Landmark",
-      "note": "Presidential center in Chicago discussed on the show.",
-      "episodeId": "out-of-3dee43102f",
-      "timestampSec": 2314,
-      "show": "Out Of Office: A Travel Podcast",
-      "lat": 41.78641,
-      "lon": -87.58642,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Out Of Office: A Travel Podcast"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Old Post Office",
       "type": "Landmark",
       "note": "Downtown building that formerly housed the Bureau of Indian Affairs' Chicago relocation office on its top floor.",
@@ -1237,6 +1336,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Wrigleyville",
+      "type": "Landmark",
+      "note": "Chicago neighborhood that historically served as the city's Japantown, though little civic footprint remains there today.",
+      "episodeId": "curiou-a948cf066a",
+      "timestampSec": 993,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.94702,
+      "lon": -87.65648,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
       ],
       "isUnesco": false,
       "unescoId": null,

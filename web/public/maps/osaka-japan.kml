@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Osaka, Japan</name>
+    <description>Japan's lively kitchen known for comfort street food and warm hospitality</description>
+    <Placemark>
+      <name>Dotonbori</name>
+      <description>[Landmark] Bustling neon nightlife and dining district centered along a 400-year-old canal. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 26:27)</description>
+      <Point>
+        <coordinates>135.50157,34.66903,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Harukas 300</name>
+      <description>[Landmark] Observation deck atop Japan's tallest 300-meter skyscraper, featuring panoramic city views and an outdoor Edge of the Harukas walk. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 42:08)</description>
+      <Point>
+        <coordinates>135.51352,34.64598,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kuromon Market</name>
+      <description>[Food] Lively covered market offering fresh catch-of-the-day sushi, crab legs, oysters, and freshly squeezed fruit juices. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 29:37)</description>
+      <Point>
+        <coordinates>135.50702,34.6658,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Osaka Aquarium</name>
+      <description>[Landmark] Highlighted as one of Japan's best aquariums and a great full-day stop for families. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 44:07)</description>
+      <Point>
+        <coordinates>135.42939,34.65516,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Shin-Imamiya Station</name>
+      <description>[Landmark] Convenient hub right on the Osaka Loop Line offering easy access across the city. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 15:04)</description>
+      <Point>
+        <coordinates>135.5022,34.64985,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Shitennoji Temple</name>
+      <description>[Landmark] Oldest Buddhist temple in Japan dating to 593 AD, featuring a serene five-story pagoda visitors can climb (500 yen admission). (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 33:17)</description>
+      <Point>
+        <coordinates>135.51356,34.65372,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Usagiya</name>
+      <description>[Food] Long-running, cash-only hole-in-the-wall near Tsutenkaku serving freshly grilled okonomiyaki, yakisoba, and ice-cold beer. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 16:59)</description>
+      <Point>
+        <coordinates>135.47638,34.69075,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Glico Man Sign</name>
+      <description>[Landmark] Famous illuminated running athlete billboard in Dotonbori and popular photo spot. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 28:03)</description>
+      <Point>
+        <coordinates>135.50105,34.66893,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Osaka Castle</name>
+      <description>[Landmark] Classic Osaka sightseeing landmark recommended for first-time visitors. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 43:36)</description>
+      <Point>
+        <coordinates>135.5254,34.68718,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Universal Studios Japan</name>
+      <description>[Landmark] Major theme park accessible via transportation from OMO7 Osaka. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 43:43)</description>
+      <Point>
+        <coordinates>135.43245,34.66564,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

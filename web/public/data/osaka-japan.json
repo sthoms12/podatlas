@@ -1,0 +1,483 @@
+{
+  "id": "osaka-japan",
+  "name": "Osaka",
+  "country": "Japan",
+  "lat": 34.6938,
+  "lon": 135.5011,
+  "primaryCategory": "Travel",
+  "tagline": "Japan's lively kitchen known for comfort street food and warm hospitality",
+  "episodes": [
+    {
+      "id": "pure-l-c9d2ddb682",
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "title": "Episode 89: Epic 3 Day Osaka Food Tour",
+      "category": "Travel",
+      "audioUrl": "https://media.blubrry.com/pure_life_podcast/content.blubrry.com/pure_life_podcast/PLP_EP089_Osaka_Foodie.mp3",
+      "durationSec": 2940,
+      "publishedAt": "2026-01-12",
+      "summary": "Travelers learn how to navigate Osaka's vibrant food scene, focusing on local comfort dishes like okonomiyaki and takoyaki across neighborhoods like Shinsekai, Dotonbori, and Kuromon Market. The episode also covers convenient lodging near the Osaka Loop Line and cultural stops like Shitennoji Temple and Harukas 300.",
+      "mentions": [
+        {
+          "sec": 637,
+          "type": "gear",
+          "label": "Suica Card (Apple Wallet)"
+        },
+        {
+          "sec": 680,
+          "type": "place",
+          "label": "OMO7 Osaka by Hoshino Resorts"
+        },
+        {
+          "sec": 904,
+          "type": "place",
+          "label": "Shin-Imamiya Station"
+        },
+        {
+          "sec": 923,
+          "type": "place",
+          "label": "Tsutenkaku Tower & Shinsekai"
+        },
+        {
+          "sec": 1019,
+          "type": "place",
+          "label": "Usagiya"
+        },
+        {
+          "sec": 1554,
+          "type": "place",
+          "label": "Osaka Wakana"
+        },
+        {
+          "sec": 1587,
+          "type": "place",
+          "label": "Dotonbori"
+        },
+        {
+          "sec": 1683,
+          "type": "place",
+          "label": "Glico Man Sign"
+        },
+        {
+          "sec": 1777,
+          "type": "place",
+          "label": "Kuromon Market"
+        },
+        {
+          "sec": 1997,
+          "type": "place",
+          "label": "Shitennoji Temple"
+        },
+        {
+          "sec": 2235,
+          "type": "place",
+          "label": "Amakarate"
+        },
+        {
+          "sec": 2528,
+          "type": "place",
+          "label": "Harukas 300"
+        },
+        {
+          "sec": 2616,
+          "type": "place",
+          "label": "Osaka Castle"
+        },
+        {
+          "sec": 2623,
+          "type": "place",
+          "label": "Universal Studios Japan"
+        },
+        {
+          "sec": 2647,
+          "type": "place",
+          "label": "Osaka Aquarium"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Bloody Tears",
+      "author": "Yi Injik",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Osaka (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q12625116",
+      "source": "wikidata"
+    },
+    {
+      "title": "Chichi to Ran",
+      "author": "Mieko Kawakami",
+      "isbn": null,
+      "openLibraryKey": "/books/OL23083423M",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Osaka (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q11370564",
+      "source": "wikidata"
+    },
+    {
+      "title": "Compu",
+      "author": "Satyajit Ray",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Osaka (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q96279497",
+      "source": "wikidata"
+    },
+    {
+      "title": "Japan for free",
+      "author": "Viktor Pinchuk",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Osaka (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q110254229",
+      "source": "wikidata"
+    },
+    {
+      "title": "The Fly Man",
+      "author": "Unno Juza",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Osaka (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q142149727",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Amakarate",
+      "type": "Food",
+      "note": "Tiny, family-run hole-in-the-wall near Shin-Imamiya serving homemade okonomiyaki, yakisoba, and oden with exceptionally warm hospitality.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 2235,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Dotonbori",
+      "type": "Landmark",
+      "note": "Bustling neon nightlife and dining district centered along a 400-year-old canal.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 1587,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 34.66903,
+      "lon": 135.50157,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Harukas 300",
+      "type": "Landmark",
+      "note": "Observation deck atop Japan's tallest 300-meter skyscraper, featuring panoramic city views and an outdoor Edge of the Harukas walk.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 2528,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 34.64598,
+      "lon": 135.51352,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kuromon Market",
+      "type": "Food",
+      "note": "Lively covered market offering fresh catch-of-the-day sushi, crab legs, oysters, and freshly squeezed fruit juices.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 1777,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 34.6658,
+      "lon": 135.50702,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "OMO7 Osaka by Hoshino Resorts",
+      "type": "Landmark",
+      "note": "Convenient high-rise city hotel near Shin-Imamiya Station with spacious family rooms for up to six people and luggage delivery between properties.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 680,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Osaka Aquarium",
+      "type": "Landmark",
+      "note": "Highlighted as one of Japan's best aquariums and a great full-day stop for families.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 2647,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 34.65516,
+      "lon": 135.42939,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Osaka Wakana",
+      "type": "Food",
+      "note": "Michelin-recognized takoyaki spot in Dotonbori known for long lines and varieties ranging from crunchy to spicy.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 1554,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Shin-Imamiya Station",
+      "type": "Landmark",
+      "note": "Convenient hub right on the Osaka Loop Line offering easy access across the city.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 904,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 34.64985,
+      "lon": 135.5022,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Shitennoji Temple",
+      "type": "Landmark",
+      "note": "Oldest Buddhist temple in Japan dating to 593 AD, featuring a serene five-story pagoda visitors can climb (500 yen admission).",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 1997,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 34.65372,
+      "lon": 135.51356,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Suica Card (Apple Wallet)",
+      "type": "Gear",
+      "note": "Essential transit card that can be loaded directly on an iPhone for easy tap-and-go train rides.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 637,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tsutenkaku Tower & Shinsekai",
+      "type": "Landmark",
+      "note": "Iconic neon-lit observation tower symbolizing old Osaka, surrounded by casual eateries serving takoyaki, okonomiyaki, and kushikatsu.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 923,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Usagiya",
+      "type": "Food",
+      "note": "Long-running, cash-only hole-in-the-wall near Tsutenkaku serving freshly grilled okonomiyaki, yakisoba, and ice-cold beer.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 1019,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 34.69075,
+      "lon": 135.47638,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Glico Man Sign",
+      "type": "Landmark",
+      "note": "Famous illuminated running athlete billboard in Dotonbori and popular photo spot.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 1683,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 34.66893,
+      "lon": 135.50105,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Osaka Castle",
+      "type": "Landmark",
+      "note": "Classic Osaka sightseeing landmark recommended for first-time visitors.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 2616,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 34.68718,
+      "lon": 135.5254,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Universal Studios Japan",
+      "type": "Landmark",
+      "note": "Major theme park accessible via transportation from OMO7 Osaka.",
+      "episodeId": "pure-l-c9d2ddb682",
+      "timestampSec": 2623,
+      "show": "Pure Life Podcast: Japan Travel & Immersive Escapes",
+      "lat": 34.66564,
+      "lon": 135.43245,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Pure Life Podcast: Japan Travel & Immersive Escapes"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

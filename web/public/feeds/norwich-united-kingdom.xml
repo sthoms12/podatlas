@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Norwich, United Kingdom Podcast Playlist</title>
+    <link>https://podatlas.app/city/norwich-united-kingdom</link>
+    <atom:link href="https://podatlas.app/feeds/norwich-united-kingdom.xml" rel="self" type="application/rss+xml" />
+    <description>Medieval lanes, historic pubs, and hidden English history along the River Wensum</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Medieval lanes, historic pubs, and hidden English history along the River Wensum</itunes:summary>
+    <item>
+      <title>Winging It Travel Podcast — IMMERSIVE Walking Tour of Norwich - Hidden History, Medieval Lanes, Local Pubs + Elm Hill</title>
+      <guid isPermaLink="false">podatlas:norwich-united-kingdom:wingin-3ccc52587d</guid>
+      <link>https://podatlas.app/city/norwich-united-kingdom</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Winging It Travel Podcast: This immersive walking tour guides travelers through Norwich's medieval lanes, historic River Wensum watergates, and hidden history—from witch-burning myths to Jimi Hendrix's £40 basement gig. Along the way, it highlights top local spots for independent coffee, historic pubs, and East Anglian food from Elm Hill to the Golden Triangle.
+
+Mentioned:
+• [02:17] Norwich Railway Station (place)
+• [03:43] Elm Hill (place)
+• [08:00] Riverside Walk (River Wensum) (place)
+• [08:00] The Red Lion Bishopgate (place)
+• [08:00] Lion's Den (place)
+• [08:47] The Refectory (place)
+• [08:47] The Edith Cavell (place)
+• [08:47] The Glasshouse (place)
+• [08:47] Ribs of Beef (place)
+• [08:47] The Mischief (place)
+• [08:47] Adam &amp; Eve (place)
+• [09:54] Olive's (place)
+• [10:10] Norwich Playhouse (place)
+• [10:10] The Halls (St Andrew's Hall) (place)
+• [10:10] No. 33 Café (place)
+• [10:10] The Grosvenor (place)
+• [11:32] Kofra Coffee Roasters (place)
+• [11:32] The Assembly House (place)
+• [11:32] The Lamb Inn (place)
+• [11:32] The Yard Coffee (place)
+• [12:35] The Golden Triangle (place)
+• [17:27] Paul's Ferry (place)
+• [17:44] Bishop's Bridge (place)
+• [18:00] Norwich Cathedral (place)
+• [18:17] Tombland (place)
+• [18:46] St Andrew's Plain (place)
+• [19:03] Norwich Market (place)
+• [19:19] The Lanes (Norwich Lanes) (place)
+• [19:38] Theatre Street (place)
+• [19:55] Norwich Castle (place)
+• [20:13] Prince of Wales Road (place)</description>
+      <itunes:author>Winging It Travel Podcast</itunes:author>
+      <itunes:duration>1866</itunes:duration>
+      <itunes:summary>This immersive walking tour guides travelers through Norwich's medieval lanes, historic River Wensum watergates, and hidden history—from witch-burning myths to Jimi Hendrix's £40 basement gig. Along the way, it highlights top local spots for independent coffee, historic pubs, and East Anglian food from Elm Hill to the Golden Triangle.</itunes:summary>
+      <enclosure url="https://episodes.captivate.fm/episode/679a1360-1927-4d2f-b2ab-c368f8f43d6c.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

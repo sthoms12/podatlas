@@ -97,6 +97,18 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "amateu-18f873aad7",
+      "show": "Amateur Traveler",
+      "title": "AT#1027 - Travel to Melbourne, Australia",
+      "category": "Travel",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/pscrb.fm/rss/p/mgln.ai/e/485/traffic.megaphone.fm/GLSS1536101655.mp3?updated=1733860629",
+      "durationSec": 3793,
+      "publishedAt": "2026-12-19",
+      "summary": "Explore Melbourne and surrounding Victoria through a seven-day itinerary shared by local resident Fiona Demark. Travelers learn how to pair two car-free days of the city's coffee scene, historic arcades, street art, and dining with five days of road trips to coastal cliffs, penguin colonies, wineries, and gold rush towns.",
+      "mentions": [],
+      "source": "podcast"
     }
   ],
   "books": [

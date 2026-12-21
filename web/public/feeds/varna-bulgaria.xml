@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Varna, Bulgaria Podcast Playlist</title>
+    <link>https://podatlas.app/city/varna-bulgaria</link>
+    <atom:link href="https://podatlas.app/feeds/varna-bulgaria.xml" rel="self" type="application/rss+xml" />
+    <description>Black Sea port home to the world's oldest processed gold and lush coastal parks</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Black Sea port home to the world's oldest processed gold and lush coastal parks</itunes:summary>
+    <item>
+      <title>Unpacked by AFAR — Where to Go in 2027: Bulgaria, Eurovision's Next Host and Home to Europe's Oldest Gold</title>
+      <guid isPermaLink="false">podatlas:varna-bulgaria:unpack-d80d197511</guid>
+      <link>https://podatlas.app/city/varna-bulgaria</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Unpacked by AFAR: Archaeologist Vladimir Slavchev shares a local guide to Varna—spotlighting the Varna Archaeological Museum's ancient gold, the seaside Sea Garden, and favorite dining spots—alongside a cultural route across Bulgaria ahead of Eurovision 2027 in Burgas. Listeners also learn which Bulgarian grape varietals, traditional dishes, and autumn travel windows make for an ideal trip.
+
+Mentioned:
+• [02:34] Varna Necropolis (place)
+• [06:18] Happy (place)
+• [07:30] Varna Archaeological Museum (place)
+• [08:27] Varna Sea Garden (place)
+• [10:17] Vitosha Mountain (place)</description>
+      <itunes:author>Unpacked by AFAR</itunes:author>
+      <itunes:duration>925</itunes:duration>
+      <itunes:summary>Archaeologist Vladimir Slavchev shares a local guide to Varna—spotlighting the Varna Archaeological Museum's ancient gold, the seaside Sea Garden, and favorite dining spots—alongside a cultural route across Bulgaria ahead of Eurovision 2027 in Burgas. Listeners also learn which Bulgarian grape varietals, traditional dishes, and autumn travel windows make for an ideal trip.</itunes:summary>
+      <enclosure url="https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML8175300193.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

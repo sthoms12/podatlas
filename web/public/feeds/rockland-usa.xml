@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Rockland, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/rockland-usa</link>
+    <atom:link href="https://podatlas.app/feeds/rockland-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Historic windjammer port on Maine's Penobscot Bay</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic windjammer port on Maine's Penobscot Bay</itunes:summary>
+    <item>
+      <title>Truly Expat Travel — Maine Windjammer Cruise: What It's Really Like on a 100-Year-Old Schooner</title>
+      <guid isPermaLink="false">podatlas:rockland-usa:truly--1d49e89eaa</guid>
+      <link>https://podatlas.app/city/rockland-usa</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Truly Expat Travel: Travelers learn what it is like to sail Penobscot Bay out of Rockland, Maine aboard the nearly 100-year-old historic schooner J. &amp; E. Riggin. The episode highlights multi-day unplugged windjammer cruising, wood-stove galley dining sourced from local Maine fishermen and farmers, and traditional Down East island lobster bakes.
+
+Mentioned:
+• [01:42] Schooner J. &amp; E. Riggin (place)
+• [05:00] Victory Chimes (place)
+• [24:22] Penobscot Bay (place)
+• [28:07] Wool Sweater and Wool Socks (gear)
+• [28:21] Reusable Water Bottle (gear)
+• [29:21] Raincoat and Rain Pants (gear)
+• [29:02] Sun Hat or Knit Hat (gear)</description>
+      <itunes:author>Truly Expat Travel</itunes:author>
+      <itunes:duration>2179</itunes:duration>
+      <itunes:summary>Travelers learn what it is like to sail Penobscot Bay out of Rockland, Maine aboard the nearly 100-year-old historic schooner J. &amp; E. Riggin. The episode highlights multi-day unplugged windjammer cruising, wood-stove galley dining sourced from local Maine fishermen and farmers, and traditional Down East island lobster bakes.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/2469401/episodes/20274335-maine-windjammer-cruise-what-it-s-really-like-on-a-100-year-old-schooner.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

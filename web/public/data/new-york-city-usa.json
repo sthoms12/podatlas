@@ -823,6 +823,34 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "this-i-729f972ff8",
+      "show": "This Is TASTE",
+      "title": "874: Photographing NYC's Greatest Diners and Luncheonettes Before They're Gone with James & Karla Murray",
+      "category": "Food",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b08e77cc356f28bdb11426d/media.mp3",
+      "durationSec": 3142,
+      "publishedAt": "2026-11-27",
+      "summary": "Photographers James and Karla Murray discuss documenting disappearing New York City storefronts and thirty Manhattan diners and luncheonettes for their book Counter Culture, including what separates a diner from a luncheonette. Hosts Matt and Aliza also share recent NYC dining visits to Cello's Pizza, JinXi Dessert, and LaRina.",
+      "mentions": [
+        {
+          "sec": 1748,
+          "type": "place",
+          "label": "Cello's Pizza"
+        },
+        {
+          "sec": 1748,
+          "type": "place",
+          "label": "JinXi Dessert"
+        },
+        {
+          "sec": 1748,
+          "type": "place",
+          "label": "LaRina"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -1886,6 +1914,26 @@
       "source": "podcast"
     },
     {
+      "name": "Cello's Pizza",
+      "type": "Food",
+      "note": "New York City spot visited and discussed by Aliza and Matt.",
+      "episodeId": "this-i-729f972ff8",
+      "timestampSec": 1748,
+      "show": "This Is TASTE",
+      "lat": 40.72867,
+      "lon": -73.98818,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Central Park",
       "type": "Landmark",
       "note": "Referenced in the atmospheric introduction setting a spooky autumn scene in New York.",
@@ -2279,6 +2327,46 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "JinXi Dessert",
+      "type": "Food",
+      "note": "New York City dessert spot visited and discussed by Aliza and Matt.",
+      "episodeId": "this-i-729f972ff8",
+      "timestampSec": 1748,
+      "show": "This Is TASTE",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "LaRina",
+      "type": "Food",
+      "note": "New York City restaurant visited and discussed by Aliza and Matt.",
+      "episodeId": "this-i-729f972ff8",
+      "timestampSec": 1748,
+      "show": "This Is TASTE",
+      "lat": 40.69329,
+      "lon": -73.97042,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
       ],
       "isUnesco": false,
       "unescoId": null,

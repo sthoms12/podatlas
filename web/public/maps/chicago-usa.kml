@@ -4,6 +4,34 @@
     <name>PodAtlas Pins — Chicago, USA</name>
     <description>Winding political wards and hidden unincorporated enclaves on the Southwest Side</description>
     <Placemark>
+      <name>Obama Presidential Center</name>
+      <description>[Landmark] Recommended by 2 shows. Located directly across the street from the Osaka Garden, expected to bring more visitors to the area. (Curious City (WBEZ) @ 01:35)</description>
+      <Point>
+        <coordinates>-87.58642,41.78641,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jackson Park</name>
+      <description>[Landmark] South Side Chicago park featuring the Jackson Park Lagoon, 120 cherry trees planted in 2013, and the Osaka Garden. (Curious City (WBEZ) @ 01:40)</description>
+      <Point>
+        <coordinates>-87.58035,41.7747,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Osaka Garden</name>
+      <description>[Landmark] Serene Japanese garden in Jackson Park featuring a wooden bridge, koi, waterfall, lantern ceremonies, and roots dating back to the 1893 and 1933 World's Fairs. (Curious City (WBEZ) @ 00:43)</description>
+      <Point>
+        <coordinates>-87.58272,41.7864,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sky Landing</name>
+      <description>[Landmark] Yoko Ono's 12-foot metal lotus sculpture and her only permanent art installation in North America, built on the site of the original 1893 Phoenix Pavilion. (Curious City (WBEZ) @ 13:13)</description>
+      <Point>
+        <coordinates>-87.58313,41.78628,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Uptown</name>
       <description>[Landmark] North Side Chicago neighborhood that served as the central hub for Native American families migrating to the city during the mid-20th century. (Curious City (WBEZ) @ 01:14)</description>
       <Point>
@@ -172,13 +200,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Obama Presidential Center</name>
-      <description>[Landmark] Presidential center in Chicago discussed on the show. (Out Of Office: A Travel Podcast @ 38:34)</description>
-      <Point>
-        <coordinates>-87.58642,41.78641,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Old Post Office</name>
       <description>[Landmark] Downtown building that formerly housed the Bureau of Indian Affairs' Chicago relocation office on its top floor. (Curious City (WBEZ) @ 06:08)</description>
       <Point>
@@ -211,6 +232,13 @@
       <description>[Landmark] Chicago neighborhood noted for its South Asian population. (Curious City (WBEZ) @ 00:49)</description>
       <Point>
         <coordinates>-87.69624,42.00355,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Wrigleyville</name>
+      <description>[Landmark] Chicago neighborhood that historically served as the city's Japantown, though little civic footprint remains there today. (Curious City (WBEZ) @ 16:33)</description>
+      <Point>
+        <coordinates>-87.65648,41.94702,0</coordinates>
       </Point>
     </Placemark>
   </Document>

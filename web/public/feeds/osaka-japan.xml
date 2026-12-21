@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Osaka, Japan Podcast Playlist</title>
+    <link>https://podatlas.app/city/osaka-japan</link>
+    <atom:link href="https://podatlas.app/feeds/osaka-japan.xml" rel="self" type="application/rss+xml" />
+    <description>Japan's lively kitchen known for comfort street food and warm hospitality</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Japan's lively kitchen known for comfort street food and warm hospitality</itunes:summary>
+    <item>
+      <title>Pure Life Podcast: Japan Travel &amp; Immersive Escapes — Episode 89: Epic 3 Day Osaka Food Tour</title>
+      <guid isPermaLink="false">podatlas:osaka-japan:pure-l-c9d2ddb682</guid>
+      <link>https://podatlas.app/city/osaka-japan</link>
+      <pubDate>Mon, 12 Jan 2026 00:00:00 +0000</pubDate>
+      <description>Pure Life Podcast: Japan Travel &amp; Immersive Escapes: Travelers learn how to navigate Osaka's vibrant food scene, focusing on local comfort dishes like okonomiyaki and takoyaki across neighborhoods like Shinsekai, Dotonbori, and Kuromon Market. The episode also covers convenient lodging near the Osaka Loop Line and cultural stops like Shitennoji Temple and Harukas 300.
+
+Mentioned:
+• [10:37] Suica Card (Apple Wallet) (gear)
+• [11:20] OMO7 Osaka by Hoshino Resorts (place)
+• [15:04] Shin-Imamiya Station (place)
+• [15:23] Tsutenkaku Tower &amp; Shinsekai (place)
+• [16:59] Usagiya (place)
+• [25:54] Osaka Wakana (place)
+• [26:27] Dotonbori (place)
+• [28:03] Glico Man Sign (place)
+• [29:37] Kuromon Market (place)
+• [33:17] Shitennoji Temple (place)
+• [37:15] Amakarate (place)
+• [42:08] Harukas 300 (place)
+• [43:36] Osaka Castle (place)
+• [43:43] Universal Studios Japan (place)
+• [44:07] Osaka Aquarium (place)</description>
+      <itunes:author>Pure Life Podcast: Japan Travel &amp; Immersive Escapes</itunes:author>
+      <itunes:duration>2940</itunes:duration>
+      <itunes:summary>Travelers learn how to navigate Osaka's vibrant food scene, focusing on local comfort dishes like okonomiyaki and takoyaki across neighborhoods like Shinsekai, Dotonbori, and Kuromon Market. The episode also covers convenient lodging near the Osaka Loop Line and cultural stops like Shitennoji Temple and Harukas 300.</itunes:summary>
+      <enclosure url="https://media.blubrry.com/pure_life_podcast/content.blubrry.com/pure_life_podcast/PLP_EP089_Osaka_Foodie.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

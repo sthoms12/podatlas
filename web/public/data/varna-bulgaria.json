@@ -1,0 +1,169 @@
+{
+  "id": "varna-bulgaria",
+  "name": "Varna",
+  "country": "Bulgaria",
+  "lat": 43.2191,
+  "lon": 27.9102,
+  "primaryCategory": "Travel",
+  "tagline": "Black Sea port home to the world's oldest processed gold and lush coastal parks",
+  "episodes": [
+    {
+      "id": "unpack-d80d197511",
+      "show": "Unpacked by AFAR",
+      "title": "Where to Go in 2027: Bulgaria, Eurovision's Next Host and Home to Europe's Oldest Gold",
+      "category": "Travel",
+      "audioUrl": "https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML8175300193.mp3",
+      "durationSec": 925,
+      "publishedAt": "2026-12-18",
+      "summary": "Archaeologist Vladimir Slavchev shares a local guide to Varna—spotlighting the Varna Archaeological Museum's ancient gold, the seaside Sea Garden, and favorite dining spots—alongside a cultural route across Bulgaria ahead of Eurovision 2027 in Burgas. Listeners also learn which Bulgarian grape varietals, traditional dishes, and autumn travel windows make for an ideal trip.",
+      "mentions": [
+        {
+          "sec": 154,
+          "type": "place",
+          "label": "Varna Necropolis"
+        },
+        {
+          "sec": 378,
+          "type": "place",
+          "label": "Happy"
+        },
+        {
+          "sec": 450,
+          "type": "place",
+          "label": "Varna Archaeological Museum"
+        },
+        {
+          "sec": 507,
+          "type": "place",
+          "label": "Varna Sea Garden"
+        },
+        {
+          "sec": 617,
+          "type": "place",
+          "label": "Vitosha Mountain"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "isbn": null,
+      "openLibraryKey": "/works/OL85892W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Varna (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q41542",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Happy",
+      "type": "Food",
+      "note": "Varna-founded restaurant serving sushi, burgers, and traditional Bulgarian dishes; Vladimir's go-to for family celebrations.",
+      "episodeId": "unpack-d80d197511",
+      "timestampSec": 378,
+      "show": "Unpacked by AFAR",
+      "lat": 43.20546,
+      "lon": 27.92029,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Varna Archaeological Museum",
+      "type": "Landmark",
+      "note": "Houses the Varna necropolis gold and grave reconstructions alongside Greek, Roman, medieval, and Orthodox icon collections.",
+      "episodeId": "unpack-d80d197511",
+      "timestampSec": 450,
+      "show": "Unpacked by AFAR",
+      "lat": 43.20756,
+      "lon": 27.91522,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Varna Sea Garden",
+      "type": "Landmark",
+      "note": "Coastal park for walking, biking, sports, and beachside lunches, featuring a zoo and an aquarium.",
+      "episodeId": "unpack-d80d197511",
+      "timestampSec": 507,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Varna Necropolis",
+      "type": "Landmark",
+      "note": "Archaeological site containing the oldest known processed gold in the world.",
+      "episodeId": "unpack-d80d197511",
+      "timestampSec": 154,
+      "show": "Unpacked by AFAR",
+      "lat": 43.21445,
+      "lon": 27.87157,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Vitosha Mountain",
+      "type": "Landmark",
+      "note": "Mountain destination located about an hour outside of Sofia.",
+      "episodeId": "unpack-d80d197511",
+      "timestampSec": 617,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

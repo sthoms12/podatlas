@@ -1,0 +1,202 @@
+{
+  "id": "rockland-usa",
+  "name": "Rockland",
+  "country": "USA",
+  "lat": 42.1307,
+  "lon": -70.9162,
+  "primaryCategory": "Travel",
+  "tagline": "Historic windjammer port on Maine's Penobscot Bay",
+  "episodes": [
+    {
+      "id": "truly--1d49e89eaa",
+      "show": "Truly Expat Travel",
+      "title": "Maine Windjammer Cruise: What It's Really Like on a 100-Year-Old Schooner",
+      "category": "Travel",
+      "audioUrl": "https://www.buzzsprout.com/2469401/episodes/20274335-maine-windjammer-cruise-what-it-s-really-like-on-a-100-year-old-schooner.mp3",
+      "durationSec": 2179,
+      "publishedAt": "2026-12-15",
+      "summary": "Travelers learn what it is like to sail Penobscot Bay out of Rockland, Maine aboard the nearly 100-year-old historic schooner J. & E. Riggin. The episode highlights multi-day unplugged windjammer cruising, wood-stove galley dining sourced from local Maine fishermen and farmers, and traditional Down East island lobster bakes.",
+      "mentions": [
+        {
+          "sec": 102,
+          "type": "place",
+          "label": "Schooner J. & E. Riggin"
+        },
+        {
+          "sec": 300,
+          "type": "place",
+          "label": "Victory Chimes"
+        },
+        {
+          "sec": 1462,
+          "type": "place",
+          "label": "Penobscot Bay"
+        },
+        {
+          "sec": 1687,
+          "type": "gear",
+          "label": "Wool Sweater and Wool Socks"
+        },
+        {
+          "sec": 1701,
+          "type": "gear",
+          "label": "Reusable Water Bottle"
+        },
+        {
+          "sec": 1761,
+          "type": "gear",
+          "label": "Raincoat and Rain Pants"
+        },
+        {
+          "sec": 1742,
+          "type": "gear",
+          "label": "Sun Hat or Knit Hat"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Penobscot Bay",
+      "type": "Landmark",
+      "note": "Scenic coastal bay and island-dotted sailing grounds explored during multi-day Maine windjammer trips.",
+      "episodeId": "truly--1d49e89eaa",
+      "timestampSec": 1462,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Raincoat and Rain Pants",
+      "type": "Gear",
+      "note": "Waterproof outerwear (not just a poncho) strongly praised by the host for staying dry on rainy sailing days and dinghy rides.",
+      "episodeId": "truly--1d49e89eaa",
+      "timestampSec": 1761,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Reusable Water Bottle",
+      "type": "Gear",
+      "note": "Recommended for refilling with potable water available directly from the cabin sinks.",
+      "episodeId": "truly--1d49e89eaa",
+      "timestampSec": 1701,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Schooner J. & E. Riggin",
+      "type": "Landmark",
+      "note": "1927 wooden oyster schooner and National Historic Landmark offering multi-day windjammer cruises and local seafood dining out of Rockland.",
+      "episodeId": "truly--1d49e89eaa",
+      "timestampSec": 102,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Wool Sweater and Wool Socks",
+      "type": "Gear",
+      "note": "Quick-drying warm layers essential for breezy conditions up on deck and damp coastal weather.",
+      "episodeId": "truly--1d49e89eaa",
+      "timestampSec": 1687,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sun Hat or Knit Hat",
+      "type": "Gear",
+      "note": "Helpful for sun protection on clear days or warmth when coastal temperatures drop; also stocked on board.",
+      "episodeId": "truly--1d49e89eaa",
+      "timestampSec": 1742,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Victory Chimes",
+      "type": "Landmark",
+      "note": "Three-masted historic schooner that previously operated in the Rockland windjammer fleet.",
+      "episodeId": "truly--1d49e89eaa",
+      "timestampSec": 300,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

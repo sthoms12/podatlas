@@ -1,0 +1,802 @@
+{
+  "id": "norwich-united-kingdom",
+  "name": "Norwich",
+  "country": "United Kingdom",
+  "lat": 52.6278,
+  "lon": 1.2983,
+  "primaryCategory": "Travel",
+  "tagline": "Medieval lanes, historic pubs, and hidden English history along the River Wensum",
+  "episodes": [
+    {
+      "id": "wingin-3ccc52587d",
+      "show": "Winging It Travel Podcast",
+      "title": "IMMERSIVE Walking Tour of Norwich - Hidden History, Medieval Lanes, Local Pubs + Elm Hill",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/679a1360-1927-4d2f-b2ab-c368f8f43d6c.mp3",
+      "durationSec": 1866,
+      "publishedAt": "2026-12-21",
+      "summary": "This immersive walking tour guides travelers through Norwich's medieval lanes, historic River Wensum watergates, and hidden history—from witch-burning myths to Jimi Hendrix's £40 basement gig. Along the way, it highlights top local spots for independent coffee, historic pubs, and East Anglian food from Elm Hill to the Golden Triangle.",
+      "mentions": [
+        {
+          "sec": 137,
+          "type": "place",
+          "label": "Norwich Railway Station"
+        },
+        {
+          "sec": 223,
+          "type": "place",
+          "label": "Elm Hill"
+        },
+        {
+          "sec": 480,
+          "type": "place",
+          "label": "Riverside Walk (River Wensum)"
+        },
+        {
+          "sec": 480,
+          "type": "place",
+          "label": "The Red Lion Bishopgate"
+        },
+        {
+          "sec": 480,
+          "type": "place",
+          "label": "Lion's Den"
+        },
+        {
+          "sec": 527,
+          "type": "place",
+          "label": "The Refectory"
+        },
+        {
+          "sec": 527,
+          "type": "place",
+          "label": "The Edith Cavell"
+        },
+        {
+          "sec": 527,
+          "type": "place",
+          "label": "The Glasshouse"
+        },
+        {
+          "sec": 527,
+          "type": "place",
+          "label": "Ribs of Beef"
+        },
+        {
+          "sec": 527,
+          "type": "place",
+          "label": "The Mischief"
+        },
+        {
+          "sec": 527,
+          "type": "place",
+          "label": "Adam & Eve"
+        },
+        {
+          "sec": 594,
+          "type": "place",
+          "label": "Olive's"
+        },
+        {
+          "sec": 610,
+          "type": "place",
+          "label": "Norwich Playhouse"
+        },
+        {
+          "sec": 610,
+          "type": "place",
+          "label": "The Halls (St Andrew's Hall)"
+        },
+        {
+          "sec": 610,
+          "type": "place",
+          "label": "No. 33 Café"
+        },
+        {
+          "sec": 610,
+          "type": "place",
+          "label": "The Grosvenor"
+        },
+        {
+          "sec": 692,
+          "type": "place",
+          "label": "Kofra Coffee Roasters"
+        },
+        {
+          "sec": 692,
+          "type": "place",
+          "label": "The Assembly House"
+        },
+        {
+          "sec": 692,
+          "type": "place",
+          "label": "The Lamb Inn"
+        },
+        {
+          "sec": 692,
+          "type": "place",
+          "label": "The Yard Coffee"
+        },
+        {
+          "sec": 755,
+          "type": "place",
+          "label": "The Golden Triangle"
+        },
+        {
+          "sec": 1047,
+          "type": "place",
+          "label": "Paul's Ferry"
+        },
+        {
+          "sec": 1064,
+          "type": "place",
+          "label": "Bishop's Bridge"
+        },
+        {
+          "sec": 1080,
+          "type": "place",
+          "label": "Norwich Cathedral"
+        },
+        {
+          "sec": 1097,
+          "type": "place",
+          "label": "Tombland"
+        },
+        {
+          "sec": 1126,
+          "type": "place",
+          "label": "St Andrew's Plain"
+        },
+        {
+          "sec": 1143,
+          "type": "place",
+          "label": "Norwich Market"
+        },
+        {
+          "sec": 1159,
+          "type": "place",
+          "label": "The Lanes (Norwich Lanes)"
+        },
+        {
+          "sec": 1178,
+          "type": "place",
+          "label": "Theatre Street"
+        },
+        {
+          "sec": 1195,
+          "type": "place",
+          "label": "Norwich Castle"
+        },
+        {
+          "sec": 1213,
+          "type": "place",
+          "label": "Prince of Wales Road"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Adam & Eve",
+      "type": "Food",
+      "note": "13th-century pub near the Cathedral and Tombland.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 527,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.6338,
+      "lon": 1.30319,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bishop's Bridge",
+      "type": "Landmark",
+      "note": "Medieval bridge highlighted as a marvel of Norwich's history.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 1064,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63242,
+      "lon": 1.30872,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Elm Hill",
+      "type": "Landmark",
+      "note": "Cobbled historic street once saved from being turned into a public swimming pool by a single vote.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 223,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63166,
+      "lon": 1.29698,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kofra Coffee Roasters",
+      "type": "Food",
+      "note": "Recommended independent coffee roaster on Upper St Giles.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 692,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lion's Den",
+      "type": "Food",
+      "note": "Recommended spot along the Riverside Walk offering coffee and a sauna.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 480,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.62762,
+      "lon": 1.29427,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "No. 33 Café",
+      "type": "Food",
+      "note": "Recommended café with locations on Exchange Street and at Chapelfield Gardens.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 610,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63011,
+      "lon": 1.2938,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Norwich Castle",
+      "type": "Landmark",
+      "note": "Historical fortress overlooking the city.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 1195,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.6284,
+      "lon": 1.29604,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Norwich Cathedral",
+      "type": "Landmark",
+      "note": "Romanesque landmark at the heart of the city.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 1080,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63198,
+      "lon": 1.30115,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Norwich Market",
+      "type": "Food",
+      "note": "Highlighted as a culinary delight in the center of Norwich.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 1143,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.62848,
+      "lon": 1.29284,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Norwich Playhouse",
+      "type": "Landmark",
+      "note": "Recommended cultural venue near St Andrew's and the Norwich Lanes.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 610,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63211,
+      "lon": 1.29424,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Olive's",
+      "type": "Food",
+      "note": "Recommended breakfast and brunch spot on Elm Hill.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 594,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63231,
+      "lon": 1.2976,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ribs of Beef",
+      "type": "Food",
+      "note": "Recommended historic pub near the Cathedral and Tombland.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 527,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63271,
+      "lon": 1.29716,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Riverside Walk (River Wensum)",
+      "type": "Landmark",
+      "note": "Scenic walking path along the River Wensum featuring medieval flint watergates.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 480,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Assembly House",
+      "type": "Food",
+      "note": "Recommended historic venue for afternoon tea and drinks.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 692,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Edith Cavell",
+      "type": "Food",
+      "note": "Recommended pub in the Cathedral and Tombland area.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 527,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63119,
+      "lon": 1.29877,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Golden Triangle",
+      "type": "Landmark",
+      "note": "Local favorite neighborhood stretching from Unthank Road to Dereham Road, outside the main walking loop.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 755,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Grosvenor",
+      "type": "Food",
+      "note": "Recommended spot for fish and chips in the Norwich Lanes area.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 610,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.62998,
+      "lon": 1.29158,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Halls (St Andrew's Hall)",
+      "type": "Landmark",
+      "note": "Historic venue known for hosting the October Beer Festival.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 610,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Lamb Inn",
+      "type": "Food",
+      "note": "Recommended local pub near the shopping area.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 692,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Lanes (Norwich Lanes)",
+      "type": "Landmark",
+      "note": "Independent shopping and dining district described as the creative heart of Norwich.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 1159,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Mischief",
+      "type": "Food",
+      "note": "Recommended pub in the Cathedral and Tombland area.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 527,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63305,
+      "lon": 1.29667,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Red Lion Bishopgate",
+      "type": "Food",
+      "note": "Recommended riverside pub along the River Wensum walk.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 480,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63264,
+      "lon": 1.30839,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Refectory",
+      "type": "Food",
+      "note": "Recommended spot near Norwich Cathedral and Tombland for coffee and snacks.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 527,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63123,
+      "lon": 1.30103,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Yard Coffee",
+      "type": "Food",
+      "note": "Recommended independent coffee shop on Red Lion Street.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 692,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tombland",
+      "type": "Landmark",
+      "note": "Historic area described as the heart of Norwich.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 1097,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63081,
+      "lon": 1.29865,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Norwich Railway Station",
+      "type": "Landmark",
+      "note": "Historic domed railway station serving as the start and end point of the walking tour.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 137,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.62678,
+      "lon": 1.30679,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Paul's Ferry",
+      "type": "Landmark",
+      "note": "Historic site along the ancient canal featured on the walking tour.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 1047,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Prince of Wales Road",
+      "type": "Landmark",
+      "note": "Norwich's main nightlife strip.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 1213,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.62903,
+      "lon": 1.30257,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St Andrew's Plain",
+      "type": "Landmark",
+      "note": "Civic landmark on the walking tour route.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 1126,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.63093,
+      "lon": 1.29586,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Glasshouse",
+      "type": "Food",
+      "note": "Wetherspoons pub in the Cathedral and Tombland area.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 527,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Theatre Street",
+      "type": "Landmark",
+      "note": "Cultural corridor featured on the walking tour.",
+      "episodeId": "wingin-3ccc52587d",
+      "timestampSec": 1178,
+      "show": "Winging It Travel Podcast",
+      "lat": 52.62738,
+      "lon": 1.29046,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}
