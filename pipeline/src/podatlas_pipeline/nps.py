@@ -17,6 +17,7 @@ from typing import Any
 
 import httpx
 
+from .export_static import passes_new_city_publish_gate
 from .geocode import normalize_key, slugify_city
 from .models import CityData, EpisodeRecord, PlaceOrGearRecord
 
@@ -289,6 +290,8 @@ def ingest_nps_parks(
 
         existing = cities_by_id.get(park_city.id)
         if not existing:
+            if not passes_new_city_publish_gate(park_city):
+                continue
             cities_by_id[park_city.id] = park_city
             continue
 

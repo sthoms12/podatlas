@@ -48,6 +48,26 @@ def compute_primary_category(city: CityData) -> tuple[Category, list[Category]]:
     return ordered[0], ordered
 
 
+def passes_new_city_publish_gate(city: CityData) -> bool:
+    """Return True only if a brand-new city has >= 1 geocoded place and all episodes are playable with duration > 0."""
+    has_geocoded_place = any(
+        p.type != "Gear"
+        and p.lat is not None
+        and p.lon is not None
+        and -90.0 <= p.lat <= 90.0
+        and -180.0 <= p.lon <= 180.0
+        for p in city.placesAndGear
+    )
+    if not has_geocoded_place:
+        return False
+    if not city.episodes:
+        return False
+    return all(
+        ep.durationSec > 0 and bool((ep.audioUrl or "").strip())
+        for ep in city.episodes
+    )
+
+
 def apply_city_consensus(city: CityData) -> CityData:
     """Deduplicate books & places within a city, compute cross-show consensus, and sort by signal."""
     episode_shows = {ep.id: ep.show for ep in city.episodes}

@@ -213,7 +213,7 @@
     {
       "title": "The Count of Monte Cristo",
       "author": "Alexandre Dumas",
-      "isbn": null,
+      "isbn": "9780329407742",
       "openLibraryKey": "/works/OL20201553W",
       "episodeId": "join-u-5861f7b31c",
       "show": "Join Us in France",
@@ -231,7 +231,7 @@
     {
       "title": "Manon des sources",
       "author": "Marcel Pagnol",
-      "isbn": null,
+      "isbn": "9780828898942",
       "openLibraryKey": "/works/OL3171213W",
       "episodeId": "join-u-5861f7b31c",
       "show": "Join Us in France",
@@ -249,7 +249,7 @@
     {
       "title": "Total Chaos",
       "author": "Jean-Claude Izzo",
-      "isbn": null,
+      "isbn": "9781933372044",
       "openLibraryKey": "/works/OL8958593W",
       "episodeId": "unpack-194c337fca",
       "show": "Unpacked by AFAR",
@@ -263,54 +263,6 @@
       ],
       "wikidataId": null,
       "source": "podcast"
-    },
-    {
-      "title": "Fanny",
-      "author": "Unknown Author",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Marseille (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q1395722",
-      "source": "wikidata"
-    },
-    {
-      "title": "Fanny",
-      "author": "Marcel Pagnol",
-      "isbn": null,
-      "openLibraryKey": "/works/OL3171226W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Marseille (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q86753710",
-      "source": "wikidata"
-    },
-    {
-      "title": "Mémoires d'un touriste",
-      "author": "Stendhal",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Marseille (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q3333075",
-      "source": "wikidata"
     }
   ],
   "placesAndGear": [

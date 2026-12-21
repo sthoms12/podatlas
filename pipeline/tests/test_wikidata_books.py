@@ -210,6 +210,11 @@ def test_wikidata_sparql_city_books_dedupe_qid_filter_and_fallback(
 
 
 def test_fill_cold_start_books_respects_thresholds_and_dedupe():
+    from podatlas_pipeline.wikidata_books import (
+        enrich_podcast_book_isbns,
+        prune_wikidata_books_where_podcast_exists,
+    )
+
     class FakeWikidataClient:
         def __init__(self) -> None:
             self.calls: list[tuple[str, str]] = []
@@ -248,6 +253,7 @@ def test_fill_cold_start_books_respects_thresholds_and_dedupe():
             ]
 
     cities = {
+        # Has a podcast book -> MUST be skipped by cold-start fill even though count < min_books
         "kyoto-japan": CityData(
             id="kyoto-japan",
             name="Kyoto",
@@ -260,9 +266,41 @@ def test_fill_cold_start_books_respects_thresholds_and_dedupe():
                 BookRecord(
                     title="Existing Book",
                     author="Jane Doe",
-                    isbn="9780000000001",
+                    isbn=None,
+                    openLibraryKey="/works/OL1W",
                     episodeId="ep-1",
                     show="Show A",
+                    source="podcast",
+                ),
+                BookRecord(
+                    title="Filler Book",
+                    author="Wikidata Author",
+                    wikidataId="Q99",
+                    source="wikidata",
+                    episodeId="",
+                    show="",
+                ),
+            ],
+        ),
+        # Only Wikidata books (< min_books) -> SHOULD be filled
+        "cold-city": CityData(
+            id="cold-city",
+            name="Cold City",
+            country="Spain",
+            lat=40.4,
+            lon=-3.7,
+            primaryCategory="Travel",
+            tagline="No podcast books yet.",
+            books=[
+                BookRecord(
+                    title="Existing Book",
+                    author="Jane Doe",
+                    isbn="9780000000001",
+                    openLibraryKey="/works/OL1W",
+                    wikidataId="Q1",
+                    source="wikidata",
+                    episodeId="",
+                    show="",
                 )
             ],
         ),
@@ -288,14 +326,40 @@ def test_fill_cold_start_books_respects_thresholds_and_dedupe():
         min_books=3,
         max_add=2,
     )
-    # Only Kyoto needed filling; Existing Book skipped; capped at max_add=2
+    # Only Cold City needed filling; Kyoto skipped because it has a podcast book; capped at max_add=2
     assert added == 2
     assert len(fake_wd.calls) == 1
-    assert fake_wd.calls[0][0] == "Kyoto"
-    assert len(cities["kyoto-japan"].books) == 3
-    wd_books = [b for b in cities["kyoto-japan"].books if b.source == "wikidata"]
-    assert len(wd_books) == 2
+    assert fake_wd.calls[0][0] == "Cold City"
+    assert len(cities["cold-city"].books) == 3
+    wd_books = [b for b in cities["cold-city"].books if b.source == "wikidata"]
+    assert len(wd_books) == 3
     assert all(b.episodeId == "" and b.show == "" and b.mentionedByShows == [] for b in wd_books)
+
+    # Prune removes Wikidata filler ONLY from cities that have at least one podcast book
+    removed = prune_wikidata_books_where_podcast_exists(cities)
+    assert removed == 1
+    assert [b.title for b in cities["kyoto-japan"].books] == ["Existing Book"]
+    # Wikidata-only city is left untouched
+    assert len(cities["cold-city"].books) == 3
+
+    # Enrich fills missing ISBN on podcast books only and is idempotent
+    class FakeVerifier:
+        def __init__(self) -> None:
+            self.calls: list[str] = []
+
+        def resolve_isbn(self, key: str | None) -> str | None:
+            if key:
+                self.calls.append(key)
+            return "9780000000001"
+
+    fake_ol = FakeVerifier()
+    enriched = enrich_podcast_book_isbns(cities, book_verifier=fake_ol)
+    assert enriched == 1
+    assert cities["kyoto-japan"].books[0].isbn == "9780000000001"
+    assert fake_ol.calls == ["/works/OL1W"]
+    # Second run is a no-op
+    assert enrich_podcast_book_isbns(cities, book_verifier=fake_ol) == 0
+    assert fake_ol.calls == ["/works/OL1W"]
 
 
 def test_consensus_podcast_precedence_and_search_index_formatting():

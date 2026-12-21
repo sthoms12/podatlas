@@ -8,7 +8,11 @@ import os
 from pathlib import Path
 
 from .config import PipelineSettings
-from .export_static import export_static_site_data, load_existing_cities
+from .export_static import (
+    export_static_site_data,
+    load_existing_cities,
+    passes_new_city_publish_gate,
+)
 from .extract import LLMExtractor
 from .geocode import GeoCity, GeoNamesIndex, PlaceGeocoder, normalize_key, resolve_city
 from .models import (
@@ -45,7 +49,9 @@ from .unesco import UnescoIndex
 from .verify_books import OpenLibraryVerifier
 from .wikidata_books import (
     WikidataBookClient,
+    enrich_podcast_book_isbns,
     fill_cold_start_books as fill_cold_start_city_books,
+    prune_wikidata_books_where_podcast_exists,
 )
 
 
@@ -85,6 +91,57 @@ def _load_checkpoint(path: Path) -> set[str]:
 def _save_checkpoint(path: Path, processed: set[str]) -> None:
     _, existing_rr_idx = _load_checkpoint_state(path)
     _save_checkpoint_state(path, processed, round_robin_index=existing_rr_idx)
+
+
+def _held_cities_path(cache_dir: Path) -> Path:
+    return cache_dir / "held_cities.json"
+
+
+def _load_held_cities(cache_dir: Path) -> dict[str, CityData]:
+    path = _held_cities_path(cache_dir)
+    if not path.exists():
+        return {}
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    if not isinstance(raw, dict):
+        return {}
+    held: dict[str, CityData] = {}
+    for city_id, payload in raw.items():
+        if not isinstance(payload, dict):
+            continue
+        try:
+            city = CityData.model_validate(payload)
+            held[city.id] = city
+        except Exception:
+            continue
+    return held
+
+
+def _save_held_cities(cache_dir: Path, held_cities: dict[str, CityData]) -> None:
+    path = _held_cities_path(cache_dir)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    serialized = {
+        city_id: city.model_dump(mode="json")
+        for city_id, city in sorted(held_cities.items())
+    }
+    path.write_text(json.dumps(serialized, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def apply_new_city_publish_gate(
+    cities_by_id: dict[str, CityData],
+    existing_city_ids: set[str],
+) -> tuple[dict[str, CityData], dict[str, CityData]]:
+    """Split cities into publishable and held-back candidates. Existing cities are never gated."""
+    publishable: dict[str, CityData] = {}
+    held: dict[str, CityData] = {}
+    for city_id, city in cities_by_id.items():
+        if city_id in existing_city_ids or passes_new_city_publish_gate(city):
+            publishable[city_id] = city
+        else:
+            held[city_id] = city
+    return publishable, held
 
 
 def transcript_cache_path(cache_dir: Path, episode_id: str) -> Path:
@@ -209,6 +266,14 @@ def merge_extraction_into_cities(
                 continue
             final_title = verified.title if verified else b.title
             final_author = verified.author if verified else (b.author or "Unknown Author")
+            final_isbn = verified.isbn if verified else None
+            if verified and not final_isbn and verified.open_library_key and book_verifier:
+                if hasattr(book_verifier, "resolve_isbn"):
+                    final_isbn = book_verifier.resolve_isbn(verified.open_library_key)
+            if verified and not final_isbn and verified.wikidata_id and book_verifier:
+                fb = getattr(book_verifier, "fallback_verifier", None)
+                if fb is not None and hasattr(fb, "fetch_isbn_for_wikidata_id"):
+                    final_isbn = fb.fetch_isbn_for_wikidata_id(verified.wikidata_id)
             book_key = (normalize_key(final_title), cached_ep.id)
             if book_key in existing_book_keys:
                 continue
@@ -217,7 +282,7 @@ def merge_extraction_into_cities(
                 BookRecord(
                     title=final_title,
                     author=final_author,
-                    isbn=verified.isbn if verified else None,
+                    isbn=final_isbn,
                     openLibraryKey=verified.open_library_key if verified else None,
                     wikidataId=verified.wikidata_id if verified else None,
                     episodeId=cached_ep.id,
@@ -716,6 +781,10 @@ def run_extract_pass(
         else None
     )
     cities_by_id = load_existing_cities(settings.output_dir)
+    existing_city_ids = set(cities_by_id.keys())
+    for held_id, held_city in _load_held_cities(settings.cache_dir).items():
+        if held_id not in cities_by_id:
+            cities_by_id[held_id] = held_city
     cached_items = load_cached_transcripts(settings.cache_dir)
 
     extracted_count = 0
@@ -758,23 +827,44 @@ def run_extract_pass(
         # Save checkpoint incrementally so disconnects never lose progress
         _save_checkpoint(checkpoint_path, processed)
 
+    isbn_enriched = enrich_podcast_book_isbns(
+        cities_by_id,
+        book_verifier=book_verifier,
+        wikidata_client=wikidata_client,
+    )
+    wikidata_pruned = prune_wikidata_books_where_podcast_exists(cities_by_id)
+
+    publishable_cities, held_cities = apply_new_city_publish_gate(
+        cities_by_id,
+        existing_city_ids,
+    )
+    _save_held_cities(settings.cache_dir, held_cities)
+    if held_cities:
+        print(
+            f"[gate] Held back {len(held_cities)} new city candidate(s) until they have >= 1 geocoded place "
+            f"and all episodes playable with duration > 0: {sorted(held_cities.keys())}"
+        )
+
     cold_start_added = 0
     if fill_cold_start_books and wikidata_client is not None:
         cold_start_added = fill_cold_start_city_books(
-            cities_by_id,
+            publishable_cities,
             wikidata_client,
             geonames_index=geonames,
             min_books=min_city_books,
         )
 
     stats = export_static_site_data(
-        list(cities_by_id.values()),
+        list(publishable_cities.values()),
         output_dir=settings.output_dir,
         site_base_url=settings.site_base_url,
     )
     stats["episodesExtractedThisRun"] = extracted_count
     stats["extractErrors"] = extract_errors
     stats["coldStartBooksAdded"] = cold_start_added
+    stats["podcastBookIsbnsEnriched"] = isbn_enriched
+    stats["wikidataBooksPruned"] = wikidata_pruned
+    stats["heldBackNewCities"] = len(held_cities)
     return stats
 
 

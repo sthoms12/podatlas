@@ -192,3 +192,162 @@ def test_consensus_aggregation_and_kml_coordinates(tmp_path: Path):
     assert "<coordinates>135.7973,35.0221,0</coordinates>" in kml
     assert "Recommended by 2 shows." in kml
     assert "Travel Backpack" not in kml
+
+
+def test_new_city_publish_gate_and_held_cities(tmp_path: Path):
+    from podatlas_pipeline.cli import (
+        _load_held_cities,
+        _save_held_cities,
+        apply_new_city_publish_gate,
+    )
+    from podatlas_pipeline.export_static import passes_new_city_publish_gate
+
+    existing_thin = CityData(
+        id="los-angeles-usa",
+        name="Los Angeles",
+        country="USA",
+        lat=34.05,
+        lon=-118.24,
+        primaryCategory="Travel",
+        tagline="Existing thin city.",
+        episodes=[
+            EpisodeRecord(
+                id="la-1",
+                show="Show A",
+                title="LA Ep",
+                category="Travel",
+                audioUrl="",
+                durationSec=0,
+                publishedAt="2026-12-01",
+                summary="Thin.",
+            )
+        ],
+        placesAndGear=[],
+    )
+    new_no_place = CityData(
+        id="florence-new",
+        name="Florence",
+        country="Italy",
+        lat=43.77,
+        lon=11.25,
+        primaryCategory="History",
+        tagline="No geocoded place yet.",
+        episodes=[
+            EpisodeRecord(
+                id="fl-1",
+                show="Show B",
+                title="Florence Ep",
+                category="History",
+                audioUrl="https://example.com/fl.mp3",
+                durationSec=1800,
+                publishedAt="2026-12-20",
+                summary="Good episode, no coords yet.",
+            )
+        ],
+        placesAndGear=[
+            PlaceOrGearRecord(
+                name="Duomo",
+                type="Landmark",
+                note="No coords",
+                episodeId="fl-1",
+                timestampSec=100,
+            )
+        ],
+    )
+    new_zero_dur = CityData(
+        id="zero-dur-new",
+        name="ZeroDur",
+        country="Jordan",
+        lat=30.32,
+        lon=35.44,
+        primaryCategory="History",
+        tagline="Zero duration.",
+        episodes=[
+            EpisodeRecord(
+                id="zd-1",
+                show="Show C",
+                title="Zero Dur Ep",
+                category="History",
+                audioUrl="https://example.com/zd.mp3",
+                durationSec=0,
+                publishedAt="2026-12-20",
+                summary="Bad duration.",
+            )
+        ],
+        placesAndGear=[
+            PlaceOrGearRecord(
+                name="Petra",
+                type="Landmark",
+                note="Rose city",
+                episodeId="zd-1",
+                timestampSec=100,
+                lat=30.3285,
+                lon=35.4444,
+            )
+        ],
+    )
+    new_valid = CityData(
+        id="valid-new",
+        name="Valid City",
+        country="Spain",
+        lat=40.41,
+        lon=-3.70,
+        primaryCategory="Travel",
+        tagline="Ready to publish.",
+        episodes=[
+            EpisodeRecord(
+                id="va-1",
+                show="Show D",
+                title="Valid Ep",
+                category="Travel",
+                audioUrl="https://example.com/va.mp3",
+                durationSec=1800,
+                publishedAt="2026-12-20",
+                summary="Complete.",
+            )
+        ],
+        placesAndGear=[
+            PlaceOrGearRecord(
+                name="Prado Museum",
+                type="Landmark",
+                note="Great art",
+                episodeId="va-1",
+                timestampSec=200,
+                lat=40.4138,
+                lon=-3.6921,
+            )
+        ],
+    )
+
+    assert not passes_new_city_publish_gate(new_no_place)
+    assert not passes_new_city_publish_gate(new_zero_dur)
+    assert passes_new_city_publish_gate(new_valid)
+
+    cities = {
+        c.id: c for c in [existing_thin, new_no_place, new_zero_dur, new_valid]
+    }
+    publishable, held = apply_new_city_publish_gate(cities, existing_city_ids={"los-angeles-usa"})
+    assert set(publishable.keys()) == {"los-angeles-usa", "valid-new"}
+    assert set(held.keys()) == {"florence-new", "zero-dur-new"}
+
+    # Persist held cities and reload on next run; once geocoded place arrives, it publishes
+    _save_held_cities(tmp_path, held)
+    reloaded = _load_held_cities(tmp_path)
+    assert set(reloaded.keys()) == {"florence-new", "zero-dur-new"}
+    reloaded["florence-new"].placesAndGear[0].lat = 43.7731
+    reloaded["florence-new"].placesAndGear[0].lon = 11.2560
+    publishable2, held2 = apply_new_city_publish_gate(reloaded, existing_city_ids=set())
+    assert set(publishable2.keys()) == {"florence-new"}
+    assert set(held2.keys()) == {"zero-dur-new"}
+
+    # Exported output excludes held cities completely
+    out_dir = tmp_path / "public"
+    export_static_site_data(list(publishable.values()), output_dir=out_dir, site_base_url="https://podatlas.app")
+    assert (out_dir / "data" / "los-angeles-usa.json").exists()
+    assert (out_dir / "data" / "valid-new.json").exists()
+    assert not (out_dir / "data" / "florence-new.json").exists()
+    assert not (out_dir / "data" / "zero-dur-new.json").exists()
+    sitemap = (out_dir / "sitemap.xml").read_text(encoding="utf-8")
+    assert "florence-new" not in sitemap
+    assert "zero-dur-new" not in sitemap
+    assert "valid-new" in sitemap

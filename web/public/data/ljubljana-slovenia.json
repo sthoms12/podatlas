@@ -50,7 +50,7 @@
     {
       "title": "Lonely Planet Slovenia 11",
       "author": "Lonely Planet",
-      "isbn": null,
+      "isbn": "9781837585724",
       "openLibraryKey": "/works/OL39134651W",
       "episodeId": "armcha-7d0a4359e8",
       "show": "Armchair Explorer",
@@ -64,22 +64,6 @@
       ],
       "wikidataId": null,
       "source": "podcast"
-    },
-    {
-      "title": "Prazna zibelka",
-      "author": "Boban Petkovski",
-      "isbn": "9789619718278",
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Ljubljana (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q141764931",
-      "source": "wikidata"
     }
   ],
   "placesAndGear": [

@@ -280,7 +280,7 @@
   {
     "kind": "City",
     "title": "Avignon, France",
-    "subtitle": "1 episodes · 5 books · 14 places",
+    "subtitle": "1 episodes · 1 books · 14 places",
     "cityId": "avignon-france",
     "tab": "episodes"
   },
@@ -300,34 +300,6 @@
     "tab": "books",
     "episodeId": "join-u-7b999c21a9",
     "timestampSec": 1191
-  },
-  {
-    "kind": "Book",
-    "title": "Antonin",
-    "subtitle": "Set in Avignon · Henri Bosco",
-    "cityId": "avignon-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Enfans de Loyola",
-    "subtitle": "Set in Avignon · Unknown Author",
-    "cityId": "avignon-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Mémoires d'un touriste",
-    "subtitle": "Set in Avignon · Stendhal",
-    "cityId": "avignon-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Sans Famille",
-    "subtitle": "Set in Avignon · Hector Malot",
-    "cityId": "avignon-france",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -573,7 +545,7 @@
   {
     "kind": "City",
     "title": "Bogotá, Colombia",
-    "subtitle": "1 episodes · 4 books · 1 places",
+    "subtitle": "1 episodes · 1 books · 1 places",
     "cityId": "bogota-colombia",
     "tab": "episodes"
   },
@@ -593,27 +565,6 @@
     "tab": "books",
     "episodeId": "colomb-1c17633ce8",
     "timestampSec": 3359
-  },
-  {
-    "kind": "Book",
-    "title": "Dick's Kiss",
-    "subtitle": "Set in Bogotá · Fernando Molano Vargas",
-    "cityId": "bogota-colombia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Pan Samochodzik i człowiek z UFO",
-    "subtitle": "Set in Bogotá · Zbigniew Nienacki",
-    "cityId": "bogota-colombia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Satan",
-    "subtitle": "Set in Bogotá · Mario Mendoza",
-    "cityId": "bogota-colombia",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -1185,7 +1136,7 @@
   {
     "kind": "City",
     "title": "Cape Town, South Africa",
-    "subtitle": "1 episodes · 6 books · 0 places",
+    "subtitle": "1 episodes · 1 books · 0 places",
     "cityId": "cape-town-south-africa",
     "tab": "episodes"
   },
@@ -1205,41 +1156,6 @@
     "tab": "books",
     "episodeId": "road-t-b3ffb13736",
     "timestampSec": 44
-  },
-  {
-    "kind": "Book",
-    "title": "Devil's Peak",
-    "subtitle": "Set in Cape Town · Deon Meyer",
-    "cityId": "cape-town-south-africa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Firewall",
-    "subtitle": "Set in Cape Town · David Alan Mack",
-    "cityId": "cape-town-south-africa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Les voyages de Rolando",
-    "subtitle": "Set in Cape Town · Louis-François Jauffret",
-    "cityId": "cape-town-south-africa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Moffie",
-    "subtitle": "Set in Cape Town · André Carl van der Merwe",
-    "cityId": "cape-town-south-africa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Letters of Amabed",
-    "subtitle": "Set in Cape Town · Voltaire",
-    "cityId": "cape-town-south-africa",
-    "tab": "books"
   },
   {
     "kind": "City",
@@ -2196,7 +2112,7 @@
   {
     "kind": "City",
     "title": "Dublin, Ireland",
-    "subtitle": "6 episodes · 12 books · 46 places",
+    "subtitle": "6 episodes · 7 books · 46 places",
     "cityId": "dublin-ireland",
     "tab": "episodes"
   },
@@ -2310,41 +2226,6 @@
     "tab": "books",
     "episodeId": "three--e0033d41ac",
     "timestampSec": 175
-  },
-  {
-    "kind": "Book",
-    "title": "A Portrait of the Artist as a Young Man",
-    "subtitle": "Set in Dublin · James Joyce",
-    "cityId": "dublin-ireland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Exiles",
-    "subtitle": "Set in Dublin · James Joyce",
-    "cityId": "dublin-ireland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Juno and the Paycock",
-    "subtitle": "Set in Dublin · Seán O'Casey",
-    "cityId": "dublin-ireland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Informer",
-    "subtitle": "Set in Dublin · Liam O'Flaherty",
-    "cityId": "dublin-ireland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Ulysses",
-    "subtitle": "Set in Dublin · James Joyce",
-    "cityId": "dublin-ireland",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -2787,7 +2668,7 @@
   {
     "kind": "City",
     "title": "Edinburgh, Scotland",
-    "subtitle": "2 episodes · 7 books · 2 places",
+    "subtitle": "2 episodes · 2 books · 2 places",
     "cityId": "edinburgh-scotland",
     "tab": "episodes"
   },
@@ -2824,41 +2705,6 @@
     "tab": "books",
     "episodeId": "ed-2",
     "timestampSec": 1440
-  },
-  {
-    "kind": "Book",
-    "title": "Filth",
-    "subtitle": "Set in Edinburgh · Irvine Welsh",
-    "cityId": "edinburgh-scotland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Glue",
-    "subtitle": "Set in Edinburgh · Irvine Welsh",
-    "cityId": "edinburgh-scotland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Porno",
-    "subtitle": "Set in Edinburgh · Irvine Welsh",
-    "cityId": "edinburgh-scotland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Skagboys",
-    "subtitle": "Set in Edinburgh · Irvine Welsh",
-    "cityId": "edinburgh-scotland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Trainspotting",
-    "subtitle": "Set in Edinburgh · Irvine Welsh",
-    "cityId": "edinburgh-scotland",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -4272,7 +4118,7 @@
   {
     "kind": "City",
     "title": "Lisbon, Portugal",
-    "subtitle": "2 episodes · 7 books · 4 places",
+    "subtitle": "2 episodes · 2 books · 4 places",
     "cityId": "lisbon-portugal",
     "tab": "episodes"
   },
@@ -4309,41 +4155,6 @@
     "tab": "books",
     "episodeId": "li-2",
     "timestampSec": 1800
-  },
-  {
-    "kind": "Book",
-    "title": "Arrival and Departure",
-    "subtitle": "Set in Lisbon · Arthur Koestler",
-    "cityId": "lisbon-portugal",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Confessions of Felix Krull",
-    "subtitle": "Set in Lisbon · Thomas Mann",
-    "cityId": "lisbon-portugal",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Night Train to Lisbon",
-    "subtitle": "Set in Lisbon · Peter Bieri",
-    "cityId": "lisbon-portugal",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Os Maias",
-    "subtitle": "Set in Lisbon · José Maria de Eça de Queirós",
-    "cityId": "lisbon-portugal",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Night in Lisbon",
-    "subtitle": "Set in Lisbon · Erich Maria Remarque",
-    "cityId": "lisbon-portugal",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -4384,7 +4195,7 @@
   {
     "kind": "City",
     "title": "Ljubljana, Slovenia",
-    "subtitle": "1 episodes · 2 books · 4 places",
+    "subtitle": "1 episodes · 1 books · 4 places",
     "cityId": "ljubljana-slovenia",
     "tab": "episodes"
   },
@@ -4404,13 +4215,6 @@
     "tab": "books",
     "episodeId": "armcha-7d0a4359e8",
     "timestampSec": 491
-  },
-  {
-    "kind": "Book",
-    "title": "Prazna zibelka",
-    "subtitle": "Set in Ljubljana · Boban Petkovski",
-    "cityId": "ljubljana-slovenia",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -4634,7 +4438,7 @@
   {
     "kind": "City",
     "title": "Lyon, France",
-    "subtitle": "1 episodes · 6 books · 31 places",
+    "subtitle": "1 episodes · 1 books · 31 places",
     "cityId": "lyon-france",
     "tab": "episodes"
   },
@@ -4654,41 +4458,6 @@
     "tab": "books",
     "episodeId": "join-u-730f205e65",
     "timestampSec": 2097
-  },
-  {
-    "kind": "Book",
-    "title": "Black Notice",
-    "subtitle": "Set in Lyon · Patricia Cornwell",
-    "cityId": "lyon-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Justine",
-    "subtitle": "Set in Lyon · Marquis de Sade",
-    "cityId": "lyon-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Le Gone du Chaâba",
-    "subtitle": "Set in Lyon · Azouz Begag",
-    "cityId": "lyon-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Mémoires d'un touriste",
-    "subtitle": "Set in Lyon · Stendhal",
-    "cityId": "lyon-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Sans Famille",
-    "subtitle": "Set in Lyon · Hector Malot",
-    "cityId": "lyon-france",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -4972,7 +4741,7 @@
   {
     "kind": "City",
     "title": "Manchester, United Kingdom",
-    "subtitle": "1 episodes · 6 books · 2 places",
+    "subtitle": "1 episodes · 1 books · 2 places",
     "cityId": "manchester-united-kingdom",
     "tab": "episodes"
   },
@@ -4992,41 +4761,6 @@
     "tab": "books",
     "episodeId": "strong-dd5e56b70d",
     "timestampSec": 504
-  },
-  {
-    "kind": "Book",
-    "title": "Cordelia",
-    "subtitle": "Set in Manchester · Winston Graham",
-    "cityId": "manchester-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Kalooki Nights",
-    "subtitle": "Set in Manchester · Howard Jacobson",
-    "cityId": "manchester-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Marnie",
-    "subtitle": "Set in Manchester · Winston Graham",
-    "cityId": "manchester-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Mary Barton",
-    "subtitle": "Set in Manchester · Elizabeth Gaskell",
-    "cityId": "manchester-united-kingdom",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Mighty Walzer",
-    "subtitle": "Set in Manchester · Howard Jacobson",
-    "cityId": "manchester-united-kingdom",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -5091,7 +4825,7 @@
   {
     "kind": "City",
     "title": "Marseille, France",
-    "subtitle": "2 episodes · 6 books · 31 places",
+    "subtitle": "2 episodes · 3 books · 31 places",
     "cityId": "marseille-france",
     "tab": "episodes"
   },
@@ -5137,27 +4871,6 @@
     "tab": "books",
     "episodeId": "unpack-194c337fca",
     "timestampSec": 425
-  },
-  {
-    "kind": "Book",
-    "title": "Fanny",
-    "subtitle": "Set in Marseille · Unknown Author",
-    "cityId": "marseille-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Fanny",
-    "subtitle": "Set in Marseille · Marcel Pagnol",
-    "cityId": "marseille-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Mémoires d'un touriste",
-    "subtitle": "Set in Marseille · Stendhal",
-    "cityId": "marseille-france",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -6766,7 +6479,7 @@
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "24 episodes · 8 books · 95 places",
+    "subtitle": "24 episodes · 3 books · 95 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -6988,41 +6701,6 @@
     "tab": "books",
     "episodeId": "the-bo-cadb05c905",
     "timestampSec": 945
-  },
-  {
-    "kind": "Book",
-    "title": "Around the World in Eighty Days",
-    "subtitle": "Set in New York City · Jules Verne",
-    "cityId": "new-york-city-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Little Women",
-    "subtitle": "Set in New York City · Louisa May Alcott",
-    "cityId": "new-york-city-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Catcher in the Rye",
-    "subtitle": "Set in New York City · J. D. Salinger",
-    "cityId": "new-york-city-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Great Gatsby",
-    "subtitle": "Set in New York City · F. Scott Fitzgerald",
-    "cityId": "new-york-city-usa",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Twenty Thousand Leagues Under the Sea",
-    "subtitle": "Set in New York City · Jules Verne",
-    "cityId": "new-york-city-usa",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -7881,6 +7559,300 @@
   },
   {
     "kind": "City",
+    "title": "Norwich, United Kingdom",
+    "subtitle": "1 episodes · 0 books · 31 places",
+    "cityId": "norwich-united-kingdom",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "IMMERSIVE Walking Tour of Norwich - Hidden History, Medieval Lanes, Local Pubs + Elm Hill",
+    "subtitle": "Winging It Travel Podcast · Norwich",
+    "cityId": "norwich-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "wingin-3ccc52587d"
+  },
+  {
+    "kind": "Food",
+    "title": "Adam & Eve",
+    "subtitle": "Norwich · 13th-century pub near the Cathedral and Tombland.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 527
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bishop's Bridge",
+    "subtitle": "Norwich · Medieval bridge highlighted as a marvel of Norwich's history.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 1064
+  },
+  {
+    "kind": "Landmark",
+    "title": "Elm Hill",
+    "subtitle": "Norwich · Cobbled historic street once saved from being turned into a publ",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 223
+  },
+  {
+    "kind": "Food",
+    "title": "Kofra Coffee Roasters",
+    "subtitle": "Norwich · Recommended independent coffee roaster on Upper St Giles.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 692
+  },
+  {
+    "kind": "Food",
+    "title": "Lion's Den",
+    "subtitle": "Norwich · Recommended spot along the Riverside Walk offering coffee and a ",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 480
+  },
+  {
+    "kind": "Food",
+    "title": "No. 33 Café",
+    "subtitle": "Norwich · Recommended café with locations on Exchange Street and at Chapel",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 610
+  },
+  {
+    "kind": "Landmark",
+    "title": "Norwich Castle",
+    "subtitle": "Norwich · Historical fortress overlooking the city.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 1195
+  },
+  {
+    "kind": "Landmark",
+    "title": "Norwich Cathedral",
+    "subtitle": "Norwich · Romanesque landmark at the heart of the city.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 1080
+  },
+  {
+    "kind": "Food",
+    "title": "Norwich Market",
+    "subtitle": "Norwich · Highlighted as a culinary delight in the center of Norwich.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 1143
+  },
+  {
+    "kind": "Landmark",
+    "title": "Norwich Playhouse",
+    "subtitle": "Norwich · Recommended cultural venue near St Andrew's and the Norwich Lane",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 610
+  },
+  {
+    "kind": "Food",
+    "title": "Olive's",
+    "subtitle": "Norwich · Recommended breakfast and brunch spot on Elm Hill.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 594
+  },
+  {
+    "kind": "Food",
+    "title": "Ribs of Beef",
+    "subtitle": "Norwich · Recommended historic pub near the Cathedral and Tombland.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 527
+  },
+  {
+    "kind": "Landmark",
+    "title": "Riverside Walk (River Wensum)",
+    "subtitle": "Norwich · Scenic walking path along the River Wensum featuring medieval fl",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 480
+  },
+  {
+    "kind": "Food",
+    "title": "The Assembly House",
+    "subtitle": "Norwich · Recommended historic venue for afternoon tea and drinks.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 692
+  },
+  {
+    "kind": "Food",
+    "title": "The Edith Cavell",
+    "subtitle": "Norwich · Recommended pub in the Cathedral and Tombland area.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 527
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Golden Triangle",
+    "subtitle": "Norwich · Local favorite neighborhood stretching from Unthank Road to Dere",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 755
+  },
+  {
+    "kind": "Food",
+    "title": "The Grosvenor",
+    "subtitle": "Norwich · Recommended spot for fish and chips in the Norwich Lanes area.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 610
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Halls (St Andrew's Hall)",
+    "subtitle": "Norwich · Historic venue known for hosting the October Beer Festival.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 610
+  },
+  {
+    "kind": "Food",
+    "title": "The Lamb Inn",
+    "subtitle": "Norwich · Recommended local pub near the shopping area.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 692
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Lanes (Norwich Lanes)",
+    "subtitle": "Norwich · Independent shopping and dining district described as the creati",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 1159
+  },
+  {
+    "kind": "Food",
+    "title": "The Mischief",
+    "subtitle": "Norwich · Recommended pub in the Cathedral and Tombland area.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 527
+  },
+  {
+    "kind": "Food",
+    "title": "The Red Lion Bishopgate",
+    "subtitle": "Norwich · Recommended riverside pub along the River Wensum walk.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 480
+  },
+  {
+    "kind": "Food",
+    "title": "The Refectory",
+    "subtitle": "Norwich · Recommended spot near Norwich Cathedral and Tombland for coffee ",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 527
+  },
+  {
+    "kind": "Food",
+    "title": "The Yard Coffee",
+    "subtitle": "Norwich · Recommended independent coffee shop on Red Lion Street.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 692
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tombland",
+    "subtitle": "Norwich · Historic area described as the heart of Norwich.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 1097
+  },
+  {
+    "kind": "Landmark",
+    "title": "Norwich Railway Station",
+    "subtitle": "Norwich · Historic domed railway station serving as the start and end poin",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 137
+  },
+  {
+    "kind": "Landmark",
+    "title": "Paul's Ferry",
+    "subtitle": "Norwich · Historic site along the ancient canal featured on the walking to",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 1047
+  },
+  {
+    "kind": "Landmark",
+    "title": "Prince of Wales Road",
+    "subtitle": "Norwich · Norwich's main nightlife strip.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 1213
+  },
+  {
+    "kind": "Landmark",
+    "title": "St Andrew's Plain",
+    "subtitle": "Norwich · Civic landmark on the walking tour route.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 1126
+  },
+  {
+    "kind": "Food",
+    "title": "The Glasshouse",
+    "subtitle": "Norwich · Wetherspoons pub in the Cathedral and Tombland area.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 527
+  },
+  {
+    "kind": "Landmark",
+    "title": "Theatre Street",
+    "subtitle": "Norwich · Cultural corridor featured on the walking tour.",
+    "cityId": "norwich-united-kingdom",
+    "tab": "places",
+    "episodeId": "wingin-3ccc52587d",
+    "timestampSec": 1178
+  },
+  {
+    "kind": "City",
     "title": "Olinda, Brazil",
     "subtitle": "1 episodes · 0 books · 6 places",
     "cityId": "olinda-brazil",
@@ -7950,8 +7922,193 @@
   },
   {
     "kind": "City",
+    "title": "Osaka, Japan",
+    "subtitle": "1 episodes · 5 books · 15 places",
+    "cityId": "osaka-japan",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Episode 89: Epic 3 Day Osaka Food Tour",
+    "subtitle": "Pure Life Podcast: Japan Travel & Immersive Escapes · Osaka",
+    "cityId": "osaka-japan",
+    "tab": "episodes",
+    "episodeId": "pure-l-c9d2ddb682"
+  },
+  {
+    "kind": "Book",
+    "title": "Bloody Tears",
+    "subtitle": "Set in Osaka · Yi Injik",
+    "cityId": "osaka-japan",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Chichi to Ran",
+    "subtitle": "Set in Osaka · Mieko Kawakami",
+    "cityId": "osaka-japan",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Compu",
+    "subtitle": "Set in Osaka · Satyajit Ray",
+    "cityId": "osaka-japan",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "Japan for free",
+    "subtitle": "Set in Osaka · Viktor Pinchuk",
+    "cityId": "osaka-japan",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "The Fly Man",
+    "subtitle": "Set in Osaka · Unno Juza",
+    "cityId": "osaka-japan",
+    "tab": "books"
+  },
+  {
+    "kind": "Food",
+    "title": "Amakarate",
+    "subtitle": "Osaka · Tiny, family-run hole-in-the-wall near Shin-Imamiya serving home",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 2235
+  },
+  {
+    "kind": "Landmark",
+    "title": "Dotonbori",
+    "subtitle": "Osaka · Bustling neon nightlife and dining district centered along a 400",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 1587
+  },
+  {
+    "kind": "Landmark",
+    "title": "Harukas 300",
+    "subtitle": "Osaka · Observation deck atop Japan's tallest 300-meter skyscraper, feat",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 2528
+  },
+  {
+    "kind": "Food",
+    "title": "Kuromon Market",
+    "subtitle": "Osaka · Lively covered market offering fresh catch-of-the-day sushi, cra",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 1777
+  },
+  {
+    "kind": "Landmark",
+    "title": "OMO7 Osaka by Hoshino Resorts",
+    "subtitle": "Osaka · Convenient high-rise city hotel near Shin-Imamiya Station with s",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 680
+  },
+  {
+    "kind": "Landmark",
+    "title": "Osaka Aquarium",
+    "subtitle": "Osaka · Highlighted as one of Japan's best aquariums and a great full-da",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 2647
+  },
+  {
+    "kind": "Food",
+    "title": "Osaka Wakana",
+    "subtitle": "Osaka · Michelin-recognized takoyaki spot in Dotonbori known for long li",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 1554
+  },
+  {
+    "kind": "Landmark",
+    "title": "Shin-Imamiya Station",
+    "subtitle": "Osaka · Convenient hub right on the Osaka Loop Line offering easy access",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 904
+  },
+  {
+    "kind": "Landmark",
+    "title": "Shitennoji Temple",
+    "subtitle": "Osaka · Oldest Buddhist temple in Japan dating to 593 AD, featuring a se",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 1997
+  },
+  {
+    "kind": "Gear",
+    "title": "Suica Card (Apple Wallet)",
+    "subtitle": "Osaka · Essential transit card that can be loaded directly on an iPhone ",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 637
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tsutenkaku Tower & Shinsekai",
+    "subtitle": "Osaka · Iconic neon-lit observation tower symbolizing old Osaka, surroun",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 923
+  },
+  {
+    "kind": "Food",
+    "title": "Usagiya",
+    "subtitle": "Osaka · Long-running, cash-only hole-in-the-wall near Tsutenkaku serving",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 1019
+  },
+  {
+    "kind": "Landmark",
+    "title": "Glico Man Sign",
+    "subtitle": "Osaka · Famous illuminated running athlete billboard in Dotonbori and po",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 1683
+  },
+  {
+    "kind": "Landmark",
+    "title": "Osaka Castle",
+    "subtitle": "Osaka · Classic Osaka sightseeing landmark recommended for first-time vi",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 2616
+  },
+  {
+    "kind": "Landmark",
+    "title": "Universal Studios Japan",
+    "subtitle": "Osaka · Major theme park accessible via transportation from OMO7 Osaka.",
+    "cityId": "osaka-japan",
+    "tab": "places",
+    "episodeId": "pure-l-c9d2ddb682",
+    "timestampSec": 2623
+  },
+  {
+    "kind": "City",
     "title": "Paris, France",
-    "subtitle": "23 episodes · 9 books · 104 places",
+    "subtitle": "23 episodes · 5 books · 104 places",
     "cityId": "paris-france",
     "tab": "episodes"
   },
@@ -8183,34 +8340,6 @@
     "tab": "books",
     "episodeId": "the-fr-26e50b658e",
     "timestampSec": 226
-  },
-  {
-    "kind": "Book",
-    "title": "Les Misérables",
-    "subtitle": "Set in Paris · Victor Hugo",
-    "cityId": "paris-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Da Vinci Code",
-    "subtitle": "Set in Paris · Dan Brown",
-    "cityId": "paris-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Hunchback of Notre Dame",
-    "subtitle": "Set in Paris · Victor Hugo",
-    "cityId": "paris-france",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Three Musketeers",
-    "subtitle": "Set in Paris · Alexandre Dumas",
-    "cityId": "paris-france",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -9175,7 +9304,7 @@
   {
     "kind": "City",
     "title": "Prague, Czechia",
-    "subtitle": "1 episodes · 6 books · 19 places",
+    "subtitle": "1 episodes · 1 books · 19 places",
     "cityId": "prague-czechia",
     "tab": "episodes"
   },
@@ -9195,41 +9324,6 @@
     "tab": "books",
     "episodeId": "taste--7bea60c527",
     "timestampSec": 1597
-  },
-  {
-    "kind": "Book",
-    "title": "The Golem",
-    "subtitle": "Set in Prague · Gustav Meyrink",
-    "cityId": "prague-czechia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Good Soldier Švejk",
-    "subtitle": "Set in Prague · Jaroslav Hašek",
-    "cityId": "prague-czechia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Makropulos Affair",
-    "subtitle": "Set in Prague · Karel Čapek",
-    "cityId": "prague-czechia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Secret of Secrets",
-    "subtitle": "Set in Prague · Dan Brown",
-    "cityId": "prague-czechia",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Tragedy of Man",
-    "subtitle": "Set in Prague · Imre Madách",
-    "cityId": "prague-czechia",
-    "tab": "books"
   },
   {
     "kind": "Gear",
@@ -9517,7 +9611,7 @@
   {
     "kind": "City",
     "title": "Reykjavik, Iceland",
-    "subtitle": "2 episodes · 7 books · 2 places",
+    "subtitle": "2 episodes · 2 books · 2 places",
     "cityId": "reykjavik-iceland",
     "tab": "episodes"
   },
@@ -9554,41 +9648,6 @@
     "tab": "books",
     "episodeId": "re-2",
     "timestampSec": 1140
-  },
-  {
-    "kind": "Book",
-    "title": "Jar City",
-    "subtitle": "Set in Reykjavik · Arnaldur Indriðason",
-    "cityId": "reykjavik-iceland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Silence of the Grave",
-    "subtitle": "Set in Reykjavik · Arnaldur Indriðason",
-    "cityId": "reykjavik-iceland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Falsifiers",
-    "subtitle": "Set in Reykjavik · Antoine Bello",
-    "cityId": "reykjavik-iceland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Shooting Star",
-    "subtitle": "Set in Reykjavik · Hergé",
-    "cityId": "reykjavik-iceland",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Voices",
-    "subtitle": "Set in Reykjavik · Arnaldur Indriðason",
-    "cityId": "reykjavik-iceland",
-    "tab": "books"
   },
   {
     "kind": "Gear",
@@ -9706,8 +9765,86 @@
   },
   {
     "kind": "City",
+    "title": "Rockland, USA",
+    "subtitle": "1 episodes · 0 books · 7 places",
+    "cityId": "rockland-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Maine Windjammer Cruise: What It's Really Like on a 100-Year-Old Schooner",
+    "subtitle": "Truly Expat Travel · Rockland",
+    "cityId": "rockland-usa",
+    "tab": "episodes",
+    "episodeId": "truly--1d49e89eaa"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Penobscot Bay",
+    "subtitle": "Rockland · Scenic coastal bay and island-dotted sailing grounds explored du",
+    "cityId": "rockland-usa",
+    "tab": "places",
+    "episodeId": "truly--1d49e89eaa",
+    "timestampSec": 1462
+  },
+  {
+    "kind": "Gear",
+    "title": "Raincoat and Rain Pants",
+    "subtitle": "Rockland · Waterproof outerwear (not just a poncho) strongly praised by the",
+    "cityId": "rockland-usa",
+    "tab": "places",
+    "episodeId": "truly--1d49e89eaa",
+    "timestampSec": 1761
+  },
+  {
+    "kind": "Gear",
+    "title": "Reusable Water Bottle",
+    "subtitle": "Rockland · Recommended for refilling with potable water available directly ",
+    "cityId": "rockland-usa",
+    "tab": "places",
+    "episodeId": "truly--1d49e89eaa",
+    "timestampSec": 1701
+  },
+  {
+    "kind": "Landmark",
+    "title": "Schooner J. & E. Riggin",
+    "subtitle": "Rockland · 1927 wooden oyster schooner and National Historic Landmark offer",
+    "cityId": "rockland-usa",
+    "tab": "places",
+    "episodeId": "truly--1d49e89eaa",
+    "timestampSec": 102
+  },
+  {
+    "kind": "Gear",
+    "title": "Wool Sweater and Wool Socks",
+    "subtitle": "Rockland · Quick-drying warm layers essential for breezy conditions up on d",
+    "cityId": "rockland-usa",
+    "tab": "places",
+    "episodeId": "truly--1d49e89eaa",
+    "timestampSec": 1687
+  },
+  {
+    "kind": "Gear",
+    "title": "Sun Hat or Knit Hat",
+    "subtitle": "Rockland · Helpful for sun protection on clear days or warmth when coastal ",
+    "cityId": "rockland-usa",
+    "tab": "places",
+    "episodeId": "truly--1d49e89eaa",
+    "timestampSec": 1742
+  },
+  {
+    "kind": "Landmark",
+    "title": "Victory Chimes",
+    "subtitle": "Rockland · Three-masted historic schooner that previously operated in the R",
+    "cityId": "rockland-usa",
+    "tab": "places",
+    "episodeId": "truly--1d49e89eaa",
+    "timestampSec": 300
+  },
+  {
+    "kind": "City",
     "title": "Rome, Italy",
-    "subtitle": "3 episodes · 6 books · 7 places",
+    "subtitle": "3 episodes · 1 books · 7 places",
     "cityId": "rome-italy",
     "tab": "episodes"
   },
@@ -9743,41 +9880,6 @@
     "tab": "books",
     "episodeId": "histor-4c9c9a48df",
     "timestampSec": 78
-  },
-  {
-    "kind": "Book",
-    "title": "Attila",
-    "subtitle": "Set in Rome · Unknown Author",
-    "cityId": "rome-italy",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Don Pasquale",
-    "subtitle": "Set in Rome · Unknown Author",
-    "cityId": "rome-italy",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Count of Monte Cristo",
-    "subtitle": "Set in Rome · Alexandre Dumas",
-    "cityId": "rome-italy",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Talented Mr. Ripley",
-    "subtitle": "Set in Rome · Patricia Highsmith",
-    "cityId": "rome-italy",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Tosca",
-    "subtitle": "Set in Rome · Unknown Author",
-    "cityId": "rome-italy",
-    "tab": "books"
   },
   {
     "kind": "Landmark",
@@ -11431,6 +11533,73 @@
   },
   {
     "kind": "City",
+    "title": "Varna, Bulgaria",
+    "subtitle": "1 episodes · 1 books · 5 places",
+    "cityId": "varna-bulgaria",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Where to Go in 2027: Bulgaria, Eurovision's Next Host and Home to Europe's Oldest Gold",
+    "subtitle": "Unpacked by AFAR · Varna",
+    "cityId": "varna-bulgaria",
+    "tab": "episodes",
+    "episodeId": "unpack-d80d197511"
+  },
+  {
+    "kind": "Book",
+    "title": "Dracula",
+    "subtitle": "Set in Varna · Bram Stoker",
+    "cityId": "varna-bulgaria",
+    "tab": "books"
+  },
+  {
+    "kind": "Food",
+    "title": "Happy",
+    "subtitle": "Varna · Varna-founded restaurant serving sushi, burgers, and traditional",
+    "cityId": "varna-bulgaria",
+    "tab": "places",
+    "episodeId": "unpack-d80d197511",
+    "timestampSec": 378
+  },
+  {
+    "kind": "Landmark",
+    "title": "Varna Archaeological Museum",
+    "subtitle": "Varna · Houses the Varna necropolis gold and grave reconstructions along",
+    "cityId": "varna-bulgaria",
+    "tab": "places",
+    "episodeId": "unpack-d80d197511",
+    "timestampSec": 450
+  },
+  {
+    "kind": "Landmark",
+    "title": "Varna Sea Garden",
+    "subtitle": "Varna · Coastal park for walking, biking, sports, and beachside lunches,",
+    "cityId": "varna-bulgaria",
+    "tab": "places",
+    "episodeId": "unpack-d80d197511",
+    "timestampSec": 507
+  },
+  {
+    "kind": "Landmark",
+    "title": "Varna Necropolis",
+    "subtitle": "Varna · Archaeological site containing the oldest known processed gold i",
+    "cityId": "varna-bulgaria",
+    "tab": "places",
+    "episodeId": "unpack-d80d197511",
+    "timestampSec": 154
+  },
+  {
+    "kind": "Landmark",
+    "title": "Vitosha Mountain",
+    "subtitle": "Varna · Mountain destination located about an hour outside of Sofia.",
+    "cityId": "varna-bulgaria",
+    "tab": "places",
+    "episodeId": "unpack-d80d197511",
+    "timestampSec": 617
+  },
+  {
+    "kind": "City",
     "title": "Venice, Italy",
     "subtitle": "2 episodes · 0 books · 2 places",
     "cityId": "venice-italy",
@@ -12024,629 +12193,5 @@
     "tab": "places",
     "episodeId": "the-tu-5197723271",
     "timestampSec": 5844
-  },
-  {
-    "kind": "City",
-    "title": "Osaka, Japan",
-    "subtitle": "1 episodes · 5 books · 15 places",
-    "cityId": "osaka-japan",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Episode 89: Epic 3 Day Osaka Food Tour",
-    "subtitle": "Pure Life Podcast: Japan Travel & Immersive Escapes · Osaka",
-    "cityId": "osaka-japan",
-    "tab": "episodes",
-    "episodeId": "pure-l-c9d2ddb682"
-  },
-  {
-    "kind": "Book",
-    "title": "Bloody Tears",
-    "subtitle": "Set in Osaka · Yi Injik",
-    "cityId": "osaka-japan",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Chichi to Ran",
-    "subtitle": "Set in Osaka · Mieko Kawakami",
-    "cityId": "osaka-japan",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Compu",
-    "subtitle": "Set in Osaka · Satyajit Ray",
-    "cityId": "osaka-japan",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "Japan for free",
-    "subtitle": "Set in Osaka · Viktor Pinchuk",
-    "cityId": "osaka-japan",
-    "tab": "books"
-  },
-  {
-    "kind": "Book",
-    "title": "The Fly Man",
-    "subtitle": "Set in Osaka · Unno Juza",
-    "cityId": "osaka-japan",
-    "tab": "books"
-  },
-  {
-    "kind": "Food",
-    "title": "Amakarate",
-    "subtitle": "Osaka · Tiny, family-run hole-in-the-wall near Shin-Imamiya serving home",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 2235
-  },
-  {
-    "kind": "Landmark",
-    "title": "Dotonbori",
-    "subtitle": "Osaka · Bustling neon nightlife and dining district centered along a 400",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 1587
-  },
-  {
-    "kind": "Landmark",
-    "title": "Harukas 300",
-    "subtitle": "Osaka · Observation deck atop Japan's tallest 300-meter skyscraper, feat",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 2528
-  },
-  {
-    "kind": "Food",
-    "title": "Kuromon Market",
-    "subtitle": "Osaka · Lively covered market offering fresh catch-of-the-day sushi, cra",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 1777
-  },
-  {
-    "kind": "Landmark",
-    "title": "OMO7 Osaka by Hoshino Resorts",
-    "subtitle": "Osaka · Convenient high-rise city hotel near Shin-Imamiya Station with s",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 680
-  },
-  {
-    "kind": "Landmark",
-    "title": "Osaka Aquarium",
-    "subtitle": "Osaka · Highlighted as one of Japan's best aquariums and a great full-da",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 2647
-  },
-  {
-    "kind": "Food",
-    "title": "Osaka Wakana",
-    "subtitle": "Osaka · Michelin-recognized takoyaki spot in Dotonbori known for long li",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 1554
-  },
-  {
-    "kind": "Landmark",
-    "title": "Shin-Imamiya Station",
-    "subtitle": "Osaka · Convenient hub right on the Osaka Loop Line offering easy access",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 904
-  },
-  {
-    "kind": "Landmark",
-    "title": "Shitennoji Temple",
-    "subtitle": "Osaka · Oldest Buddhist temple in Japan dating to 593 AD, featuring a se",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 1997
-  },
-  {
-    "kind": "Gear",
-    "title": "Suica Card (Apple Wallet)",
-    "subtitle": "Osaka · Essential transit card that can be loaded directly on an iPhone ",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 637
-  },
-  {
-    "kind": "Landmark",
-    "title": "Tsutenkaku Tower & Shinsekai",
-    "subtitle": "Osaka · Iconic neon-lit observation tower symbolizing old Osaka, surroun",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 923
-  },
-  {
-    "kind": "Food",
-    "title": "Usagiya",
-    "subtitle": "Osaka · Long-running, cash-only hole-in-the-wall near Tsutenkaku serving",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 1019
-  },
-  {
-    "kind": "Landmark",
-    "title": "Glico Man Sign",
-    "subtitle": "Osaka · Famous illuminated running athlete billboard in Dotonbori and po",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 1683
-  },
-  {
-    "kind": "Landmark",
-    "title": "Osaka Castle",
-    "subtitle": "Osaka · Classic Osaka sightseeing landmark recommended for first-time vi",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 2616
-  },
-  {
-    "kind": "Landmark",
-    "title": "Universal Studios Japan",
-    "subtitle": "Osaka · Major theme park accessible via transportation from OMO7 Osaka.",
-    "cityId": "osaka-japan",
-    "tab": "places",
-    "episodeId": "pure-l-c9d2ddb682",
-    "timestampSec": 2623
-  },
-  {
-    "kind": "City",
-    "title": "Rockland, USA",
-    "subtitle": "1 episodes · 0 books · 7 places",
-    "cityId": "rockland-usa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Maine Windjammer Cruise: What It's Really Like on a 100-Year-Old Schooner",
-    "subtitle": "Truly Expat Travel · Rockland",
-    "cityId": "rockland-usa",
-    "tab": "episodes",
-    "episodeId": "truly--1d49e89eaa"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Penobscot Bay",
-    "subtitle": "Rockland · Scenic coastal bay and island-dotted sailing grounds explored du",
-    "cityId": "rockland-usa",
-    "tab": "places",
-    "episodeId": "truly--1d49e89eaa",
-    "timestampSec": 1462
-  },
-  {
-    "kind": "Gear",
-    "title": "Raincoat and Rain Pants",
-    "subtitle": "Rockland · Waterproof outerwear (not just a poncho) strongly praised by the",
-    "cityId": "rockland-usa",
-    "tab": "places",
-    "episodeId": "truly--1d49e89eaa",
-    "timestampSec": 1761
-  },
-  {
-    "kind": "Gear",
-    "title": "Reusable Water Bottle",
-    "subtitle": "Rockland · Recommended for refilling with potable water available directly ",
-    "cityId": "rockland-usa",
-    "tab": "places",
-    "episodeId": "truly--1d49e89eaa",
-    "timestampSec": 1701
-  },
-  {
-    "kind": "Landmark",
-    "title": "Schooner J. & E. Riggin",
-    "subtitle": "Rockland · 1927 wooden oyster schooner and National Historic Landmark offer",
-    "cityId": "rockland-usa",
-    "tab": "places",
-    "episodeId": "truly--1d49e89eaa",
-    "timestampSec": 102
-  },
-  {
-    "kind": "Gear",
-    "title": "Wool Sweater and Wool Socks",
-    "subtitle": "Rockland · Quick-drying warm layers essential for breezy conditions up on d",
-    "cityId": "rockland-usa",
-    "tab": "places",
-    "episodeId": "truly--1d49e89eaa",
-    "timestampSec": 1687
-  },
-  {
-    "kind": "Gear",
-    "title": "Sun Hat or Knit Hat",
-    "subtitle": "Rockland · Helpful for sun protection on clear days or warmth when coastal ",
-    "cityId": "rockland-usa",
-    "tab": "places",
-    "episodeId": "truly--1d49e89eaa",
-    "timestampSec": 1742
-  },
-  {
-    "kind": "Landmark",
-    "title": "Victory Chimes",
-    "subtitle": "Rockland · Three-masted historic schooner that previously operated in the R",
-    "cityId": "rockland-usa",
-    "tab": "places",
-    "episodeId": "truly--1d49e89eaa",
-    "timestampSec": 300
-  },
-  {
-    "kind": "City",
-    "title": "Varna, Bulgaria",
-    "subtitle": "1 episodes · 1 books · 5 places",
-    "cityId": "varna-bulgaria",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Where to Go in 2027: Bulgaria, Eurovision's Next Host and Home to Europe's Oldest Gold",
-    "subtitle": "Unpacked by AFAR · Varna",
-    "cityId": "varna-bulgaria",
-    "tab": "episodes",
-    "episodeId": "unpack-d80d197511"
-  },
-  {
-    "kind": "Book",
-    "title": "Dracula",
-    "subtitle": "Set in Varna · Bram Stoker",
-    "cityId": "varna-bulgaria",
-    "tab": "books"
-  },
-  {
-    "kind": "Food",
-    "title": "Happy",
-    "subtitle": "Varna · Varna-founded restaurant serving sushi, burgers, and traditional",
-    "cityId": "varna-bulgaria",
-    "tab": "places",
-    "episodeId": "unpack-d80d197511",
-    "timestampSec": 378
-  },
-  {
-    "kind": "Landmark",
-    "title": "Varna Archaeological Museum",
-    "subtitle": "Varna · Houses the Varna necropolis gold and grave reconstructions along",
-    "cityId": "varna-bulgaria",
-    "tab": "places",
-    "episodeId": "unpack-d80d197511",
-    "timestampSec": 450
-  },
-  {
-    "kind": "Landmark",
-    "title": "Varna Sea Garden",
-    "subtitle": "Varna · Coastal park for walking, biking, sports, and beachside lunches,",
-    "cityId": "varna-bulgaria",
-    "tab": "places",
-    "episodeId": "unpack-d80d197511",
-    "timestampSec": 507
-  },
-  {
-    "kind": "Landmark",
-    "title": "Varna Necropolis",
-    "subtitle": "Varna · Archaeological site containing the oldest known processed gold i",
-    "cityId": "varna-bulgaria",
-    "tab": "places",
-    "episodeId": "unpack-d80d197511",
-    "timestampSec": 154
-  },
-  {
-    "kind": "Landmark",
-    "title": "Vitosha Mountain",
-    "subtitle": "Varna · Mountain destination located about an hour outside of Sofia.",
-    "cityId": "varna-bulgaria",
-    "tab": "places",
-    "episodeId": "unpack-d80d197511",
-    "timestampSec": 617
-  },
-  {
-    "kind": "City",
-    "title": "Norwich, United Kingdom",
-    "subtitle": "1 episodes · 0 books · 31 places",
-    "cityId": "norwich-united-kingdom",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "IMMERSIVE Walking Tour of Norwich - Hidden History, Medieval Lanes, Local Pubs + Elm Hill",
-    "subtitle": "Winging It Travel Podcast · Norwich",
-    "cityId": "norwich-united-kingdom",
-    "tab": "episodes",
-    "episodeId": "wingin-3ccc52587d"
-  },
-  {
-    "kind": "Food",
-    "title": "Adam & Eve",
-    "subtitle": "Norwich · 13th-century pub near the Cathedral and Tombland.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 527
-  },
-  {
-    "kind": "Landmark",
-    "title": "Bishop's Bridge",
-    "subtitle": "Norwich · Medieval bridge highlighted as a marvel of Norwich's history.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 1064
-  },
-  {
-    "kind": "Landmark",
-    "title": "Elm Hill",
-    "subtitle": "Norwich · Cobbled historic street once saved from being turned into a publ",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 223
-  },
-  {
-    "kind": "Food",
-    "title": "Kofra Coffee Roasters",
-    "subtitle": "Norwich · Recommended independent coffee roaster on Upper St Giles.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 692
-  },
-  {
-    "kind": "Food",
-    "title": "Lion's Den",
-    "subtitle": "Norwich · Recommended spot along the Riverside Walk offering coffee and a ",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 480
-  },
-  {
-    "kind": "Food",
-    "title": "No. 33 Café",
-    "subtitle": "Norwich · Recommended café with locations on Exchange Street and at Chapel",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 610
-  },
-  {
-    "kind": "Landmark",
-    "title": "Norwich Castle",
-    "subtitle": "Norwich · Historical fortress overlooking the city.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 1195
-  },
-  {
-    "kind": "Landmark",
-    "title": "Norwich Cathedral",
-    "subtitle": "Norwich · Romanesque landmark at the heart of the city.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 1080
-  },
-  {
-    "kind": "Food",
-    "title": "Norwich Market",
-    "subtitle": "Norwich · Highlighted as a culinary delight in the center of Norwich.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 1143
-  },
-  {
-    "kind": "Landmark",
-    "title": "Norwich Playhouse",
-    "subtitle": "Norwich · Recommended cultural venue near St Andrew's and the Norwich Lane",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 610
-  },
-  {
-    "kind": "Food",
-    "title": "Olive's",
-    "subtitle": "Norwich · Recommended breakfast and brunch spot on Elm Hill.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 594
-  },
-  {
-    "kind": "Food",
-    "title": "Ribs of Beef",
-    "subtitle": "Norwich · Recommended historic pub near the Cathedral and Tombland.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 527
-  },
-  {
-    "kind": "Landmark",
-    "title": "Riverside Walk (River Wensum)",
-    "subtitle": "Norwich · Scenic walking path along the River Wensum featuring medieval fl",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 480
-  },
-  {
-    "kind": "Food",
-    "title": "The Assembly House",
-    "subtitle": "Norwich · Recommended historic venue for afternoon tea and drinks.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 692
-  },
-  {
-    "kind": "Food",
-    "title": "The Edith Cavell",
-    "subtitle": "Norwich · Recommended pub in the Cathedral and Tombland area.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 527
-  },
-  {
-    "kind": "Landmark",
-    "title": "The Golden Triangle",
-    "subtitle": "Norwich · Local favorite neighborhood stretching from Unthank Road to Dere",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 755
-  },
-  {
-    "kind": "Food",
-    "title": "The Grosvenor",
-    "subtitle": "Norwich · Recommended spot for fish and chips in the Norwich Lanes area.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 610
-  },
-  {
-    "kind": "Landmark",
-    "title": "The Halls (St Andrew's Hall)",
-    "subtitle": "Norwich · Historic venue known for hosting the October Beer Festival.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 610
-  },
-  {
-    "kind": "Food",
-    "title": "The Lamb Inn",
-    "subtitle": "Norwich · Recommended local pub near the shopping area.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 692
-  },
-  {
-    "kind": "Landmark",
-    "title": "The Lanes (Norwich Lanes)",
-    "subtitle": "Norwich · Independent shopping and dining district described as the creati",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 1159
-  },
-  {
-    "kind": "Food",
-    "title": "The Mischief",
-    "subtitle": "Norwich · Recommended pub in the Cathedral and Tombland area.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 527
-  },
-  {
-    "kind": "Food",
-    "title": "The Red Lion Bishopgate",
-    "subtitle": "Norwich · Recommended riverside pub along the River Wensum walk.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 480
-  },
-  {
-    "kind": "Food",
-    "title": "The Refectory",
-    "subtitle": "Norwich · Recommended spot near Norwich Cathedral and Tombland for coffee ",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 527
-  },
-  {
-    "kind": "Food",
-    "title": "The Yard Coffee",
-    "subtitle": "Norwich · Recommended independent coffee shop on Red Lion Street.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 692
-  },
-  {
-    "kind": "Landmark",
-    "title": "Tombland",
-    "subtitle": "Norwich · Historic area described as the heart of Norwich.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 1097
-  },
-  {
-    "kind": "Landmark",
-    "title": "Norwich Railway Station",
-    "subtitle": "Norwich · Historic domed railway station serving as the start and end poin",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 137
-  },
-  {
-    "kind": "Landmark",
-    "title": "Paul's Ferry",
-    "subtitle": "Norwich · Historic site along the ancient canal featured on the walking to",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 1047
-  },
-  {
-    "kind": "Landmark",
-    "title": "Prince of Wales Road",
-    "subtitle": "Norwich · Norwich's main nightlife strip.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 1213
-  },
-  {
-    "kind": "Landmark",
-    "title": "St Andrew's Plain",
-    "subtitle": "Norwich · Civic landmark on the walking tour route.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 1126
-  },
-  {
-    "kind": "Food",
-    "title": "The Glasshouse",
-    "subtitle": "Norwich · Wetherspoons pub in the Cathedral and Tombland area.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 527
-  },
-  {
-    "kind": "Landmark",
-    "title": "Theatre Street",
-    "subtitle": "Norwich · Cultural corridor featured on the walking tour.",
-    "cityId": "norwich-united-kingdom",
-    "tab": "places",
-    "episodeId": "wingin-3ccc52587d",
-    "timestampSec": 1178
   }
 ]

@@ -122,8 +122,25 @@ def test_nps_client_caches_responses_and_degrades_on_error(tmp_path: Path, monke
     places = client.fetch_places(park_code="yell")
     assert places == []
 
-    # Idempotent merge
+    # Publish gate skips brand-new park city with 0 geocoded places
     cities = ingest_nps_parks(client, park_code="yell", limit=1)
+    assert cities == {}
+
+    # Existing park city is still updated idempotently even when /places fails
+    from podatlas_pipeline.models import CityData
+
+    existing_yell = {
+        "yellowstone-national-park-usa": CityData(
+            id="yellowstone-national-park-usa",
+            name="Yellowstone National Park",
+            country="USA",
+            lat=44.5982,
+            lon=-110.5472,
+            primaryCategory="Travel",
+            tagline="Existing park.",
+        )
+    }
+    cities = ingest_nps_parks(client, park_code="yell", limit=1, existing_cities=existing_yell)
     cities_again = ingest_nps_parks(client, park_code="yell", limit=1, existing_cities=cities)
     assert len(cities_again) == 1
     city = next(iter(cities_again.values()))

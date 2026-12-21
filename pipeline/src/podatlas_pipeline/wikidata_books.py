@@ -120,7 +120,7 @@ class WikidataBookClient:
     def __init__(self, cache_path: Path | None = None, timeout: float = 20.0) -> None:
         self.cache_path = cache_path
         self.timeout = timeout
-        self._cache: dict[str, dict[str, Any]] = {"verify": {}, "city_books": {}}
+        self._cache: dict[str, dict[str, Any]] = {"verify": {}, "city_books": {}, "isbn_by_qid": {}}
         if cache_path and cache_path.exists():
             try:
                 loaded = json.loads(cache_path.read_text(encoding="utf-8"))
@@ -129,8 +129,10 @@ class WikidataBookClient:
                         self._cache["verify"] = loaded["verify"]
                     if isinstance(loaded.get("city_books"), dict):
                         self._cache["city_books"] = loaded["city_books"]
+                    if isinstance(loaded.get("isbn_by_qid"), dict):
+                        self._cache["isbn_by_qid"] = loaded["isbn_by_qid"]
             except Exception:
-                self._cache = {"verify": {}, "city_books": {}}
+                self._cache = {"verify": {}, "city_books": {}, "isbn_by_qid": {}}
 
     def _save_cache(self) -> None:
         if not self.cache_path:
@@ -485,6 +487,76 @@ LIMIT {max(limit * 4, 20)}
         self._save_cache()
         return books
 
+    def fetch_isbn_for_wikidata_id(self, wikidata_id: str | None) -> str | None:
+        """Fetch ISBN-13 (P212) or ISBN-10 (P957) for a known Wikidata Q-ID."""
+        if not wikidata_id:
+            return None
+        qid = str(wikidata_id).strip().upper()
+        if not _QID_RE.fullmatch(qid):
+            return None
+        bucket = self._cache.setdefault("isbn_by_qid", {})
+        if qid in bucket:
+            return bucket[qid]
+
+        try:
+            with httpx.Client(timeout=self.timeout, follow_redirects=True) as client:
+                data = self._api_get(
+                    client,
+                    {
+                        "action": "wbgetentities",
+                        "ids": qid,
+                        "props": "claims",
+                        "format": "json",
+                    },
+                )
+        except Exception:
+            return None
+
+        entity = (data.get("entities") or {}).get(qid) or {}
+        claims = entity.get("claims") or {}
+        isbn13s = [c for c in (_clean_isbn(x) for x in _extract_claim_strings(claims, "P212")) if c]
+        isbn10s = [c for c in (_clean_isbn(x) for x in _extract_claim_strings(claims, "P957")) if c]
+        isbn = isbn13s[0] if isbn13s else (isbn10s[0] if isbn10s else None)
+        bucket[qid] = isbn
+        self._save_cache()
+        return isbn
+
+
+def enrich_podcast_book_isbns(
+    cities_by_id: dict[str, CityData],
+    book_verifier: Any | None = None,
+    wikidata_client: WikidataBookClient | None = None,
+) -> int:
+    """Idempotently fill missing ISBNs on podcast books using Open Library keys and Wikidata IDs."""
+    enriched = 0
+    for city in cities_by_id.values():
+        for book in city.books:
+            if book.source == "wikidata" or (book.isbn or "").strip():
+                continue
+            isbn: str | None = None
+            if book_verifier is not None and (book.openLibraryKey or "").strip():
+                if hasattr(book_verifier, "resolve_isbn"):
+                    isbn = book_verifier.resolve_isbn(book.openLibraryKey)
+            if not isbn and wikidata_client is not None and (book.wikidataId or "").strip():
+                isbn = wikidata_client.fetch_isbn_for_wikidata_id(book.wikidataId)
+            if isbn:
+                book.isbn = isbn
+                enriched += 1
+    return enriched
+
+
+def prune_wikidata_books_where_podcast_exists(cities_by_id: dict[str, CityData]) -> int:
+    """Remove Wikidata filler books from any city that has at least one podcast book."""
+    removed = 0
+    for city in cities_by_id.values():
+        has_podcast_book = any(b.source != "wikidata" for b in city.books)
+        if not has_podcast_book:
+            continue
+        kept = [b for b in city.books if b.source != "wikidata"]
+        removed += len(city.books) - len(kept)
+        city.books = kept
+    return removed
+
 
 def fill_cold_start_books(
     cities_by_id: dict[str, CityData],
@@ -493,9 +565,11 @@ def fill_cold_start_books(
     min_books: int = 3,
     max_add: int = 5,
 ) -> int:
-    """Optionally fill cold-start cities (< min_books) with Wikidata P840 books."""
+    """Optionally fill cold-start cities (< min_books, no podcast books) with Wikidata P840 books."""
     total_added = 0
     for city in cities_by_id.values():
+        if any(b.source != "wikidata" for b in city.books):
+            continue
         if len(city.books) >= min_books:
             continue
 
