@@ -4,6 +4,69 @@
     <name>PodAtlas Pins — Tokyo, Japan</name>
     <description>Home to bilingual improv comedy and vibrant live entertainment</description>
     <Placemark>
+      <name>Lost Bar</name>
+      <description>[Food] Chris Broad's classy bar in Shibuya, pitched as an indoor alternative to street drinking on Halloween. (Abroad in Japan @ 05:39)</description>
+      <Point>
+        <coordinates>139.69743,35.66077,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hachiko Statue</name>
+      <description>[Landmark] Famous dog statue outside Shibuya Station that authorities board up with metal fencing over Halloween. (Abroad in Japan @ 04:12)</description>
+      <Point>
+        <coordinates>139.70063,35.65906,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hama Sushi</name>
+      <description>[Food] Mentioned as one of Japan's affordable conveyor belt sushi chains. (Abroad in Japan @ 23:10)</description>
+      <Point>
+        <coordinates>139.71354,35.72905,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kappa Sushi</name>
+      <description>[Food] Mentioned as one of Japan's budget-friendly conveyor belt sushi chains. (Abroad in Japan @ 23:10)</description>
+      <Point>
+        <coordinates>139.77432,35.70819,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Roppongi</name>
+      <description>[Landmark] Central Tokyo nightlife district noted for lively Halloween parties and party buses. (Abroad in Japan @ 07:23)</description>
+      <Point>
+        <coordinates>139.7335,35.66246,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Shibuya</name>
+      <description>[Landmark] Major Tokyo entertainment district now enforcing strict anti-drinking and crowd-control measures during Halloween. (Abroad in Japan @ 02:50)</description>
+      <Point>
+        <coordinates>139.69769,35.66371,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Shinjuku</name>
+      <description>[Landmark] Bustling Tokyo district mentioned as a major hub for Halloween nightlife outside Shibuya. (Abroad in Japan @ 07:23)</description>
+      <Point>
+        <coordinates>139.70363,35.69376,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sushi Zanmai</name>
+      <description>[Food] Highlighted as a higher-end sushi chain compared to budget conveyor belt spots. (Abroad in Japan @ 23:15)</description>
+      <Point>
+        <coordinates>139.70524,35.69838,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sushiro</name>
+      <description>[Food] Mid-tier conveyor belt sushi chain across Japan where diners order via tablet and collect plates from color-coded bowls. (Abroad in Japan @ 23:05)</description>
+      <Point>
+        <coordinates>139.88162,35.69871,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Takanawa Gateway Station</name>
       <description>[Landmark] Notable Tokyo train station featured in a dedicated discussion. (Japan Station @ 07:16)</description>
       <Point>

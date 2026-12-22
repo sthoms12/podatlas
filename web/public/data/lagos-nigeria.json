@@ -24,6 +24,18 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "africa-beafa04179",
+      "show": "African Cities",
+      "title": "Fortifying food systems in Lagos",
+      "category": "Culture",
+      "audioUrl": "https://www.buzzsprout.com/1949126/episodes/17976405-fortifying-food-systems-in-lagos.mp3",
+      "durationSec": 2869,
+      "publishedAt": "2025-10-09",
+      "summary": "This episode explores the complexities of Lagos's food supply, where roughly 80% of consumed food is brought in from outside the city amidst transportation bottlenecks, market politics, and organic waste challenges. Urban researchers discuss strategies to boost local food production and reform food waste management to make Lagos healthier and more liveable.",
+      "mentions": [],
+      "source": "podcast"
     }
   ],
   "books": [

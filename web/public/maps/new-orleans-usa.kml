@@ -17,5 +17,19 @@
         <coordinates>-90.06867,29.95427,0</coordinates>
       </Point>
     </Placemark>
+    <Placemark>
+      <name>Café du Monde</name>
+      <description>[Food] New Orleans café listed in the places recap. (The Travel Diaries @ 26:25)</description>
+      <Point>
+        <coordinates>-90.06185,29.95756,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>French Quarter</name>
+      <description>[Landmark] Historic New Orleans neighborhood noted in the destination recap. (The Travel Diaries @ 25:51)</description>
+      <Point>
+        <coordinates>-90.06554,29.95949,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>

@@ -61,6 +61,96 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "abroad-e92e4c80dc",
+      "show": "Abroad in Japan",
+      "title": "Shibuya Bans Halloween",
+      "category": "Travel",
+      "audioUrl": "https://sphinx.acast.com/p/acast/s/abroadinjapan/e/6aee4374f9083b4dfa082b77/media.mp3",
+      "durationSec": 1996,
+      "publishedAt": "2026-11-06",
+      "summary": "Chris and Pete examine Tokyo's 'Goodbye Bad Halloween' crackdown in Shibuya, including street-drinking bans, heavy security, and the boarding up of the Hachiko statue. They also share practical tips on navigating Japanese conveyor belt sushi chains and celebrate Nintendo creator Shigeru Miyamoto receiving the Order of Culture.",
+      "mentions": [
+        {
+          "sec": 170,
+          "type": "place",
+          "label": "Shibuya"
+        },
+        {
+          "sec": 252,
+          "type": "place",
+          "label": "Hachiko Statue"
+        },
+        {
+          "sec": 339,
+          "type": "place",
+          "label": "Lost Bar"
+        },
+        {
+          "sec": 443,
+          "type": "place",
+          "label": "Roppongi"
+        },
+        {
+          "sec": 443,
+          "type": "place",
+          "label": "Shinjuku"
+        },
+        {
+          "sec": 1327,
+          "type": "place",
+          "label": "Tomamu Resort"
+        },
+        {
+          "sec": 1385,
+          "type": "place",
+          "label": "Sushiro"
+        },
+        {
+          "sec": 1390,
+          "type": "place",
+          "label": "Kappa Sushi"
+        },
+        {
+          "sec": 1390,
+          "type": "place",
+          "label": "Hama Sushi"
+        },
+        {
+          "sec": 1395,
+          "type": "place",
+          "label": "Sushi Zanmai"
+        },
+        {
+          "sec": 1691,
+          "type": "place",
+          "label": "FamilyMart Fried Chicken"
+        },
+        {
+          "sec": 1698,
+          "type": "place",
+          "label": "Kyoto Station"
+        },
+        {
+          "sec": 1854,
+          "type": "place",
+          "label": "Nintendo Museum"
+        }
+      ],
+      "source": "podcast"
+    },
+    {
+      "id": "though-d547427cce",
+      "show": "The Thoughtful Travel Podcast",
+      "title": "409 Tokyo Trip Report: Thoughtful Travel with a Teenager",
+      "category": "Travel",
+      "audioUrl": "https://traffic.omny.fm/d/clips/6efc4c6b-15e2-4db8-8c29-a7ba00789602/e9ed44d0-116a-47da-a617-a7ba007991d6/18a36f9f-8fa4-4fc8-bcbd-b52600a478b4/audio.mp3?utm_source=Podcast&in_playlist=efc73303-b81c-4c70-8ef4-a7ba007991e0",
+      "durationSec": 1502,
+      "publishedAt": "2026-12-21",
+      "summary": "The host and her teenage son recap a spontaneous week-long autumn trip to Tokyo, sharing the neighborhood they stayed in, favorite meals and snacks, surprises, and top three experiences, followed by an evaluation using her Thoughtful Travel Scorecard.",
+      "mentions": [],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -147,6 +237,46 @@
   ],
   "placesAndGear": [
     {
+      "name": "FamilyMart Fried Chicken",
+      "type": "Food",
+      "note": "Beloved convenience store fried chicken Chris jokes about deserving an Order of Culture for promoting.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 1691,
+      "show": "Abroad in Japan",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lost Bar",
+      "type": "Food",
+      "note": "Chris Broad's classy bar in Shibuya, pitched as an indoor alternative to street drinking on Halloween.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 339,
+      "show": "Abroad in Japan",
+      "lat": 35.66077,
+      "lon": 139.69743,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Mobal Voice & Data Plan",
       "type": "Gear",
       "note": "Recommended for travelers who want a Japanese phone number while in Japan.",
@@ -167,6 +297,66 @@
       "source": "podcast"
     },
     {
+      "name": "Nintendo Museum",
+      "type": "Landmark",
+      "note": "Museum in Kyoto dedicated to Nintendo's history; Chris says he would love to visit despite the long queues.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 1854,
+      "show": "Abroad in Japan",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hachiko Statue",
+      "type": "Landmark",
+      "note": "Famous dog statue outside Shibuya Station that authorities board up with metal fencing over Halloween.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 252,
+      "show": "Abroad in Japan",
+      "lat": 35.65906,
+      "lon": 139.70063,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hama Sushi",
+      "type": "Food",
+      "note": "Mentioned as one of Japan's affordable conveyor belt sushi chains.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 1390,
+      "show": "Abroad in Japan",
+      "lat": 35.72905,
+      "lon": 139.71354,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Hi no Tori Train",
       "type": "Landmark",
       "note": "Express train connecting Nagoya and Osaka.",
@@ -180,6 +370,46 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kappa Sushi",
+      "type": "Food",
+      "note": "Mentioned as one of Japan's budget-friendly conveyor belt sushi chains.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 1390,
+      "show": "Abroad in Japan",
+      "lat": 35.70819,
+      "lon": 139.77432,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kyoto Station",
+      "type": "Landmark",
+      "note": "Major bullet train hub where the show's cameraman once bumped into Nintendo legend Shigeru Miyamoto.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 1698,
+      "show": "Abroad in Japan",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -227,6 +457,106 @@
       "source": "podcast"
     },
     {
+      "name": "Roppongi",
+      "type": "Landmark",
+      "note": "Central Tokyo nightlife district noted for lively Halloween parties and party buses.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 443,
+      "show": "Abroad in Japan",
+      "lat": 35.66246,
+      "lon": 139.7335,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Shibuya",
+      "type": "Landmark",
+      "note": "Major Tokyo entertainment district now enforcing strict anti-drinking and crowd-control measures during Halloween.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 170,
+      "show": "Abroad in Japan",
+      "lat": 35.66371,
+      "lon": 139.69769,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Shinjuku",
+      "type": "Landmark",
+      "note": "Bustling Tokyo district mentioned as a major hub for Halloween nightlife outside Shibuya.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 443,
+      "show": "Abroad in Japan",
+      "lat": 35.69376,
+      "lon": 139.70363,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sushi Zanmai",
+      "type": "Food",
+      "note": "Highlighted as a higher-end sushi chain compared to budget conveyor belt spots.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 1395,
+      "show": "Abroad in Japan",
+      "lat": 35.69838,
+      "lon": 139.70524,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sushiro",
+      "type": "Food",
+      "note": "Mid-tier conveyor belt sushi chain across Japan where diners order via tablet and collect plates from color-coded bowls.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 1385,
+      "show": "Abroad in Japan",
+      "lat": 35.69871,
+      "lon": 139.88162,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Takanawa Embankment",
       "type": "Landmark",
       "note": "Historic Tokyo railway embankment discussed for its historical significance.",
@@ -260,6 +590,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Japan Station"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tomamu Resort",
+      "type": "Landmark",
+      "note": "Resort destination where Chris experienced unexpected heavy snow during a late-October filming trip.",
+      "episodeId": "abroad-e92e4c80dc",
+      "timestampSec": 1327,
+      "show": "Abroad in Japan",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Abroad in Japan"
       ],
       "isUnesco": false,
       "unescoId": null,

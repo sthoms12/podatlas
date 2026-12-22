@@ -112,9 +112,9 @@
         "categories": [
           "History"
         ],
-        "episodeCount": 6,
-        "bookCount": 7,
-        "placeCount": 46
+        "episodeCount": 7,
+        "bookCount": 8,
+        "placeCount": 48
       }
     },
     {
@@ -137,6 +137,51 @@
         "episodeCount": 5,
         "bookCount": 3,
         "placeCount": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0715,
+          29.9511
+        ]
+      },
+      "properties": {
+        "id": "new-orleans-usa",
+        "name": "New Orleans",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food",
+          "Travel"
+        ],
+        "episodeCount": 4,
+        "bookCount": 4,
+        "placeCount": 23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6917,
+          35.6895
+        ]
+      },
+      "properties": {
+        "id": "tokyo-japan",
+        "name": "Tokyo",
+        "country": "Japan",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 4,
+        "bookCount": 5,
+        "placeCount": 19
       }
     },
     {
@@ -206,28 +251,6 @@
         "episodeCount": 3,
         "bookCount": 3,
         "placeCount": 13
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.0715,
-          29.9511
-        ]
-      },
-      "properties": {
-        "id": "new-orleans-usa",
-        "name": "New Orleans",
-        "country": "USA",
-        "primaryCategory": "Food",
-        "categories": [
-          "Food"
-        ],
-        "episodeCount": 3,
-        "bookCount": 4,
-        "placeCount": 2
       }
     },
     {
@@ -319,6 +342,28 @@
         "episodeCount": 2,
         "bookCount": 2,
         "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3947,
+          6.4541
+        ]
+      },
+      "properties": {
+        "id": "lagos-nigeria",
+        "name": "Lagos",
+        "country": "Nigeria",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 2,
+        "bookCount": 5,
+        "placeCount": 1
       }
     },
     {
@@ -454,28 +499,6 @@
         "episodeCount": 2,
         "bookCount": 2,
         "placeCount": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.6917,
-          35.6895
-        ]
-      },
-      "properties": {
-        "id": "tokyo-japan",
-        "name": "Tokyo",
-        "country": "Japan",
-        "primaryCategory": "Travel",
-        "categories": [
-          "Travel"
-        ],
-        "episodeCount": 2,
-        "bookCount": 5,
-        "placeCount": 6
       }
     },
     {
@@ -696,6 +719,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.214,
+          -29.1211
+        ]
+      },
+      "properties": {
+        "id": "bloemfontein-south-africa",
+        "name": "Bloemfontein",
+        "country": "South Africa",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 1,
+        "placeCount": 2
       }
     },
     {
@@ -1246,28 +1291,6 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 9
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.3947,
-          6.4541
-        ]
-      },
-      "properties": {
-        "id": "lagos-nigeria",
-        "name": "Lagos",
-        "country": "Nigeria",
-        "primaryCategory": "Culture",
-        "categories": [
-          "Culture"
-        ],
-        "episodeCount": 1,
-        "bookCount": 5,
-        "placeCount": 1
       }
     },
     {

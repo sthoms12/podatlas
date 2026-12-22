@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Bloemfontein, South Africa Podcast Playlist</title>
+    <link>https://podatlas.app/city/bloemfontein-south-africa</link>
+    <atom:link href="https://podatlas.app/feeds/bloemfontein-south-africa.xml" rel="self" type="application/rss+xml" />
+    <description>Historic South African city featuring Anglo-Boer War heritage sites</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic South African city featuring Anglo-Boer War heritage sites</itunes:summary>
+    <item>
+      <title>Road Trip's Podcast: Travel in South Africa — The Anglo-Boer War Museum in Bloemfontein</title>
+      <guid isPermaLink="false">podatlas:bloemfontein-south-africa:road-t-488073c827</guid>
+      <link>https://podatlas.app/city/bloemfontein-south-africa</link>
+      <pubDate>Thu, 12 Feb 2026 00:00:00 +0000</pubDate>
+      <description>Road Trip's Podcast: Travel in South Africa: This episode highlights the Anglo-Boer War Museum in Bloemfontein, noting its world-class exhibits including a replica blockhouse. It also introduces the adjacent Vroue Monument and memorial garden, which commemorate the women and children who died in the concentration camps.
+
+Mentioned:
+• [10:01] Anglo-Boer War Museum (place)
+• [15:11] Vroue Monument (place)</description>
+      <itunes:author>Road Trip's Podcast: Travel in South Africa</itunes:author>
+      <itunes:duration>2286</itunes:duration>
+      <itunes:summary>This episode highlights the Anglo-Boer War Museum in Bloemfontein, noting its world-class exhibits including a replica blockhouse. It also introduces the adjacent Vroue Monument and memorial garden, which commemorate the women and children who died in the concentration camps.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1860462/episodes/18668762-the-anglo-boer-war-museum-in-bloemfontein.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

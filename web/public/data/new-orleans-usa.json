@@ -54,6 +54,124 @@
       "summary": "Discover how nineteenth-century Haitian migrants profoundly shaped New Orleans' architecture, Second Line parades, and iconic dishes like red beans and rice, boudin, and jambalaya. Food historian Zella Palmer and reporter Eva Tesfaye trace this cultural legacy and spotlight modern chefs bringing Haitian cuisine back to the city's forefront.",
       "mentions": [],
       "source": "podcast"
+    },
+    {
+      "id": "the-tr-70fbe7890e",
+      "show": "The Travel Diaries",
+      "title": "Louisiana: Small Towns, Swamps & Southern Soul - Destination Special",
+      "category": "Travel",
+      "audioUrl": "https://sphinx.acast.com/p/acast/s/thetraveldiaries/e/6abd0e2f60e1d63f7739d8ff/media.mp3",
+      "durationSec": 2951,
+      "publishedAt": "2026-10-06",
+      "summary": "This episode journeys from New Orleans west into Acadiana and the Atchafalaya Basin, exploring Cajun and Creole identity, French language roots, and Cajun and Zydeco music traditions. Listeners also get an introduction to South Louisiana's signature dishes—including crawfish étouffée, po'boys, beignets, and boudin—alongside dance halls, festivals, and small-town stops.",
+      "mentions": [
+        {
+          "sec": 929,
+          "type": "place",
+          "label": "Johnson’s Boucanière"
+        },
+        {
+          "sec": 1494,
+          "type": "place",
+          "label": "New Orleans Jazz & Heritage Festival"
+        },
+        {
+          "sec": 1551,
+          "type": "place",
+          "label": "French Quarter"
+        },
+        {
+          "sec": 1585,
+          "type": "place",
+          "label": "Café du Monde"
+        },
+        {
+          "sec": 1618,
+          "type": "place",
+          "label": "Eunice Cajun Mardi Gras"
+        },
+        {
+          "sec": 1657,
+          "type": "place",
+          "label": "La Poussière Cajun Dancehall"
+        },
+        {
+          "sec": 1708,
+          "type": "place",
+          "label": "Breaux Bridge Crawfish Festival"
+        },
+        {
+          "sec": 1762,
+          "type": "place",
+          "label": "El Sido’s Zydeco & Blues Club"
+        },
+        {
+          "sec": 1810,
+          "type": "place",
+          "label": "Festivals Acadiens et Créoles"
+        },
+        {
+          "sec": 1896,
+          "type": "place",
+          "label": "Dwyer’s Café"
+        },
+        {
+          "sec": 1926,
+          "type": "place",
+          "label": "Poor Boy’s Riverside Inn"
+        },
+        {
+          "sec": 1969,
+          "type": "place",
+          "label": "Olde Tyme Grocery"
+        },
+        {
+          "sec": 2004,
+          "type": "place",
+          "label": "Borden’s Ice Cream Shoppe"
+        },
+        {
+          "sec": 2047,
+          "type": "place",
+          "label": "Original Southwest Louisiana Zydeco Music Festival"
+        },
+        {
+          "sec": 2118,
+          "type": "place",
+          "label": "DezMeaux’s Boudin"
+        },
+        {
+          "sec": 2153,
+          "type": "place",
+          "label": "Steamboat Warehouse Restaurant"
+        },
+        {
+          "sec": 2203,
+          "type": "place",
+          "label": "Hotel Klaus"
+        },
+        {
+          "sec": 2233,
+          "type": "place",
+          "label": "Fred’s Lounge"
+        },
+        {
+          "sec": 2259,
+          "type": "place",
+          "label": "Cypress Cove Landing Houseboats"
+        },
+        {
+          "sec": 2309,
+          "type": "place",
+          "label": "TABASCO Factory and Avery Island"
+        },
+        {
+          "sec": 2364,
+          "type": "place",
+          "label": "Laura Plantation"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -144,6 +262,66 @@
       "source": "podcast"
     },
     {
+      "name": "Johnson’s Boucanière",
+      "type": "Food",
+      "note": "Lafayette spot featured through Lori Johnson Walls, who highlights must-try Louisiana dishes like crawfish étouffée, po’boys, beignets, and boudin.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 929,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Borden’s Ice Cream Shoppe",
+      "type": "Food",
+      "note": "Ice cream shop in Lafayette listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 2004,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Breaux Bridge Crawfish Festival",
+      "type": "Landmark",
+      "note": "Festival in Breaux Bridge listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 1708,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Brennan's",
       "type": "Food",
       "note": "Famous New Orleans restaurant tied to the Brennan culinary family, referenced via a past interview with Ralph Brennan.",
@@ -157,6 +335,366 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Southern Fork"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Café du Monde",
+      "type": "Food",
+      "note": "New Orleans café listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 1585,
+      "show": "The Travel Diaries",
+      "lat": 29.95756,
+      "lon": -90.06185,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cypress Cove Landing Houseboats",
+      "type": "Landmark",
+      "note": "Houseboat lodging in Henderson, Louisiana, listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 2259,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "DezMeaux’s Boudin",
+      "type": "Food",
+      "note": "Boudin spot in Opelousas listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 2118,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Dwyer’s Café",
+      "type": "Food",
+      "note": "Café in Lafayette listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 1896,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "El Sido’s Zydeco & Blues Club",
+      "type": "Landmark",
+      "note": "Zydeco and blues music club in Lafayette listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 1762,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Eunice Cajun Mardi Gras",
+      "type": "Landmark",
+      "note": "Traditional Mardi Gras celebration in Eunice, Louisiana, listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 1618,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Festivals Acadiens et Créoles",
+      "type": "Landmark",
+      "note": "Cultural festival in Lafayette listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 1810,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fred’s Lounge",
+      "type": "Landmark",
+      "note": "Venue in Mamou, Louisiana, listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 2233,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "French Quarter",
+      "type": "Landmark",
+      "note": "Historic New Orleans neighborhood noted in the destination recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 1551,
+      "show": "The Travel Diaries",
+      "lat": 29.95949,
+      "lon": -90.06554,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hotel Klaus",
+      "type": "Landmark",
+      "note": "Hotel in Washington, Louisiana, listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 2203,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "La Poussière Cajun Dancehall",
+      "type": "Landmark",
+      "note": "Cajun dance hall in Breaux Bridge listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 1657,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Laura Plantation",
+      "type": "Landmark",
+      "note": "Historic plantation in Vacherie, Louisiana, listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 2364,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "New Orleans Jazz & Heritage Festival",
+      "type": "Landmark",
+      "note": "Iconic New Orleans festival discussed for its cultural traditions and listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 1494,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Olde Tyme Grocery",
+      "type": "Food",
+      "note": "Eatery in Lafayette listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 1969,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Original Southwest Louisiana Zydeco Music Festival",
+      "type": "Landmark",
+      "note": "Zydeco music festival in Opelousas listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 2047,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Poor Boy’s Riverside Inn",
+      "type": "Food",
+      "note": "Restaurant in Lafayette listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 1926,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Steamboat Warehouse Restaurant",
+      "type": "Food",
+      "note": "Restaurant in Washington, Louisiana, listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 2153,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "TABASCO Factory and Avery Island",
+      "type": "Landmark",
+      "note": "Visitor attraction on Avery Island, Louisiana, listed in the places recap.",
+      "episodeId": "the-tr-70fbe7890e",
+      "timestampSec": 2309,
+      "show": "The Travel Diaries",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Travel Diaries"
       ],
       "isUnesco": false,
       "unescoId": null,

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Bloemfontein, South Africa</name>
+    <description>Historic South African city featuring Anglo-Boer War heritage sites</description>
+    <Placemark>
+      <name>Anglo-Boer War Museum</name>
+      <description>[Landmark] Features world-class exhibits including a new replica of a blockhouse; described as a must-visit destination. (Road Trip's Podcast: Travel in South Africa @ 10:01)</description>
+      <Point>
+        <coordinates>26.20859,-29.14031,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Vroue Monument</name>
+      <description>[Landmark] Adjacent to the museum with a memorial garden, serving as a somber reminder of the women and children who died in the concentration camps. (Road Trip's Podcast: Travel in South Africa @ 15:11)</description>
+      <Point>
+        <coordinates>26.20836,-29.1416,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

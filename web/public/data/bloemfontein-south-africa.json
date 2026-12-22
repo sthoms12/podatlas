@@ -1,0 +1,94 @@
+{
+  "id": "bloemfontein-south-africa",
+  "name": "Bloemfontein",
+  "country": "South Africa",
+  "lat": -29.1211,
+  "lon": 26.214,
+  "primaryCategory": "Travel",
+  "tagline": "Historic South African city featuring Anglo-Boer War heritage sites",
+  "episodes": [
+    {
+      "id": "road-t-488073c827",
+      "show": "Road Trip's Podcast: Travel in South Africa",
+      "title": "The Anglo-Boer War Museum in Bloemfontein",
+      "category": "Travel",
+      "audioUrl": "https://www.buzzsprout.com/1860462/episodes/18668762-the-anglo-boer-war-museum-in-bloemfontein.mp3",
+      "durationSec": 2286,
+      "publishedAt": "2026-02-12",
+      "summary": "This episode highlights the Anglo-Boer War Museum in Bloemfontein, noting its world-class exhibits including a replica blockhouse. It also introduces the adjacent Vroue Monument and memorial garden, which commemorate the women and children who died in the concentration camps.",
+      "mentions": [
+        {
+          "sec": 601,
+          "type": "place",
+          "label": "Anglo-Boer War Museum"
+        },
+        {
+          "sec": 911,
+          "type": "place",
+          "label": "Vroue Monument"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Winged Death",
+      "author": "H. P. Lovecraft",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Bloemfontein (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q19076263",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Anglo-Boer War Museum",
+      "type": "Landmark",
+      "note": "Features world-class exhibits including a new replica of a blockhouse; described as a must-visit destination.",
+      "episodeId": "road-t-488073c827",
+      "timestampSec": 601,
+      "show": "Road Trip's Podcast: Travel in South Africa",
+      "lat": -29.14031,
+      "lon": 26.20859,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Road Trip's Podcast: Travel in South Africa"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Vroue Monument",
+      "type": "Landmark",
+      "note": "Adjacent to the museum with a memorial garden, serving as a somber reminder of the women and children who died in the concentration camps.",
+      "episodeId": "road-t-488073c827",
+      "timestampSec": 911,
+      "show": "Road Trip's Podcast: Travel in South Africa",
+      "lat": -29.1416,
+      "lon": 26.20836,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Road Trip's Podcast: Travel in South Africa"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

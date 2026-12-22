@@ -354,6 +354,34 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "three--2cdbf5926e",
+      "show": "Three Castles Burning",
+      "title": "Bia Duit: Food in Dublin in 1904 (Live at The Signal House)",
+      "category": "History",
+      "audioUrl": "https://traffic.libsyn.com/secure/threecastlesburning/Bia-Duit--Food-in-Dublin-in-1904--Live-at-The-Signal-House-.mp3?dest-id=1696553",
+      "durationSec": 3395,
+      "publishedAt": "2026-07-22",
+      "summary": "This episode explores Dublin's food history and folklore in 1904, the era of James Joyce's Ulysses. Recorded live at the historic pub J & M Cleary's, it features food history insights from Bia Duit alongside period-inspired dishes from Assassination Custard.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "book",
+          "label": "Ulysses"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "J & M Cleary's"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Assassination Custard"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -482,9 +510,47 @@
       ],
       "wikidataId": null,
       "source": "podcast"
+    },
+    {
+      "title": "Ulysses",
+      "author": "James Joyce",
+      "isbn": "9798556400023",
+      "openLibraryKey": "/works/OL86318W",
+      "episodeId": "three--2cdbf5926e",
+      "show": "Three Castles Burning",
+      "timestampSec": 0,
+      "quote": "In Ulysses, the pub we know as J & M Cleary's appears as The Signal House.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
+    {
+      "name": "Assassination Custard",
+      "type": "Food",
+      "note": "Described as a brilliant, beloved institution on Kevin Street that prepared food inspired by 1904 Dublin.",
+      "episodeId": "three--2cdbf5926e",
+      "timestampSec": 0,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
     {
       "name": "Bully's Acre",
       "type": "Landmark",
@@ -1174,6 +1240,26 @@
       "show": "Three Castles Burning",
       "lat": 53.34247,
       "lon": -6.27562,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Three Castles Burning"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "J & M Cleary's",
+      "type": "Food",
+      "note": "Dublin pub featured as The Signal House in James Joyce's Ulysses and the venue for this live recording.",
+      "episodeId": "three--2cdbf5926e",
+      "timestampSec": 0,
+      "show": "Three Castles Burning",
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

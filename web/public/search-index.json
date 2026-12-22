@@ -2112,7 +2112,7 @@
   {
     "kind": "City",
     "title": "Dublin, Ireland",
-    "subtitle": "6 episodes · 7 books · 46 places",
+    "subtitle": "7 episodes · 8 books · 48 places",
     "cityId": "dublin-ireland",
     "tab": "episodes"
   },
@@ -2163,6 +2163,14 @@
     "cityId": "dublin-ireland",
     "tab": "episodes",
     "episodeId": "three--ca5ef88e49"
+  },
+  {
+    "kind": "Episode",
+    "title": "Bia Duit: Food in Dublin in 1904 (Live at The Signal House)",
+    "subtitle": "Three Castles Burning · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "episodes",
+    "episodeId": "three--2cdbf5926e"
   },
   {
     "kind": "Book",
@@ -2226,6 +2234,24 @@
     "tab": "books",
     "episodeId": "three--e0033d41ac",
     "timestampSec": 175
+  },
+  {
+    "kind": "Book",
+    "title": "Ulysses",
+    "subtitle": "James Joyce · Dublin",
+    "cityId": "dublin-ireland",
+    "tab": "books",
+    "episodeId": "three--2cdbf5926e",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Assassination Custard",
+    "subtitle": "Dublin · Described as a brilliant, beloved institution on Kevin Street th",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--2cdbf5926e",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -2541,6 +2567,15 @@
     "tab": "places",
     "episodeId": "three--b0e410e69e",
     "timestampSec": 601
+  },
+  {
+    "kind": "Food",
+    "title": "J & M Cleary's",
+    "subtitle": "Dublin · Dublin pub featured as The Signal House in James Joyce's Ulysses",
+    "cityId": "dublin-ireland",
+    "tab": "places",
+    "episodeId": "three--2cdbf5926e",
+    "timestampSec": 0
   },
   {
     "kind": "Food",
@@ -3535,7 +3570,7 @@
   {
     "kind": "City",
     "title": "Lagos, Nigeria",
-    "subtitle": "1 episodes · 5 books · 1 places",
+    "subtitle": "2 episodes · 5 books · 1 places",
     "cityId": "lagos-nigeria",
     "tab": "episodes"
   },
@@ -3546,6 +3581,14 @@
     "cityId": "lagos-nigeria",
     "tab": "episodes",
     "episodeId": "africa-e55b08c638"
+  },
+  {
+    "kind": "Episode",
+    "title": "Fortifying food systems in Lagos",
+    "subtitle": "African Cities · Lagos",
+    "cityId": "lagos-nigeria",
+    "tab": "episodes",
+    "episodeId": "africa-beafa04179"
   },
   {
     "kind": "Book",
@@ -6402,7 +6445,7 @@
   {
     "kind": "City",
     "title": "New Orleans, USA",
-    "subtitle": "3 episodes · 4 books · 2 places",
+    "subtitle": "4 episodes · 4 books · 23 places",
     "cityId": "new-orleans-usa",
     "tab": "episodes"
   },
@@ -6429,6 +6472,14 @@
     "cityId": "new-orleans-usa",
     "tab": "episodes",
     "episodeId": "gravy-7994f7668b"
+  },
+  {
+    "kind": "Episode",
+    "title": "Louisiana: Small Towns, Swamps & Southern Soul - Destination Special",
+    "subtitle": "The Travel Diaries · New Orleans",
+    "cityId": "new-orleans-usa",
+    "tab": "episodes",
+    "episodeId": "the-tr-70fbe7890e"
   },
   {
     "kind": "Book",
@@ -6469,12 +6520,201 @@
   },
   {
     "kind": "Food",
+    "title": "Johnson’s Boucanière",
+    "subtitle": "New Orleans · Lafayette spot featured through Lori Johnson Walls, who highligh",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 929
+  },
+  {
+    "kind": "Food",
+    "title": "Borden’s Ice Cream Shoppe",
+    "subtitle": "New Orleans · Ice cream shop in Lafayette listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 2004
+  },
+  {
+    "kind": "Landmark",
+    "title": "Breaux Bridge Crawfish Festival",
+    "subtitle": "New Orleans · Festival in Breaux Bridge listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 1708
+  },
+  {
+    "kind": "Food",
     "title": "Brennan's",
     "subtitle": "New Orleans · Famous New Orleans restaurant tied to the Brennan culinary famil",
     "cityId": "new-orleans-usa",
     "tab": "places",
     "episodeId": "the-so-b9ae10833c",
     "timestampSec": 1337
+  },
+  {
+    "kind": "Food",
+    "title": "Café du Monde",
+    "subtitle": "New Orleans · New Orleans café listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 1585
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cypress Cove Landing Houseboats",
+    "subtitle": "New Orleans · Houseboat lodging in Henderson, Louisiana, listed in the places ",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 2259
+  },
+  {
+    "kind": "Food",
+    "title": "DezMeaux’s Boudin",
+    "subtitle": "New Orleans · Boudin spot in Opelousas listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 2118
+  },
+  {
+    "kind": "Food",
+    "title": "Dwyer’s Café",
+    "subtitle": "New Orleans · Café in Lafayette listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 1896
+  },
+  {
+    "kind": "Landmark",
+    "title": "El Sido’s Zydeco & Blues Club",
+    "subtitle": "New Orleans · Zydeco and blues music club in Lafayette listed in the places re",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 1762
+  },
+  {
+    "kind": "Landmark",
+    "title": "Eunice Cajun Mardi Gras",
+    "subtitle": "New Orleans · Traditional Mardi Gras celebration in Eunice, Louisiana, listed ",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 1618
+  },
+  {
+    "kind": "Landmark",
+    "title": "Festivals Acadiens et Créoles",
+    "subtitle": "New Orleans · Cultural festival in Lafayette listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 1810
+  },
+  {
+    "kind": "Landmark",
+    "title": "Fred’s Lounge",
+    "subtitle": "New Orleans · Venue in Mamou, Louisiana, listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 2233
+  },
+  {
+    "kind": "Landmark",
+    "title": "French Quarter",
+    "subtitle": "New Orleans · Historic New Orleans neighborhood noted in the destination recap",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 1551
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hotel Klaus",
+    "subtitle": "New Orleans · Hotel in Washington, Louisiana, listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 2203
+  },
+  {
+    "kind": "Landmark",
+    "title": "La Poussière Cajun Dancehall",
+    "subtitle": "New Orleans · Cajun dance hall in Breaux Bridge listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 1657
+  },
+  {
+    "kind": "Landmark",
+    "title": "Laura Plantation",
+    "subtitle": "New Orleans · Historic plantation in Vacherie, Louisiana, listed in the places",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 2364
+  },
+  {
+    "kind": "Landmark",
+    "title": "New Orleans Jazz & Heritage Festival",
+    "subtitle": "New Orleans · Iconic New Orleans festival discussed for its cultural tradition",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 1494
+  },
+  {
+    "kind": "Food",
+    "title": "Olde Tyme Grocery",
+    "subtitle": "New Orleans · Eatery in Lafayette listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 1969
+  },
+  {
+    "kind": "Landmark",
+    "title": "Original Southwest Louisiana Zydeco Music Festival",
+    "subtitle": "New Orleans · Zydeco music festival in Opelousas listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 2047
+  },
+  {
+    "kind": "Food",
+    "title": "Poor Boy’s Riverside Inn",
+    "subtitle": "New Orleans · Restaurant in Lafayette listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 1926
+  },
+  {
+    "kind": "Food",
+    "title": "Steamboat Warehouse Restaurant",
+    "subtitle": "New Orleans · Restaurant in Washington, Louisiana, listed in the places recap.",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 2153
+  },
+  {
+    "kind": "Landmark",
+    "title": "TABASCO Factory and Avery Island",
+    "subtitle": "New Orleans · Visitor attraction on Avery Island, Louisiana, listed in the pla",
+    "cityId": "new-orleans-usa",
+    "tab": "places",
+    "episodeId": "the-tr-70fbe7890e",
+    "timestampSec": 2309
   },
   {
     "kind": "City",
@@ -10581,7 +10821,7 @@
   {
     "kind": "City",
     "title": "Tokyo, Japan",
-    "subtitle": "2 episodes · 5 books · 6 places",
+    "subtitle": "4 episodes · 5 books · 19 places",
     "cityId": "tokyo-japan",
     "tab": "episodes"
   },
@@ -10600,6 +10840,22 @@
     "cityId": "tokyo-japan",
     "tab": "episodes",
     "episodeId": "japan--3fbfea8f35"
+  },
+  {
+    "kind": "Episode",
+    "title": "Shibuya Bans Halloween",
+    "subtitle": "Abroad in Japan · Tokyo",
+    "cityId": "tokyo-japan",
+    "tab": "episodes",
+    "episodeId": "abroad-e92e4c80dc"
+  },
+  {
+    "kind": "Episode",
+    "title": "409 Tokyo Trip Report: Thoughtful Travel with a Teenager",
+    "subtitle": "The Thoughtful Travel Podcast · Tokyo",
+    "cityId": "tokyo-japan",
+    "tab": "episodes",
+    "episodeId": "though-d547427cce"
   },
   {
     "kind": "Book",
@@ -10637,6 +10893,24 @@
     "tab": "books"
   },
   {
+    "kind": "Food",
+    "title": "FamilyMart Fried Chicken",
+    "subtitle": "Tokyo · Beloved convenience store fried chicken Chris jokes about deserv",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 1691
+  },
+  {
+    "kind": "Food",
+    "title": "Lost Bar",
+    "subtitle": "Tokyo · Chris Broad's classy bar in Shibuya, pitched as an indoor altern",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 339
+  },
+  {
     "kind": "Gear",
     "title": "Mobal Voice & Data Plan",
     "subtitle": "Tokyo · Recommended for travelers who want a Japanese phone number while",
@@ -10647,12 +10921,57 @@
   },
   {
     "kind": "Landmark",
+    "title": "Nintendo Museum",
+    "subtitle": "Tokyo · Museum in Kyoto dedicated to Nintendo's history; Chris says he w",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 1854
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hachiko Statue",
+    "subtitle": "Tokyo · Famous dog statue outside Shibuya Station that authorities board",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 252
+  },
+  {
+    "kind": "Food",
+    "title": "Hama Sushi",
+    "subtitle": "Tokyo · Mentioned as one of Japan's affordable conveyor belt sushi chain",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 1390
+  },
+  {
+    "kind": "Landmark",
     "title": "Hi no Tori Train",
     "subtitle": "Tokyo · Express train connecting Nagoya and Osaka.",
     "cityId": "tokyo-japan",
     "tab": "places",
     "episodeId": "japan--3fbfea8f35",
     "timestampSec": 566
+  },
+  {
+    "kind": "Food",
+    "title": "Kappa Sushi",
+    "subtitle": "Tokyo · Mentioned as one of Japan's budget-friendly conveyor belt sushi ",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 1390
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kyoto Station",
+    "subtitle": "Tokyo · Major bullet train hub where the show's cameraman once bumped in",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 1698
   },
   {
     "kind": "Landmark",
@@ -10674,6 +10993,51 @@
   },
   {
     "kind": "Landmark",
+    "title": "Roppongi",
+    "subtitle": "Tokyo · Central Tokyo nightlife district noted for lively Halloween part",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 443
+  },
+  {
+    "kind": "Landmark",
+    "title": "Shibuya",
+    "subtitle": "Tokyo · Major Tokyo entertainment district now enforcing strict anti-dri",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 170
+  },
+  {
+    "kind": "Landmark",
+    "title": "Shinjuku",
+    "subtitle": "Tokyo · Bustling Tokyo district mentioned as a major hub for Halloween n",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 443
+  },
+  {
+    "kind": "Food",
+    "title": "Sushi Zanmai",
+    "subtitle": "Tokyo · Highlighted as a higher-end sushi chain compared to budget conve",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 1395
+  },
+  {
+    "kind": "Food",
+    "title": "Sushiro",
+    "subtitle": "Tokyo · Mid-tier conveyor belt sushi chain across Japan where diners ord",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 1385
+  },
+  {
+    "kind": "Landmark",
     "title": "Takanawa Embankment",
     "subtitle": "Tokyo · Historic Tokyo railway embankment discussed for its historical s",
     "cityId": "tokyo-japan",
@@ -10689,6 +11053,15 @@
     "tab": "places",
     "episodeId": "japan--3fbfea8f35",
     "timestampSec": 436
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tomamu Resort",
+    "subtitle": "Tokyo · Resort destination where Chris experienced unexpected heavy snow",
+    "cityId": "tokyo-japan",
+    "tab": "places",
+    "episodeId": "abroad-e92e4c80dc",
+    "timestampSec": 1327
   },
   {
     "kind": "City",
@@ -12193,5 +12566,45 @@
     "tab": "places",
     "episodeId": "the-tu-5197723271",
     "timestampSec": 5844
+  },
+  {
+    "kind": "City",
+    "title": "Bloemfontein, South Africa",
+    "subtitle": "1 episodes · 1 books · 2 places",
+    "cityId": "bloemfontein-south-africa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Anglo-Boer War Museum in Bloemfontein",
+    "subtitle": "Road Trip's Podcast: Travel in South Africa · Bloemfontein",
+    "cityId": "bloemfontein-south-africa",
+    "tab": "episodes",
+    "episodeId": "road-t-488073c827"
+  },
+  {
+    "kind": "Book",
+    "title": "Winged Death",
+    "subtitle": "Set in Bloemfontein · H. P. Lovecraft",
+    "cityId": "bloemfontein-south-africa",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Anglo-Boer War Museum",
+    "subtitle": "Bloemfontein · Features world-class exhibits including a new replica of a block",
+    "cityId": "bloemfontein-south-africa",
+    "tab": "places",
+    "episodeId": "road-t-488073c827",
+    "timestampSec": 601
+  },
+  {
+    "kind": "Landmark",
+    "title": "Vroue Monument",
+    "subtitle": "Bloemfontein · Adjacent to the museum with a memorial garden, serving as a somb",
+    "cityId": "bloemfontein-south-africa",
+    "tab": "places",
+    "episodeId": "road-t-488073c827",
+    "timestampSec": 911
   }
 ]

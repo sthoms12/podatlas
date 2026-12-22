@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-22",
+    "kind": "data",
+    "title": "Added Bloemfontein, South Africa",
+    "summary": "Automated pipeline refresh added 1 new city, 6 new episodes, 2 books, 38 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Bloemfontein, South Africa",
+        "href": "/city/bloemfontein-south-africa"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "kind": "data",
     "title": "Added Osaka, Japan, Rockland, USA, Varna, Bulgaria +1 more",
