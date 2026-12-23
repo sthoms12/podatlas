@@ -109,6 +109,24 @@
       "summary": "Explore Melbourne and surrounding Victoria through a seven-day itinerary shared by local resident Fiona Demark. Travelers learn how to pair two car-free days of the city's coffee scene, historic arcades, street art, and dining with five days of road trips to coastal cliffs, penguin colonies, wineries, and gold rush towns.",
       "mentions": [],
       "source": "podcast"
+    },
+    {
+      "id": "look-h-fc1025be73",
+      "show": "Look History in the Eye, Melbourne",
+      "title": "Unravelling phrenology: a dive into a controversial past and its modern implications",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1930879/episodes/14129930-unravelling-phrenology-a-dive-into-a-controversial-past-and-its-modern-implications.mp3",
+      "durationSec": 2341,
+      "publishedAt": "2024-02-06",
+      "summary": "Listeners explore Melbourne's 19th-century fascination with phrenology, from fortune-tellers in the historic Eastern Arcade to the infamous Gun Alley Murder, before examining how those practices echo in modern facial analysis AI.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Eastern Arcade"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -248,6 +266,26 @@
       "note": "Former 1930s and 1940s shanty town built in the wetlands behind Docklands, where Elsie Williams spent her final days before it was demolished.",
       "episodeId": "look-h-9d6f055dcf",
       "timestampSec": 1386,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Eastern Arcade",
+      "type": "Landmark",
+      "note": "Historic Melbourne arcade that once hosted bustling public phrenology readings and fortune-tellers.",
+      "episodeId": "look-h-fc1025be73",
+      "timestampSec": 0,
       "show": "Look History in the Eye, Melbourne",
       "lat": null,
       "lon": null,

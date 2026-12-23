@@ -137,6 +137,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Passage</name>
+      <description>[Food] Washington state restaurant named Esquire's restaurant of the year. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-74.00155,40.7528,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Penny</name>
       <description>[Food] One of the most talked-about restaurants in New York, co-founded by Chase Sinzer and chef Joshua Pinsky. (This Is TASTE @ 00:00)</description>
       <Point>
@@ -347,6 +354,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Graciela</name>
+      <description>[Food] Highlighted as an example of New York City's year of 'quiet excellence' in dining. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-74.00157,40.73707,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Gramercy Park</name>
       <description>[Landmark] New York City neighborhood where Mamie Fish was raised in the 1850s. (The Bowery Boys @ 10:37)</description>
       <Point>
@@ -435,6 +449,13 @@
       <description>[Landmark] Borough containing Harry Houdini's mysterious grave site, known for spooky ceremonies. (The Bowery Boys @ 61:37)</description>
       <Point>
         <coordinates>-73.82831,40.71351,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Somssi</name>
+      <description>[Food] Highlighted as an example of New York City's year of 'quiet excellence' in dining. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-74.00166,40.72879,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

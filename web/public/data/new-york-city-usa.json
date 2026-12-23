@@ -851,6 +851,39 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "this-i-eaeb443eca",
+      "show": "This Is TASTE",
+      "title": "887: The Year in Restaurants with New York Magazine's Matthew Schneier & Esquire's Joshua David Stein",
+      "category": "Food",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b284abb4dfb12bd95acdf18/media.mp3",
+      "durationSec": 4969,
+      "publishedAt": "2026-12-21",
+      "summary": "A look back at the year in dining, examining New York City's wave of 'quiet excellence' at spots like Graciela, Somssi, and Straker's alongside standout new restaurants across the United States, including Washington state's Passage.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Graciela"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Somssi"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Straker's"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Passage"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -1347,6 +1380,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Passage",
+      "type": "Food",
+      "note": "Washington state restaurant named Esquire's restaurant of the year.",
+      "episodeId": "this-i-eaeb443eca",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 40.7528,
+      "lon": -74.00155,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -2194,6 +2247,26 @@
       "source": "podcast"
     },
     {
+      "name": "Graciela",
+      "type": "Food",
+      "note": "Highlighted as an example of New York City's year of 'quiet excellence' in dining.",
+      "episodeId": "this-i-eaeb443eca",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 40.73707,
+      "lon": -74.00157,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Gramercy Park",
       "type": "Landmark",
       "note": "New York City neighborhood where Mamie Fish was raised in the 1850s.",
@@ -2554,6 +2627,26 @@
       "source": "podcast"
     },
     {
+      "name": "Somssi",
+      "type": "Food",
+      "note": "Highlighted as an example of New York City's year of 'quiet excellence' in dining.",
+      "episodeId": "this-i-eaeb443eca",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 40.72879,
+      "lon": -74.00166,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "South Bronx",
       "type": "Landmark",
       "note": "Modern-day New York City area where the Morris family estate of Morrisania was located.",
@@ -2667,6 +2760,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Urbanist (Monocle)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Straker's",
+      "type": "Food",
+      "note": "New York City restaurant noted for drawing long lines outside.",
+      "episodeId": "this-i-eaeb443eca",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
       ],
       "isUnesco": false,
       "unescoId": null,

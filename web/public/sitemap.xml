@@ -3,7 +3,7 @@
   <url><loc>https://podatlas.app/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority></url>
   <url><loc>https://podatlas.app/history-podcasts</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/travel-podcasts</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority></url>
-  <url><loc>https://podatlas.app/food-podcasts</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://podatlas.app/food-podcasts</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/books</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/road-trip-podcasts</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/gear</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
@@ -44,7 +44,7 @@
   <url><loc>https://podatlas.app/country/spain</loc><lastmod>2026-05-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/turkey</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/united-kingdom</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority></url>
-  <url><loc>https://podatlas.app/country/usa</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://podatlas.app/country/usa</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/country/zimbabwe</loc><lastmod>2026-04-15</lastmod><priority>0.9</priority></url>
   <url><loc>https://podatlas.app/city/alba-italy</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/albi-france</loc><lastmod>2026-09-06</lastmod><priority>0.8</priority></url>
@@ -112,7 +112,7 @@
   <url><loc>https://podatlas.app/city/montreal-canada</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/naples-italy</loc><lastmod>2026-11-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/new-orleans-usa</loc><lastmod>2026-10-23</lastmod><priority>0.8</priority></url>
-  <url><loc>https://podatlas.app/city/new-york-city-usa</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://podatlas.app/city/new-york-city-usa</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/norwich-united-kingdom</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/olinda-brazil</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://podatlas.app/city/osaka-japan</loc><lastmod>2026-01-12</lastmod><priority>0.8</priority></url>
@@ -175,6 +175,7 @@
   <url><loc>https://podatlas.app/show/ottoman-history-podcast</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/out-of-office-a-travel-podcast</loc><lastmod>2026-11-03</lastmod><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/pure-life-podcast-japan-travel-and-immersive-escapes</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/richard-s-famous-food-podcast</loc><lastmod>2020-07-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/rick-steves-audio-europe</loc><lastmod>2026-10-26</lastmod><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/road-trip-s-podcast-travel-in-south-africa</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/saga-thing</loc><lastmod>2026-07-08</lastmod><priority>0.7</priority></url>
@@ -200,7 +201,7 @@
   <url><loc>https://podatlas.app/show/the-travel-diaries</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/the-tudor-history-and-travel-show</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/the-urbanist-monocle</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
-  <url><loc>https://podatlas.app/show/this-is-taste</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://podatlas.app/show/this-is-taste</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/three-castles-burning</loc><lastmod>2026-11-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/travel-australia-podcast-by-the-feel-good-family</loc><lastmod>2025-11-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://podatlas.app/show/travel-with-rick-steves</loc><lastmod>2026-10-15</lastmod><priority>0.7</priority></url>

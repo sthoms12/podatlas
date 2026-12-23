@@ -544,6 +544,46 @@
   },
   {
     "kind": "City",
+    "title": "Bloemfontein, South Africa",
+    "subtitle": "1 episodes · 1 books · 2 places",
+    "cityId": "bloemfontein-south-africa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Anglo-Boer War Museum in Bloemfontein",
+    "subtitle": "Road Trip's Podcast: Travel in South Africa · Bloemfontein",
+    "cityId": "bloemfontein-south-africa",
+    "tab": "episodes",
+    "episodeId": "road-t-488073c827"
+  },
+  {
+    "kind": "Book",
+    "title": "Winged Death",
+    "subtitle": "Set in Bloemfontein · H. P. Lovecraft",
+    "cityId": "bloemfontein-south-africa",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Anglo-Boer War Museum",
+    "subtitle": "Bloemfontein · Features world-class exhibits including a new replica of a block",
+    "cityId": "bloemfontein-south-africa",
+    "tab": "places",
+    "episodeId": "road-t-488073c827",
+    "timestampSec": 601
+  },
+  {
+    "kind": "Landmark",
+    "title": "Vroue Monument",
+    "subtitle": "Bloemfontein · Adjacent to the museum with a memorial garden, serving as a somb",
+    "cityId": "bloemfontein-south-africa",
+    "tab": "places",
+    "episodeId": "road-t-488073c827",
+    "timestampSec": 911
+  },
+  {
+    "kind": "City",
     "title": "Bogotá, Colombia",
     "subtitle": "1 episodes · 1 books · 1 places",
     "cityId": "bogota-colombia",
@@ -4365,7 +4405,7 @@
   {
     "kind": "City",
     "title": "Los Angeles, USA",
-    "subtitle": "1 episodes · 5 books · 0 places",
+    "subtitle": "2 episodes · 5 books · 2 places",
     "cityId": "los-angeles-usa",
     "tab": "episodes"
   },
@@ -4376,6 +4416,14 @@
     "cityId": "los-angeles-usa",
     "tab": "episodes",
     "episodeId": "atlas--2bae62b328"
+  },
+  {
+    "kind": "Episode",
+    "title": "#15: Welcome To Richard's Famous LA Food Podcast",
+    "subtitle": "Richard's Famous Food Podcast · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "episodes",
+    "episodeId": "richar-5e45f6be78"
   },
   {
     "kind": "Book",
@@ -4411,6 +4459,24 @@
     "subtitle": "Set in Los Angeles · Raymond Chandler",
     "cityId": "los-angeles-usa",
     "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hollywood",
+    "subtitle": "Los Angeles · Neighborhood featured as the setting for a breakfast, lunch, and",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-5e45f6be78",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "The Musso & Frank Grill",
+    "subtitle": "Los Angeles · Restaurant given special thanks in the episode credits.",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-5e45f6be78",
+    "timestampSec": 1647
   },
   {
     "kind": "City",
@@ -5197,7 +5263,7 @@
   {
     "kind": "City",
     "title": "Melbourne, Australia",
-    "subtitle": "3 episodes · 3 books · 13 places",
+    "subtitle": "4 episodes · 3 books · 14 places",
     "cityId": "melbourne-australia",
     "tab": "episodes"
   },
@@ -5224,6 +5290,14 @@
     "cityId": "melbourne-australia",
     "tab": "episodes",
     "episodeId": "amateu-18f873aad7"
+  },
+  {
+    "kind": "Episode",
+    "title": "Unravelling phrenology: a dive into a controversial past and its modern implications",
+    "subtitle": "Look History in the Eye, Melbourne · Melbourne",
+    "cityId": "melbourne-australia",
+    "tab": "episodes",
+    "episodeId": "look-h-fc1025be73"
   },
   {
     "kind": "Book",
@@ -5290,6 +5364,15 @@
     "tab": "places",
     "episodeId": "look-h-9d6f055dcf",
     "timestampSec": 1386
+  },
+  {
+    "kind": "Landmark",
+    "title": "Eastern Arcade",
+    "subtitle": "Melbourne · Historic Melbourne arcade that once hosted bustling public phren",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-fc1025be73",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -6719,7 +6802,7 @@
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "24 episodes · 3 books · 95 places",
+    "subtitle": "25 episodes · 3 books · 99 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -6914,6 +6997,14 @@
     "cityId": "new-york-city-usa",
     "tab": "episodes",
     "episodeId": "this-i-729f972ff8"
+  },
+  {
+    "kind": "Episode",
+    "title": "887: The Year in Restaurants with New York Magazine's Matthew Schneier & Esquire's Joshua David Stein",
+    "subtitle": "This Is TASTE · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "this-i-eaeb443eca"
   },
   {
     "kind": "Book",
@@ -7139,6 +7230,15 @@
     "tab": "places",
     "episodeId": "the-bo-20cbde444f",
     "timestampSec": 2615
+  },
+  {
+    "kind": "Food",
+    "title": "Passage",
+    "subtitle": "New York City · Washington state restaurant named Esquire's restaurant of the ye",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "this-i-eaeb443eca",
+    "timestampSec": 0
   },
   {
     "kind": "Food",
@@ -7519,6 +7619,15 @@
     "timestampSec": 961
   },
   {
+    "kind": "Food",
+    "title": "Graciela",
+    "subtitle": "New York City · Highlighted as an example of New York City's year of 'quiet exce",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "this-i-eaeb443eca",
+    "timestampSec": 0
+  },
+  {
     "kind": "Landmark",
     "title": "Gramercy Park",
     "subtitle": "New York City · New York City neighborhood where Mamie Fish was raised in the 18",
@@ -7681,6 +7790,15 @@
     "timestampSec": 554
   },
   {
+    "kind": "Food",
+    "title": "Somssi",
+    "subtitle": "New York City · Highlighted as an example of New York City's year of 'quiet exce",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "this-i-eaeb443eca",
+    "timestampSec": 0
+  },
+  {
     "kind": "Landmark",
     "title": "South Bronx",
     "subtitle": "New York City · Modern-day New York City area where the Morris family estate of ",
@@ -7733,6 +7851,15 @@
     "tab": "places",
     "episodeId": "the-ur-b2758f411e",
     "timestampSec": 600
+  },
+  {
+    "kind": "Food",
+    "title": "Straker's",
+    "subtitle": "New York City · New York City restaurant noted for drawing long lines outside.",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "this-i-eaeb443eca",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -12566,45 +12693,5 @@
     "tab": "places",
     "episodeId": "the-tu-5197723271",
     "timestampSec": 5844
-  },
-  {
-    "kind": "City",
-    "title": "Bloemfontein, South Africa",
-    "subtitle": "1 episodes · 1 books · 2 places",
-    "cityId": "bloemfontein-south-africa",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "The Anglo-Boer War Museum in Bloemfontein",
-    "subtitle": "Road Trip's Podcast: Travel in South Africa · Bloemfontein",
-    "cityId": "bloemfontein-south-africa",
-    "tab": "episodes",
-    "episodeId": "road-t-488073c827"
-  },
-  {
-    "kind": "Book",
-    "title": "Winged Death",
-    "subtitle": "Set in Bloemfontein · H. P. Lovecraft",
-    "cityId": "bloemfontein-south-africa",
-    "tab": "books"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Anglo-Boer War Museum",
-    "subtitle": "Bloemfontein · Features world-class exhibits including a new replica of a block",
-    "cityId": "bloemfontein-south-africa",
-    "tab": "places",
-    "episodeId": "road-t-488073c827",
-    "timestampSec": 601
-  },
-  {
-    "kind": "Landmark",
-    "title": "Vroue Monument",
-    "subtitle": "Bloemfontein · Adjacent to the museum with a memorial garden, serving as a somb",
-    "cityId": "bloemfontein-south-africa",
-    "tab": "places",
-    "episodeId": "road-t-488073c827",
-    "timestampSec": 911
   }
 ]

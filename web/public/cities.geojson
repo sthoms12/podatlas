@@ -21,9 +21,9 @@
           "Culture",
           "Travel"
         ],
-        "episodeCount": 24,
+        "episodeCount": 25,
         "bookCount": 3,
-        "placeCount": 95
+        "placeCount": 99
       }
     },
     {
@@ -144,6 +144,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          144.9633,
+          -37.814
+        ]
+      },
+      "properties": {
+        "id": "melbourne-australia",
+        "name": "Melbourne",
+        "country": "Australia",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Travel"
+        ],
+        "episodeCount": 4,
+        "bookCount": 3,
+        "placeCount": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -90.0715,
           29.9511
         ]
@@ -228,29 +251,6 @@
         "episodeCount": 3,
         "bookCount": 3,
         "placeCount": 5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.9633,
-          -37.814
-        ]
-      },
-      "properties": {
-        "id": "melbourne-australia",
-        "name": "Melbourne",
-        "country": "Australia",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Travel"
-        ],
-        "episodeCount": 3,
-        "bookCount": 3,
-        "placeCount": 13
       }
     },
     {
@@ -410,6 +410,29 @@
         "episodeCount": 2,
         "bookCount": 5,
         "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2437,
+          34.0522
+        ]
+      },
+      "properties": {
+        "id": "los-angeles-usa",
+        "name": "Los Angeles",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel",
+          "Food"
+        ],
+        "episodeCount": 2,
+        "bookCount": 5,
+        "placeCount": 2
       }
     },
     {
@@ -1401,28 +1424,6 @@
         "episodeCount": 1,
         "bookCount": 1,
         "placeCount": 4
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.2437,
-          34.0522
-        ]
-      },
-      "properties": {
-        "id": "los-angeles-usa",
-        "name": "Los Angeles",
-        "country": "USA",
-        "primaryCategory": "Travel",
-        "categories": [
-          "Travel"
-        ],
-        "episodeCount": 1,
-        "bookCount": 5,
-        "placeCount": 0
       }
     },
     {

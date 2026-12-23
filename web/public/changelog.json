@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-23",
+    "kind": "data",
+    "title": "Daily Podcast & Mention Refresh",
+    "summary": "Automated pipeline refresh added 3 new episodes, 7 places & gear to PodAtlas.",
+    "links": []
+  },
+  {
     "date": "2026-12-22",
     "kind": "data",
     "title": "Added Bloemfontein, South Africa",
