@@ -18,8 +18,772 @@
       "summary": "This episode explores how the Bandeirantes emerged from early São Paulo, tracing the city's origins as an isolated Jesuit mission settlement founded from coastal São Vicente. History fans learn how São Paulo's rugged inland geography, scarce currency, Tupi-speaking mixed-race society, and defensive militias shaped a self-reliant culture that launched expeditions into Brazil's interior.",
       "mentions": [],
       "source": "podcast"
+    },
+    {
+      "id": "out-of-79b9926160",
+      "show": "Out Of Office: A Travel Podcast",
+      "title": "Your First Trip To São Paulo",
+      "category": "Travel",
+      "audioUrl": "https://traffic.libsyn.com/secure/outofofficepod/Sao_Paulo.mp3?dest-id=782160",
+      "durationSec": 3262,
+      "publishedAt": "2026-10-06",
+      "summary": "Ryan shares a first-timer's guide to São Paulo, highlighting standout specialty coffee shops, acclaimed Brazilian restaurants, street-food staples at Mercado Municipal, major art and history museums, and landmarks across the historic Centro.",
+      "mentions": [
+        {
+          "sec": 424,
+          "type": "place",
+          "label": "CoffeeTaste, República"
+        },
+        {
+          "sec": 498,
+          "type": "place",
+          "label": "1908 Coffee Station"
+        },
+        {
+          "sec": 562,
+          "type": "place",
+          "label": "A2 Café Especial"
+        },
+        {
+          "sec": 613,
+          "type": "place",
+          "label": "Santuário do Café"
+        },
+        {
+          "sec": 678,
+          "type": "place",
+          "label": "A Casa do Porco Bar"
+        },
+        {
+          "sec": 780,
+          "type": "place",
+          "label": "Shin-Zushi"
+        },
+        {
+          "sec": 837,
+          "type": "place",
+          "label": "Clementina Bar de Vinhos"
+        },
+        {
+          "sec": 904,
+          "type": "place",
+          "label": "Mercado Municipal de São Paulo"
+        },
+        {
+          "sec": 978,
+          "type": "place",
+          "label": "Bar do Mané"
+        },
+        {
+          "sec": 1147,
+          "type": "place",
+          "label": "Mocotó Vila Medeiros"
+        },
+        {
+          "sec": 1714,
+          "type": "place",
+          "label": "TAN TAN"
+        },
+        {
+          "sec": 1756,
+          "type": "place",
+          "label": "Nelita Restaurant"
+        },
+        {
+          "sec": 1807,
+          "type": "place",
+          "label": "LITA Wine Bar"
+        },
+        {
+          "sec": 1853,
+          "type": "place",
+          "label": "Pinacoteca de São Paulo"
+        },
+        {
+          "sec": 1903,
+          "type": "place",
+          "label": "MASP, Museu de Arte de São Paulo"
+        },
+        {
+          "sec": 1955,
+          "type": "place",
+          "label": "Instituto Tomie Ohtake"
+        },
+        {
+          "sec": 2018,
+          "type": "place",
+          "label": "Beco do Batman"
+        },
+        {
+          "sec": 2162,
+          "type": "place",
+          "label": "Galeria Alma da Rua"
+        },
+        {
+          "sec": 2234,
+          "type": "place",
+          "label": "Memorial da Resistência"
+        },
+        {
+          "sec": 2296,
+          "type": "place",
+          "label": "Museu do Ipiranga"
+        },
+        {
+          "sec": 2344,
+          "type": "place",
+          "label": "Parque da Independência"
+        },
+        {
+          "sec": 2436,
+          "type": "place",
+          "label": "Casa do Grito"
+        },
+        {
+          "sec": 2521,
+          "type": "place",
+          "label": "Monumento à Independência"
+        },
+        {
+          "sec": 2624,
+          "type": "place",
+          "label": "Tosto Café"
+        },
+        {
+          "sec": 2686,
+          "type": "place",
+          "label": "Mosteiro de São Bento"
+        },
+        {
+          "sec": 2748,
+          "type": "place",
+          "label": "Farol Santander"
+        },
+        {
+          "sec": 2799,
+          "type": "place",
+          "label": "Praça do Patriarca"
+        },
+        {
+          "sec": 2975,
+          "type": "place",
+          "label": "Viaduto do Chá"
+        },
+        {
+          "sec": 3043,
+          "type": "place",
+          "label": "Theatro Municipal de São Paulo"
+        },
+        {
+          "sec": 3105,
+          "type": "place",
+          "label": "Edifício Copan"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [],
-  "placesAndGear": []
+  "placesAndGear": [
+    {
+      "name": "A Casa do Porco Bar",
+      "type": "Food",
+      "note": "Signature dinner destination highlighted as a cornerstone of a first trip to São Paulo.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 678,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.54487,
+      "lon": -46.6447,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bar do Mané",
+      "type": "Food",
+      "note": "Famous stall inside Mercado Municipal praised for its massive mortadella sandwich and pastel de camarão com Catupiry.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 978,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.54149,
+      "lon": -46.6296,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "CoffeeTaste, República",
+      "type": "Food",
+      "note": "Specialty coffee shop in República, noted as a convenient stop for pre-dinner coffee near A Casa do Porco.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 424,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "MASP, Museu de Arte de São Paulo",
+      "type": "Landmark",
+      "note": "Landmark modern art museum recommended as a centerpiece of a first trip.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 1903,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mercado Municipal de São Paulo",
+      "type": "Landmark",
+      "note": "Iconic central food market highlighted for classic São Paulo bites like mortadella sandwiches and fried shrimp pastries.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 904,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.54173,
+      "lon": -46.62952,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mocotó Vila Medeiros",
+      "type": "Food",
+      "note": "Acclaimed Northeastern Brazilian restaurant spotlighted for dadinhos de tapioca, baião-de-dois, and its namesake caldo de mocotó.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 1147,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.48672,
+      "lon": -46.58157,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Pinacoteca de São Paulo",
+      "type": "Landmark",
+      "note": "Major art museum highlighted as an essential stop for a first visit.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 1853,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.53482,
+      "lon": -46.63879,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "1908 Coffee Station",
+      "type": "Food",
+      "note": "Featured coffee shop stop in São Paulo.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 498,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.57705,
+      "lon": -46.64552,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "A2 Café Especial",
+      "type": "Food",
+      "note": "Specialty coffee shop mentioned in the coffee roundup.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 562,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Beco do Batman",
+      "type": "Landmark",
+      "note": "Open-air street art alleyway featured in the art section.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2018,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.55649,
+      "lon": -46.68667,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Casa do Grito",
+      "type": "Landmark",
+      "note": "Historic house located in Parque da Independência.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2436,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.58109,
+      "lon": -46.60963,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Clementina Bar de Vinhos",
+      "type": "Food",
+      "note": "Wine bar included in the São Paulo dining guide.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 837,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Edifício Copan",
+      "type": "Landmark",
+      "note": "Iconic modernist residential building in downtown São Paulo.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 3105,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.54659,
+      "lon": -46.64453,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Farol Santander",
+      "type": "Landmark",
+      "note": "Cultural center and historic skyscraper in the Centro.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2748,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.54578,
+      "lon": -46.6341,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Galeria Alma da Rua",
+      "type": "Landmark",
+      "note": "Urban art gallery mentioned alongside Beco do Batman.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2162,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Instituto Tomie Ohtake",
+      "type": "Landmark",
+      "note": "Cultural center and contemporary art space mentioned in the art museums section.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 1955,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.56113,
+      "lon": -46.69414,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "LITA Wine Bar",
+      "type": "Food",
+      "note": "Wine bar noted during the dining segment.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 1807,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Memorial da Resistência",
+      "type": "Landmark",
+      "note": "History museum dedicated to political resistance, featured in the history museums section.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2234,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.53479,
+      "lon": -46.63912,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Monumento à Independência",
+      "type": "Landmark",
+      "note": "Independence monument in Parque da Independência.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2521,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.57947,
+      "lon": -46.61029,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mosteiro de São Bento",
+      "type": "Landmark",
+      "note": "Historic monastery in São Paulo's Centro.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2686,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.54339,
+      "lon": -46.63416,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Museu do Ipiranga",
+      "type": "Landmark",
+      "note": "Major Brazilian history museum featured in the history section.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2296,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.58558,
+      "lon": -46.60972,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Nelita Restaurant",
+      "type": "Food",
+      "note": "Restaurant included in the São Paulo dining recommendations.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 1756,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Parque da Independência",
+      "type": "Landmark",
+      "note": "Historic park surrounding the Museu do Ipiranga.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2344,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.58068,
+      "lon": -46.60931,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Praça do Patriarca",
+      "type": "Landmark",
+      "note": "Historic public square in downtown São Paulo.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2799,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.54761,
+      "lon": -46.63643,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Santuário do Café",
+      "type": "Food",
+      "note": "Coffee shop featured during the São Paulo coffee segment.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 613,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Shin-Zushi",
+      "type": "Food",
+      "note": "Japanese sushi restaurant mentioned in the food recommendations.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 780,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "TAN TAN",
+      "type": "Food",
+      "note": "Restaurant and bar featured in the food segment.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 1714,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.56514,
+      "lon": -46.6852,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Theatro Municipal de São Paulo",
+      "type": "Landmark",
+      "note": "Landmark historic theater in the Centro.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 3043,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.54528,
+      "lon": -46.63864,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tosto Café",
+      "type": "Food",
+      "note": "Café mentioned between the history museums and historic Centro segments.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2624,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Viaduto do Chá",
+      "type": "Landmark",
+      "note": "Historic downtown viaduct connecting parts of the Centro.",
+      "episodeId": "out-of-79b9926160",
+      "timestampSec": 2975,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -23.54676,
+      "lon": -46.63767,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
 }

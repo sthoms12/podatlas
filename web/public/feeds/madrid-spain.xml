@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Madrid, Spain Podcast Playlist</title>
+    <link>https://podatlas.app/city/madrid-spain</link>
+    <atom:link href="https://podatlas.app/feeds/madrid-spain.xml" rel="self" type="application/rss+xml" />
+    <description>Historic tapas capital where you can taste all of Spain's regions</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic tapas capital where you can taste all of Spain's regions</itunes:summary>
+    <item>
+      <title>Armchair Explorer — LONELY PLANET: Spanish Tapas Safari through Madrid, San Sebastián and Andalusia.</title>
+      <guid isPermaLink="false">podatlas:madrid-spain:armcha-0a738b2211</guid>
+      <link>https://podatlas.app/city/madrid-spain</link>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Armchair Explorer: Host Aaron Millar joins food experts to map out a week-long Spanish tapas road trip through Madrid, San Sebastián, and Andalusia. Travelers learn the medieval origin legend of tapas, how to spot authentic local bars in Old Madrid, and the Basque and Moorish traditions behind iconic regional bites.
+
+Mentioned:
+• [17:59] New Tapas (book)
+• [09:17] Old Madrid (place)
+• [13:36] Cádiz seafood market (place)</description>
+      <itunes:author>Armchair Explorer</itunes:author>
+      <itunes:duration>1810</itunes:duration>
+      <itunes:summary>Host Aaron Millar joins food experts to map out a week-long Spanish tapas road trip through Madrid, San Sebastián, and Andalusia. Travelers learn the medieval origin legend of tapas, how to spot authentic local bars in Old Madrid, and the Basque and Moorish traditions behind iconic regional bites.</itunes:summary>
+      <enclosure url="https://episodes.captivate.fm/episode/62e11b78-b962-4846-8598-7656513ef3cd.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

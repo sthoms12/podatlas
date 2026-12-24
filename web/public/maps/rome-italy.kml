@@ -11,6 +11,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Mausoleum of Augustus</name>
+      <description>[Landmark] Monument in Rome where Augustus's funerary inscription, the Res Gestae, was displayed. (Emperors of Rome @ 01:26)</description>
+      <Point>
+        <coordinates>12.47603,41.90603,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Roman Forum</name>
       <description>[Landmark] Civic heart of Rome where Tiberius Gracchus addressed citizens and debated Marcus Octavius from the rostra. (The History of Rome @ 09:37)</description>
       <Point>
@@ -29,6 +36,13 @@
       <description>[Landmark] River in Rome into which the bodies of Tiberius Gracchus and his slain supporters were dumped without funeral rites. (The History of Rome @ 53:04)</description>
       <Point>
         <coordinates>12.23853,41.77169,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Via Appia</name>
+      <description>[Landmark] [UNESCO World Heritage] Historic road leading out of Rome lined with ancient funerary monuments, including the original site of the Laudatio Turiae. (Emperors of Rome @ 00:44)</description>
+      <Point>
+        <coordinates>12.53075,41.84649,0</coordinates>
       </Point>
     </Placemark>
   </Document>

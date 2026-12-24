@@ -10211,7 +10211,7 @@
   {
     "kind": "City",
     "title": "Rome, Italy",
-    "subtitle": "3 episodes · 1 books · 7 places",
+    "subtitle": "4 episodes · 3 books · 10 places",
     "cityId": "rome-italy",
     "tab": "episodes"
   },
@@ -10240,6 +10240,14 @@
     "episodeId": "histor-1d1afb954f"
   },
   {
+    "kind": "Episode",
+    "title": "Laudatio Turiae",
+    "subtitle": "Emperors of Rome · Rome",
+    "cityId": "rome-italy",
+    "tab": "episodes",
+    "episodeId": "empero-e326d60383"
+  },
+  {
     "kind": "Book",
     "title": "The Storm Before The Storm",
     "subtitle": "Mike Duncan · Rome",
@@ -10247,6 +10255,33 @@
     "tab": "books",
     "episodeId": "histor-4c9c9a48df",
     "timestampSec": 78
+  },
+  {
+    "kind": "Book",
+    "title": "Civil Wars",
+    "subtitle": "Appian · Rome",
+    "cityId": "rome-italy",
+    "tab": "books",
+    "episodeId": "empero-e326d60383",
+    "timestampSec": 408
+  },
+  {
+    "kind": "Book",
+    "title": "Gone With the Wind",
+    "subtitle": "Margaret Mitchell · Rome",
+    "cityId": "rome-italy",
+    "tab": "books",
+    "episodeId": "empero-e326d60383",
+    "timestampSec": 1103
+  },
+  {
+    "kind": "Landmark",
+    "title": "Museo Nazionale Romano (Baths of Diocletian)",
+    "subtitle": "Rome · Museum housed in the ancient Baths of Diocletian in Rome where t",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "empero-e326d60383",
+    "timestampSec": 338
   },
   {
     "kind": "Landmark",
@@ -10265,6 +10300,15 @@
     "tab": "places",
     "episodeId": "histor-4c9c9a48df",
     "timestampSec": 1916
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mausoleum of Augustus",
+    "subtitle": "Rome · Monument in Rome where Augustus's funerary inscription, the Res ",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "empero-e326d60383",
+    "timestampSec": 86
   },
   {
     "kind": "Landmark",
@@ -10310,6 +10354,15 @@
     "tab": "places",
     "episodeId": "histor-4c9c9a48df",
     "timestampSec": 3184
+  },
+  {
+    "kind": "Landmark",
+    "title": "Via Appia",
+    "subtitle": "Rome · Historic road leading out of Rome lined with ancient funerary mo",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "empero-e326d60383",
+    "timestampSec": 44
   },
   {
     "kind": "City",
@@ -10536,7 +10589,7 @@
   {
     "kind": "City",
     "title": "São Paulo, Brazil",
-    "subtitle": "1 episodes · 0 books · 0 places",
+    "subtitle": "2 episodes · 0 books · 30 places",
     "cityId": "sao-paulo-brazil",
     "tab": "episodes"
   },
@@ -10547,6 +10600,284 @@
     "cityId": "sao-paulo-brazil",
     "tab": "episodes",
     "episodeId": "latin--62a8c51565"
+  },
+  {
+    "kind": "Episode",
+    "title": "Your First Trip To São Paulo",
+    "subtitle": "Out Of Office: A Travel Podcast · São Paulo",
+    "cityId": "sao-paulo-brazil",
+    "tab": "episodes",
+    "episodeId": "out-of-79b9926160"
+  },
+  {
+    "kind": "Food",
+    "title": "A Casa do Porco Bar",
+    "subtitle": "São Paulo · Signature dinner destination highlighted as a cornerstone of a f",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 678
+  },
+  {
+    "kind": "Food",
+    "title": "Bar do Mané",
+    "subtitle": "São Paulo · Famous stall inside Mercado Municipal praised for its massive mo",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 978
+  },
+  {
+    "kind": "Food",
+    "title": "CoffeeTaste, República",
+    "subtitle": "São Paulo · Specialty coffee shop in República, noted as a convenient stop f",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 424
+  },
+  {
+    "kind": "Landmark",
+    "title": "MASP, Museu de Arte de São Paulo",
+    "subtitle": "São Paulo · Landmark modern art museum recommended as a centerpiece of a fir",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 1903
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mercado Municipal de São Paulo",
+    "subtitle": "São Paulo · Iconic central food market highlighted for classic São Paulo bit",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 904
+  },
+  {
+    "kind": "Food",
+    "title": "Mocotó Vila Medeiros",
+    "subtitle": "São Paulo · Acclaimed Northeastern Brazilian restaurant spotlighted for dadi",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 1147
+  },
+  {
+    "kind": "Landmark",
+    "title": "Pinacoteca de São Paulo",
+    "subtitle": "São Paulo · Major art museum highlighted as an essential stop for a first vi",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 1853
+  },
+  {
+    "kind": "Food",
+    "title": "1908 Coffee Station",
+    "subtitle": "São Paulo · Featured coffee shop stop in São Paulo.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 498
+  },
+  {
+    "kind": "Food",
+    "title": "A2 Café Especial",
+    "subtitle": "São Paulo · Specialty coffee shop mentioned in the coffee roundup.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 562
+  },
+  {
+    "kind": "Landmark",
+    "title": "Beco do Batman",
+    "subtitle": "São Paulo · Open-air street art alleyway featured in the art section.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2018
+  },
+  {
+    "kind": "Landmark",
+    "title": "Casa do Grito",
+    "subtitle": "São Paulo · Historic house located in Parque da Independência.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2436
+  },
+  {
+    "kind": "Food",
+    "title": "Clementina Bar de Vinhos",
+    "subtitle": "São Paulo · Wine bar included in the São Paulo dining guide.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 837
+  },
+  {
+    "kind": "Landmark",
+    "title": "Edifício Copan",
+    "subtitle": "São Paulo · Iconic modernist residential building in downtown São Paulo.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 3105
+  },
+  {
+    "kind": "Landmark",
+    "title": "Farol Santander",
+    "subtitle": "São Paulo · Cultural center and historic skyscraper in the Centro.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2748
+  },
+  {
+    "kind": "Landmark",
+    "title": "Galeria Alma da Rua",
+    "subtitle": "São Paulo · Urban art gallery mentioned alongside Beco do Batman.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2162
+  },
+  {
+    "kind": "Landmark",
+    "title": "Instituto Tomie Ohtake",
+    "subtitle": "São Paulo · Cultural center and contemporary art space mentioned in the art ",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 1955
+  },
+  {
+    "kind": "Food",
+    "title": "LITA Wine Bar",
+    "subtitle": "São Paulo · Wine bar noted during the dining segment.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 1807
+  },
+  {
+    "kind": "Landmark",
+    "title": "Memorial da Resistência",
+    "subtitle": "São Paulo · History museum dedicated to political resistance, featured in th",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2234
+  },
+  {
+    "kind": "Landmark",
+    "title": "Monumento à Independência",
+    "subtitle": "São Paulo · Independence monument in Parque da Independência.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2521
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mosteiro de São Bento",
+    "subtitle": "São Paulo · Historic monastery in São Paulo's Centro.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2686
+  },
+  {
+    "kind": "Landmark",
+    "title": "Museu do Ipiranga",
+    "subtitle": "São Paulo · Major Brazilian history museum featured in the history section.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2296
+  },
+  {
+    "kind": "Food",
+    "title": "Nelita Restaurant",
+    "subtitle": "São Paulo · Restaurant included in the São Paulo dining recommendations.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 1756
+  },
+  {
+    "kind": "Landmark",
+    "title": "Parque da Independência",
+    "subtitle": "São Paulo · Historic park surrounding the Museu do Ipiranga.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2344
+  },
+  {
+    "kind": "Landmark",
+    "title": "Praça do Patriarca",
+    "subtitle": "São Paulo · Historic public square in downtown São Paulo.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2799
+  },
+  {
+    "kind": "Food",
+    "title": "Santuário do Café",
+    "subtitle": "São Paulo · Coffee shop featured during the São Paulo coffee segment.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 613
+  },
+  {
+    "kind": "Food",
+    "title": "Shin-Zushi",
+    "subtitle": "São Paulo · Japanese sushi restaurant mentioned in the food recommendations.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 780
+  },
+  {
+    "kind": "Food",
+    "title": "TAN TAN",
+    "subtitle": "São Paulo · Restaurant and bar featured in the food segment.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 1714
+  },
+  {
+    "kind": "Landmark",
+    "title": "Theatro Municipal de São Paulo",
+    "subtitle": "São Paulo · Landmark historic theater in the Centro.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 3043
+  },
+  {
+    "kind": "Food",
+    "title": "Tosto Café",
+    "subtitle": "São Paulo · Café mentioned between the history museums and historic Centro s",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2624
+  },
+  {
+    "kind": "Landmark",
+    "title": "Viaduto do Chá",
+    "subtitle": "São Paulo · Historic downtown viaduct connecting parts of the Centro.",
+    "cityId": "sao-paulo-brazil",
+    "tab": "places",
+    "episodeId": "out-of-79b9926160",
+    "timestampSec": 2975
   },
   {
     "kind": "City",
@@ -12693,5 +13024,125 @@
     "tab": "places",
     "episodeId": "the-tu-5197723271",
     "timestampSec": 5844
+  },
+  {
+    "kind": "City",
+    "title": "Madrid, Spain",
+    "subtitle": "1 episodes · 1 books · 2 places",
+    "cityId": "madrid-spain",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "LONELY PLANET: Spanish Tapas Safari through Madrid, San Sebastián and Andalusia.",
+    "subtitle": "Armchair Explorer · Madrid",
+    "cityId": "madrid-spain",
+    "tab": "episodes",
+    "episodeId": "armcha-0a738b2211"
+  },
+  {
+    "kind": "Book",
+    "title": "New Tapas",
+    "subtitle": "Fiona Dunlop · Madrid",
+    "cityId": "madrid-spain",
+    "tab": "books",
+    "episodeId": "armcha-0a738b2211",
+    "timestampSec": 1079
+  },
+  {
+    "kind": "Food",
+    "title": "Cádiz seafood market",
+    "subtitle": "Madrid · Recommended by Fiona Dunlop as the best seafood market in the An",
+    "cityId": "madrid-spain",
+    "tab": "places",
+    "episodeId": "armcha-0a738b2211",
+    "timestampSec": 816
+  },
+  {
+    "kind": "Landmark",
+    "title": "Old Madrid",
+    "subtitle": "Madrid · Historic neighborhood explored bar by bar, with advice to skip a",
+    "cityId": "madrid-spain",
+    "tab": "places",
+    "episodeId": "armcha-0a738b2211",
+    "timestampSec": 557
+  },
+  {
+    "kind": "City",
+    "title": "Castlemaine, Australia",
+    "subtitle": "1 episodes · 0 books · 7 places",
+    "cityId": "castlemaine-australia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Unearthed: The audacious story of Fanny Finch, pioneer and rule-breaker",
+    "subtitle": "Look History in the Eye, Melbourne · Castlemaine",
+    "cityId": "castlemaine-australia",
+    "tab": "episodes",
+    "episodeId": "look-h-b51b768bca"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Campbell's Creek",
+    "subtitle": "Castlemaine · Site of Fanny Finch's burial, marked in 2020 with a Victorian go",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 693
+  },
+  {
+    "kind": "Landmark",
+    "title": "Castlemaine Art Museum",
+    "subtitle": "Castlemaine · Museum displaying Fanny Finch's original 1856 municipal election",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 1264
+  },
+  {
+    "kind": "Landmark",
+    "title": "Castlemaine Historical Society",
+    "subtitle": "Castlemaine · Local archive where historian Kacey Sinclair uncovered a rare or",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 1094
+  },
+  {
+    "kind": "Landmark",
+    "title": "Forest Creek",
+    "subtitle": "Castlemaine · Goldfields near Castlemaine where Fanny Finch set up a famed ref",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 216
+  },
+  {
+    "kind": "Landmark",
+    "title": "London Foundling Hospital",
+    "subtitle": "Castlemaine · Historic philanthropic orphanage in London where Fanny grew up a",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 1472
+  },
+  {
+    "kind": "Landmark",
+    "title": "Templeton Street",
+    "subtitle": "Castlemaine · Street in Castlemaine where Fanny Finch opened her bathing estab",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 410
+  },
+  {
+    "kind": "Landmark",
+    "title": "Victorian Archives Centre",
+    "subtitle": "Castlemaine · Melbourne archive venue where the stage play Finding Fanny Finch",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 2298
   }
 ]

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Castlemaine, Australia Podcast Playlist</title>
+    <link>https://podatlas.app/city/castlemaine-australia</link>
+    <atom:link href="https://podatlas.app/feeds/castlemaine-australia.xml" rel="self" type="application/rss+xml" />
+    <description>Historic Victorian gold-rush town and early suffragist milestone</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic Victorian gold-rush town and early suffragist milestone</itunes:summary>
+    <item>
+      <title>Look History in the Eye, Melbourne — Unearthed: The audacious story of Fanny Finch, pioneer and rule-breaker</title>
+      <guid isPermaLink="false">podatlas:castlemaine-australia:look-h-b51b768bca</guid>
+      <link>https://podatlas.app/city/castlemaine-australia</link>
+      <pubDate>Tue, 29 Aug 2023 00:00:00 +0000</pubDate>
+      <description>Look History in the Eye, Melbourne: Explore Castlemaine's 1850s gold-rush history through the life of Fanny Finch, an audacious businesswoman of African heritage who ran popular refreshment tents and baths on Templeton Street. Listeners learn how she cast one of Australia's earliest votes by a woman—with her original 1856 ballot preserved at the Castlemaine Art Museum—and where her grave is honored today at Campbell's Creek.
+
+Mentioned:
+• [03:36] Forest Creek (place)
+• [06:50] Templeton Street (place)
+• [11:33] Campbell's Creek (place)
+• [18:14] Castlemaine Historical Society (place)
+• [21:04] Castlemaine Art Museum (place)
+• [24:32] London Foundling Hospital (place)
+• [38:18] Victorian Archives Centre (place)</description>
+      <itunes:author>Look History in the Eye, Melbourne</itunes:author>
+      <itunes:duration>3017</itunes:duration>
+      <itunes:summary>Explore Castlemaine's 1850s gold-rush history through the life of Fanny Finch, an audacious businesswoman of African heritage who ran popular refreshment tents and baths on Templeton Street. Listeners learn how she cast one of Australia's earliest votes by a woman—with her original 1856 ballot preserved at the Castlemaine Art Museum—and where her grave is honored today at Campbell's Creek.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1930879/episodes/13341011-unearthed-the-audacious-story-of-fanny-finch-pioneer-and-rule-breaker.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

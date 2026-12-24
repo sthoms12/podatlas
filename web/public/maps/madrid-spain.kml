@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Madrid, Spain</name>
+    <description>Historic tapas capital where you can taste all of Spain's regions</description>
+    <Placemark>
+      <name>Old Madrid</name>
+      <description>[Landmark] Historic neighborhood explored bar by bar, with advice to skip any bar that says 'tapas' on the sign (Armchair Explorer @ 09:17)</description>
+      <Point>
+        <coordinates>-3.71126,40.4078,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

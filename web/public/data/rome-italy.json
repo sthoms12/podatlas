@@ -94,6 +94,44 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "empero-e326d60383",
+      "show": "Emperors of Rome",
+      "title": "Laudatio Turiae",
+      "category": "History",
+      "audioUrl": "https://www.mattsmithpodcast.com/emperors/250822-laudatio-turiae.mp3",
+      "durationSec": 2478,
+      "publishedAt": "2025-08-22",
+      "summary": "Listeners learn about Rome's ancient funerary traditions along the Via Appia through the story of the Laudatio Turiae, the longest surviving personal inscription from the city, and where to see its surviving marble fragments today at the Baths of Diocletian.",
+      "mentions": [
+        {
+          "sec": 408,
+          "type": "book",
+          "label": "Civil Wars"
+        },
+        {
+          "sec": 1103,
+          "type": "book",
+          "label": "Gone With the Wind"
+        },
+        {
+          "sec": 44,
+          "type": "place",
+          "label": "Via Appia"
+        },
+        {
+          "sec": 86,
+          "type": "place",
+          "label": "Mausoleum of Augustus"
+        },
+        {
+          "sec": 338,
+          "type": "place",
+          "label": "Museo Nazionale Romano (Baths of Diocletian)"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -114,9 +152,65 @@
       ],
       "wikidataId": "Q54007862",
       "source": "podcast"
+    },
+    {
+      "title": "Civil Wars",
+      "author": "Appian",
+      "isbn": "9781420949568",
+      "openLibraryKey": "/works/OL25336281W",
+      "episodeId": "empero-e326d60383",
+      "show": "Emperors of Rome",
+      "timestampSec": 408,
+      "quote": "Cited for accounts of proscription escapes used as detective clues to identify the inscription's author.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Emperors of Rome"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Gone With the Wind",
+      "author": "Margaret Mitchell",
+      "isbn": "9787501600830",
+      "openLibraryKey": "/works/OL267933W",
+      "episodeId": "empero-e326d60383",
+      "show": "Emperors of Rome",
+      "timestampSec": 1103,
+      "quote": "Mentioned in comparison to Turia giving up her jewelry to support her husband during civil war.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Emperors of Rome"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
+    {
+      "name": "Museo Nazionale Romano (Baths of Diocletian)",
+      "type": "Landmark",
+      "note": "Museum housed in the ancient Baths of Diocletian in Rome where the surviving fragments of the Laudatio Turiae are displayed; described as well worth a visit.",
+      "episodeId": "empero-e326d60383",
+      "timestampSec": 338,
+      "show": "Emperors of Rome",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Emperors of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
     {
       "name": "Capitoline Hill",
       "type": "Landmark",
@@ -151,6 +245,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The History of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mausoleum of Augustus",
+      "type": "Landmark",
+      "note": "Monument in Rome where Augustus's funerary inscription, the Res Gestae, was displayed.",
+      "episodeId": "empero-e326d60383",
+      "timestampSec": 86,
+      "show": "Emperors of Rome",
+      "lat": 41.90603,
+      "lon": 12.47603,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Emperors of Rome"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -255,6 +369,26 @@
       "isUnesco": false,
       "unescoId": null,
       "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Via Appia",
+      "type": "Landmark",
+      "note": "Historic road leading out of Rome lined with ancient funerary monuments, including the original site of the Laudatio Turiae.",
+      "episodeId": "empero-e326d60383",
+      "timestampSec": 44,
+      "show": "Emperors of Rome",
+      "lat": 41.84649,
+      "lon": 12.53075,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Emperors of Rome"
+      ],
+      "isUnesco": true,
+      "unescoId": "1708",
+      "unescoName": "Via Appia. Regina Viarum",
       "source": "podcast"
     }
   ]

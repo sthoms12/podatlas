@@ -190,6 +190,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      },
+      "properties": {
+        "id": "rome-italy",
+        "name": "Rome",
+        "country": "Italy",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Food"
+        ],
+        "episodeCount": 4,
+        "bookCount": 3,
+        "placeCount": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.6917,
           35.6895
         ]
@@ -251,29 +274,6 @@
         "episodeCount": 3,
         "bookCount": 3,
         "placeCount": 5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.4964,
-          41.9028
-        ]
-      },
-      "properties": {
-        "id": "rome-italy",
-        "name": "Rome",
-        "country": "Italy",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Food"
-        ],
-        "episodeCount": 3,
-        "bookCount": 1,
-        "placeCount": 7
       }
     },
     {
@@ -522,6 +522,29 @@
         "episodeCount": 2,
         "bookCount": 2,
         "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.6361,
+          -23.5475
+        ]
+      },
+      "properties": {
+        "id": "sao-paulo-brazil",
+        "name": "São Paulo",
+        "country": "Brazil",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Travel"
+        ],
+        "episodeCount": 2,
+        "bookCount": 0,
+        "placeCount": 30
       }
     },
     {
@@ -896,6 +919,28 @@
         "episodeCount": 1,
         "bookCount": 1,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.2168,
+          -37.0671
+        ]
+      },
+      "properties": {
+        "id": "castlemaine-australia",
+        "name": "Castlemaine",
+        "country": "Australia",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 7
       }
     },
     {
@@ -1497,6 +1542,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.7026,
+          40.4165
+        ]
+      },
+      "properties": {
+        "id": "madrid-spain",
+        "name": "Madrid",
+        "country": "Spain",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 1,
+        "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.2374,
           53.4809
         ]
@@ -1930,28 +1997,6 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.6361,
-          -23.5475
-        ]
-      },
-      "properties": {
-        "id": "sao-paulo-brazil",
-        "name": "São Paulo",
-        "country": "Brazil",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 1,
-        "bookCount": 0,
-        "placeCount": 0
       }
     },
     {

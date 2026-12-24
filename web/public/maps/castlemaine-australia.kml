@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Castlemaine, Australia</name>
+    <description>Historic Victorian gold-rush town and early suffragist milestone</description>
+    <Placemark>
+      <name>Castlemaine Art Museum</name>
+      <description>[Landmark] Museum displaying Fanny Finch's original 1856 municipal election voting slip, one of the first cast by a woman in Australia. (Look History in the Eye, Melbourne @ 21:04)</description>
+      <Point>
+        <coordinates>144.216,-37.06464,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Castlemaine Historical Society</name>
+      <description>[Landmark] Local archive where historian Kacey Sinclair uncovered a rare original letter written by Fanny Finch. (Look History in the Eye, Melbourne @ 18:14)</description>
+      <Point>
+        <coordinates>144.21132,-37.0671,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Forest Creek</name>
+      <description>[Landmark] Goldfields near Castlemaine where Fanny Finch set up a famed refreshment tent for miners in 1852. (Look History in the Eye, Melbourne @ 03:36)</description>
+      <Point>
+        <coordinates>144.24394,-37.07493,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Templeton Street</name>
+      <description>[Landmark] Street in Castlemaine where Fanny Finch opened her bathing establishment, reading room, and refreshment business in 1854. (Look History in the Eye, Melbourne @ 06:50)</description>
+      <Point>
+        <coordinates>144.21852,-37.06341,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

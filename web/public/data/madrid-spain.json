@@ -1,0 +1,101 @@
+{
+  "id": "madrid-spain",
+  "name": "Madrid",
+  "country": "Spain",
+  "lat": 40.4165,
+  "lon": -3.7026,
+  "primaryCategory": "Travel",
+  "tagline": "Historic tapas capital where you can taste all of Spain's regions",
+  "episodes": [
+    {
+      "id": "armcha-0a738b2211",
+      "show": "Armchair Explorer",
+      "title": "LONELY PLANET: Spanish Tapas Safari through Madrid, San Sebastián and Andalusia.",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/62e11b78-b962-4846-8598-7656513ef3cd.mp3",
+      "durationSec": 1810,
+      "publishedAt": "2026-11-16",
+      "summary": "Host Aaron Millar joins food experts to map out a week-long Spanish tapas road trip through Madrid, San Sebastián, and Andalusia. Travelers learn the medieval origin legend of tapas, how to spot authentic local bars in Old Madrid, and the Basque and Moorish traditions behind iconic regional bites.",
+      "mentions": [
+        {
+          "sec": 1079,
+          "type": "book",
+          "label": "New Tapas"
+        },
+        {
+          "sec": 557,
+          "type": "place",
+          "label": "Old Madrid"
+        },
+        {
+          "sec": 816,
+          "type": "place",
+          "label": "Cádiz seafood market"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "New Tapas",
+      "author": "Fiona Dunlop",
+      "isbn": "9781571458612",
+      "openLibraryKey": "/works/OL5962313W",
+      "episodeId": "armcha-0a738b2211",
+      "show": "Armchair Explorer",
+      "timestampSec": 1079,
+      "quote": "Fiona Dunlop is the author of ... the bestselling New Tapas",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Cádiz seafood market",
+      "type": "Food",
+      "note": "Recommended by Fiona Dunlop as the best seafood market in the Andalusia region",
+      "episodeId": "armcha-0a738b2211",
+      "timestampSec": 816,
+      "show": "Armchair Explorer",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Old Madrid",
+      "type": "Landmark",
+      "note": "Historic neighborhood explored bar by bar, with advice to skip any bar that says 'tapas' on the sign",
+      "episodeId": "armcha-0a738b2211",
+      "timestampSec": 557,
+      "show": "Armchair Explorer",
+      "lat": 40.4078,
+      "lon": -3.71126,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

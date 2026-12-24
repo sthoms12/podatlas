@@ -3,5 +3,145 @@
   <Document>
     <name>PodAtlas Pins — São Paulo, Brazil</name>
     <description>From precarious Jesuit mission to Bandeirante launchpad</description>
+    <Placemark>
+      <name>A Casa do Porco Bar</name>
+      <description>[Food] Signature dinner destination highlighted as a cornerstone of a first trip to São Paulo. (Out Of Office: A Travel Podcast @ 11:18)</description>
+      <Point>
+        <coordinates>-46.6447,-23.54487,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bar do Mané</name>
+      <description>[Food] Famous stall inside Mercado Municipal praised for its massive mortadella sandwich and pastel de camarão com Catupiry. (Out Of Office: A Travel Podcast @ 16:18)</description>
+      <Point>
+        <coordinates>-46.6296,-23.54149,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mercado Municipal de São Paulo</name>
+      <description>[Landmark] Iconic central food market highlighted for classic São Paulo bites like mortadella sandwiches and fried shrimp pastries. (Out Of Office: A Travel Podcast @ 15:04)</description>
+      <Point>
+        <coordinates>-46.62952,-23.54173,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mocotó Vila Medeiros</name>
+      <description>[Food] Acclaimed Northeastern Brazilian restaurant spotlighted for dadinhos de tapioca, baião-de-dois, and its namesake caldo de mocotó. (Out Of Office: A Travel Podcast @ 19:07)</description>
+      <Point>
+        <coordinates>-46.58157,-23.48672,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pinacoteca de São Paulo</name>
+      <description>[Landmark] Major art museum highlighted as an essential stop for a first visit. (Out Of Office: A Travel Podcast @ 30:53)</description>
+      <Point>
+        <coordinates>-46.63879,-23.53482,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1908 Coffee Station</name>
+      <description>[Food] Featured coffee shop stop in São Paulo. (Out Of Office: A Travel Podcast @ 08:18)</description>
+      <Point>
+        <coordinates>-46.64552,-23.57705,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Beco do Batman</name>
+      <description>[Landmark] Open-air street art alleyway featured in the art section. (Out Of Office: A Travel Podcast @ 33:38)</description>
+      <Point>
+        <coordinates>-46.68667,-23.55649,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Casa do Grito</name>
+      <description>[Landmark] Historic house located in Parque da Independência. (Out Of Office: A Travel Podcast @ 40:36)</description>
+      <Point>
+        <coordinates>-46.60963,-23.58109,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Edifício Copan</name>
+      <description>[Landmark] Iconic modernist residential building in downtown São Paulo. (Out Of Office: A Travel Podcast @ 51:45)</description>
+      <Point>
+        <coordinates>-46.64453,-23.54659,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Farol Santander</name>
+      <description>[Landmark] Cultural center and historic skyscraper in the Centro. (Out Of Office: A Travel Podcast @ 45:48)</description>
+      <Point>
+        <coordinates>-46.6341,-23.54578,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Instituto Tomie Ohtake</name>
+      <description>[Landmark] Cultural center and contemporary art space mentioned in the art museums section. (Out Of Office: A Travel Podcast @ 32:35)</description>
+      <Point>
+        <coordinates>-46.69414,-23.56113,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Memorial da Resistência</name>
+      <description>[Landmark] History museum dedicated to political resistance, featured in the history museums section. (Out Of Office: A Travel Podcast @ 37:14)</description>
+      <Point>
+        <coordinates>-46.63912,-23.53479,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Monumento à Independência</name>
+      <description>[Landmark] Independence monument in Parque da Independência. (Out Of Office: A Travel Podcast @ 42:01)</description>
+      <Point>
+        <coordinates>-46.61029,-23.57947,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mosteiro de São Bento</name>
+      <description>[Landmark] Historic monastery in São Paulo's Centro. (Out Of Office: A Travel Podcast @ 44:46)</description>
+      <Point>
+        <coordinates>-46.63416,-23.54339,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Museu do Ipiranga</name>
+      <description>[Landmark] Major Brazilian history museum featured in the history section. (Out Of Office: A Travel Podcast @ 38:16)</description>
+      <Point>
+        <coordinates>-46.60972,-23.58558,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Parque da Independência</name>
+      <description>[Landmark] Historic park surrounding the Museu do Ipiranga. (Out Of Office: A Travel Podcast @ 39:04)</description>
+      <Point>
+        <coordinates>-46.60931,-23.58068,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Praça do Patriarca</name>
+      <description>[Landmark] Historic public square in downtown São Paulo. (Out Of Office: A Travel Podcast @ 46:39)</description>
+      <Point>
+        <coordinates>-46.63643,-23.54761,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TAN TAN</name>
+      <description>[Food] Restaurant and bar featured in the food segment. (Out Of Office: A Travel Podcast @ 28:34)</description>
+      <Point>
+        <coordinates>-46.6852,-23.56514,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Theatro Municipal de São Paulo</name>
+      <description>[Landmark] Landmark historic theater in the Centro. (Out Of Office: A Travel Podcast @ 50:43)</description>
+      <Point>
+        <coordinates>-46.63864,-23.54528,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Viaduto do Chá</name>
+      <description>[Landmark] Historic downtown viaduct connecting parts of the Centro. (Out Of Office: A Travel Podcast @ 49:35)</description>
+      <Point>
+        <coordinates>-46.63767,-23.54676,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>

@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-24",
+    "kind": "data",
+    "title": "Added Madrid, Spain, Castlemaine, Australia",
+    "summary": "Automated pipeline refresh added 2 new cities, 4 new episodes, 3 books, 42 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Madrid, Spain",
+        "href": "/city/madrid-spain"
+      },
+      {
+        "label": "Castlemaine, Australia",
+        "href": "/city/castlemaine-australia"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "kind": "data",
     "title": "Daily Podcast & Mention Refresh",

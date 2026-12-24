@@ -1,0 +1,202 @@
+{
+  "id": "castlemaine-australia",
+  "name": "Castlemaine",
+  "country": "Australia",
+  "lat": -37.0671,
+  "lon": 144.2168,
+  "primaryCategory": "History",
+  "tagline": "Historic Victorian gold-rush town and early suffragist milestone",
+  "episodes": [
+    {
+      "id": "look-h-b51b768bca",
+      "show": "Look History in the Eye, Melbourne",
+      "title": "Unearthed: The audacious story of Fanny Finch, pioneer and rule-breaker",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1930879/episodes/13341011-unearthed-the-audacious-story-of-fanny-finch-pioneer-and-rule-breaker.mp3",
+      "durationSec": 3017,
+      "publishedAt": "2023-08-29",
+      "summary": "Explore Castlemaine's 1850s gold-rush history through the life of Fanny Finch, an audacious businesswoman of African heritage who ran popular refreshment tents and baths on Templeton Street. Listeners learn how she cast one of Australia's earliest votes by a woman—with her original 1856 ballot preserved at the Castlemaine Art Museum—and where her grave is honored today at Campbell's Creek.",
+      "mentions": [
+        {
+          "sec": 216,
+          "type": "place",
+          "label": "Forest Creek"
+        },
+        {
+          "sec": 410,
+          "type": "place",
+          "label": "Templeton Street"
+        },
+        {
+          "sec": 693,
+          "type": "place",
+          "label": "Campbell's Creek"
+        },
+        {
+          "sec": 1094,
+          "type": "place",
+          "label": "Castlemaine Historical Society"
+        },
+        {
+          "sec": 1264,
+          "type": "place",
+          "label": "Castlemaine Art Museum"
+        },
+        {
+          "sec": 1472,
+          "type": "place",
+          "label": "London Foundling Hospital"
+        },
+        {
+          "sec": 2298,
+          "type": "place",
+          "label": "Victorian Archives Centre"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Campbell's Creek",
+      "type": "Landmark",
+      "note": "Site of Fanny Finch's burial, marked in 2020 with a Victorian government-funded headstone recognizing her as Castlemaine's first businesswoman.",
+      "episodeId": "look-h-b51b768bca",
+      "timestampSec": 693,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Castlemaine Art Museum",
+      "type": "Landmark",
+      "note": "Museum displaying Fanny Finch's original 1856 municipal election voting slip, one of the first cast by a woman in Australia.",
+      "episodeId": "look-h-b51b768bca",
+      "timestampSec": 1264,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.06464,
+      "lon": 144.216,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Castlemaine Historical Society",
+      "type": "Landmark",
+      "note": "Local archive where historian Kacey Sinclair uncovered a rare original letter written by Fanny Finch.",
+      "episodeId": "look-h-b51b768bca",
+      "timestampSec": 1094,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.0671,
+      "lon": 144.21132,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Forest Creek",
+      "type": "Landmark",
+      "note": "Goldfields near Castlemaine where Fanny Finch set up a famed refreshment tent for miners in 1852.",
+      "episodeId": "look-h-b51b768bca",
+      "timestampSec": 216,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.07493,
+      "lon": 144.24394,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "London Foundling Hospital",
+      "type": "Landmark",
+      "note": "Historic philanthropic orphanage in London where Fanny grew up and learned to read and write before emigrating to Australia.",
+      "episodeId": "look-h-b51b768bca",
+      "timestampSec": 1472,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Templeton Street",
+      "type": "Landmark",
+      "note": "Street in Castlemaine where Fanny Finch opened her bathing establishment, reading room, and refreshment business in 1854.",
+      "episodeId": "look-h-b51b768bca",
+      "timestampSec": 410,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": -37.06341,
+      "lon": 144.21852,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Victorian Archives Centre",
+      "type": "Landmark",
+      "note": "Melbourne archive venue where the stage play Finding Fanny Finch was performed for International Archives Day in 2023.",
+      "episodeId": "look-h-b51b768bca",
+      "timestampSec": 2298,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}
