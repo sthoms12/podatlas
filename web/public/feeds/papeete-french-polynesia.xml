@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Papeete, French Polynesia Podcast Playlist</title>
+    <link>https://podatlas.app/city/papeete-french-polynesia</link>
+    <atom:link href="https://podatlas.app/feeds/papeete-french-polynesia.xml" rel="self" type="application/rss+xml" />
+    <description>Sun-drenched island capital blending bustling markets, black sand beaches, and coastal cafés</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Sun-drenched island capital blending bustling markets, black sand beaches, and coastal cafés</itunes:summary>
+    <item>
+      <title>Winging It Travel Podcast — IMMERSIVE - The Sounds of Tahiti: Black Sand Beaches, Papeete Market, Island Driving + Waterfalls</title>
+      <guid isPermaLink="false">podatlas:papeete-french-polynesia:wingin-8332a3a834</guid>
+      <link>https://podatlas.app/city/papeete-french-polynesia</link>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Winging It Travel Podcast: This immersive audio journey guides travelers from the lively markets and oceanfront parks of Papeete around the island of Tahiti. Listeners discover volcanic black sand surf beaches, local coffee spots serving Rapa beans, roaring waterfalls, and scenic South Pacific sunset viewpoints.
+
+Mentioned:
+• [01:05] Papeete Market (place)
+• [01:05] Jardins De Paofai (place)
+• [02:38] Taharu'u Black Sand Beach (place)
+• [02:38] Plage de Tapa'apani (place)
+• [03:23] Kofi (place)
+• [03:23] Kon Tiki Cafe (place)
+• [04:06] Cascades de Faarumai (place)
+• [04:06] Mahana Park (place)</description>
+      <itunes:author>Winging It Travel Podcast</itunes:author>
+      <itunes:duration>774</itunes:duration>
+      <itunes:summary>This immersive audio journey guides travelers from the lively markets and oceanfront parks of Papeete around the island of Tahiti. Listeners discover volcanic black sand surf beaches, local coffee spots serving Rapa beans, roaring waterfalls, and scenic South Pacific sunset viewpoints.</itunes:summary>
+      <enclosure url="https://episodes.captivate.fm/episode/a6504d7f-590b-48bb-b674-559e522c29f0.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

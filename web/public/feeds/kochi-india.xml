@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Kochi, India Podcast Playlist</title>
+    <link>https://podatlas.app/city/kochi-india</link>
+    <atom:link href="https://podatlas.app/feeds/kochi-india.xml" rel="self" type="application/rss+xml" />
+    <description>Historic coastal gateway to Kerala's spice-trade heritage and islands</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic coastal gateway to Kerala's spice-trade heritage and islands</itunes:summary>
+    <item>
+      <title>Truly Expat Travel — Kerala, India: A Local Guide’s Perfect One-Week Itinerary</title>
+      <guid isPermaLink="false">podatlas:kochi-india:truly--e0935503cd</guid>
+      <link>https://podatlas.app/city/kochi-india</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Truly Expat Travel: Local guide Anand Kapil (AK) outlines a one-week itinerary through Kerala, connecting Kochi's colonial-era waterfront, Munnar's tea estates, Periyar's tiger-inhabited jungle, and overnight houseboats on the Alleppey backwaters. Along the way, travelers learn practical tips on solar-powered arrival, mild coconut-based seafood cuisine, cash and tipping etiquette, and visiting between September and March.
+
+Mentioned:
+• [02:28] Kozhikode (Kuchekodi) (place)
+• [03:18] Ernakulam (place)
+• [03:22] Cochin International Airport (place)
+• [03:47] Thiruvananthapuram (place)
+• [05:00] Fort Kochi (place)
+• [07:58] Alleppey Backwaters (place)
+• [09:22] Munnar (place)
+• [09:54] Periyar National Park (Thekkady) (place)
+• [18:10] Munnar Tea Museum (place)
+• [19:15] Jew Town (place)
+• [19:30] Varkala (place)
+• [24:28] Small jumper (gear)</description>
+      <itunes:author>Truly Expat Travel</itunes:author>
+      <itunes:duration>1608</itunes:duration>
+      <itunes:summary>Local guide Anand Kapil (AK) outlines a one-week itinerary through Kerala, connecting Kochi's colonial-era waterfront, Munnar's tea estates, Periyar's tiger-inhabited jungle, and overnight houseboats on the Alleppey backwaters. Along the way, travelers learn practical tips on solar-powered arrival, mild coconut-based seafood cuisine, cash and tipping etiquette, and visiting between September and March.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/2469401/episodes/20142197-kerala-india-a-local-guide-s-perfect-one-week-itinerary.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

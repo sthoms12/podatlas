@@ -10,5 +10,26 @@
         <coordinates>-118.32952,34.098,0</coordinates>
       </Point>
     </Placemark>
+    <Placemark>
+      <name>Quarter Sheets</name>
+      <description>[Food] Beloved Echo Park restaurant on Portia Street run by Aaron Lindell and Hannah Ziskin, famous for Detroit-ish pan pizzas, princess cakes, and slab cakes. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-118.2543,34.0758,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Echo Park</name>
+      <description>[Landmark] Los Angeles neighborhood where Quarter Sheets opened its restaurant on Portia Street. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-118.25678,34.07798,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Glendale</name>
+      <description>[Landmark] City in the Los Angeles area where Quarter Sheets originally operated as a porch pop-up. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>-118.24785,34.14694,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>

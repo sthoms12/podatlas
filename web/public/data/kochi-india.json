@@ -1,0 +1,344 @@
+{
+  "id": "kochi-india",
+  "name": "Kochi",
+  "country": "India",
+  "lat": 9.9399,
+  "lon": 76.2602,
+  "primaryCategory": "Travel",
+  "tagline": "Historic coastal gateway to Kerala's spice-trade heritage and islands",
+  "episodes": [
+    {
+      "id": "truly--e0935503cd",
+      "show": "Truly Expat Travel",
+      "title": "Kerala, India: A Local Guide’s Perfect One-Week Itinerary",
+      "category": "Travel",
+      "audioUrl": "https://www.buzzsprout.com/2469401/episodes/20142197-kerala-india-a-local-guide-s-perfect-one-week-itinerary.mp3",
+      "durationSec": 1608,
+      "publishedAt": "2026-11-18",
+      "summary": "Local guide Anand Kapil (AK) outlines a one-week itinerary through Kerala, connecting Kochi's colonial-era waterfront, Munnar's tea estates, Periyar's tiger-inhabited jungle, and overnight houseboats on the Alleppey backwaters. Along the way, travelers learn practical tips on solar-powered arrival, mild coconut-based seafood cuisine, cash and tipping etiquette, and visiting between September and March.",
+      "mentions": [
+        {
+          "sec": 148,
+          "type": "place",
+          "label": "Kozhikode (Kuchekodi)"
+        },
+        {
+          "sec": 198,
+          "type": "place",
+          "label": "Ernakulam"
+        },
+        {
+          "sec": 202,
+          "type": "place",
+          "label": "Cochin International Airport"
+        },
+        {
+          "sec": 227,
+          "type": "place",
+          "label": "Thiruvananthapuram"
+        },
+        {
+          "sec": 300,
+          "type": "place",
+          "label": "Fort Kochi"
+        },
+        {
+          "sec": 478,
+          "type": "place",
+          "label": "Alleppey Backwaters"
+        },
+        {
+          "sec": 562,
+          "type": "place",
+          "label": "Munnar"
+        },
+        {
+          "sec": 594,
+          "type": "place",
+          "label": "Periyar National Park (Thekkady)"
+        },
+        {
+          "sec": 1090,
+          "type": "place",
+          "label": "Munnar Tea Museum"
+        },
+        {
+          "sec": 1155,
+          "type": "place",
+          "label": "Jew Town"
+        },
+        {
+          "sec": 1170,
+          "type": "place",
+          "label": "Varkala"
+        },
+        {
+          "sec": 1468,
+          "type": "gear",
+          "label": "Small jumper"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "The Moor's Last Sigh",
+      "author": "Unknown Author",
+      "isbn": null,
+      "openLibraryKey": "/works/OL457170W",
+      "episodeId": "",
+      "show": "",
+      "timestampSec": 0,
+      "quote": "Set in Kochi (Wikidata narrative location).",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [],
+      "wikidataId": "Q1139328",
+      "source": "wikidata"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Alleppey Backwaters",
+      "type": "Landmark",
+      "note": "Network of canals and reclaimed islands best experienced on an overnight houseboat to watch village life, paddy fields, and sunsets.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 478,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cochin International Airport",
+      "type": "Landmark",
+      "note": "Culturally designed international gateway about 20 km from Ernakulam that runs entirely on solar power.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 202,
+      "show": "Truly Expat Travel",
+      "lat": 10.15449,
+      "lon": 76.39249,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fort Kochi",
+      "type": "Landmark",
+      "note": "Main historic tourist area across connected islands shaped by Dutch, Portuguese, British, and Jewish influences, known for waterfront fishermen, Kathakali dance shows, and dining.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 300,
+      "show": "Truly Expat Travel",
+      "lat": 9.96757,
+      "lon": 76.24219,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Jew Town",
+      "type": "Landmark",
+      "note": "Historic neighborhood in Fort Kochi recommended for daytime exploring before departing.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 1155,
+      "show": "Truly Expat Travel",
+      "lat": 9.95627,
+      "lon": 76.26012,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Munnar",
+      "type": "Landmark",
+      "note": "High-elevation hill station home to 150,000 acres of tea plantations dating to the 1880s, ideal for cycling and hiking.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 562,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Munnar Tea Museum",
+      "type": "Landmark",
+      "note": "Recommended stop on a two-night Munnar stay alongside hiking to the dam and browsing the local market.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 1090,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Periyar National Park (Thekkady)",
+      "type": "Landmark",
+      "note": "Jungle reserve and town offering early morning nature walks, potential tiger sightings, spice plantation tours, Ayurvedic massages, and Kalaripayattu martial arts shows.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 594,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ernakulam",
+      "type": "Landmark",
+      "note": "Kochi's main commercial city area, connected by metro and known for its coastline and dental/medical tourism.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 198,
+      "show": "Truly Expat Travel",
+      "lat": 9.96787,
+      "lon": 76.24567,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kozhikode (Kuchekodi)",
+      "type": "Landmark",
+      "note": "Historic coastal city where Vasco da Gama landed and the black pepper spice trade centered.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 148,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Small jumper",
+      "type": "Gear",
+      "note": "Light layer sufficient for cooler temperatures at higher altitudes like Munnar and Periyar.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 1468,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Thiruvananthapuram",
+      "type": "Landmark",
+      "note": "Major Kerala city with an airport near beach destinations and yoga retreats.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 227,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Varkala",
+      "type": "Landmark",
+      "note": "Coastal beach town and popular hub for yoga retreats and teacher trainings.",
+      "episodeId": "truly--e0935503cd",
+      "timestampSec": 1170,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

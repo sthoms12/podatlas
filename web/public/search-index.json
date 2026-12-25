@@ -1199,6 +1199,84 @@
   },
   {
     "kind": "City",
+    "title": "Castlemaine, Australia",
+    "subtitle": "1 episodes · 0 books · 7 places",
+    "cityId": "castlemaine-australia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Unearthed: The audacious story of Fanny Finch, pioneer and rule-breaker",
+    "subtitle": "Look History in the Eye, Melbourne · Castlemaine",
+    "cityId": "castlemaine-australia",
+    "tab": "episodes",
+    "episodeId": "look-h-b51b768bca"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Campbell's Creek",
+    "subtitle": "Castlemaine · Site of Fanny Finch's burial, marked in 2020 with a Victorian go",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 693
+  },
+  {
+    "kind": "Landmark",
+    "title": "Castlemaine Art Museum",
+    "subtitle": "Castlemaine · Museum displaying Fanny Finch's original 1856 municipal election",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 1264
+  },
+  {
+    "kind": "Landmark",
+    "title": "Castlemaine Historical Society",
+    "subtitle": "Castlemaine · Local archive where historian Kacey Sinclair uncovered a rare or",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 1094
+  },
+  {
+    "kind": "Landmark",
+    "title": "Forest Creek",
+    "subtitle": "Castlemaine · Goldfields near Castlemaine where Fanny Finch set up a famed ref",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 216
+  },
+  {
+    "kind": "Landmark",
+    "title": "London Foundling Hospital",
+    "subtitle": "Castlemaine · Historic philanthropic orphanage in London where Fanny grew up a",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 1472
+  },
+  {
+    "kind": "Landmark",
+    "title": "Templeton Street",
+    "subtitle": "Castlemaine · Street in Castlemaine where Fanny Finch opened her bathing estab",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 410
+  },
+  {
+    "kind": "Landmark",
+    "title": "Victorian Archives Centre",
+    "subtitle": "Castlemaine · Melbourne archive venue where the stage play Finding Fanny Finch",
+    "cityId": "castlemaine-australia",
+    "tab": "places",
+    "episodeId": "look-h-b51b768bca",
+    "timestampSec": 2298
+  },
+  {
+    "kind": "City",
     "title": "Charleston, USA",
     "subtitle": "5 episodes · 3 books · 6 places",
     "cityId": "charleston-usa",
@@ -4405,7 +4483,7 @@
   {
     "kind": "City",
     "title": "Los Angeles, USA",
-    "subtitle": "2 episodes · 5 books · 2 places",
+    "subtitle": "3 episodes · 13 books · 5 places",
     "cityId": "los-angeles-usa",
     "tab": "episodes"
   },
@@ -4426,39 +4504,129 @@
     "episodeId": "richar-5e45f6be78"
   },
   {
-    "kind": "Book",
-    "title": "Flow My Tears, the Policeman Said",
-    "subtitle": "Set in Los Angeles · Philip K. Dick",
+    "kind": "Episode",
+    "title": "888: Pan Pizza, Slab Cake, and Five Years All In at Quarter Sheets with Aaron Lindell and Hannah Ziskin",
+    "subtitle": "This Is TASTE · Los Angeles",
     "cityId": "los-angeles-usa",
-    "tab": "books"
+    "tab": "episodes",
+    "episodeId": "this-i-6f2f3bc207"
   },
   {
     "kind": "Book",
-    "title": "Ham on Rye",
-    "subtitle": "Set in Los Angeles · Charles Bukowski",
+    "title": "Brother of the more famous Jack",
+    "subtitle": "Barbara Trapido · Los Angeles",
     "cityId": "los-angeles-usa",
-    "tab": "books"
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 3004
   },
   {
     "kind": "Book",
-    "title": "I Am Legend",
-    "subtitle": "Set in Los Angeles · Richard Matheson",
+    "title": "Cool Machine",
+    "subtitle": "Colson Whitehead · Los Angeles",
     "cityId": "los-angeles-usa",
-    "tab": "books"
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 4000
   },
   {
     "kind": "Book",
-    "title": "Snow Crash",
-    "subtitle": "Set in Los Angeles · Neal Stephenson",
+    "title": "Good Girl",
+    "subtitle": "Aria Aber · Los Angeles",
     "cityId": "los-angeles-usa",
-    "tab": "books"
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 2686
   },
   {
     "kind": "Book",
-    "title": "The Big Sleep",
-    "subtitle": "Set in Los Angeles · Raymond Chandler",
+    "title": "How to Rule the World",
+    "subtitle": "Theo Baker · Los Angeles",
     "cityId": "los-angeles-usa",
-    "tab": "books"
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 3675
+  },
+  {
+    "kind": "Book",
+    "title": "Learning",
+    "subtitle": "Courtney Bush · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 3482
+  },
+  {
+    "kind": "Book",
+    "title": "Loved and Missed",
+    "subtitle": "Susie Boyt · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 2453
+  },
+  {
+    "kind": "Book",
+    "title": "My Dear You",
+    "subtitle": "Rachel Khong · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 3582
+  },
+  {
+    "kind": "Book",
+    "title": "Out There",
+    "subtitle": "Kate Folk · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 3407
+  },
+  {
+    "kind": "Book",
+    "title": "Roll the Calls",
+    "subtitle": "Ari Emanuel · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 3797
+  },
+  {
+    "kind": "Book",
+    "title": "Sag Harbor",
+    "subtitle": "Colson Whitehead · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 3897
+  },
+  {
+    "kind": "Book",
+    "title": "The Dispossessed",
+    "subtitle": "Ursula K. Le Guin · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 2761
+  },
+  {
+    "kind": "Book",
+    "title": "Turtle diary",
+    "subtitle": "Russell Hoban · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 3307
+  },
+  {
+    "kind": "Book",
+    "title": "When the Museum Is Closed",
+    "subtitle": "Emi Yagi · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "books",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 2557
   },
   {
     "kind": "Landmark",
@@ -4467,6 +4635,33 @@
     "cityId": "los-angeles-usa",
     "tab": "places",
     "episodeId": "richar-5e45f6be78",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Quarter Sheets",
+    "subtitle": "Los Angeles · Beloved Echo Park restaurant on Portia Street run by Aaron Linde",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Echo Park",
+    "subtitle": "Los Angeles · Los Angeles neighborhood where Quarter Sheets opened its restaur",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "this-i-6f2f3bc207",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Glendale",
+    "subtitle": "Los Angeles · City in the Los Angeles area where Quarter Sheets originally ope",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "this-i-6f2f3bc207",
     "timestampSec": 0
   },
   {
@@ -4846,6 +5041,48 @@
     "tab": "places",
     "episodeId": "join-u-730f205e65",
     "timestampSec": 2965
+  },
+  {
+    "kind": "City",
+    "title": "Madrid, Spain",
+    "subtitle": "1 episodes · 1 books · 2 places",
+    "cityId": "madrid-spain",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "LONELY PLANET: Spanish Tapas Safari through Madrid, San Sebastián and Andalusia.",
+    "subtitle": "Armchair Explorer · Madrid",
+    "cityId": "madrid-spain",
+    "tab": "episodes",
+    "episodeId": "armcha-0a738b2211"
+  },
+  {
+    "kind": "Book",
+    "title": "New Tapas",
+    "subtitle": "Fiona Dunlop · Madrid",
+    "cityId": "madrid-spain",
+    "tab": "books",
+    "episodeId": "armcha-0a738b2211",
+    "timestampSec": 1079
+  },
+  {
+    "kind": "Food",
+    "title": "Cádiz seafood market",
+    "subtitle": "Madrid · Recommended by Fiona Dunlop as the best seafood market in the An",
+    "cityId": "madrid-spain",
+    "tab": "places",
+    "episodeId": "armcha-0a738b2211",
+    "timestampSec": 816
+  },
+  {
+    "kind": "Landmark",
+    "title": "Old Madrid",
+    "subtitle": "Madrid · Historic neighborhood explored bar by bar, with advice to skip a",
+    "cityId": "madrid-spain",
+    "tab": "places",
+    "episodeId": "armcha-0a738b2211",
+    "timestampSec": 557
   },
   {
     "kind": "City",
@@ -13027,122 +13264,219 @@
   },
   {
     "kind": "City",
-    "title": "Madrid, Spain",
-    "subtitle": "1 episodes · 1 books · 2 places",
-    "cityId": "madrid-spain",
+    "title": "Kochi, India",
+    "subtitle": "1 episodes · 1 books · 12 places",
+    "cityId": "kochi-india",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "LONELY PLANET: Spanish Tapas Safari through Madrid, San Sebastián and Andalusia.",
-    "subtitle": "Armchair Explorer · Madrid",
-    "cityId": "madrid-spain",
+    "title": "Kerala, India: A Local Guide’s Perfect One-Week Itinerary",
+    "subtitle": "Truly Expat Travel · Kochi",
+    "cityId": "kochi-india",
     "tab": "episodes",
-    "episodeId": "armcha-0a738b2211"
+    "episodeId": "truly--e0935503cd"
   },
   {
     "kind": "Book",
-    "title": "New Tapas",
-    "subtitle": "Fiona Dunlop · Madrid",
-    "cityId": "madrid-spain",
-    "tab": "books",
-    "episodeId": "armcha-0a738b2211",
-    "timestampSec": 1079
-  },
-  {
-    "kind": "Food",
-    "title": "Cádiz seafood market",
-    "subtitle": "Madrid · Recommended by Fiona Dunlop as the best seafood market in the An",
-    "cityId": "madrid-spain",
-    "tab": "places",
-    "episodeId": "armcha-0a738b2211",
-    "timestampSec": 816
+    "title": "The Moor's Last Sigh",
+    "subtitle": "Set in Kochi · Unknown Author",
+    "cityId": "kochi-india",
+    "tab": "books"
   },
   {
     "kind": "Landmark",
-    "title": "Old Madrid",
-    "subtitle": "Madrid · Historic neighborhood explored bar by bar, with advice to skip a",
-    "cityId": "madrid-spain",
+    "title": "Alleppey Backwaters",
+    "subtitle": "Kochi · Network of canals and reclaimed islands best experienced on an o",
+    "cityId": "kochi-india",
     "tab": "places",
-    "episodeId": "armcha-0a738b2211",
-    "timestampSec": 557
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 478
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cochin International Airport",
+    "subtitle": "Kochi · Culturally designed international gateway about 20 km from Ernak",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 202
+  },
+  {
+    "kind": "Landmark",
+    "title": "Fort Kochi",
+    "subtitle": "Kochi · Main historic tourist area across connected islands shaped by Du",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 300
+  },
+  {
+    "kind": "Landmark",
+    "title": "Jew Town",
+    "subtitle": "Kochi · Historic neighborhood in Fort Kochi recommended for daytime expl",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 1155
+  },
+  {
+    "kind": "Landmark",
+    "title": "Munnar",
+    "subtitle": "Kochi · High-elevation hill station home to 150,000 acres of tea plantat",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 562
+  },
+  {
+    "kind": "Landmark",
+    "title": "Munnar Tea Museum",
+    "subtitle": "Kochi · Recommended stop on a two-night Munnar stay alongside hiking to ",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 1090
+  },
+  {
+    "kind": "Landmark",
+    "title": "Periyar National Park (Thekkady)",
+    "subtitle": "Kochi · Jungle reserve and town offering early morning nature walks, pot",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 594
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ernakulam",
+    "subtitle": "Kochi · Kochi's main commercial city area, connected by metro and known ",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 198
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kozhikode (Kuchekodi)",
+    "subtitle": "Kochi · Historic coastal city where Vasco da Gama landed and the black p",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 148
+  },
+  {
+    "kind": "Gear",
+    "title": "Small jumper",
+    "subtitle": "Kochi · Light layer sufficient for cooler temperatures at higher altitud",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 1468
+  },
+  {
+    "kind": "Landmark",
+    "title": "Thiruvananthapuram",
+    "subtitle": "Kochi · Major Kerala city with an airport near beach destinations and yo",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 227
+  },
+  {
+    "kind": "Landmark",
+    "title": "Varkala",
+    "subtitle": "Kochi · Coastal beach town and popular hub for yoga retreats and teacher",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 1170
   },
   {
     "kind": "City",
-    "title": "Castlemaine, Australia",
-    "subtitle": "1 episodes · 0 books · 7 places",
-    "cityId": "castlemaine-australia",
+    "title": "Papeete, French Polynesia",
+    "subtitle": "1 episodes · 0 books · 8 places",
+    "cityId": "papeete-french-polynesia",
     "tab": "episodes"
   },
   {
     "kind": "Episode",
-    "title": "Unearthed: The audacious story of Fanny Finch, pioneer and rule-breaker",
-    "subtitle": "Look History in the Eye, Melbourne · Castlemaine",
-    "cityId": "castlemaine-australia",
+    "title": "IMMERSIVE - The Sounds of Tahiti: Black Sand Beaches, Papeete Market, Island Driving + Waterfalls",
+    "subtitle": "Winging It Travel Podcast · Papeete",
+    "cityId": "papeete-french-polynesia",
     "tab": "episodes",
-    "episodeId": "look-h-b51b768bca"
+    "episodeId": "wingin-8332a3a834"
   },
   {
     "kind": "Landmark",
-    "title": "Campbell's Creek",
-    "subtitle": "Castlemaine · Site of Fanny Finch's burial, marked in 2020 with a Victorian go",
-    "cityId": "castlemaine-australia",
+    "title": "Cascades de Faarumai",
+    "subtitle": "Papeete · Roaring waterfall located on the eastern side of the island.",
+    "cityId": "papeete-french-polynesia",
     "tab": "places",
-    "episodeId": "look-h-b51b768bca",
-    "timestampSec": 693
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 246
   },
   {
     "kind": "Landmark",
-    "title": "Castlemaine Art Museum",
-    "subtitle": "Castlemaine · Museum displaying Fanny Finch's original 1856 municipal election",
-    "cityId": "castlemaine-australia",
+    "title": "Jardins De Paofai",
+    "subtitle": "Papeete · Peaceful oceanfront park in Papeete known for sea views and ocea",
+    "cityId": "papeete-french-polynesia",
     "tab": "places",
-    "episodeId": "look-h-b51b768bca",
-    "timestampSec": 1264
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 65
+  },
+  {
+    "kind": "Food",
+    "title": "Kofi",
+    "subtitle": "Papeete · Favorite sunset coast café serving coffee brewed from local Rapa",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 203
+  },
+  {
+    "kind": "Food",
+    "title": "Kon Tiki Cafe",
+    "subtitle": "Papeete · Trendy downtown café located right opposite the ferry terminal.",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 203
   },
   {
     "kind": "Landmark",
-    "title": "Castlemaine Historical Society",
-    "subtitle": "Castlemaine · Local archive where historian Kacey Sinclair uncovered a rare or",
-    "cityId": "castlemaine-australia",
+    "title": "Mahana Park",
+    "subtitle": "Papeete · Scenic park ideal for watching South Pacific sunsets.",
+    "cityId": "papeete-french-polynesia",
     "tab": "places",
-    "episodeId": "look-h-b51b768bca",
-    "timestampSec": 1094
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 246
   },
   {
     "kind": "Landmark",
-    "title": "Forest Creek",
-    "subtitle": "Castlemaine · Goldfields near Castlemaine where Fanny Finch set up a famed ref",
-    "cityId": "castlemaine-australia",
+    "title": "Papeete Market",
+    "subtitle": "Papeete · Bustling, vibrant daily local market in the heart of the capital",
+    "cityId": "papeete-french-polynesia",
     "tab": "places",
-    "episodeId": "look-h-b51b768bca",
-    "timestampSec": 216
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 65
   },
   {
     "kind": "Landmark",
-    "title": "London Foundling Hospital",
-    "subtitle": "Castlemaine · Historic philanthropic orphanage in London where Fanny grew up a",
-    "cityId": "castlemaine-australia",
+    "title": "Plage de Tapa'apani",
+    "subtitle": "Papeete · Quiet, tourist-free stretch of black sand beach.",
+    "cityId": "papeete-french-polynesia",
     "tab": "places",
-    "episodeId": "look-h-b51b768bca",
-    "timestampSec": 1472
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 158
   },
   {
     "kind": "Landmark",
-    "title": "Templeton Street",
-    "subtitle": "Castlemaine · Street in Castlemaine where Fanny Finch opened her bathing estab",
-    "cityId": "castlemaine-australia",
+    "title": "Taharu'u Black Sand Beach",
+    "subtitle": "Papeete · Dramatic volcanic black sand beach where locals surf massive wav",
+    "cityId": "papeete-french-polynesia",
     "tab": "places",
-    "episodeId": "look-h-b51b768bca",
-    "timestampSec": 410
-  },
-  {
-    "kind": "Landmark",
-    "title": "Victorian Archives Centre",
-    "subtitle": "Castlemaine · Melbourne archive venue where the stage play Finding Fanny Finch",
-    "cityId": "castlemaine-australia",
-    "tab": "places",
-    "episodeId": "look-h-b51b768bca",
-    "timestampSec": 2298
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 158
   }
 ]

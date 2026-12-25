@@ -41,88 +41,335 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "title": "888: Pan Pizza, Slab Cake, and Five Years All In at Quarter Sheets with Aaron Lindell and Hannah Ziskin",
+      "category": "Food",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b2994e7b4c7c97201436514/media.mp3",
+      "durationSec": 4958,
+      "publishedAt": "2026-12-23",
+      "summary": "Food lovers learn about the five-year journey of Quarter Sheets in Los Angeles's Echo Park neighborhood, from its origins as a Glendale porch pop-up to becoming a sought-after destination for Detroit-ish pan pizzas, princess cakes, and slab cakes. The episode also features the hosts sharing their favorite books of the year.",
+      "mentions": [
+        {
+          "sec": 2453,
+          "type": "book",
+          "label": "Loved and Missed"
+        },
+        {
+          "sec": 2557,
+          "type": "book",
+          "label": "When the Museum Is Closed"
+        },
+        {
+          "sec": 2686,
+          "type": "book",
+          "label": "Good Girl"
+        },
+        {
+          "sec": 2761,
+          "type": "book",
+          "label": "The Dispossessed"
+        },
+        {
+          "sec": 3004,
+          "type": "book",
+          "label": "Brother of the more famous Jack"
+        },
+        {
+          "sec": 3307,
+          "type": "book",
+          "label": "Turtle diary"
+        },
+        {
+          "sec": 3407,
+          "type": "book",
+          "label": "Out There"
+        },
+        {
+          "sec": 3482,
+          "type": "book",
+          "label": "Learning"
+        },
+        {
+          "sec": 3582,
+          "type": "book",
+          "label": "My Dear You"
+        },
+        {
+          "sec": 3675,
+          "type": "book",
+          "label": "How to Rule the World"
+        },
+        {
+          "sec": 3797,
+          "type": "book",
+          "label": "Roll the Calls"
+        },
+        {
+          "sec": 3897,
+          "type": "book",
+          "label": "Sag Harbor"
+        },
+        {
+          "sec": 4000,
+          "type": "book",
+          "label": "Cool Machine"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Quarter Sheets"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Echo Park"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Glendale"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
     {
-      "title": "Flow My Tears, the Policeman Said",
-      "author": "Philip K. Dick",
-      "isbn": null,
-      "openLibraryKey": "/works/OL2172518W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Los Angeles (Wikidata narrative location).",
-      "endorsement": "casual_mention",
+      "title": "Brother of the more famous Jack",
+      "author": "Barbara Trapido",
+      "isbn": "9780575031128",
+      "openLibraryKey": "/works/OL1959314W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 3004,
+      "quote": "Selected by Clayton as one of his favorite books read this year.",
+      "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q874492",
-      "source": "wikidata"
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
-      "title": "Ham on Rye",
-      "author": "Charles Bukowski",
-      "isbn": null,
-      "openLibraryKey": "/works/OL50453W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Los Angeles (Wikidata narrative location).",
-      "endorsement": "casual_mention",
+      "title": "Cool Machine",
+      "author": "Colson Whitehead",
+      "isbn": "9780385550505",
+      "openLibraryKey": "/works/OL45345738W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 4000,
+      "quote": "Selected by Matt as one of his favorite books read this year.",
+      "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q2294314",
-      "source": "wikidata"
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
-      "title": "I Am Legend",
-      "author": "Richard Matheson",
-      "isbn": null,
-      "openLibraryKey": "/works/OL64225W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Los Angeles (Wikidata narrative location).",
-      "endorsement": "casual_mention",
+      "title": "Good Girl",
+      "author": "Aria Aber",
+      "isbn": "9781526679031",
+      "openLibraryKey": "/works/OL42406973W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 2686,
+      "quote": "Selected by Aliza as one of her favorite books read this year.",
+      "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q734493",
-      "source": "wikidata"
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
-      "title": "Snow Crash",
-      "author": "Neal Stephenson",
-      "isbn": null,
-      "openLibraryKey": "/works/OL38485W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Los Angeles (Wikidata narrative location).",
-      "endorsement": "casual_mention",
+      "title": "How to Rule the World",
+      "author": "Theo Baker",
+      "isbn": "9780593832837",
+      "openLibraryKey": "/works/OL45866666W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 3675,
+      "quote": "Selected by Matt as one of his favorite books read this year.",
+      "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q768389",
-      "source": "wikidata"
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     },
     {
-      "title": "The Big Sleep",
-      "author": "Raymond Chandler",
-      "isbn": null,
-      "openLibraryKey": "/works/OL15400582W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Los Angeles (Wikidata narrative location).",
-      "endorsement": "casual_mention",
+      "title": "Learning",
+      "author": "Courtney Bush",
+      "isbn": "9798992025859",
+      "openLibraryKey": "/works/OL45891304W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 3482,
+      "quote": "Selected by Clayton as one of his favorite books read this year.",
+      "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q1649862",
-      "source": "wikidata"
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Loved and Missed",
+      "author": "Susie Boyt",
+      "isbn": "9780349015033",
+      "openLibraryKey": "/works/OL25329021W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 2453,
+      "quote": "Selected by Aliza as one of her favorite books read this year.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "My Dear You",
+      "author": "Rachel Khong",
+      "isbn": "9781529155365",
+      "openLibraryKey": "/works/OL45394313W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 3582,
+      "quote": "Selected by Matt as one of his favorite books read this year.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Out There",
+      "author": "Kate Folk",
+      "isbn": "9781529399493",
+      "openLibraryKey": "/works/OL25485718W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 3407,
+      "quote": "Selected by Clayton as one of his favorite books read this year.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Roll the Calls",
+      "author": "Ari Emanuel",
+      "isbn": "9798217209347",
+      "openLibraryKey": "/works/OL46021851W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 3797,
+      "quote": "Selected by Matt as one of his favorite books read this year.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Sag Harbor",
+      "author": "Colson Whitehead",
+      "isbn": "9781846552540",
+      "openLibraryKey": "/works/OL1822527W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 3897,
+      "quote": "Selected by Matt as one of his favorite books read this year.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "The Dispossessed",
+      "author": "Ursula K. Le Guin",
+      "isbn": "9780060503970",
+      "openLibraryKey": "/works/OL59863W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 2761,
+      "quote": "Selected by Aliza as one of her favorite books read this year.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Turtle diary",
+      "author": "Russell Hoban",
+      "isbn": "9780330250504",
+      "openLibraryKey": "/works/OL74284W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 3307,
+      "quote": "Selected by Clayton as one of his favorite books read this year.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "When the Museum Is Closed",
+      "author": "Emi Yagi",
+      "isbn": "9781787304642",
+      "openLibraryKey": "/works/OL42547619W",
+      "episodeId": "this-i-6f2f3bc207",
+      "show": "This Is TASTE",
+      "timestampSec": 2557,
+      "quote": "Selected by Aliza as one of her favorite books read this year.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
     }
   ],
   "placesAndGear": [
@@ -140,6 +387,66 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Richard's Famous Food Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Quarter Sheets",
+      "type": "Food",
+      "note": "Beloved Echo Park restaurant on Portia Street run by Aaron Lindell and Hannah Ziskin, famous for Detroit-ish pan pizzas, princess cakes, and slab cakes.",
+      "episodeId": "this-i-6f2f3bc207",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 34.0758,
+      "lon": -118.2543,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Echo Park",
+      "type": "Landmark",
+      "note": "Los Angeles neighborhood where Quarter Sheets opened its restaurant on Portia Street.",
+      "episodeId": "this-i-6f2f3bc207",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 34.07798,
+      "lon": -118.25678,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Glendale",
+      "type": "Landmark",
+      "note": "City in the Los Angeles area where Quarter Sheets originally operated as a porch pop-up.",
+      "episodeId": "this-i-6f2f3bc207",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 34.14694,
+      "lon": -118.24785,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
       ],
       "isUnesco": false,
       "unescoId": null,

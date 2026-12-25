@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Kochi, India</name>
+    <description>Historic coastal gateway to Kerala's spice-trade heritage and islands</description>
+    <Placemark>
+      <name>Cochin International Airport</name>
+      <description>[Landmark] Culturally designed international gateway about 20 km from Ernakulam that runs entirely on solar power. (Truly Expat Travel @ 03:22)</description>
+      <Point>
+        <coordinates>76.39249,10.15449,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fort Kochi</name>
+      <description>[Landmark] Main historic tourist area across connected islands shaped by Dutch, Portuguese, British, and Jewish influences, known for waterfront fishermen, Kathakali dance shows, and dining. (Truly Expat Travel @ 05:00)</description>
+      <Point>
+        <coordinates>76.24219,9.96757,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jew Town</name>
+      <description>[Landmark] Historic neighborhood in Fort Kochi recommended for daytime exploring before departing. (Truly Expat Travel @ 19:15)</description>
+      <Point>
+        <coordinates>76.26012,9.95627,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ernakulam</name>
+      <description>[Landmark] Kochi's main commercial city area, connected by metro and known for its coastline and dental/medical tourism. (Truly Expat Travel @ 03:18)</description>
+      <Point>
+        <coordinates>76.24567,9.96787,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

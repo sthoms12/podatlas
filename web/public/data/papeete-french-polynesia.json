@@ -1,0 +1,227 @@
+{
+  "id": "papeete-french-polynesia",
+  "name": "Papeete",
+  "country": "French Polynesia",
+  "lat": -17.5347,
+  "lon": -149.5684,
+  "primaryCategory": "Travel",
+  "tagline": "Sun-drenched island capital blending bustling markets, black sand beaches, and coastal cafés",
+  "episodes": [
+    {
+      "id": "wingin-8332a3a834",
+      "show": "Winging It Travel Podcast",
+      "title": "IMMERSIVE - The Sounds of Tahiti: Black Sand Beaches, Papeete Market, Island Driving + Waterfalls",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/a6504d7f-590b-48bb-b674-559e522c29f0.mp3",
+      "durationSec": 774,
+      "publishedAt": "2026-11-09",
+      "summary": "This immersive audio journey guides travelers from the lively markets and oceanfront parks of Papeete around the island of Tahiti. Listeners discover volcanic black sand surf beaches, local coffee spots serving Rapa beans, roaring waterfalls, and scenic South Pacific sunset viewpoints.",
+      "mentions": [
+        {
+          "sec": 65,
+          "type": "place",
+          "label": "Papeete Market"
+        },
+        {
+          "sec": 65,
+          "type": "place",
+          "label": "Jardins De Paofai"
+        },
+        {
+          "sec": 158,
+          "type": "place",
+          "label": "Taharu'u Black Sand Beach"
+        },
+        {
+          "sec": 158,
+          "type": "place",
+          "label": "Plage de Tapa'apani"
+        },
+        {
+          "sec": 203,
+          "type": "place",
+          "label": "Kofi"
+        },
+        {
+          "sec": 203,
+          "type": "place",
+          "label": "Kon Tiki Cafe"
+        },
+        {
+          "sec": 246,
+          "type": "place",
+          "label": "Cascades de Faarumai"
+        },
+        {
+          "sec": 246,
+          "type": "place",
+          "label": "Mahana Park"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Cascades de Faarumai",
+      "type": "Landmark",
+      "note": "Roaring waterfall located on the eastern side of the island.",
+      "episodeId": "wingin-8332a3a834",
+      "timestampSec": 246,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Jardins De Paofai",
+      "type": "Landmark",
+      "note": "Peaceful oceanfront park in Papeete known for sea views and ocean breezes.",
+      "episodeId": "wingin-8332a3a834",
+      "timestampSec": 65,
+      "show": "Winging It Travel Podcast",
+      "lat": -17.5422,
+      "lon": -149.57356,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kofi",
+      "type": "Food",
+      "note": "Favorite sunset coast café serving coffee brewed from local Rapa beans.",
+      "episodeId": "wingin-8332a3a834",
+      "timestampSec": 203,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kon Tiki Cafe",
+      "type": "Food",
+      "note": "Trendy downtown café located right opposite the ferry terminal.",
+      "episodeId": "wingin-8332a3a834",
+      "timestampSec": 203,
+      "show": "Winging It Travel Podcast",
+      "lat": -17.53422,
+      "lon": -149.56844,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mahana Park",
+      "type": "Landmark",
+      "note": "Scenic park ideal for watching South Pacific sunsets.",
+      "episodeId": "wingin-8332a3a834",
+      "timestampSec": 246,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Papeete Market",
+      "type": "Landmark",
+      "note": "Bustling, vibrant daily local market in the heart of the capital.",
+      "episodeId": "wingin-8332a3a834",
+      "timestampSec": 65,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Plage de Tapa'apani",
+      "type": "Landmark",
+      "note": "Quiet, tourist-free stretch of black sand beach.",
+      "episodeId": "wingin-8332a3a834",
+      "timestampSec": 158,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Taharu'u Black Sand Beach",
+      "type": "Landmark",
+      "note": "Dramatic volcanic black sand beach where locals surf massive waves.",
+      "episodeId": "wingin-8332a3a834",
+      "timestampSec": 158,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

@@ -281,6 +281,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.2437,
+          34.0522
+        ]
+      },
+      "properties": {
+        "id": "los-angeles-usa",
+        "name": "Los Angeles",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food",
+          "Travel"
+        ],
+        "episodeCount": 3,
+        "bookCount": 13,
+        "placeCount": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           145.7661,
           -16.9237
         ]
@@ -410,29 +433,6 @@
         "episodeCount": 2,
         "bookCount": 5,
         "placeCount": 1
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.2437,
-          34.0522
-        ]
-      },
-      "properties": {
-        "id": "los-angeles-usa",
-        "name": "Los Angeles",
-        "country": "USA",
-        "primaryCategory": "Travel",
-        "categories": [
-          "Travel",
-          "Food"
-        ],
-        "episodeCount": 2,
-        "bookCount": 5,
-        "placeCount": 2
       }
     },
     {
@@ -1344,6 +1344,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          76.2602,
+          9.9399
+        ]
+      },
+      "properties": {
+        "id": "kochi-india",
+        "name": "Kochi",
+        "country": "India",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 1,
+        "placeCount": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.0514,
           43.9197
         ]
@@ -1755,6 +1777,28 @@
         "episodeCount": 1,
         "bookCount": 5,
         "placeCount": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.5684,
+          -17.5347
+        ]
+      },
+      "properties": {
+        "id": "papeete-french-polynesia",
+        "name": "Papeete",
+        "country": "French Polynesia",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 8
       }
     },
     {

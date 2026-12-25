@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-25",
+    "kind": "data",
+    "title": "Added Kochi, India, Papeete, French Polynesia",
+    "summary": "Automated pipeline refresh added 2 new cities, 3 new episodes, 9 books, 23 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Kochi, India",
+        "href": "/city/kochi-india"
+      },
+      {
+        "label": "Papeete, French Polynesia",
+        "href": "/city/papeete-french-polynesia"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "kind": "data",
     "title": "Added Madrid, Spain, Castlemaine, Australia",
