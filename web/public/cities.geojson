@@ -21,9 +21,9 @@
           "Culture",
           "Travel"
         ],
-        "episodeCount": 25,
+        "episodeCount": 26,
         "bookCount": 3,
-        "placeCount": 99
+        "placeCount": 101
       }
     },
     {
@@ -68,9 +68,9 @@
           "Culture",
           "Travel"
         ],
-        "episodeCount": 9,
+        "episodeCount": 10,
         "bookCount": 5,
-        "placeCount": 46
+        "placeCount": 55
       }
     },
     {
@@ -144,6 +144,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      },
+      "properties": {
+        "id": "rome-italy",
+        "name": "Rome",
+        "country": "Italy",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Food"
+        ],
+        "episodeCount": 5,
+        "bookCount": 4,
+        "placeCount": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           144.9633,
           -37.814
         ]
@@ -183,29 +206,6 @@
         "episodeCount": 4,
         "bookCount": 4,
         "placeCount": 23
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.4964,
-          41.9028
-        ]
-      },
-      "properties": {
-        "id": "rome-italy",
-        "name": "Rome",
-        "country": "Italy",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Food"
-        ],
-        "episodeCount": 4,
-        "bookCount": 3,
-        "placeCount": 10
       }
     },
     {
@@ -320,6 +320,29 @@
         "episodeCount": 2,
         "bookCount": 0,
         "placeCount": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2497,
+          30.0626
+        ]
+      },
+      "properties": {
+        "id": "cairo-egypt",
+        "name": "Cairo",
+        "country": "Egypt",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Travel"
+        ],
+        "episodeCount": 2,
+        "bookCount": 5,
+        "placeCount": 8
       }
     },
     {
@@ -522,6 +545,28 @@
         "episodeCount": 2,
         "bookCount": 2,
         "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.1822,
+          -22.9064
+        ]
+      },
+      "properties": {
+        "id": "rio-de-janeiro-brazil",
+        "name": "Rio de Janeiro",
+        "country": "Brazil",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 2,
+        "bookCount": 0,
+        "placeCount": 32
       }
     },
     {
@@ -875,28 +920,6 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 1
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.2497,
-          30.0626
-        ]
-      },
-      "properties": {
-        "id": "cairo-egypt",
-        "name": "Cairo",
-        "country": "Egypt",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 1,
-        "bookCount": 5,
-        "placeCount": 8
       }
     },
     {
@@ -1887,28 +1910,6 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 6
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -43.1822,
-          -22.9064
-        ]
-      },
-      "properties": {
-        "id": "rio-de-janeiro-brazil",
-        "name": "Rio de Janeiro",
-        "country": "Brazil",
-        "primaryCategory": "Travel",
-        "categories": [
-          "Travel"
-        ],
-        "episodeCount": 1,
-        "bookCount": 0,
-        "placeCount": 9
       }
     },
     {

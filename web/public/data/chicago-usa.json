@@ -356,6 +356,64 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "curiou-e151636a6a",
+      "show": "Curious City (WBEZ)",
+      "title": "From Irish pub to Chicago blues hub: What ever happened to Biddy Mulligan’s?",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/40b1808d-da2b-488e-8a5e-d8083b0e42bf/CC_Biddy_Mulligans_Podcast_FINAL.mp3",
+      "durationSec": 1310,
+      "publishedAt": "2026-11-11",
+      "summary": "This episode traces the rise and fall of Biddy Mulligan's, a working-class Rogers Park Irish pub that became an iconic hub for Chicago's North Side blues scene in the 1970s and 80s. Listeners learn how Chicago's electric blues migrated from the South and West Sides to North Side venues, and discover active clubs where live blues still thrives today.",
+      "mentions": [
+        {
+          "sec": 38,
+          "type": "place",
+          "label": "Rogers Park"
+        },
+        {
+          "sec": 54,
+          "type": "place",
+          "label": "Biddy Mulligan's"
+        },
+        {
+          "sec": 325,
+          "type": "place",
+          "label": "Teresa's Lounge"
+        },
+        {
+          "sec": 325,
+          "type": "place",
+          "label": "Peppers"
+        },
+        {
+          "sec": 332,
+          "type": "place",
+          "label": "Bronzeville"
+        },
+        {
+          "sec": 613,
+          "type": "place",
+          "label": "Kingston Mines"
+        },
+        {
+          "sec": 619,
+          "type": "place",
+          "label": "Lincoln Park"
+        },
+        {
+          "sec": 1107,
+          "type": "place",
+          "label": "Buddy Guy's Legends"
+        },
+        {
+          "sec": 1261,
+          "type": "place",
+          "label": "Rose's Lounge"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -483,6 +541,26 @@
       "source": "podcast"
     },
     {
+      "name": "Biddy Mulligan's",
+      "type": "Landmark",
+      "note": "Former Irish pub at 7644 North Sheridan that became a legendary North Side blues club hosting icons like Muddy Waters, Willie Dixon, and Buddy Guy before closing in 1995.",
+      "episodeId": "curiou-e151636a6a",
+      "timestampSec": 54,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "CTA Holiday Train",
       "type": "Landmark",
       "note": "A festive Chicago Transit Authority train decorated with 62,000 lights, cinnamon-scented cars, elves handing out candy canes, and Santa riding an open-air flatbed sleigh from late November through Christmas.",
@@ -543,6 +621,26 @@
       "source": "podcast"
     },
     {
+      "name": "Kingston Mines",
+      "type": "Landmark",
+      "note": "The oldest continuously operating blues club in Chicago, located in Lincoln Park.",
+      "episodeId": "curiou-e151636a6a",
+      "timestampSec": 613,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.92871,
+      "lon": -87.64921,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Layers and Gore-Tex",
       "type": "Gear",
       "note": "Recommended by the CTA Holiday Train's Santa for enduring Chicago's freezing December winds, rain, and snow.",
@@ -571,6 +669,26 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.7864,
       "lon": -87.58272,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rose's Lounge",
+      "type": "Landmark",
+      "note": "Recommended by harmonica player Billy Branch as a top spot to hear live blues today, known as 'Chicago's friendliest blues lounge.'",
+      "episodeId": "curiou-e151636a6a",
+      "timestampSec": 1261,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.93012,
+      "lon": -87.65564,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -691,6 +809,46 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.83531,
       "lon": -87.6462,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bronzeville",
+      "type": "Landmark",
+      "note": "Historic Chicago neighborhood where South Side blues thrived in clubs like Teresa's Lounge and Peppers.",
+      "episodeId": "curiou-e151636a6a",
+      "timestampSec": 332,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.82385,
+      "lon": -87.61698,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Buddy Guy's Legends",
+      "type": "Landmark",
+      "note": "Active Chicago blues club cited as proof of the city's enduring appetite for live blues.",
+      "episodeId": "curiou-e151636a6a",
+      "timestampSec": 1107,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.87296,
+      "lon": -87.62646,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1003,6 +1161,26 @@
       "source": "podcast"
     },
     {
+      "name": "Lincoln Park",
+      "type": "Landmark",
+      "note": "Chicago neighborhood home to the long-running blues club Kingston Mines.",
+      "episodeId": "curiou-e151636a6a",
+      "timestampSec": 619,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.9217,
+      "lon": -87.64783,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Lincoln Park Zoo",
       "type": "Landmark",
       "note": "Family-friendly zoo in Chicago's Lincoln Park.",
@@ -1163,6 +1341,46 @@
       "source": "podcast"
     },
     {
+      "name": "Peppers",
+      "type": "Landmark",
+      "note": "Iconic Bronzeville blues club on Chicago's South Side.",
+      "episodeId": "curiou-e151636a6a",
+      "timestampSec": 325,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Rogers Park",
+      "type": "Landmark",
+      "note": "North Side Chicago neighborhood near the lake and Northwestern University where Biddy Mulligan's was located.",
+      "episodeId": "curiou-e151636a6a",
+      "timestampSec": 38,
+      "show": "Curious City (WBEZ)",
+      "lat": 42.00904,
+      "lon": -87.67685,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Rose Hill Cemetery",
       "type": "Landmark",
       "note": "North Side cemetery incorporated within Chicago's 40th Ward, noted for city coordination and proposed commuter bike lanes.",
@@ -1208,6 +1426,26 @@
       "note": "Historic Uptown organization that provided food boxes, welfare navigation, and the Buju Niji Drop-In Center for Native families.",
       "episodeId": "curiou-0be01e163e",
       "timestampSec": 686,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Teresa's Lounge",
+      "type": "Landmark",
+      "note": "Iconic Bronzeville blues club where greats like Muddy Waters, Bobby Rush, and Otis Clay regularly performed.",
+      "episodeId": "curiou-e151636a6a",
+      "timestampSec": 325,
       "show": "Curious City (WBEZ)",
       "lat": null,
       "lon": null,

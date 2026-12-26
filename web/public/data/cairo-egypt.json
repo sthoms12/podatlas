@@ -59,6 +59,18 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "though-55c9542a37",
+      "show": "The Thoughtful Travel Podcast",
+      "title": "404 Egypt and the Nile: Cruising with Catherine",
+      "category": "Travel",
+      "audioUrl": "https://traffic.omny.fm/d/clips/6efc4c6b-15e2-4db8-8c29-a7ba00789602/e9ed44d0-116a-47da-a617-a7ba007991d6/72987c59-af78-4095-9436-b4e400259fcc/audio.mp3?utm_source=Podcast&in_playlist=efc73303-b81c-4c70-8ef4-a7ba007991e0",
+      "durationSec": 2092,
+      "publishedAt": "2026-10-15",
+      "summary": "This overview episode introduces a ten-day trip through Egypt, highlighting Cairo and a Nile cruise stopping in Dendera, Luxor, Kom Ombo, Esna, and Aswan. The host and travel companion Catherine Marshall share their favorite meals, sightseeing spots, cultural learnings, surprises, and shopping moments.",
+      "mentions": [],
+      "source": "podcast"
     }
   ],
   "books": [

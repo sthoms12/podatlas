@@ -1054,7 +1054,7 @@
   {
     "kind": "City",
     "title": "Cairo, Egypt",
-    "subtitle": "1 episodes · 5 books · 8 places",
+    "subtitle": "2 episodes · 5 books · 8 places",
     "cityId": "cairo-egypt",
     "tab": "episodes"
   },
@@ -1065,6 +1065,14 @@
     "cityId": "cairo-egypt",
     "tab": "episodes",
     "episodeId": "histor-15bc053f92"
+  },
+  {
+    "kind": "Episode",
+    "title": "404 Egypt and the Nile: Cruising with Catherine",
+    "subtitle": "The Thoughtful Travel Podcast · Cairo",
+    "cityId": "cairo-egypt",
+    "tab": "episodes",
+    "episodeId": "though-55c9542a37"
   },
   {
     "kind": "Book",
@@ -1400,7 +1408,7 @@
   {
     "kind": "City",
     "title": "Chicago, USA",
-    "subtitle": "9 episodes · 5 books · 46 places",
+    "subtitle": "10 episodes · 5 books · 55 places",
     "cityId": "chicago-usa",
     "tab": "episodes"
   },
@@ -1477,6 +1485,14 @@
     "episodeId": "curiou-a948cf066a"
   },
   {
+    "kind": "Episode",
+    "title": "From Irish pub to Chicago blues hub: What ever happened to Biddy Mulligan’s?",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-e151636a6a"
+  },
+  {
     "kind": "Book",
     "title": "Divergent",
     "subtitle": "Set in Chicago · Veronica Roth",
@@ -1531,6 +1547,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Biddy Mulligan's",
+    "subtitle": "Chicago · Former Irish pub at 7644 North Sheridan that became a legendary ",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-e151636a6a",
+    "timestampSec": 54
+  },
+  {
+    "kind": "Landmark",
     "title": "CTA Holiday Train",
     "subtitle": "Chicago · A festive Chicago Transit Authority train decorated with 62,000 ",
     "cityId": "chicago-usa",
@@ -1557,6 +1582,15 @@
     "timestampSec": 100
   },
   {
+    "kind": "Landmark",
+    "title": "Kingston Mines",
+    "subtitle": "Chicago · The oldest continuously operating blues club in Chicago, located",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-e151636a6a",
+    "timestampSec": 613
+  },
+  {
     "kind": "Gear",
     "title": "Layers and Gore-Tex",
     "subtitle": "Chicago · Recommended by the CTA Holiday Train's Santa for enduring Chicag",
@@ -1573,6 +1607,15 @@
     "tab": "places",
     "episodeId": "curiou-a948cf066a",
     "timestampSec": 43
+  },
+  {
+    "kind": "Landmark",
+    "title": "Rose's Lounge",
+    "subtitle": "Chicago · Recommended by harmonica player Billy Branch as a top spot to he",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-e151636a6a",
+    "timestampSec": 1261
   },
   {
     "kind": "Landmark",
@@ -1627,6 +1670,24 @@
     "tab": "places",
     "episodeId": "curiou-ce4985bfee",
     "timestampSec": 396
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bronzeville",
+    "subtitle": "Chicago · Historic Chicago neighborhood where South Side blues thrived in ",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-e151636a6a",
+    "timestampSec": 332
+  },
+  {
+    "kind": "Landmark",
+    "title": "Buddy Guy's Legends",
+    "subtitle": "Chicago · Active Chicago blues club cited as proof of the city's enduring ",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-e151636a6a",
+    "timestampSec": 1107
   },
   {
     "kind": "Landmark",
@@ -1765,6 +1826,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Lincoln Park",
+    "subtitle": "Chicago · Chicago neighborhood home to the long-running blues club Kingsto",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-e151636a6a",
+    "timestampSec": 619
+  },
+  {
+    "kind": "Landmark",
     "title": "Lincoln Park Zoo",
     "subtitle": "Chicago · Family-friendly zoo in Chicago's Lincoln Park.",
     "cityId": "chicago-usa",
@@ -1837,6 +1907,24 @@
   },
   {
     "kind": "Landmark",
+    "title": "Peppers",
+    "subtitle": "Chicago · Iconic Bronzeville blues club on Chicago's South Side.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-e151636a6a",
+    "timestampSec": 325
+  },
+  {
+    "kind": "Landmark",
+    "title": "Rogers Park",
+    "subtitle": "Chicago · North Side Chicago neighborhood near the lake and Northwestern U",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-e151636a6a",
+    "timestampSec": 38
+  },
+  {
+    "kind": "Landmark",
     "title": "Rose Hill Cemetery",
     "subtitle": "Chicago · North Side cemetery incorporated within Chicago's 40th Ward, not",
     "cityId": "chicago-usa",
@@ -1861,6 +1949,15 @@
     "tab": "places",
     "episodeId": "curiou-0be01e163e",
     "timestampSec": 686
+  },
+  {
+    "kind": "Landmark",
+    "title": "Teresa's Lounge",
+    "subtitle": "Chicago · Iconic Bronzeville blues club where greats like Muddy Waters, Bo",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-e151636a6a",
+    "timestampSec": 325
   },
   {
     "kind": "Landmark",
@@ -3485,6 +3582,136 @@
     "cityId": "kinshasa-dr-congo",
     "tab": "episodes",
     "episodeId": "afropo-aec15a65ae"
+  },
+  {
+    "kind": "City",
+    "title": "Kochi, India",
+    "subtitle": "1 episodes · 1 books · 12 places",
+    "cityId": "kochi-india",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Kerala, India: A Local Guide’s Perfect One-Week Itinerary",
+    "subtitle": "Truly Expat Travel · Kochi",
+    "cityId": "kochi-india",
+    "tab": "episodes",
+    "episodeId": "truly--e0935503cd"
+  },
+  {
+    "kind": "Book",
+    "title": "The Moor's Last Sigh",
+    "subtitle": "Set in Kochi · Unknown Author",
+    "cityId": "kochi-india",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Alleppey Backwaters",
+    "subtitle": "Kochi · Network of canals and reclaimed islands best experienced on an o",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 478
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cochin International Airport",
+    "subtitle": "Kochi · Culturally designed international gateway about 20 km from Ernak",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 202
+  },
+  {
+    "kind": "Landmark",
+    "title": "Fort Kochi",
+    "subtitle": "Kochi · Main historic tourist area across connected islands shaped by Du",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 300
+  },
+  {
+    "kind": "Landmark",
+    "title": "Jew Town",
+    "subtitle": "Kochi · Historic neighborhood in Fort Kochi recommended for daytime expl",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 1155
+  },
+  {
+    "kind": "Landmark",
+    "title": "Munnar",
+    "subtitle": "Kochi · High-elevation hill station home to 150,000 acres of tea plantat",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 562
+  },
+  {
+    "kind": "Landmark",
+    "title": "Munnar Tea Museum",
+    "subtitle": "Kochi · Recommended stop on a two-night Munnar stay alongside hiking to ",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 1090
+  },
+  {
+    "kind": "Landmark",
+    "title": "Periyar National Park (Thekkady)",
+    "subtitle": "Kochi · Jungle reserve and town offering early morning nature walks, pot",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 594
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ernakulam",
+    "subtitle": "Kochi · Kochi's main commercial city area, connected by metro and known ",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 198
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kozhikode (Kuchekodi)",
+    "subtitle": "Kochi · Historic coastal city where Vasco da Gama landed and the black p",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 148
+  },
+  {
+    "kind": "Gear",
+    "title": "Small jumper",
+    "subtitle": "Kochi · Light layer sufficient for cooler temperatures at higher altitud",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 1468
+  },
+  {
+    "kind": "Landmark",
+    "title": "Thiruvananthapuram",
+    "subtitle": "Kochi · Major Kerala city with an airport near beach destinations and yo",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 227
+  },
+  {
+    "kind": "Landmark",
+    "title": "Varkala",
+    "subtitle": "Kochi · Coastal beach town and popular hub for yoga retreats and teacher",
+    "cityId": "kochi-india",
+    "tab": "places",
+    "episodeId": "truly--e0935503cd",
+    "timestampSec": 1170
   },
   {
     "kind": "City",
@@ -7039,7 +7266,7 @@
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "25 episodes · 3 books · 99 places",
+    "subtitle": "26 episodes · 3 books · 101 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -7242,6 +7469,14 @@
     "cityId": "new-york-city-usa",
     "tab": "episodes",
     "episodeId": "this-i-eaeb443eca"
+  },
+  {
+    "kind": "Episode",
+    "title": "100 Objects #21: Window from the House of D",
+    "subtitle": "99% Invisible · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "99-per-ecf4aad96a"
   },
   {
     "kind": "Book",
@@ -7560,6 +7795,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Women's House of Detention",
+    "subtitle": "New York City · New York City's first women's prison, opened in 1932 with specia",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "99-per-ecf4aad96a",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
     "title": "World Trade Center (Twin Towers)",
     "subtitle": "New York City · Designed by Minoru Yamasaki and opened in 1973, the complex rede",
     "cityId": "new-york-city-usa",
@@ -7872,6 +8116,15 @@
     "tab": "places",
     "episodeId": "the-bo-2065fafe24",
     "timestampSec": 637
+  },
+  {
+    "kind": "Landmark",
+    "title": "Greenwich Village",
+    "subtitle": "New York City · The New York City neighborhood where the Women's House of Detent",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "99-per-ecf4aad96a",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -8708,6 +8961,93 @@
     "tab": "places",
     "episodeId": "pure-l-c9d2ddb682",
     "timestampSec": 2623
+  },
+  {
+    "kind": "City",
+    "title": "Papeete, French Polynesia",
+    "subtitle": "1 episodes · 0 books · 8 places",
+    "cityId": "papeete-french-polynesia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "IMMERSIVE - The Sounds of Tahiti: Black Sand Beaches, Papeete Market, Island Driving + Waterfalls",
+    "subtitle": "Winging It Travel Podcast · Papeete",
+    "cityId": "papeete-french-polynesia",
+    "tab": "episodes",
+    "episodeId": "wingin-8332a3a834"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cascades de Faarumai",
+    "subtitle": "Papeete · Roaring waterfall located on the eastern side of the island.",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 246
+  },
+  {
+    "kind": "Landmark",
+    "title": "Jardins De Paofai",
+    "subtitle": "Papeete · Peaceful oceanfront park in Papeete known for sea views and ocea",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 65
+  },
+  {
+    "kind": "Food",
+    "title": "Kofi",
+    "subtitle": "Papeete · Favorite sunset coast café serving coffee brewed from local Rapa",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 203
+  },
+  {
+    "kind": "Food",
+    "title": "Kon Tiki Cafe",
+    "subtitle": "Papeete · Trendy downtown café located right opposite the ferry terminal.",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 203
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mahana Park",
+    "subtitle": "Papeete · Scenic park ideal for watching South Pacific sunsets.",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 246
+  },
+  {
+    "kind": "Landmark",
+    "title": "Papeete Market",
+    "subtitle": "Papeete · Bustling, vibrant daily local market in the heart of the capital",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 65
+  },
+  {
+    "kind": "Landmark",
+    "title": "Plage de Tapa'apani",
+    "subtitle": "Papeete · Quiet, tourist-free stretch of black sand beach.",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 158
+  },
+  {
+    "kind": "Landmark",
+    "title": "Taharu'u Black Sand Beach",
+    "subtitle": "Papeete · Dramatic volcanic black sand beach where locals surf massive wav",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 158
   },
   {
     "kind": "City",
@@ -10274,7 +10614,7 @@
   {
     "kind": "City",
     "title": "Rio de Janeiro, Brazil",
-    "subtitle": "1 episodes · 0 books · 9 places",
+    "subtitle": "2 episodes · 0 books · 32 places",
     "cityId": "rio-de-janeiro-brazil",
     "tab": "episodes"
   },
@@ -10285,6 +10625,86 @@
     "cityId": "rio-de-janeiro-brazil",
     "tab": "episodes",
     "episodeId": "wingin-18074f6d91"
+  },
+  {
+    "kind": "Episode",
+    "title": "Your First Trip To Rio de Janeiro",
+    "subtitle": "Out Of Office: A Travel Podcast · Rio de Janeiro",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "episodes",
+    "episodeId": "out-of-f979ac4dea"
+  },
+  {
+    "kind": "Food",
+    "title": "Artigiano",
+    "subtitle": "Rio de Janeiro · Recommended restaurant in Rio.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 2110
+  },
+  {
+    "kind": "Food",
+    "title": "Babbo Osteria",
+    "subtitle": "Rio de Janeiro · Featured in the cocktails section.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 3048
+  },
+  {
+    "kind": "Food",
+    "title": "Belisco Bar de Vinhos",
+    "subtitle": "Rio de Janeiro · Wine bar located in Botafogo.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 2888
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cais do Valongo",
+    "subtitle": "Rio de Janeiro · Historic heritage site featured under attractions and culture.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 1016
+  },
+  {
+    "kind": "Food",
+    "title": "Casa do Chef Jota",
+    "subtitle": "Rio de Janeiro · Recommended restaurant in Rio.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 2005
+  },
+  {
+    "kind": "Food",
+    "title": "Casa Tão Longe, Tão Perto",
+    "subtitle": "Rio de Janeiro · Wine bar located in Botafogo.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 2725
+  },
+  {
+    "kind": "Landmark",
+    "title": "Christ the Redeemer + Corcovado Train",
+    "subtitle": "Rio de Janeiro · Landmark statue reached via the Corcovado Train.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 874
+  },
+  {
+    "kind": "Food",
+    "title": "Coffee Five",
+    "subtitle": "Rio de Janeiro · Recommended coffee shop.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 3255
   },
   {
     "kind": "Landmark",
@@ -10305,6 +10725,15 @@
     "timestampSec": 124
   },
   {
+    "kind": "Food",
+    "title": "Haru Sushi Bar",
+    "subtitle": "Rio de Janeiro · Recommended sushi restaurant in Rio.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 2330
+  },
+  {
     "kind": "Landmark",
     "title": "Ipanema",
     "subtitle": "Rio de Janeiro · Beachfront neighborhood highlighted for its ocean walks and beac",
@@ -10315,12 +10744,138 @@
   },
   {
     "kind": "Landmark",
+    "title": "Jardim Botânico do Rio de Janeiro",
+    "subtitle": "Rio de Janeiro · Botanical garden featured as a top cultural attraction.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 1417
+  },
+  {
+    "kind": "Food",
+    "title": "LAB Café",
+    "subtitle": "Rio de Janeiro · Recommended coffee shop.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 3332
+  },
+  {
+    "kind": "Landmark",
+    "title": "MAM Rio",
+    "subtitle": "Rio de Janeiro · Modern art museum highlighted in the museums section.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 1558
+  },
+  {
+    "kind": "Food",
+    "title": "Mocellin Steak",
+    "subtitle": "Rio de Janeiro · Recommended steakhouse in Rio.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 2415
+  },
+  {
+    "kind": "Landmark",
+    "title": "Museu da República — Palácio do Catete",
+    "subtitle": "Rio de Janeiro · Historic palace and museum.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 1606
+  },
+  {
+    "kind": "Landmark",
+    "title": "Museu Nacional",
+    "subtitle": "Rio de Janeiro · National museum highlighted in the episode.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 1812
+  },
+  {
+    "kind": "Food",
+    "title": "OCYÁ Ilha",
+    "subtitle": "Rio de Janeiro · Island restaurant accessed by taking a boat.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 2511
+  },
+  {
+    "kind": "Landmark",
+    "title": "Parque Bondinho Pão de Açúcar (Sugarloaf)",
+    "subtitle": "Rio de Janeiro · Iconic mountain attraction and cable car experience.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 741
+  },
+  {
+    "kind": "Landmark",
+    "title": "Paço Imperial",
+    "subtitle": "Rio de Janeiro · Historic building and cultural site.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 1326
+  },
+  {
+    "kind": "Food",
+    "title": "Quinta da Henriqueta",
+    "subtitle": "Rio de Janeiro · Recommended restaurant in Rio.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 2197
+  },
+  {
+    "kind": "Landmark",
+    "title": "Real Gabinete Português de Leitura",
+    "subtitle": "Rio de Janeiro · Historic library and cultural attraction.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 1191
+  },
+  {
+    "kind": "Landmark",
     "title": "Rocinha",
     "subtitle": "Rio de Janeiro · Favela where the host took an eye-opening, community-led walking",
     "cityId": "rio-de-janeiro-brazil",
     "tab": "places",
     "episodeId": "wingin-18074f6d91",
     "timestampSec": 299
+  },
+  {
+    "kind": "Food",
+    "title": "Talho Café",
+    "subtitle": "Rio de Janeiro · Recommended restaurant/cafe spot.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 1925
+  },
+  {
+    "kind": "Food",
+    "title": "Virtuoso Vinho",
+    "subtitle": "Rio de Janeiro · Recommended wine spot.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 2614
+  },
+  {
+    "kind": "Food",
+    "title": "ÊTTA Bar",
+    "subtitle": "Rio de Janeiro · Recommended cocktail bar.",
+    "cityId": "rio-de-janeiro-brazil",
+    "tab": "places",
+    "episodeId": "out-of-f979ac4dea",
+    "timestampSec": 3154
   },
   {
     "kind": "Landmark",
@@ -10448,7 +11003,7 @@
   {
     "kind": "City",
     "title": "Rome, Italy",
-    "subtitle": "4 episodes · 3 books · 10 places",
+    "subtitle": "5 episodes · 4 books · 13 places",
     "cityId": "rome-italy",
     "tab": "episodes"
   },
@@ -10485,6 +11040,14 @@
     "episodeId": "empero-e326d60383"
   },
   {
+    "kind": "Episode",
+    "title": "164- The Sack of Rome",
+    "subtitle": "The History of Rome · Rome",
+    "cityId": "rome-italy",
+    "tab": "episodes",
+    "episodeId": "histor-a5ce0c131d"
+  },
+  {
     "kind": "Book",
     "title": "The Storm Before The Storm",
     "subtitle": "Mike Duncan · Rome",
@@ -10501,6 +11064,15 @@
     "tab": "books",
     "episodeId": "empero-e326d60383",
     "timestampSec": 408
+  },
+  {
+    "kind": "Book",
+    "title": "Concerning the city of God against the pagans",
+    "subtitle": "Augustine of Hippo · Rome",
+    "cityId": "rome-italy",
+    "tab": "books",
+    "episodeId": "histor-a5ce0c131d",
+    "timestampSec": 839
   },
   {
     "kind": "Book",
@@ -10540,6 +11112,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Aurelian Walls",
+    "subtitle": "Rome · Rome's defensive fortifications, manned by a depleted city milit",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "histor-a5ce0c131d",
+    "timestampSec": 682
+  },
+  {
+    "kind": "Landmark",
     "title": "Mausoleum of Augustus",
     "subtitle": "Rome · Monument in Rome where Augustus's funerary inscription, the Res ",
     "cityId": "rome-italy",
@@ -10549,12 +11130,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Mausoleums of Augustus and Hadrian",
+    "subtitle": "Rome · Imperial tombs looted during the three-day sack, when the ashes ",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "histor-a5ce0c131d",
+    "timestampSec": 774
+  },
+  {
+    "kind": "Landmark",
     "title": "Roman Forum",
     "subtitle": "Rome · Civic heart of Rome where Tiberius Gracchus addressed citizens a",
     "cityId": "rome-italy",
     "tab": "places",
     "episodeId": "histor-4c9c9a48df",
     "timestampSec": 577
+  },
+  {
+    "kind": "Landmark",
+    "title": "Salarian Gate",
+    "subtitle": "Rome · City gate in Rome opened by enslaved residents on August 24, 410",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "histor-a5ce0c131d",
+    "timestampSec": 674
   },
   {
     "kind": "Landmark",
@@ -13261,222 +13860,5 @@
     "tab": "places",
     "episodeId": "the-tu-5197723271",
     "timestampSec": 5844
-  },
-  {
-    "kind": "City",
-    "title": "Kochi, India",
-    "subtitle": "1 episodes · 1 books · 12 places",
-    "cityId": "kochi-india",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "Kerala, India: A Local Guide’s Perfect One-Week Itinerary",
-    "subtitle": "Truly Expat Travel · Kochi",
-    "cityId": "kochi-india",
-    "tab": "episodes",
-    "episodeId": "truly--e0935503cd"
-  },
-  {
-    "kind": "Book",
-    "title": "The Moor's Last Sigh",
-    "subtitle": "Set in Kochi · Unknown Author",
-    "cityId": "kochi-india",
-    "tab": "books"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Alleppey Backwaters",
-    "subtitle": "Kochi · Network of canals and reclaimed islands best experienced on an o",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 478
-  },
-  {
-    "kind": "Landmark",
-    "title": "Cochin International Airport",
-    "subtitle": "Kochi · Culturally designed international gateway about 20 km from Ernak",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 202
-  },
-  {
-    "kind": "Landmark",
-    "title": "Fort Kochi",
-    "subtitle": "Kochi · Main historic tourist area across connected islands shaped by Du",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 300
-  },
-  {
-    "kind": "Landmark",
-    "title": "Jew Town",
-    "subtitle": "Kochi · Historic neighborhood in Fort Kochi recommended for daytime expl",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 1155
-  },
-  {
-    "kind": "Landmark",
-    "title": "Munnar",
-    "subtitle": "Kochi · High-elevation hill station home to 150,000 acres of tea plantat",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 562
-  },
-  {
-    "kind": "Landmark",
-    "title": "Munnar Tea Museum",
-    "subtitle": "Kochi · Recommended stop on a two-night Munnar stay alongside hiking to ",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 1090
-  },
-  {
-    "kind": "Landmark",
-    "title": "Periyar National Park (Thekkady)",
-    "subtitle": "Kochi · Jungle reserve and town offering early morning nature walks, pot",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 594
-  },
-  {
-    "kind": "Landmark",
-    "title": "Ernakulam",
-    "subtitle": "Kochi · Kochi's main commercial city area, connected by metro and known ",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 198
-  },
-  {
-    "kind": "Landmark",
-    "title": "Kozhikode (Kuchekodi)",
-    "subtitle": "Kochi · Historic coastal city where Vasco da Gama landed and the black p",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 148
-  },
-  {
-    "kind": "Gear",
-    "title": "Small jumper",
-    "subtitle": "Kochi · Light layer sufficient for cooler temperatures at higher altitud",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 1468
-  },
-  {
-    "kind": "Landmark",
-    "title": "Thiruvananthapuram",
-    "subtitle": "Kochi · Major Kerala city with an airport near beach destinations and yo",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 227
-  },
-  {
-    "kind": "Landmark",
-    "title": "Varkala",
-    "subtitle": "Kochi · Coastal beach town and popular hub for yoga retreats and teacher",
-    "cityId": "kochi-india",
-    "tab": "places",
-    "episodeId": "truly--e0935503cd",
-    "timestampSec": 1170
-  },
-  {
-    "kind": "City",
-    "title": "Papeete, French Polynesia",
-    "subtitle": "1 episodes · 0 books · 8 places",
-    "cityId": "papeete-french-polynesia",
-    "tab": "episodes"
-  },
-  {
-    "kind": "Episode",
-    "title": "IMMERSIVE - The Sounds of Tahiti: Black Sand Beaches, Papeete Market, Island Driving + Waterfalls",
-    "subtitle": "Winging It Travel Podcast · Papeete",
-    "cityId": "papeete-french-polynesia",
-    "tab": "episodes",
-    "episodeId": "wingin-8332a3a834"
-  },
-  {
-    "kind": "Landmark",
-    "title": "Cascades de Faarumai",
-    "subtitle": "Papeete · Roaring waterfall located on the eastern side of the island.",
-    "cityId": "papeete-french-polynesia",
-    "tab": "places",
-    "episodeId": "wingin-8332a3a834",
-    "timestampSec": 246
-  },
-  {
-    "kind": "Landmark",
-    "title": "Jardins De Paofai",
-    "subtitle": "Papeete · Peaceful oceanfront park in Papeete known for sea views and ocea",
-    "cityId": "papeete-french-polynesia",
-    "tab": "places",
-    "episodeId": "wingin-8332a3a834",
-    "timestampSec": 65
-  },
-  {
-    "kind": "Food",
-    "title": "Kofi",
-    "subtitle": "Papeete · Favorite sunset coast café serving coffee brewed from local Rapa",
-    "cityId": "papeete-french-polynesia",
-    "tab": "places",
-    "episodeId": "wingin-8332a3a834",
-    "timestampSec": 203
-  },
-  {
-    "kind": "Food",
-    "title": "Kon Tiki Cafe",
-    "subtitle": "Papeete · Trendy downtown café located right opposite the ferry terminal.",
-    "cityId": "papeete-french-polynesia",
-    "tab": "places",
-    "episodeId": "wingin-8332a3a834",
-    "timestampSec": 203
-  },
-  {
-    "kind": "Landmark",
-    "title": "Mahana Park",
-    "subtitle": "Papeete · Scenic park ideal for watching South Pacific sunsets.",
-    "cityId": "papeete-french-polynesia",
-    "tab": "places",
-    "episodeId": "wingin-8332a3a834",
-    "timestampSec": 246
-  },
-  {
-    "kind": "Landmark",
-    "title": "Papeete Market",
-    "subtitle": "Papeete · Bustling, vibrant daily local market in the heart of the capital",
-    "cityId": "papeete-french-polynesia",
-    "tab": "places",
-    "episodeId": "wingin-8332a3a834",
-    "timestampSec": 65
-  },
-  {
-    "kind": "Landmark",
-    "title": "Plage de Tapa'apani",
-    "subtitle": "Papeete · Quiet, tourist-free stretch of black sand beach.",
-    "cityId": "papeete-french-polynesia",
-    "tab": "places",
-    "episodeId": "wingin-8332a3a834",
-    "timestampSec": 158
-  },
-  {
-    "kind": "Landmark",
-    "title": "Taharu'u Black Sand Beach",
-    "subtitle": "Papeete · Dramatic volcanic black sand beach where locals surf massive wav",
-    "cityId": "papeete-french-polynesia",
-    "tab": "places",
-    "episodeId": "wingin-8332a3a834",
-    "timestampSec": 158
   }
 ]

@@ -4,6 +4,34 @@
     <name>PodAtlas Pins — Rio de Janeiro, Brazil</name>
     <description>Vibrant coastal city of samba, iconic beaches, and lush landscapes</description>
     <Placemark>
+      <name>Artigiano</name>
+      <description>[Food] Recommended restaurant in Rio. (Out Of Office: A Travel Podcast @ 35:10)</description>
+      <Point>
+        <coordinates>-43.21451,-22.98415,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Babbo Osteria</name>
+      <description>[Food] Featured in the cocktails section. (Out Of Office: A Travel Podcast @ 50:48)</description>
+      <Point>
+        <coordinates>-43.20542,-22.98319,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cais do Valongo</name>
+      <description>[Landmark] Historic heritage site featured under attractions and culture. (Out Of Office: A Travel Podcast @ 16:56)</description>
+      <Point>
+        <coordinates>-43.18747,-22.89689,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Coffee Five</name>
+      <description>[Food] Recommended coffee shop. (Out Of Office: A Travel Podcast @ 54:15)</description>
+      <Point>
+        <coordinates>-43.17675,-22.90256,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Copacabana</name>
       <description>[Landmark] [UNESCO World Heritage] Famous beach neighborhood praised for morning routines, ocean walks, and great coffee. (Winging It Travel Podcast @ 02:04)</description>
       <Point>
@@ -11,10 +39,52 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Haru Sushi Bar</name>
+      <description>[Food] Recommended sushi restaurant in Rio. (Out Of Office: A Travel Podcast @ 38:50)</description>
+      <Point>
+        <coordinates>-43.18797,-22.9724,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Ipanema</name>
       <description>[Landmark] Beachfront neighborhood highlighted for its ocean walks and beach cafe culture. (Winging It Travel Podcast @ 02:04)</description>
       <Point>
         <coordinates>-43.20222,-22.98396,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jardim Botânico do Rio de Janeiro</name>
+      <description>[Landmark] Botanical garden featured as a top cultural attraction. (Out Of Office: A Travel Podcast @ 23:37)</description>
+      <Point>
+        <coordinates>-43.22512,-22.96786,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MAM Rio</name>
+      <description>[Landmark] Modern art museum highlighted in the museums section. (Out Of Office: A Travel Podcast @ 25:58)</description>
+      <Point>
+        <coordinates>-43.17283,-22.914,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Museu Nacional</name>
+      <description>[Landmark] National museum highlighted in the episode. (Out Of Office: A Travel Podcast @ 30:12)</description>
+      <Point>
+        <coordinates>-43.22684,-22.90531,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paço Imperial</name>
+      <description>[Landmark] Historic building and cultural site. (Out Of Office: A Travel Podcast @ 22:06)</description>
+      <Point>
+        <coordinates>-43.17417,-22.90359,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Real Gabinete Português de Leitura</name>
+      <description>[Landmark] Historic library and cultural attraction. (Out Of Office: A Travel Podcast @ 19:51)</description>
+      <Point>
+        <coordinates>-43.18221,-22.90537,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

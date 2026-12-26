@@ -132,6 +132,39 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "histor-a5ce0c131d",
+      "show": "The History of Rome",
+      "title": "164- The Sack of Rome",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/historyofrome/164-_The_Sack_of_Rome.mp3?dest-id=5627",
+      "durationSec": 1483,
+      "publishedAt": "2012-01-09",
+      "summary": "This episode chronicles the lead-up to and aftermath of the 410 AD Sack of Rome by the Visigothic King Alaric, detailing how Goths entered through the Salarian Gate, spared churches, looted classical monuments and imperial mausoleums, and triggered a long-term exodus from the city.",
+      "mentions": [
+        {
+          "sec": 839,
+          "type": "book",
+          "label": "Concerning the city of God against the pagans"
+        },
+        {
+          "sec": 674,
+          "type": "place",
+          "label": "Salarian Gate"
+        },
+        {
+          "sec": 682,
+          "type": "place",
+          "label": "Aurelian Walls"
+        },
+        {
+          "sec": 774,
+          "type": "place",
+          "label": "Mausoleums of Augustus and Hadrian"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -167,6 +200,24 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Emperors of Rome"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Concerning the city of God against the pagans",
+      "author": "Augustine of Hippo",
+      "isbn": "9780140448948",
+      "openLibraryKey": "/works/OL10726929W",
+      "episodeId": "histor-a5ce0c131d",
+      "show": "The History of Rome",
+      "timestampSec": 839,
+      "quote": "Written in response to the psychological shockwaves of the 410 AD sack of Rome, defending Christianity and urging citizens to look beyond the earthly city.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
       ],
       "wikidataId": null,
       "source": "podcast"
@@ -252,6 +303,26 @@
       "source": "podcast"
     },
     {
+      "name": "Aurelian Walls",
+      "type": "Landmark",
+      "note": "Rome's defensive fortifications, manned by a depleted city militia unable to stop the Gothic invasion.",
+      "episodeId": "histor-a5ce0c131d",
+      "timestampSec": 682,
+      "show": "The History of Rome",
+      "lat": 41.90905,
+      "lon": 12.48741,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Mausoleum of Augustus",
       "type": "Landmark",
       "note": "Monument in Rome where Augustus's funerary inscription, the Res Gestae, was displayed.",
@@ -272,6 +343,26 @@
       "source": "podcast"
     },
     {
+      "name": "Mausoleums of Augustus and Hadrian",
+      "type": "Landmark",
+      "note": "Imperial tombs looted during the three-day sack, when the ashes of Augustus, Hadrian, and other emperors were scattered.",
+      "episodeId": "histor-a5ce0c131d",
+      "timestampSec": 774,
+      "show": "The History of Rome",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Roman Forum",
       "type": "Landmark",
       "note": "Civic heart of Rome where Tiberius Gracchus addressed citizens and debated Marcus Octavius from the rostra.",
@@ -280,6 +371,26 @@
       "show": "The History of Rome",
       "lat": 41.89164,
       "lon": 12.48673,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The History of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Salarian Gate",
+      "type": "Landmark",
+      "note": "City gate in Rome opened by enslaved residents on August 24, 410 AD, allowing Alaric and the Goths to enter.",
+      "episodeId": "histor-a5ce0c131d",
+      "timestampSec": 674,
+      "show": "The History of Rome",
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

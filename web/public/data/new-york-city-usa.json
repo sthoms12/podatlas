@@ -884,6 +884,29 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "99-per-ecf4aad96a",
+      "show": "99% Invisible",
+      "title": "100 Objects #21: Window from the House of D",
+      "category": "Culture",
+      "audioUrl": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/abc90def-24cb-4eae-bac6-37ad459b050a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=abc90def-24cb-4eae-bac6-37ad459b050a&feed=BqbsxVfO",
+      "durationSec": 2223,
+      "publishedAt": "2026-10-23",
+      "summary": "Historian Hugh Ryan and host Roman Mars explore how the Women's House of Detention in Greenwich Village—and its uniquely openable windows—helped spark a vital center of gay life and activism in New York City.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Women's House of Detention"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Greenwich Village"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -1587,6 +1610,26 @@
       "source": "podcast"
     },
     {
+      "name": "Women's House of Detention",
+      "type": "Landmark",
+      "note": "New York City's first women's prison, opened in 1932 with special openable windows that unexpectedly fostered community and activism.",
+      "episodeId": "99-per-ecf4aad96a",
+      "timestampSec": 0,
+      "show": "99% Invisible",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "99% Invisible"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "World Trade Center (Twin Towers)",
       "type": "Landmark",
       "note": "Designed by Minoru Yamasaki and opened in 1973, the complex redefined the New York skyline and became an architectural and cultural icon.",
@@ -2280,6 +2323,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Greenwich Village",
+      "type": "Landmark",
+      "note": "The New York City neighborhood where the Women's House of Detention was located.",
+      "episodeId": "99-per-ecf4aad96a",
+      "timestampSec": 0,
+      "show": "99% Invisible",
+      "lat": 40.73198,
+      "lon": -73.99657,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "99% Invisible"
       ],
       "isUnesco": false,
       "unescoId": null,

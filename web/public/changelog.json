@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-26",
+    "kind": "data",
+    "title": "Daily Podcast & Mention Refresh",
+    "summary": "Automated pipeline refresh added 5 new episodes, 1 book, 37 places & gear to PodAtlas.",
+    "links": []
+  },
+  {
     "date": "2026-12-25",
     "kind": "data",
     "title": "Added Kochi, India, Papeete, French Polynesia",

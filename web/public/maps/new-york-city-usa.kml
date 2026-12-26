@@ -368,6 +368,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Greenwich Village</name>
+      <description>[Landmark] The New York City neighborhood where the Women's House of Detention was located. (99% Invisible @ 00:00)</description>
+      <Point>
+        <coordinates>-73.99657,40.73198,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Hell's Kitchen</name>
       <description>[Landmark] Setting for a ghost story about a tormented actress encountering a colonial-era spirit. (The Bowery Boys @ 18:20)</description>
       <Point>

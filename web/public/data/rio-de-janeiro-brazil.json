@@ -64,10 +64,298 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "out-of-f979ac4dea",
+      "show": "Out Of Office: A Travel Podcast",
+      "title": "Your First Trip To Rio de Janeiro",
+      "category": "Travel",
+      "audioUrl": "https://traffic.libsyn.com/secure/outofofficepod/Out_of_Office_Rio_REVISED.mp3?dest-id=782160",
+      "durationSec": 4040,
+      "publishedAt": "2026-09-08",
+      "summary": "Ryan shares a first-timer's guide to Rio de Janeiro, covering iconic peaks, historic landmarks, and major museums alongside standout restaurants, natural wine bars, cocktail spots, and coffee shops.",
+      "mentions": [
+        {
+          "sec": 741,
+          "type": "place",
+          "label": "Parque Bondinho Pão de Açúcar (Sugarloaf)"
+        },
+        {
+          "sec": 874,
+          "type": "place",
+          "label": "Christ the Redeemer + Corcovado Train"
+        },
+        {
+          "sec": 1016,
+          "type": "place",
+          "label": "Cais do Valongo"
+        },
+        {
+          "sec": 1191,
+          "type": "place",
+          "label": "Real Gabinete Português de Leitura"
+        },
+        {
+          "sec": 1326,
+          "type": "place",
+          "label": "Paço Imperial"
+        },
+        {
+          "sec": 1417,
+          "type": "place",
+          "label": "Jardim Botânico do Rio de Janeiro"
+        },
+        {
+          "sec": 1558,
+          "type": "place",
+          "label": "MAM Rio"
+        },
+        {
+          "sec": 1606,
+          "type": "place",
+          "label": "Museu da República — Palácio do Catete"
+        },
+        {
+          "sec": 1812,
+          "type": "place",
+          "label": "Museu Nacional"
+        },
+        {
+          "sec": 1925,
+          "type": "place",
+          "label": "Talho Café"
+        },
+        {
+          "sec": 2005,
+          "type": "place",
+          "label": "Casa do Chef Jota"
+        },
+        {
+          "sec": 2110,
+          "type": "place",
+          "label": "Artigiano"
+        },
+        {
+          "sec": 2197,
+          "type": "place",
+          "label": "Quinta da Henriqueta"
+        },
+        {
+          "sec": 2330,
+          "type": "place",
+          "label": "Haru Sushi Bar"
+        },
+        {
+          "sec": 2415,
+          "type": "place",
+          "label": "Mocellin Steak"
+        },
+        {
+          "sec": 2511,
+          "type": "place",
+          "label": "OCYÁ Ilha"
+        },
+        {
+          "sec": 2614,
+          "type": "place",
+          "label": "Virtuoso Vinho"
+        },
+        {
+          "sec": 2725,
+          "type": "place",
+          "label": "Casa Tão Longe, Tão Perto"
+        },
+        {
+          "sec": 2888,
+          "type": "place",
+          "label": "Belisco Bar de Vinhos"
+        },
+        {
+          "sec": 3048,
+          "type": "place",
+          "label": "Babbo Osteria"
+        },
+        {
+          "sec": 3154,
+          "type": "place",
+          "label": "ÊTTA Bar"
+        },
+        {
+          "sec": 3255,
+          "type": "place",
+          "label": "Coffee Five"
+        },
+        {
+          "sec": 3332,
+          "type": "place",
+          "label": "LAB Café"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [],
   "placesAndGear": [
+    {
+      "name": "Artigiano",
+      "type": "Food",
+      "note": "Recommended restaurant in Rio.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 2110,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -22.98415,
+      "lon": -43.21451,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Babbo Osteria",
+      "type": "Food",
+      "note": "Featured in the cocktails section.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 3048,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -22.98319,
+      "lon": -43.20542,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Belisco Bar de Vinhos",
+      "type": "Food",
+      "note": "Wine bar located in Botafogo.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 2888,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cais do Valongo",
+      "type": "Landmark",
+      "note": "Historic heritage site featured under attractions and culture.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 1016,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -22.89689,
+      "lon": -43.18747,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Casa do Chef Jota",
+      "type": "Food",
+      "note": "Recommended restaurant in Rio.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 2005,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Casa Tão Longe, Tão Perto",
+      "type": "Food",
+      "note": "Wine bar located in Botafogo.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 2725,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Christ the Redeemer + Corcovado Train",
+      "type": "Landmark",
+      "note": "Landmark statue reached via the Corcovado Train.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 874,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Coffee Five",
+      "type": "Food",
+      "note": "Recommended coffee shop.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 3255,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -22.90256,
+      "lon": -43.17675,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
     {
       "name": "Copacabana",
       "type": "Landmark",
@@ -109,6 +397,26 @@
       "source": "podcast"
     },
     {
+      "name": "Haru Sushi Bar",
+      "type": "Food",
+      "note": "Recommended sushi restaurant in Rio.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 2330,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -22.9724,
+      "lon": -43.18797,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Ipanema",
       "type": "Landmark",
       "note": "Beachfront neighborhood highlighted for its ocean walks and beach cafe culture.",
@@ -129,6 +437,226 @@
       "source": "podcast"
     },
     {
+      "name": "Jardim Botânico do Rio de Janeiro",
+      "type": "Landmark",
+      "note": "Botanical garden featured as a top cultural attraction.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 1417,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -22.96786,
+      "lon": -43.22512,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "LAB Café",
+      "type": "Food",
+      "note": "Recommended coffee shop.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 3332,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "MAM Rio",
+      "type": "Landmark",
+      "note": "Modern art museum highlighted in the museums section.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 1558,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -22.914,
+      "lon": -43.17283,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mocellin Steak",
+      "type": "Food",
+      "note": "Recommended steakhouse in Rio.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 2415,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Museu da República — Palácio do Catete",
+      "type": "Landmark",
+      "note": "Historic palace and museum.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 1606,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Museu Nacional",
+      "type": "Landmark",
+      "note": "National museum highlighted in the episode.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 1812,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -22.90531,
+      "lon": -43.22684,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "OCYÁ Ilha",
+      "type": "Food",
+      "note": "Island restaurant accessed by taking a boat.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 2511,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Parque Bondinho Pão de Açúcar (Sugarloaf)",
+      "type": "Landmark",
+      "note": "Iconic mountain attraction and cable car experience.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 741,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Paço Imperial",
+      "type": "Landmark",
+      "note": "Historic building and cultural site.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 1326,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -22.90359,
+      "lon": -43.17417,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Quinta da Henriqueta",
+      "type": "Food",
+      "note": "Recommended restaurant in Rio.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 2197,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Real Gabinete Português de Leitura",
+      "type": "Landmark",
+      "note": "Historic library and cultural attraction.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 1191,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": -22.90537,
+      "lon": -43.18221,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Rocinha",
       "type": "Landmark",
       "note": "Favela where the host took an eye-opening, community-led walking tour with a local guide.",
@@ -142,6 +670,66 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Talho Café",
+      "type": "Food",
+      "note": "Recommended restaurant/cafe spot.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 1925,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Virtuoso Vinho",
+      "type": "Food",
+      "note": "Recommended wine spot.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 2614,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "ÊTTA Bar",
+      "type": "Food",
+      "note": "Recommended cocktail bar.",
+      "episodeId": "out-of-f979ac4dea",
+      "timestampSec": 3154,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,

@@ -18,10 +18,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Kingston Mines</name>
+      <description>[Landmark] The oldest continuously operating blues club in Chicago, located in Lincoln Park. (Curious City (WBEZ) @ 10:13)</description>
+      <Point>
+        <coordinates>-87.64921,41.92871,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Osaka Garden</name>
       <description>[Landmark] Serene Japanese garden in Jackson Park featuring a wooden bridge, koi, waterfall, lantern ceremonies, and roots dating back to the 1893 and 1933 World's Fairs. (Curious City (WBEZ) @ 00:43)</description>
       <Point>
         <coordinates>-87.58272,41.7864,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rose's Lounge</name>
+      <description>[Landmark] Recommended by harmonica player Billy Branch as a top spot to hear live blues today, known as 'Chicago's friendliest blues lounge.' (Curious City (WBEZ) @ 21:01)</description>
+      <Point>
+        <coordinates>-87.65564,41.93012,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -64,6 +78,20 @@
       <description>[Landmark] Southside neighborhood whose Irish-American community warmly welcomed Charles Comiskey and helped establish the White Sox's Southside identity in 1900. (Curious City (WBEZ) @ 06:36)</description>
       <Point>
         <coordinates>-87.6462,41.83531,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bronzeville</name>
+      <description>[Landmark] Historic Chicago neighborhood where South Side blues thrived in clubs like Teresa's Lounge and Peppers. (Curious City (WBEZ) @ 05:32)</description>
+      <Point>
+        <coordinates>-87.61698,41.82385,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Buddy Guy's Legends</name>
+      <description>[Landmark] Active Chicago blues club cited as proof of the city's enduring appetite for live blues. (Curious City (WBEZ) @ 18:27)</description>
+      <Point>
+        <coordinates>-87.62646,41.87296,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -151,6 +179,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Lincoln Park</name>
+      <description>[Landmark] Chicago neighborhood home to the long-running blues club Kingston Mines. (Curious City (WBEZ) @ 10:19)</description>
+      <Point>
+        <coordinates>-87.64783,41.9217,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Lincoln Park Zoo</name>
       <description>[Landmark] Family-friendly zoo in Chicago's Lincoln Park. (Out Of Office: A Travel Podcast @ 22:12)</description>
       <Point>
@@ -204,6 +239,13 @@
       <description>[Landmark] Downtown building that formerly housed the Bureau of Indian Affairs' Chicago relocation office on its top floor. (Curious City (WBEZ) @ 06:08)</description>
       <Point>
         <coordinates>-87.63869,41.87557,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rogers Park</name>
+      <description>[Landmark] North Side Chicago neighborhood near the lake and Northwestern University where Biddy Mulligan's was located. (Curious City (WBEZ) @ 00:38)</description>
+      <Point>
+        <coordinates>-87.67685,42.00904,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

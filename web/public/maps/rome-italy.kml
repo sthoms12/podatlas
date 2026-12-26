@@ -11,6 +11,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Aurelian Walls</name>
+      <description>[Landmark] Rome's defensive fortifications, manned by a depleted city militia unable to stop the Gothic invasion. (The History of Rome @ 11:22)</description>
+      <Point>
+        <coordinates>12.48741,41.90905,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Mausoleum of Augustus</name>
       <description>[Landmark] Monument in Rome where Augustus's funerary inscription, the Res Gestae, was displayed. (Emperors of Rome @ 01:26)</description>
       <Point>
