@@ -25,6 +25,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Logan Square</name>
+      <description>[Landmark] Neighborhood featuring a central monument and serving as the main hub for Joos's street art and murals. (Curious City (WBEZ) @ 05:06)</description>
+      <Point>
+        <coordinates>-87.70676,41.92837,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Milwaukee Avenue</name>
+      <description>[Landmark] Corridor and adjacent alleys functioning as an outdoor gallery showcasing bus-sized street murals by Joos and other artists. (Curious City (WBEZ) @ 15:47)</description>
+      <Point>
+        <coordinates>-87.67506,41.90884,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Osaka Garden</name>
       <description>[Landmark] Serene Japanese garden in Jackson Park featuring a wooden bridge, koi, waterfall, lantern ceremonies, and roots dating back to the 1893 and 1933 World's Fairs. (Curious City (WBEZ) @ 00:43)</description>
       <Point>
@@ -92,6 +106,13 @@
       <description>[Landmark] Active Chicago blues club cited as proof of the city's enduring appetite for live blues. (Curious City (WBEZ) @ 18:27)</description>
       <Point>
         <coordinates>-87.62646,41.87296,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Campus</name>
+      <description>[Landmark] Mid-2010s Logan Square apparel shop that doubled as an underground spray-paint supplier, art space, and community hub for graffiti writers. (Curious City (WBEZ) @ 11:30)</description>
+      <Point>
+        <coordinates>-87.61824,41.89544,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -274,6 +295,13 @@
       <description>[Landmark] Chicago neighborhood noted for its South Asian population. (Curious City (WBEZ) @ 00:49)</description>
       <Point>
         <coordinates>-87.69624,42.00355,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>West Town</name>
+      <description>[Landmark] Neighborhood where Joos and fellow street artists collaborated with residents to restore a 1980s monarch butterfly mural. (Curious City (WBEZ) @ 22:20)</description>
+      <Point>
+        <coordinates>-87.68617,41.90142,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

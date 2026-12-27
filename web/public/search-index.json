@@ -1408,7 +1408,7 @@
   {
     "kind": "City",
     "title": "Chicago, USA",
-    "subtitle": "10 episodes · 5 books · 55 places",
+    "subtitle": "11 episodes · 5 books · 59 places",
     "cityId": "chicago-usa",
     "tab": "episodes"
   },
@@ -1491,6 +1491,14 @@
     "cityId": "chicago-usa",
     "tab": "episodes",
     "episodeId": "curiou-e151636a6a"
+  },
+  {
+    "kind": "Episode",
+    "title": "For street artist Joos, all the city's a gallery",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-6b65a72b8b"
   },
   {
     "kind": "Book",
@@ -1601,6 +1609,24 @@
   },
   {
     "kind": "Landmark",
+    "title": "Logan Square",
+    "subtitle": "Chicago · Neighborhood featuring a central monument and serving as the mai",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-6b65a72b8b",
+    "timestampSec": 306
+  },
+  {
+    "kind": "Landmark",
+    "title": "Milwaukee Avenue",
+    "subtitle": "Chicago · Corridor and adjacent alleys functioning as an outdoor gallery s",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-6b65a72b8b",
+    "timestampSec": 947
+  },
+  {
+    "kind": "Landmark",
     "title": "Osaka Garden",
     "subtitle": "Chicago · Serene Japanese garden in Jackson Park featuring a wooden bridge",
     "cityId": "chicago-usa",
@@ -1688,6 +1714,15 @@
     "tab": "places",
     "episodeId": "curiou-e151636a6a",
     "timestampSec": 1107
+  },
+  {
+    "kind": "Landmark",
+    "title": "Campus",
+    "subtitle": "Chicago · Mid-2010s Logan Square apparel shop that doubled as an undergrou",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-6b65a72b8b",
+    "timestampSec": 690
   },
   {
     "kind": "Landmark",
@@ -2003,6 +2038,15 @@
     "tab": "places",
     "episodeId": "curiou-0be01e163e",
     "timestampSec": 49
+  },
+  {
+    "kind": "Landmark",
+    "title": "West Town",
+    "subtitle": "Chicago · Neighborhood where Joos and fellow street artists collaborated w",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-6b65a72b8b",
+    "timestampSec": 1340
   },
   {
     "kind": "Food",

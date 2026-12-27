@@ -414,6 +414,39 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "curiou-6b65a72b8b",
+      "show": "Curious City (WBEZ)",
+      "title": "For street artist Joos, all the city's a gallery",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/c9e70418-7284-4333-84e7-16906b14006a/Joos_PODCAST_Rerun_FINAL.mp3",
+      "durationSec": 1485,
+      "publishedAt": "2026-11-04",
+      "summary": "This episode explores Chicago's vibrant underground street art and graffiti scene through the life of prolific local artist Joos (Juice). Listeners get a walking tour of his abstract murals and painted utility boxes across neighborhoods like Logan Square, Milwaukee Avenue, and West Town.",
+      "mentions": [
+        {
+          "sec": 306,
+          "type": "place",
+          "label": "Logan Square"
+        },
+        {
+          "sec": 690,
+          "type": "place",
+          "label": "Campus"
+        },
+        {
+          "sec": 947,
+          "type": "place",
+          "label": "Milwaukee Avenue"
+        },
+        {
+          "sec": 1340,
+          "type": "place",
+          "label": "West Town"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -661,6 +694,46 @@
       "source": "podcast"
     },
     {
+      "name": "Logan Square",
+      "type": "Landmark",
+      "note": "Neighborhood featuring a central monument and serving as the main hub for Joos's street art and murals.",
+      "episodeId": "curiou-6b65a72b8b",
+      "timestampSec": 306,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.92837,
+      "lon": -87.70676,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Milwaukee Avenue",
+      "type": "Landmark",
+      "note": "Corridor and adjacent alleys functioning as an outdoor gallery showcasing bus-sized street murals by Joos and other artists.",
+      "episodeId": "curiou-6b65a72b8b",
+      "timestampSec": 947,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.90884,
+      "lon": -87.67506,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Osaka Garden",
       "type": "Landmark",
       "note": "Serene Japanese garden in Jackson Park featuring a wooden bridge, koi, waterfall, lantern ceremonies, and roots dating back to the 1893 and 1933 World's Fairs.",
@@ -849,6 +922,26 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.87296,
       "lon": -87.62646,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Campus",
+      "type": "Landmark",
+      "note": "Mid-2010s Logan Square apparel shop that doubled as an underground spray-paint supplier, art space, and community hub for graffiti writers.",
+      "episodeId": "curiou-6b65a72b8b",
+      "timestampSec": 690,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.89544,
+      "lon": -87.61824,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1549,6 +1642,26 @@
       "show": "Curious City (WBEZ)",
       "lat": 42.00355,
       "lon": -87.69624,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "West Town",
+      "type": "Landmark",
+      "note": "Neighborhood where Joos and fellow street artists collaborated with residents to restore a 1980s monarch butterfly mural.",
+      "episodeId": "curiou-6b65a72b8b",
+      "timestampSec": 1340,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.90142,
+      "lon": -87.68617,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
