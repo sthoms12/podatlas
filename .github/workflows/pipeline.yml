@@ -34,8 +34,13 @@ on:
       fill_cold_start_books:
         description: "Backfill cold-start cities with Wikidata P840 books"
         required: false
-        default: true
+        default: false
         type: boolean
+      backfill_places_limit:
+        description: "Max uncached places to geocode during backfill step (0 to skip geocoding)"
+        required: false
+        default: "60"
+        type: string
       dry_run:
         description: "Run pipeline & validate without committing web/public/ to main"
         required: false
@@ -134,7 +139,8 @@ jobs:
         env:
           MAX_EPISODES: ${{ inputs.max_episodes || '40' }}
           MAX_AUDIO_MINUTES: ${{ inputs.max_audio_minutes || '180' }}
-          FILL_COLD_START: ${{ github.event_name == 'schedule' && 'true' || inputs.fill_cold_start_books }}
+          FILL_COLD_START: ${{ github.event_name == 'schedule' && 'false' || inputs.fill_cold_start_books }}
+          BACKFILL_PLACES_LIMIT: ${{ github.event_name == 'schedule' && '60' || (inputs.backfill_places_limit || '60') }}
           PODATLAS_LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/
           PODATLAS_LLM_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PODATLAS_LLM_MODEL: ${{ inputs.llm_model || vars.PODATLAS_LLM_MODEL || 'gemini-4-hydrogen' }}
@@ -164,6 +170,13 @@ jobs:
             EXTRACT_ARGS+=(--fill-cold-start-books)
           fi
           podatlas-pipeline extract "${EXTRACT_ARGS[@]}"
+
+          echo "=== Backfill missing place coordinates & zero timestamps (limit=$BACKFILL_PLACES_LIMIT) ==="
+          if [ "$BACKFILL_PLACES_LIMIT" = "0" ]; then
+            podatlas-pipeline backfill-places --skip-geocode
+          else
+            podatlas-pipeline backfill-places --limit "$BACKFILL_PLACES_LIMIT"
+          fi
 
           echo "=== Validate static output ==="
           podatlas-pipeline validate --output-dir ../web/public

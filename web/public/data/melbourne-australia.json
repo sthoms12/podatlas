@@ -129,56 +129,7 @@
       "source": "podcast"
     }
   ],
-  "books": [
-    {
-      "title": "A Room Called Earth",
-      "author": "Madeleine Ryan",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Melbourne (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q126811394",
-      "source": "wikidata"
-    },
-    {
-      "title": "Black Rock White City",
-      "author": "A. S. Patrić",
-      "isbn": null,
-      "openLibraryKey": "/works/OL23397856W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Melbourne (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q26710837",
-      "source": "wikidata"
-    },
-    {
-      "title": "Summer of the Aliens",
-      "author": "Louis Nowra",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Melbourne (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q7637522",
-      "source": "wikidata"
-    }
-  ],
+  "books": [],
   "placesAndGear": [
     {
       "name": "Maison Marnay Brandy sign",

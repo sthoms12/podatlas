@@ -31,40 +31,7 @@
       "source": "podcast"
     }
   ],
-  "books": [
-    {
-      "title": "Hunter in the Dark",
-      "author": "Estelle Thompson",
-      "isbn": null,
-      "openLibraryKey": "/works/OL4118002W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Brisbane (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q26085796",
-      "source": "wikidata"
-    },
-    {
-      "title": "See How They Run",
-      "author": "David McRobbie",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Brisbane (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q130386881",
-      "source": "wikidata"
-    }
-  ],
+  "books": [],
   "placesAndGear": [
     {
       "name": "King George Square (formerly Market/Albert Square)",

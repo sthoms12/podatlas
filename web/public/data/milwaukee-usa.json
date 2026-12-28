@@ -66,56 +66,7 @@
       "source": "podcast"
     }
   ],
-  "books": [
-    {
-      "title": "Shadow Ticket",
-      "author": "Thomas Pynchon",
-      "isbn": null,
-      "openLibraryKey": "/works/OL44220096W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Milwaukee (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q136389082",
-      "source": "wikidata"
-    },
-    {
-      "title": "That '70s Pilot",
-      "author": "Unknown Author",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Milwaukee (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q7711132",
-      "source": "wikidata"
-    },
-    {
-      "title": "The Process Is a Process All Its Own",
-      "author": "Peter Straub",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Milwaukee (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q107438736",
-      "source": "wikidata"
-    }
-  ],
+  "books": [],
   "placesAndGear": [
     {
       "name": "Basilica of St Josephat",

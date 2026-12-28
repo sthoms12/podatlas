@@ -20,55 +20,6 @@
       "source": "podcast"
     }
   ],
-  "books": [
-    {
-      "title": "A Dinner to Die For",
-      "author": "Susan Dunlap",
-      "isbn": null,
-      "openLibraryKey": "/works/OL491249W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Berkeley (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q20009986",
-      "source": "wikidata"
-    },
-    {
-      "title": "A Fire So Wild",
-      "author": "Sarah Ruiz-Grossman",
-      "isbn": null,
-      "openLibraryKey": "/works/OL37626872W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Berkeley (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q124606008",
-      "source": "wikidata"
-    },
-    {
-      "title": "The Cuckoo's Egg",
-      "author": "Clifford Stoll",
-      "isbn": null,
-      "openLibraryKey": "/works/OL3741565W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Berkeley (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q1675896",
-      "source": "wikidata"
-    }
-  ],
+  "books": [],
   "placesAndGear": []
 }

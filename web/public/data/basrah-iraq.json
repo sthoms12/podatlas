@@ -20,23 +20,6 @@
       "source": "podcast"
     }
   ],
-  "books": [
-    {
-      "title": "The Three Apples",
-      "author": "Unknown Author",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Basrah (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q7768944",
-      "source": "wikidata"
-    }
-  ],
+  "books": [],
   "placesAndGear": []
 }

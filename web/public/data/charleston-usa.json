@@ -103,56 +103,7 @@
       "source": "podcast"
     }
   ],
-  "books": [
-    {
-      "title": "Porgy",
-      "author": "DuBose Heyward",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Charleston (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q7230083",
-      "source": "wikidata"
-    },
-    {
-      "title": "The Gold-Bug",
-      "author": "Edgar Allan Poe",
-      "isbn": null,
-      "openLibraryKey": "/works/OL40983W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Charleston (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q878580",
-      "source": "wikidata"
-    },
-    {
-      "title": "War Drums",
-      "author": "Herbert Ravenel Sass",
-      "isbn": null,
-      "openLibraryKey": "/works/OL5818527W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Charleston (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q124605146",
-      "source": "wikidata"
-    }
-  ],
+  "books": [],
   "placesAndGear": [
     {
       "name": "Bintü Atelier",

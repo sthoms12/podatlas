@@ -20,6 +20,8 @@ Given a timestamped podcast episode transcript (formatted as [MM:SS] text), extr
 3. books: Books explicitly recommended or discussed, with author, short host quote/reason, timestampSec, and endorsement ("strong_rec" if explicitly praised/recommended, "casual_mention" if mentioned in passing).
 4. placesAndGear: Specific restaurants, cafes, temples, museums, neighborhoods (type "Landmark" or "Food"), or travel gear items (type "Gear") mentioned, with a helpful note, timestampSec, and endorsement ("strong_rec" or "casual_mention").
 
+For every book and placesAndGear item, timestampSec MUST be the start time in seconds of the [MM:SS] transcript line where the item is mentioned, converted as minutes * 60 + seconds (for example, [14:00] -> 840, [68:30] -> 4110; [MM:SS] minutes can exceed 59). Do not leave 0 unless the mention is actually at [00:00] or the transcript has no timestamps.
+
 Return ONLY valid JSON matching this schema:
 {
   "isDestinationFocused": true,

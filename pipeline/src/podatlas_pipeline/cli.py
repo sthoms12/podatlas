@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 from pathlib import Path
 
 from .config import PipelineSettings
@@ -14,7 +15,14 @@ from .export_static import (
     passes_new_city_publish_gate,
 )
 from .extract import LLMExtractor
-from .geocode import GeoCity, GeoNamesIndex, PlaceGeocoder, normalize_key, resolve_city
+from .geocode import (
+    GeoCity,
+    GeoNamesIndex,
+    PlaceGeocoder,
+    country_code_for_name,
+    normalize_key,
+    resolve_city,
+)
 from .models import (
     BookRecord,
     CachedEpisodeTranscript,
@@ -24,6 +32,7 @@ from .models import (
     EpisodeRecord,
     ExtractedCityRef,
     PlaceOrGearRecord,
+    TranscriptSegment,
 )
 from .nps import NPSClient, ingest_nps_parks
 from .open_datasets import (
@@ -51,6 +60,7 @@ from .wikidata_books import (
     WikidataBookClient,
     enrich_podcast_book_isbns,
     fill_cold_start_books as fill_cold_start_city_books,
+    prune_wikidata_books,
     prune_wikidata_books_where_podcast_exists,
 )
 
@@ -317,13 +327,23 @@ def merge_extraction_into_cities(
                     unesco_id = unesco_match.unesco_id
                     unesco_name = unesco_match.name
             if coords is None and place_geocoder and pl.type in {"Landmark", "Food"}:
-                coords = place_geocoder.geocode(
-                    pl.name,
-                    geo.name,
-                    geo.country,
-                    geo.lat,
-                    geo.lon,
-                )
+                if isinstance(place_geocoder, PlaceGeocoder):
+                    coords = place_geocoder.geocode(
+                        pl.name,
+                        geo.name,
+                        geo.country,
+                        geo.lat,
+                        geo.lon,
+                        place_type=pl.type,
+                    )
+                else:
+                    coords = place_geocoder.geocode(
+                        pl.name,
+                        geo.name,
+                        geo.country,
+                        geo.lat,
+                        geo.lon,
+                    )
             city.placesAndGear.append(
                 PlaceOrGearRecord(
                     name=pl.name,
@@ -832,7 +852,11 @@ def run_extract_pass(
         book_verifier=book_verifier,
         wikidata_client=wikidata_client,
     )
-    wikidata_pruned = prune_wikidata_books_where_podcast_exists(cities_by_id)
+    wikidata_pruned = prune_wikidata_books(cities_by_id)
+    timestamp_repairs = repair_place_timestamps_from_transcripts(
+        cities_by_id,
+        cache_dir=settings.cache_dir,
+    )
 
     publishable_cities, held_cities = apply_new_city_publish_gate(
         cities_by_id,
@@ -864,8 +888,290 @@ def run_extract_pass(
     stats["coldStartBooksAdded"] = cold_start_added
     stats["podcastBookIsbnsEnriched"] = isbn_enriched
     stats["wikidataBooksPruned"] = wikidata_pruned
+    stats["placeTimestampsRepaired"] = len(timestamp_repairs)
     stats["heldBackNewCities"] = len(held_cities)
     return stats
+
+
+def find_mention_timestamp_in_transcript(
+    place_name: str,
+    segments: list[TranscriptSegment],
+) -> int:
+    """Find the earliest segment with start > 0 mentioning place_name (or without parens). Returns 0 if not found."""
+    full_norm = normalize_key(place_name)
+    no_parens_norm = normalize_key(re.sub(r"\s*\([^)]*\)", " ", place_name))
+    candidates: list[str] = []
+    for cand in (full_norm, no_parens_norm):
+        if cand and cand not in candidates:
+            candidates.append(cand)
+    if not candidates:
+        return 0
+
+    for seg in sorted(segments, key=lambda s: s.start):
+        sec = int(seg.start)
+        if seg.start <= 0 or sec <= 0:
+            continue
+        seg_norm = normalize_key(seg.text)
+        if not seg_norm:
+            continue
+        padded = f" {seg_norm} "
+        if any(f" {cand} " in padded for cand in candidates):
+            return sec
+    return 0
+
+
+def repair_place_timestamps_from_transcripts(
+    cities_by_id: dict[str, CityData],
+    cache_dir: Path,
+    *,
+    dry_run: bool = False,
+) -> list[dict[str, object]]:
+    """Repair timestampSec == 0 on places/gear using cached episode transcripts, updating episode mentions too."""
+    transcripts_cache: dict[str, CachedEpisodeTranscript | None] = {}
+    repairs: list[dict[str, object]] = []
+
+    for city in sorted(cities_by_id.values(), key=lambda c: c.id):
+        episodes_by_id = {ep.id: ep for ep in city.episodes}
+        for pl in city.placesAndGear:
+            if pl.timestampSec != 0 or not pl.episodeId:
+                continue
+
+            if pl.episodeId not in transcripts_cache:
+                tx_path = transcript_cache_path(cache_dir, pl.episodeId)
+                if tx_path.exists():
+                    try:
+                        transcripts_cache[pl.episodeId] = CachedEpisodeTranscript.model_validate_json(
+                            tx_path.read_text(encoding="utf-8")
+                        )
+                    except Exception:
+                        transcripts_cache[pl.episodeId] = None
+                else:
+                    transcripts_cache[pl.episodeId] = None
+
+            cached_tx = transcripts_cache[pl.episodeId]
+            if cached_tx is None or not cached_tx.segments:
+                continue
+
+            found_sec = find_mention_timestamp_in_transcript(pl.name, cached_tx.segments)
+            if found_sec <= 0:
+                continue
+
+            repairs.append(
+                {
+                    "cityId": city.id,
+                    "name": pl.name,
+                    "type": pl.type,
+                    "episodeId": pl.episodeId,
+                    "timestampSec": found_sec,
+                }
+            )
+            if not dry_run:
+                pl.timestampSec = found_sec
+                ep = episodes_by_id.get(pl.episodeId)
+                if ep is not None:
+                    target_norm = normalize_key(pl.name)
+                    for mention in ep.mentions:
+                        if (
+                            mention.sec == 0
+                            and mention.type in {"place", "gear"}
+                            and normalize_key(mention.label) == target_norm
+                        ):
+                            mention.sec = found_sec
+
+    return repairs
+
+
+def backfill_city_places(
+    cities_by_id: dict[str, CityData],
+    place_geocoder: PlaceGeocoder | None = None,
+    unesco_index: UnescoIndex | None = None,
+    *,
+    limit: int | None = None,
+    dry_run: bool = False,
+) -> dict[str, object]:
+    """Geocode ungeocoded Landmark/Food places without altering existing coordinates, gear, or metadata."""
+    changes: list[dict[str, object]] = []
+    uncached_lookups = 0
+    skipped_due_to_limit = 0
+    candidates_checked = 0
+
+    for city in sorted(cities_by_id.values(), key=lambda c: c.id):
+        country_code = country_code_for_name(city.country)
+        for pl in city.placesAndGear:
+            if pl.type == "Gear":
+                continue
+            if pl.lat is not None and pl.lon is not None:
+                continue
+
+            candidates_checked += 1
+
+            if unesco_index is not None and pl.type == "Landmark":
+                unesco_match = unesco_index.match(
+                    pl.name,
+                    city.lat,
+                    city.lon,
+                    country_code=country_code,
+                )
+                if unesco_match is not None:
+                    changes.append(
+                        {
+                            "cityId": city.id,
+                            "name": pl.name,
+                            "type": pl.type,
+                            "lat": unesco_match.lat,
+                            "lon": unesco_match.lon,
+                            "source": "unesco",
+                        }
+                    )
+                    if not dry_run:
+                        pl.lat = unesco_match.lat
+                        pl.lon = unesco_match.lon
+                        pl.isUnesco = True
+                        pl.unescoId = unesco_match.unesco_id
+                        pl.unescoName = unesco_match.name
+                    continue
+
+            if place_geocoder is None:
+                continue
+
+            if isinstance(place_geocoder, PlaceGeocoder):
+                was_cached = place_geocoder.is_cached(
+                    pl.name,
+                    city.name,
+                    city.country,
+                    place_type=pl.type,
+                )
+            else:
+                was_cached = place_geocoder.is_cached(pl.name, city.name, city.country)
+            if not was_cached and limit is not None and uncached_lookups >= limit:
+                skipped_due_to_limit += 1
+                continue
+
+            if isinstance(place_geocoder, PlaceGeocoder):
+                coords = place_geocoder.geocode(
+                    pl.name,
+                    city.name,
+                    city.country,
+                    city.lat,
+                    city.lon,
+                    place_type=pl.type,
+                )
+            else:
+                coords = place_geocoder.geocode(
+                    pl.name,
+                    city.name,
+                    city.country,
+                    city.lat,
+                    city.lon,
+                )
+            if not was_cached:
+                uncached_lookups += 1
+            if coords is not None:
+                changes.append(
+                    {
+                        "cityId": city.id,
+                        "name": pl.name,
+                        "type": pl.type,
+                        "lat": coords[0],
+                        "lon": coords[1],
+                        "source": "nominatim",
+                    }
+                )
+                if not dry_run:
+                    pl.lat = coords[0]
+                    pl.lon = coords[1]
+
+    return {
+        "candidatesChecked": candidates_checked,
+        "uncachedLookups": uncached_lookups,
+        "skippedDueToLimit": skipped_due_to_limit,
+        "geocoded": changes,
+    }
+
+
+def run_backfill_places(
+    limit: int | None = None,
+    dry_run: bool = False,
+    geocode_places: bool = True,
+    repair_timestamps: bool = True,
+    use_unesco: bool = True,
+    output_dir: Path | None = None,
+    cache_dir: Path | None = None,
+) -> dict[str, object]:
+    """Backfill missing place coordinates and repair zero timestamps on exported static city data."""
+    settings = PipelineSettings()
+    out_dir = output_dir or settings.output_dir
+    c_dir = cache_dir or settings.cache_dir
+
+    cities_by_id = load_existing_cities(out_dir)
+
+    coord_changes: list[dict[str, object]] = []
+    uncached_lookups = 0
+    skipped_due_to_limit = 0
+    candidates_checked = 0
+
+    if geocode_places:
+        unesco_index = UnescoIndex.download_and_load(c_dir) if use_unesco else None
+        place_geocoder = PlaceGeocoder(cache_path=c_dir / "place_geocode_cache.json")
+        geo_res = backfill_city_places(
+            cities_by_id,
+            place_geocoder=place_geocoder,
+            unesco_index=unesco_index,
+            limit=limit,
+            dry_run=dry_run,
+        )
+        coord_changes = geo_res["geocoded"]  # type: ignore[assignment]
+        uncached_lookups = int(geo_res["uncachedLookups"])  # type: ignore[arg-type]
+        skipped_due_to_limit = int(geo_res["skippedDueToLimit"])  # type: ignore[arg-type]
+        candidates_checked = int(geo_res["candidatesChecked"])  # type: ignore[arg-type]
+
+    ts_repairs: list[dict[str, object]] = []
+    if repair_timestamps:
+        ts_repairs = repair_place_timestamps_from_transcripts(
+            cities_by_id,
+            cache_dir=c_dir,
+            dry_run=dry_run,
+        )
+
+    if dry_run:
+        for ch in coord_changes:
+            print(
+                f"[backfill][dry-run] coord {ch['cityId']} | {ch['name']} ({ch['type']}) -> "
+                f"({ch['lat']}, {ch['lon']}) via {ch['source']}"
+            )
+        for rep in ts_repairs:
+            print(
+                f"[backfill][dry-run] timestamp {rep['cityId']} | {rep['name']} ({rep['episodeId']}) -> "
+                f"{rep['timestampSec']}s"
+            )
+        return {
+            "dryRun": True,
+            "candidatesChecked": candidates_checked,
+            "uncachedLookups": uncached_lookups,
+            "skippedDueToLimit": skipped_due_to_limit,
+            "coordinatesWouldUpdate": len(coord_changes),
+            "timestampsWouldRepair": len(ts_repairs),
+            "coordinateChanges": coord_changes,
+            "timestampRepairs": ts_repairs,
+        }
+
+    export_stats: dict[str, int] = {}
+    if coord_changes or ts_repairs:
+        export_stats = export_static_site_data(
+            list(cities_by_id.values()),
+            output_dir=out_dir,
+            site_base_url=settings.site_base_url,
+        )
+
+    return {
+        "dryRun": False,
+        "candidatesChecked": candidates_checked,
+        "uncachedLookups": uncached_lookups,
+        "skippedDueToLimit": skipped_due_to_limit,
+        "coordinatesUpdated": len(coord_changes),
+        "timestampsRepaired": len(ts_repairs),
+        **export_stats,
+    }
 
 
 def run_check_feeds(max_workers: int = 8) -> list[dict[str, object]]:
@@ -1044,6 +1350,49 @@ def main() -> None:
     nps_cmd.add_argument("--park-code", type=str, default=None, help="Optional NPS park code (e.g. yell, yose)")
     nps_cmd.add_argument("--limit", type=int, default=25, help="Max parks to ingest")
 
+    backfill_cmd = sub.add_parser(
+        "backfill-places",
+        help="Backfill missing Landmark/Food coordinates and repair zero timestamps from cached transcripts",
+    )
+    backfill_cmd.add_argument(
+        "--limit",
+        type=int,
+        default=None,
+        help="Max uncached Nominatim lookups to perform in this run",
+    )
+    backfill_cmd.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Print planned changes without writing files",
+    )
+    backfill_cmd.add_argument(
+        "--skip-geocode",
+        action="store_true",
+        help="Skip Nominatim/UNESCO coordinate backfill",
+    )
+    backfill_cmd.add_argument(
+        "--skip-timestamps",
+        action="store_true",
+        help="Skip repairing zero timestamps from cached transcripts",
+    )
+    backfill_cmd.add_argument(
+        "--skip-unesco",
+        action="store_true",
+        help="Skip UNESCO World Heritage landmark matching",
+    )
+    backfill_cmd.add_argument(
+        "--output-dir",
+        type=Path,
+        default=None,
+        help="Optional override for static site output directory",
+    )
+    backfill_cmd.add_argument(
+        "--cache-dir",
+        type=Path,
+        default=None,
+        help="Optional override for pipeline cache directory",
+    )
+
     val_cmd = sub.add_parser("validate", help="Validate exported static JSON files")
     val_cmd.add_argument("--output-dir", type=Path, default=Path("../web/public"))
 
@@ -1127,6 +1476,21 @@ def main() -> None:
                 run_ingest_nps(
                     park_code=args.park_code,
                     limit=args.limit,
+                ),
+                indent=2,
+            )
+        )
+    elif args.command == "backfill-places":
+        print(
+            json.dumps(
+                run_backfill_places(
+                    limit=args.limit,
+                    dry_run=args.dry_run,
+                    geocode_places=not args.skip_geocode,
+                    repair_timestamps=not args.skip_timestamps,
+                    use_unesco=not args.skip_unesco,
+                    output_dir=args.output_dir,
+                    cache_dir=args.cache_dir,
                 ),
                 indent=2,
             )

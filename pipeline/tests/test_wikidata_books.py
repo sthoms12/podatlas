@@ -463,3 +463,105 @@ def test_wikidata_client_graceful_degradation_on_network_errors(
     assert client.fetch_books_for_city("Kyoto", "Japan", geonames_id="1857910") == []
     # Transient errors must NOT be persisted as cached negative results
     assert not (tmp_path / "wd_err.json").exists()
+
+
+def test_prune_wikidata_books_clears_wikidata_only_and_keeps_podcast_and_placeholders():
+    from podatlas_pipeline.wikidata_books import prune_wikidata_books
+
+    cities = {
+        "chicago-usa": CityData(
+            id="chicago-usa",
+            name="Chicago",
+            country="USA",
+            lat=41.8781,
+            lon=-87.6298,
+            primaryCategory="Culture",
+            tagline="Windy City.",
+            books=[
+                BookRecord(
+                    title="The Jungle",
+                    author="Upton Sinclair",
+                    wikidataId="Q1199142",
+                    source="wikidata",
+                    episodeId="",
+                    show="",
+                ),
+                BookRecord(
+                    title="Sister Carrie",
+                    author="Theodore Dreiser",
+                    wikidataId="Q1199143",
+                    source="wikidata",
+                    episodeId="",
+                    show="",
+                ),
+            ],
+        ),
+        "new-york-city-usa": CityData(
+            id="new-york-city-usa",
+            name="New York City",
+            country="USA",
+            lat=40.7143,
+            lon=-74.006,
+            primaryCategory="History",
+            tagline="Five boroughs.",
+            books=[
+                BookRecord(
+                    title="Gotham",
+                    author="Edwin G. Burrows",
+                    isbn="9780195140491",
+                    source="podcast",
+                    episodeId="nyc-ep-1",
+                    show="The Bowery Boys",
+                    timestampSec=300,
+                ),
+                BookRecord(
+                    title="Wikidata NYC Filler",
+                    author="Unknown Author",
+                    wikidataId="Q999",
+                    source="wikidata",
+                    episodeId="",
+                    show="",
+                ),
+            ],
+        ),
+        "kyoto-japan": CityData(
+            id="kyoto-japan",
+            name="Kyoto",
+            country="Japan",
+            lat=35.0116,
+            lon=135.7681,
+            primaryCategory="History",
+            tagline="Former imperial capital.",
+            episodes=[
+                EpisodeRecord(
+                    id="ky-2",
+                    show="Placeholder Show",
+                    title="Seeded Kyoto Ep",
+                    category="History",
+                    audioUrl="",
+                    durationSec=1800,
+                    publishedAt="2026-01-01",
+                    summary="Seeded placeholder.",
+                )
+            ],
+            books=[
+                BookRecord(
+                    title="Kyoto: A Cultural History",
+                    author="John Dougill",
+                    isbn="9780195301380",
+                    source="podcast",
+                    episodeId="ky-2",
+                    show="Placeholder Show",
+                    timestampSec=400,
+                )
+            ],
+        ),
+    }
+
+    removed = prune_wikidata_books(cities)
+    assert removed == 3
+    assert cities["chicago-usa"].books == []
+    assert [b.title for b in cities["new-york-city-usa"].books] == ["Gotham"]
+    assert [b.title for b in cities["kyoto-japan"].books] == ["Kyoto: A Cultural History"]
+    assert [ep.id for ep in cities["kyoto-japan"].episodes] == ["ky-2"]
+

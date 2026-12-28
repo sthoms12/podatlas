@@ -54,56 +54,7 @@
       "source": "podcast"
     }
   ],
-  "books": [
-    {
-      "title": "At Memphis Station",
-      "author": "Johannes V. Jensen",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Memphis (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q22249625",
-      "source": "wikidata"
-    },
-    {
-      "title": "Memphis",
-      "author": "Unknown Author",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Memphis (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q6815790",
-      "source": "wikidata"
-    },
-    {
-      "title": "The Firm",
-      "author": "John Grisham",
-      "isbn": null,
-      "openLibraryKey": "/works/OL76972W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Memphis (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q1212467",
-      "source": "wikidata"
-    }
-  ],
+  "books": [],
   "placesAndGear": [
     {
       "name": "Las Tortugas Deli Mexicana",

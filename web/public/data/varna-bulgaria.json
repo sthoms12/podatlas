@@ -46,24 +46,7 @@
       "source": "podcast"
     }
   ],
-  "books": [
-    {
-      "title": "Dracula",
-      "author": "Bram Stoker",
-      "isbn": null,
-      "openLibraryKey": "/works/OL85892W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Varna (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q41542",
-      "source": "wikidata"
-    }
-  ],
+  "books": [],
   "placesAndGear": [
     {
       "name": "Happy",

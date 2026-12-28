@@ -131,40 +131,7 @@
       "source": "podcast"
     }
   ],
-  "books": [
-    {
-      "title": "Blue Is the Warmest Color",
-      "author": "Jul' Maroh",
-      "isbn": null,
-      "openLibraryKey": "/books/OL25441205M",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Lille (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q3228373",
-      "source": "wikidata"
-    },
-    {
-      "title": "Les folies d’un conscrit",
-      "author": "Jacques Salbigoton Quesné",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Lille (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q123255441",
-      "source": "wikidata"
-    }
-  ],
+  "books": [],
   "placesAndGear": [
     {
       "name": "Aux Moules de Lille",

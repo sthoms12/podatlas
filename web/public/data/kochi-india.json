@@ -81,24 +81,7 @@
       "source": "podcast"
     }
   ],
-  "books": [
-    {
-      "title": "The Moor's Last Sigh",
-      "author": "Unknown Author",
-      "isbn": null,
-      "openLibraryKey": "/works/OL457170W",
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Kochi (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q1139328",
-      "source": "wikidata"
-    }
-  ],
+  "books": [],
   "placesAndGear": [
     {
       "name": "Alleppey Backwaters",

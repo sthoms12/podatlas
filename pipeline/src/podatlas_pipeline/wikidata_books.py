@@ -545,6 +545,16 @@ def enrich_podcast_book_isbns(
     return enriched
 
 
+def prune_wikidata_books(cities_by_id: dict[str, CityData]) -> int:
+    """Remove all Wikidata filler books (source == 'wikidata') across all cities, leaving podcast books untouched."""
+    removed = 0
+    for city in cities_by_id.values():
+        kept = [b for b in city.books if b.source != "wikidata"]
+        removed += len(city.books) - len(kept)
+        city.books = kept
+    return removed
+
+
 def prune_wikidata_books_where_podcast_exists(cities_by_id: dict[str, CityData]) -> int:
     """Remove Wikidata filler books from any city that has at least one podcast book."""
     removed = 0

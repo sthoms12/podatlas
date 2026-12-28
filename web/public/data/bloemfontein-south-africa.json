@@ -31,24 +31,7 @@
       "source": "podcast"
     }
   ],
-  "books": [
-    {
-      "title": "Winged Death",
-      "author": "H. P. Lovecraft",
-      "isbn": null,
-      "openLibraryKey": null,
-      "episodeId": "",
-      "show": "",
-      "timestampSec": 0,
-      "quote": "Set in Bloemfontein (Wikidata narrative location).",
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [],
-      "wikidataId": "Q19076263",
-      "source": "wikidata"
-    }
-  ],
+  "books": [],
   "placesAndGear": [
     {
       "name": "Anglo-Boer War Museum",

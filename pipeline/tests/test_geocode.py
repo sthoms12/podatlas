@@ -166,3 +166,217 @@ def test_from_geonames_file_indexes_alternatenames_beyond_eight(tmp_path: Path):
     assert idx.lookup("New York", "United States").id == "new-york-city-usa"
     assert idx.lookup("New York").id == "new-york-city-usa"
 
+
+def test_place_geocoder_fallback_variants_and_distance_guard(tmp_path: Path, monkeypatch):
+    import httpx
+    from podatlas_pipeline.geocode import PlaceGeocoder, build_place_geocode_queries
+
+    class _FakeResp:
+        def __init__(self, payload):
+            self._payload = payload
+
+        def raise_for_status(self):
+            return None
+
+        def json(self):
+            return self._payload
+
+    # Verify query variant generation covers leading "The ", parentheticals, city-only, NYC->"New York",
+    # and ignores descriptive parentheticals like "(formerly Market/Albert Square)".
+    la_queries = build_place_geocode_queries("The Musso & Frank Grill", "Los Angeles", "USA")
+    assert la_queries[0] == "The Musso & Frank Grill, Los Angeles, USA"
+    assert "Musso & Frank Grill, Los Angeles, USA" in la_queries
+    assert "Musso & Frank Grill, Los Angeles" in la_queries
+
+    nyc_queries = build_place_geocode_queries(
+        "Borough Hall (Brooklyn City Hall)", "New York City", "USA"
+    )
+    assert "Borough Hall, New York City, USA" in nyc_queries
+    assert "Brooklyn City Hall, New York City, USA" in nyc_queries
+    assert "Borough Hall, New York" in nyc_queries
+
+    desc_queries = build_place_geocode_queries(
+        "King George Square (formerly Market/Albert Square)", "Brisbane", "Australia"
+    )
+    assert "King George Square, Brisbane, Australia" in desc_queries
+    assert not any("formerly Market" in q for q in desc_queries[1:])
+
+    seen_queries: list[str] = []
+
+    def _mock_get(self, url, params=None, headers=None):
+        q = (params or {}).get("q", "")
+        seen_queries.append(q)
+        if q == "Musso & Frank Grill, Los Angeles, USA":
+            return _FakeResp([{"lat": "34.10176", "lon": "-118.33530"}])
+        if q == "Quartieri Spagnoli, Naples, Italy":
+            return _FakeResp([{"lat": "40.84210", "lon": "14.24650"}])
+        if q.startswith("Far Away Place"):
+            # > 60 km from LA (San Francisco) -> MUST be rejected
+            return _FakeResp([{"lat": "37.77490", "lon": "-122.41940"}])
+        if q.startswith("Sawa,"):
+            # Unrelated Brooklyn restaurant when searching for Landmark "Sawa" (Rotterdam)
+            return _FakeResp(
+                [{"lat": "40.68044", "lon": "-73.97758", "category": "amenity", "type": "restaurant"}]
+            )
+        return _FakeResp([])
+
+    monkeypatch.setattr(httpx.Client, "get", _mock_get)
+
+    geocoder = PlaceGeocoder(cache_path=tmp_path / "place_cache.json", rate_limit_sec=0.0)
+
+    # Full query misses, leading-"The " stripped variant hits within 60 km
+    coords = geocoder.geocode("The Musso & Frank Grill", "Los Angeles", "USA", 34.0522, -118.2437)
+    assert coords == (34.10176, -118.3353)
+    assert seen_queries[:2] == [
+        "The Musso & Frank Grill, Los Angeles, USA",
+        "Musso & Frank Grill, Los Angeles, USA",
+    ]
+
+    # Parenthetical alternate name hits within 60 km
+    naples_coords = geocoder.geocode(
+        "Spanish Quarter (Quartieri Spagnoli)", "Naples", "Italy", 40.8518, 14.2681
+    )
+    assert naples_coords == (40.8421, 14.2465)
+
+    # Hit farther than 60 km is rejected
+    far = geocoder.geocode("Far Away Place", "Los Angeles", "USA", 34.0522, -118.2437)
+    assert far is None
+
+    # Landmark lookup rejects unrelated homonymous restaurant amenity, while Food lookup allows it
+    assert (
+        geocoder.geocode("Sawa", "New York City", "USA", 40.7143, -74.006, place_type="Landmark")
+        is None
+    )
+    assert geocoder.geocode("Sawa", "New York City", "USA", 40.7143, -74.006, place_type="Food") == (
+        40.68044,
+        -73.97758,
+    )
+
+
+def test_place_geocoder_ignores_legacy_null_cache(tmp_path: Path, monkeypatch):
+    import json
+    import httpx
+    from podatlas_pipeline.geocode import PlaceGeocoder, normalize_key
+
+    cache_path = tmp_path / "place_cache.json"
+    legacy_key = normalize_key("The Musso & Frank Grill Los Angeles USA")
+    cache_path.write_text(json.dumps({legacy_key: None}), encoding="utf-8")
+
+    class _FakeResp:
+        def __init__(self, payload):
+            self._payload = payload
+
+        def raise_for_status(self):
+            return None
+
+        def json(self):
+            return self._payload
+
+    calls: list[str] = []
+
+    def _mock_get(self, url, params=None, headers=None):
+        q = (params or {}).get("q", "")
+        calls.append(q)
+        if q == "Musso & Frank Grill, Los Angeles, USA":
+            return _FakeResp([{"lat": "34.10176", "lon": "-118.33530"}])
+        return _FakeResp([])
+
+    monkeypatch.setattr(httpx.Client, "get", _mock_get)
+
+    geocoder = PlaceGeocoder(cache_path=cache_path, rate_limit_sec=0.0)
+    assert not geocoder.is_cached("The Musso & Frank Grill", "Los Angeles", "USA")
+    coords = geocoder.geocode("The Musso & Frank Grill", "Los Angeles", "USA", 34.0522, -118.2437)
+    assert coords == (34.10176, -118.3353)
+    assert len(calls) == 2
+
+    # Second call uses v2 cache without hitting Nominatim
+    coords2 = geocoder.geocode("The Musso & Frank Grill", "Los Angeles", "USA", 34.0522, -118.2437)
+    assert coords2 == (34.10176, -118.3353)
+    assert len(calls) == 2
+
+
+def test_backfill_city_places_skips_gear_and_preserves_existing_coords(tmp_path: Path):
+    from podatlas_pipeline.cli import backfill_city_places
+    from podatlas_pipeline.models import CityData, PlaceOrGearRecord
+
+    class _StubGeocoder:
+        def __init__(self):
+            self.queried: list[str] = []
+
+        def is_cached(self, place_name: str, city_name: str, country: str) -> bool:
+            return False
+
+        def geocode(self, place_name: str, city_name: str, country: str, city_lat: float, city_lon: float):
+            self.queried.append(place_name)
+            if place_name == "The Musso & Frank Grill":
+                return (34.10176, -118.3353)
+            return None
+
+    cities = {
+        "los-angeles-usa": CityData(
+            id="los-angeles-usa",
+            name="Los Angeles",
+            country="USA",
+            lat=34.0522,
+            lon=-118.2437,
+            primaryCategory="Food",
+            tagline="LA food tour.",
+            placesAndGear=[
+                PlaceOrGearRecord(
+                    name="Hollywood",
+                    type="Landmark",
+                    note="Already pinned.",
+                    episodeId="ep-1",
+                    timestampSec=120,
+                    show="Food Pod",
+                    lat=34.098,
+                    lon=-118.32952,
+                ),
+                PlaceOrGearRecord(
+                    name="The Musso & Frank Grill",
+                    type="Food",
+                    note="Classic Hollywood grill.",
+                    episodeId="ep-1",
+                    timestampSec=1647,
+                    show="Food Pod",
+                    lat=None,
+                    lon=None,
+                ),
+                PlaceOrGearRecord(
+                    name="Packing Cubes",
+                    type="Gear",
+                    note="Lightweight travel organizer.",
+                    episodeId="ep-1",
+                    timestampSec=300,
+                    show="Food Pod",
+                    lat=None,
+                    lon=None,
+                ),
+            ],
+        )
+    }
+
+    stub = _StubGeocoder()
+    res = backfill_city_places(cities, place_geocoder=stub)  # type: ignore[arg-type]
+
+    # Gear and already-geocoded places are never sent to the geocoder
+    assert stub.queried == ["The Musso & Frank Grill"]
+    assert len(res["geocoded"]) == 1
+
+    places = {p.name: p for p in cities["los-angeles-usa"].placesAndGear}
+    # Existing coordinates untouched
+    assert places["Hollywood"].lat == 34.098
+    assert places["Hollywood"].lon == -118.32952
+    # Missing place filled without altering metadata
+    musso = places["The Musso & Frank Grill"]
+    assert (musso.lat, musso.lon) == (34.10176, -118.3353)
+    assert musso.note == "Classic Hollywood grill."
+    assert musso.type == "Food"
+    assert musso.episodeId == "ep-1"
+    assert musso.timestampSec == 1647
+    assert musso.show == "Food Pod"
+    # Gear stays ungeocoded
+    assert places["Packing Cubes"].lat is None
+    assert places["Packing Cubes"].lon is None
+
+
