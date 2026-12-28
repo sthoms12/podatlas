@@ -11,6 +11,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Old Bridge in Albi (Pont Vieux)</name>
+      <description>[Landmark] Historic bridge across the Tarn River near the Lapérouse Museum, recommended for its beautiful views of the cathedral, basilica, and palace. (Join Us in France @ 39:37)</description>
+      <Point>
+        <coordinates>2.14456,43.93121,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Albi Cathedral</name>
       <description>[Landmark] Iconic landmark in Albi's UNESCO World Heritage center, visible in a scenic view from the Old Bridge and museum area. (Join Us in France @ 39:44)</description>
       <Point>

@@ -5,7 +5,7 @@
     <description>Exploring the city on foot during The Great LA Walk</description>
     <Placemark>
       <name>Hollywood</name>
-      <description>[Landmark] Neighborhood featured as the setting for a breakfast, lunch, and dinner food tour. (Richard's Famous Food Podcast @ 00:00)</description>
+      <description>[Landmark] Neighborhood featured as the setting for a breakfast, lunch, and dinner food tour. (Richard's Famous Food Podcast @ 08:49)</description>
       <Point>
         <coordinates>-118.32952,34.098,0</coordinates>
       </Point>
@@ -29,6 +29,13 @@
       <description>[Landmark] City in the Los Angeles area where Quarter Sheets originally operated as a porch pop-up. (This Is TASTE @ 00:00)</description>
       <Point>
         <coordinates>-118.24785,34.14694,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Musso &amp; Frank Grill</name>
+      <description>[Food] Restaurant given special thanks in the episode credits. (Richard's Famous Food Podcast @ 27:27)</description>
+      <Point>
+        <coordinates>-118.3353,34.10176,0</coordinates>
       </Point>
     </Placemark>
   </Document>

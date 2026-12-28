@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Charleston, USA</name>
     <description>Acclaimed Southern food city home to award-winning Texas-style barbecue</description>
     <Placemark>
+      <name>Bintü Atelier</name>
+      <description>[Food] African-inspired restaurant in Charleston, SC owned and operated by Bintou N'Daw and her husband, known for layered flavors and storytelling as it transitions from takeout to a full restaurant experience. (The Southern Fork @ 00:00)</description>
+      <Point>
+        <coordinates>-79.93817,32.79718,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Munkle Brewing Co.</name>
       <description>[Food] Award-winning craft brewery in Charleston's Neck area known for blending traditional brewing, local ingredients, and hospitality. (The Southern Fork @ 00:00)</description>
       <Point>

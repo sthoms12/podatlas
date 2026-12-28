@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Brisbane, Australia</name>
     <description>Historic Queensland capital home to King George Square</description>
     <Placemark>
+      <name>King George Square (formerly Market/Albert Square)</name>
+      <description>[Landmark] Central Brisbane square where Queensland Railways exhibited the C18 No. 692 and A10 No. 3 locomotives in 1914. (The Queensland Rail History Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>153.02396,-27.46847,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Queensland Museum Rail Workshops</name>
       <description>[Landmark] Rail museum represented by curator Rob Shiels, who shares insights on moving historic rail equipment. (The Queensland Rail History Podcast @ 47:00)</description>
       <Point>

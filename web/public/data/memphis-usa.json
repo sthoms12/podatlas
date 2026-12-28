@@ -41,7 +41,7 @@
       "summary": "Food and history enthusiasts learn how Clarence Saunders revolutionized modern grocery shopping in Memphis in 1916 with the patented self-service Piggly Wiggly system, explored through a visit to the city's Pink Palace Museum.",
       "mentions": [
         {
-          "sec": 0,
+          "sec": 255,
           "type": "place",
           "label": "Pink Palace Museum"
         },
@@ -121,7 +121,7 @@
       "type": "Landmark",
       "note": "Memphis museum visited to explore exhibits and history on how Piggly Wiggly transformed grocery shopping.",
       "episodeId": "gravy-2c5c0e1da9",
-      "timestampSec": 0,
+      "timestampSec": 255,
       "show": "Gravy",
       "lat": 35.12534,
       "lon": -89.95936,

@@ -11,6 +11,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Baia (Submerged Archaeological Park)</name>
+      <description>[Landmark] Ancient Roman luxury resort 10 miles west of Naples with half of the city underwater, explorable on land or via glass-bottom boat, snorkeling, or scuba. (Untold Italy @ 57:12)</description>
+      <Point>
+        <coordinates>14.07075,40.81889,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Calata San Francesco</name>
       <description>[Landmark] Scenic historic stairway winding from Vomero down to the seaside in Chiaia with dramatic Mediterranean views. (Untold Italy @ 40:34)</description>
       <Point>
@@ -57,6 +64,13 @@
       <description>[Landmark] Upscale coastal neighborhood ('Beverly Hills of Naples') known for designer shopping, waterfront eateries, and kiosks selling hot taralli. (Untold Italy @ 40:50)</description>
       <Point>
         <coordinates>14.22827,40.83527,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cumae (Temple of Apollo)</name>
+      <description>[Landmark] The oldest Greek colony in the West, home to the Temple of Apollo and the oldest Roman amphitheater nearby. (Truly Expat Travel @ 09:52)</description>
+      <Point>
+        <coordinates>14.48445,40.74915,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

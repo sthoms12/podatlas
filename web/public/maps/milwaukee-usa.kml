@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Milwaukee, USA</name>
     <description>Midwestern enclave known as Cream City, featuring beer heritage, art, and historic architecture</description>
     <Placemark>
+      <name>Bavarian Bierhaus</name>
+      <description>[Food] Bavarian restaurant and beer hall visited or discussed. (Out Of Office: A Travel Podcast @ 11:43)</description>
+      <Point>
+        <coordinates>-87.92027,43.11581,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Milwaukee Museum of Art</name>
       <description>[Landmark] Art museum noted alongside its Burke Brise Soleil feature. (Out Of Office: A Travel Podcast @ 32:02)</description>
       <Point>

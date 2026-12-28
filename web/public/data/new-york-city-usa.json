@@ -220,7 +220,7 @@
       "summary": "Explore the 100-year history of New York City's Macy’s Thanksgiving Day Parade, from its 1924 beginnings in Manhattan to its evolution into a televised holiday spectacle filled with giant balloons and commercial kitsch.",
       "mentions": [
         {
-          "sec": 0,
+          "sec": 807,
           "type": "place",
           "label": "Manhattan"
         },
@@ -481,7 +481,7 @@
       "summary": "This episode explores the 1970s origins, architectural controversy, and lasting cultural impact of the World Trade Center in Manhattan's Financial District. Listeners learn how the Twin Towers redefined New York City's skyline and how their legacy is preserved today at the National September 11 Memorial and Museum.",
       "mentions": [
         {
-          "sec": 0,
+          "sec": 1909,
           "type": "place",
           "label": "World Trade Center (Twin Towers)"
         },
@@ -585,7 +585,7 @@
       "summary": "This episode explores the overlooked history of Downtown Brooklyn, tracing its evolution from an independent 19th-century city and Gilded Age commercial hub to a modernizing district of tech campuses and high-rise towers. Listeners learn how historic civic, shopping, and dining landmarks around Borough Hall survive amid decades of urban renewal and zoning changes.",
       "mentions": [
         {
-          "sec": 0,
+          "sec": 615,
           "type": "place",
           "label": "Downtown Brooklyn"
         },
@@ -678,7 +678,7 @@
       "summary": "This episode explores the dramatic history behind the Statue of Liberty's arrival in New York City, detailing the post-Civil War skepticism and stalled fundraising for its pedestal. Listeners learn how a newspaper publisher's innovative campaign finally secured the funds needed to erect the iconic monument on its island.",
       "mentions": [
         {
-          "sec": 0,
+          "sec": 511,
           "type": "place",
           "label": "Statue of Liberty"
         }
@@ -1074,7 +1074,7 @@
       "type": "Landmark",
       "note": "Historic civic center and former heart of the independent City of Brooklyn, featuring shopping districts, a tech campus, and high-rise towers.",
       "episodeId": "the-bo-eb614313e4",
-      "timestampSec": 0,
+      "timestampSec": 615,
       "show": "The Bowery Boys",
       "lat": 40.69157,
       "lon": -73.98676,
@@ -1094,7 +1094,7 @@
       "type": "Landmark",
       "note": "Iconic monument gifted by France and dedicated on October 28, 1886, after overcoming years of resistance and pedestal fundraising delays.",
       "episodeId": "the-bo-bf1a3b8ef2",
-      "timestampSec": 0,
+      "timestampSec": 511,
       "show": "The Bowery Boys",
       "lat": 40.68944,
       "lon": -74.04472,
@@ -1634,7 +1634,7 @@
       "type": "Landmark",
       "note": "Designed by Minoru Yamasaki and opened in 1973, the complex redefined the New York skyline and became an architectural and cultural icon.",
       "episodeId": "the-bo-20cbde444f",
-      "timestampSec": 0,
+      "timestampSec": 1909,
       "show": "The Bowery Boys",
       "lat": null,
       "lon": null,
@@ -2494,7 +2494,7 @@
       "type": "Landmark",
       "note": "The New York City borough whose streets host the annual Macy's Thanksgiving Day Parade route.",
       "episodeId": "the-bo-758062ae94",
-      "timestampSec": 0,
+      "timestampSec": 807,
       "show": "The Bowery Boys",
       "lat": 40.75796,
       "lon": -73.98553,

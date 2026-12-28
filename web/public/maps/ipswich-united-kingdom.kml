@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Ipswich, United Kingdom</name>
     <description>Cardinal Thomas Wolsey's historic Tudor birthplace and bustling Suffolk port town.</description>
     <Placemark>
+      <name>1430 Timber-Framed Tudor Inn (St Peter's Street)</name>
+      <description>[Landmark] Privately cared-for medieval building dated by dendrochronology to 1430 with rare carved wyvern and pomegranate woodwork, standing opposite the former site of Lord Curzon's mansion. (The Tudor History &amp; Travel Show @ 46:07)</description>
+      <Point>
+        <coordinates>1.15416,52.05317,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>St Peter's Church</name>
       <description>[Landmark] Extant medieval church expanded by Wolsey in 1527 to serve as the chapel and initial schoolroom for his Ipswich college, still retaining Wolsey's roof. (The Tudor History &amp; Travel Show @ 70:57)</description>
       <Point>
@@ -29,6 +36,13 @@
       <description>[Landmark] Site of the former Holy Trinity Monastery, one of two local religious houses Wolsey closed down in the 1520s with Thomas Cromwell's assistance. (The Tudor History &amp; Travel Show @ 73:51)</description>
       <Point>
         <coordinates>1.15825,52.06059,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Magdalen College Great Hall (Oxford)</name>
+      <description>[Landmark] Houses both the surviving seal of Wolsey's Ipswich College and its original foundation stone set into a wall. (The Tudor History &amp; Travel Show @ 79:20)</description>
+      <Point>
+        <coordinates>1.16797,52.05619,0</coordinates>
       </Point>
     </Placemark>
   </Document>

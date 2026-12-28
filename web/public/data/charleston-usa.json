@@ -95,7 +95,7 @@
       "summary": "Dietician Olivia Myers discusses GroceryRx, the food pharmacy and nutrition education arm of Charleston's Lowcountry Street Grocery. Listeners learn about grassroots efforts to address food insecurity and improve community health through local food programs in the South Carolina Lowcountry.",
       "mentions": [
         {
-          "sec": 0,
+          "sec": 902,
           "type": "place",
           "label": "Lowcountry Street Grocery (GroceryRx)"
         }
@@ -112,8 +112,8 @@
       "episodeId": "the-so-62cf7c062b",
       "timestampSec": 0,
       "show": "The Southern Fork",
-      "lat": null,
-      "lon": null,
+      "lat": 32.79718,
+      "lon": -79.93817,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -130,7 +130,7 @@
       "type": "Food",
       "note": "Charleston-based street grocery and its food pharmacy and nutrition education arm working to combat food insecurity in the Lowcountry.",
       "episodeId": "the-so-74d8daf8b5",
-      "timestampSec": 0,
+      "timestampSec": 902,
       "show": "The Southern Fork",
       "lat": null,
       "lon": null,

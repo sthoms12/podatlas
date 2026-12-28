@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Athens, Greece</name>
     <description>Birthplace of authentic rebetiko tavernas and vibrant neighborhood nightlife</description>
     <Placemark>
+      <name>Aggelos (Exarchia)</name>
+      <description>[Food] Essential stop where younger musicians gather to play the bouzouki. (Unpacked by AFAR @ 15:15)</description>
+      <Point>
+        <coordinates>23.84114,38.02529,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Exarchia</name>
       <description>[Landmark] Athens neighborhood suggested for finding authentic rebetiko and younger bouzouki players. (Unpacked by AFAR @ 16:09)</description>
       <Point>

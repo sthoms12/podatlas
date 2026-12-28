@@ -11,10 +11,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Fargiano Museum (Museo Faggiano)</name>
+      <description>[Landmark] Private museum created after a family renovating a planned restaurant uncovered layers of Roman and pre-Roman relics beneath the floor. (Untold Italy @ 19:32)</description>
+      <Point>
+        <coordinates>18.17238,40.35011,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Pasticciotto</name>
       <description>[Food] Shortbread pastry filled with lemon-scented custard, traditionally eaten with Caffè Leccese. (Untold Italy @ 36:58)</description>
       <Point>
         <coordinates>18.30819,39.84575,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chapel of St. Paul (Galatina)</name>
+      <description>[Landmark] Historic chapel in nearby Galatina tied to the traditional Pizzica folk music and dance. (Untold Italy @ 42:18)</description>
+      <Point>
+        <coordinates>18.16784,40.17428,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

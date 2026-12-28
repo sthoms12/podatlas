@@ -543,7 +543,7 @@
     "cityId": "bogota-colombia",
     "tab": "places",
     "episodeId": "colomb-1c17633ce8",
-    "timestampSec": 0
+    "timestampSec": 2505
   },
   {
     "kind": "City",
@@ -1036,7 +1036,7 @@
     "cityId": "cairo-egypt",
     "tab": "places",
     "episodeId": "histor-15bc053f92",
-    "timestampSec": 0
+    "timestampSec": 30
   },
   {
     "kind": "Landmark",
@@ -1239,7 +1239,7 @@
     "cityId": "charleston-usa",
     "tab": "places",
     "episodeId": "the-so-74d8daf8b5",
-    "timestampSec": 0
+    "timestampSec": 902
   },
   {
     "kind": "Food",
@@ -1995,7 +1995,7 @@
     "cityId": "chichibu-japan",
     "tab": "places",
     "episodeId": "japan--cd86f8c75a",
-    "timestampSec": 0
+    "timestampSec": 146
   },
   {
     "kind": "Landmark",
@@ -3423,7 +3423,7 @@
     "cityId": "izumo-japan",
     "tab": "places",
     "episodeId": "japan--0095a61867",
-    "timestampSec": 0
+    "timestampSec": 143
   },
   {
     "kind": "Landmark",
@@ -4714,7 +4714,7 @@
     "cityId": "los-angeles-usa",
     "tab": "places",
     "episodeId": "richar-5e45f6be78",
-    "timestampSec": 0
+    "timestampSec": 529
   },
   {
     "kind": "Food",
@@ -5798,7 +5798,7 @@
     "cityId": "memphis-usa",
     "tab": "places",
     "episodeId": "gravy-2c5c0e1da9",
-    "timestampSec": 0
+    "timestampSec": 255
   },
   {
     "kind": "City",
@@ -7213,7 +7213,7 @@
     "cityId": "new-york-city-usa",
     "tab": "places",
     "episodeId": "the-bo-eb614313e4",
-    "timestampSec": 0
+    "timestampSec": 615
   },
   {
     "kind": "Landmark",
@@ -7222,7 +7222,7 @@
     "cityId": "new-york-city-usa",
     "tab": "places",
     "episodeId": "the-bo-bf1a3b8ef2",
-    "timestampSec": 0
+    "timestampSec": 511
   },
   {
     "kind": "Landmark",
@@ -7465,7 +7465,7 @@
     "cityId": "new-york-city-usa",
     "tab": "places",
     "episodeId": "the-bo-20cbde444f",
-    "timestampSec": 0
+    "timestampSec": 1909
   },
   {
     "kind": "Landmark",
@@ -7852,7 +7852,7 @@
     "cityId": "new-york-city-usa",
     "tab": "places",
     "episodeId": "the-bo-758062ae94",
-    "timestampSec": 0
+    "timestampSec": 807
   },
   {
     "kind": "Landmark",

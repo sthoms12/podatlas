@@ -25,6 +25,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Menin Gate (Ypres)</name>
+      <description>[Landmark] Belgian memorial an easy drive from Lille where the Last Post ceremony honors Commonwealth soldiers every evening at 8:00 PM. (Join Us in France @ 21:33)</description>
+      <Point>
+        <coordinates>3.04214,50.63529,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Palais des Beaux-Arts de Lille</name>
       <description>[Landmark] One of the largest art museums in France outside Paris, praised for its impressive curation. (Join Us in France @ 10:12)</description>
       <Point>

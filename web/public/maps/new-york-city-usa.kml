@@ -40,14 +40,14 @@
     </Placemark>
     <Placemark>
       <name>Downtown Brooklyn</name>
-      <description>[Landmark] Historic civic center and former heart of the independent City of Brooklyn, featuring shopping districts, a tech campus, and high-rise towers. (The Bowery Boys @ 00:00)</description>
+      <description>[Landmark] Historic civic center and former heart of the independent City of Brooklyn, featuring shopping districts, a tech campus, and high-rise towers. (The Bowery Boys @ 10:15)</description>
       <Point>
         <coordinates>-73.98676,40.69157,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
       <name>Statue of Liberty</name>
-      <description>[Landmark] [UNESCO World Heritage] Iconic monument gifted by France and dedicated on October 28, 1886, after overcoming years of resistance and pedestal fundraising delays. (The Bowery Boys @ 00:00)</description>
+      <description>[Landmark] [UNESCO World Heritage] Iconic monument gifted by France and dedicated on October 28, 1886, after overcoming years of resistance and pedestal fundraising delays. (The Bowery Boys @ 08:31)</description>
       <Point>
         <coordinates>-74.04472,40.68944,0</coordinates>
       </Point>
@@ -418,7 +418,7 @@
     </Placemark>
     <Placemark>
       <name>Manhattan</name>
-      <description>[Landmark] The New York City borough whose streets host the annual Macy's Thanksgiving Day Parade route. (The Bowery Boys @ 00:00)</description>
+      <description>[Landmark] The New York City borough whose streets host the annual Macy's Thanksgiving Day Parade route. (The Bowery Boys @ 13:27)</description>
       <Point>
         <coordinates>-73.98553,40.75796,0</coordinates>
       </Point>

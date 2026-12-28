@@ -11,6 +11,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Bishop's Palace (Hofburg Brixen)</name>
+      <description>[Landmark] Hosts an immersive, standing-room multimedia light and music fairy-tale projection show across the palace walls during the Christmas market. (Untold Italy @ 08:01)</description>
+      <Point>
+        <coordinates>11.6559,46.71485,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Dolomiti Superski</name>
       <description>[Landmark] Massive winter sports area covering 450 ski lifts across the Dolomites on a single pass, suitable for beginners and experts alike. (Untold Italy @ 11:05)</description>
       <Point>
@@ -36,6 +43,20 @@
       <description>[Landmark] Bolzano's central square for over 900 years, centered around the statue of Walther von der Vogelweide and hosting 80 Christmas market stalls. (Untold Italy @ 12:20)</description>
       <Point>
         <coordinates>11.35477,46.49814,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Stelvio Cheese (Mila)</name>
+      <description>[Food] Rich local Alpine cheese made from hay milk, available to sample at market booths. (Untold Italy @ 32:37)</description>
+      <Point>
+        <coordinates>11.3837,46.49385,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tower of 12 (Zwölferturm) in Sterzing</name>
+      <description>[Landmark] 15th-century clock tower anchoring Sterzing's intimate and romantic Christmas market. (Untold Italy @ 28:15)</description>
+      <Point>
+        <coordinates>11.43133,46.89884,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

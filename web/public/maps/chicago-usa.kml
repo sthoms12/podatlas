@@ -25,6 +25,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>American Indian Center (AIC)</name>
+      <description>[Landmark] Founded in 1953 near Wilson Avenue to help Native families transition to urban life; continues to serve as a cultural focal point hosting elder luncheons and powwows. (Curious City (WBEZ) @ 07:42)</description>
+      <Point>
+        <coordinates>-87.71377,41.96998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Jackson Park</name>
       <description>[Landmark] South Side Chicago park featuring the Jackson Park Lagoon, 120 cherry trees planted in 2013, and the Osaka Garden. (Curious City (WBEZ) @ 01:40)</description>
       <Point>

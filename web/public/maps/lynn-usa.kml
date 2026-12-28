@@ -3,5 +3,19 @@
   <Document>
     <name>PodAtlas Pins — Lynn, USA</name>
     <description>Historic Massachusetts city where Lydia Pinkham built a Victorian women's health empire</description>
+    <Placemark>
+      <name>Lydia E. Pinkham House (285 Western Ave)</name>
+      <description>[Landmark] A modest two-and-a-half-story white clapboard National Historic Landmark where Lydia Pinkham brewed her Vegetable Compound on her kitchen stove. (The Atlas Obscura Podcast @ 02:27)</description>
+      <Point>
+        <coordinates>-70.95068,42.47572,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lydia Pinkham Laboratory Building (271 Western Ave)</name>
+      <description>[Landmark] A four-story red brick factory with Lydia E. Pinkham's name still visible on the facade, now converted into a thriving space for local artists, painters, and makers. (The Atlas Obscura Podcast @ 00:32)</description>
+      <Point>
+        <coordinates>-70.95079,42.47659,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>

@@ -25,10 +25,31 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Department of Industry and Commerce (Kildare Street)</name>
+      <description>[Landmark] Features impressive carved reliefs by sculptor Gabrielle Hayes depicting Irish industry through the ages. (Three Castles Burning @ 16:50)</description>
+      <Point>
+        <coordinates>-6.2545,53.34112,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Drumanagh Promontory Fort</name>
       <description>[Landmark] Scenic coastal headland between Loughshinny and Rush featuring Iron Age earthworks, a deep ditch, and an early 19th-century Martello tower, popular for walks and sea air. (Amplify Archaeology Podcast @ 04:26)</description>
       <Point>
         <coordinates>-6.07867,53.5407,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Eblana Theatre</name>
+      <description>[Landmark] Historic subterranean theatre inside Busáras that originally showed newsreels for waiting passengers before becoming an important Dublin venue. (Three Castles Burning @ 20:05)</description>
+      <Point>
+        <coordinates>-6.26056,53.35789,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fallon's Bar (The Capstan)</name>
+      <description>[Food] Historic Dublin pub where boxer Dan Donnelly died and where a replica of his famous preserved arm is on public display. (Three Castles Burning @ 38:52)</description>
+      <Point>
+        <coordinates>-6.27338,53.33898,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -134,6 +155,13 @@
       <description>[Food] Famous pub right beside Glasnevin Cemetery's wall, standing where the cemetery's Cuban bloodhounds were once housed. (Three Castles Burning @ 34:24)</description>
       <Point>
         <coordinates>-6.27193,53.36966,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Molyneux House (Bride Street)</name>
+      <description>[Landmark] Converted former Huguenot church that housed Sam Stephenson and Arthur Gibney's offices before mostly being demolished for a hotel. (Three Castles Burning @ 04:21)</description>
+      <Point>
+        <coordinates>-6.26973,53.33983,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

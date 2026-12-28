@@ -28,7 +28,7 @@
           "label": "Saqqara"
         },
         {
-          "sec": 0,
+          "sec": 30,
           "type": "place",
           "label": "Dahshur"
         },
@@ -140,7 +140,7 @@
       "type": "Landmark",
       "note": "Pyramid field explored as part of the Cairo-based tour itinerary.",
       "episodeId": "histor-15bc053f92",
-      "timestampSec": 0,
+      "timestampSec": 30,
       "show": "The History of Egypt Podcast",
       "lat": 29.97604,
       "lon": 31.13041,

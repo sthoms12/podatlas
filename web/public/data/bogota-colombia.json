@@ -23,7 +23,7 @@
           "label": "The British Cemetery at Aleppo"
         },
         {
-          "sec": 0,
+          "sec": 2505,
           "type": "place",
           "label": "British Cemetery"
         }
@@ -57,7 +57,7 @@
       "type": "Landmark",
       "note": "A serene, historic resting place in Bogotá marked by a yellow gate and tombstones sharing stories of lives lived across continents.",
       "episodeId": "colomb-1c17633ce8",
-      "timestampSec": 0,
+      "timestampSec": 2505,
       "show": "Colombia Calling",
       "lat": null,
       "lon": null,

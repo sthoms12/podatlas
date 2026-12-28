@@ -30,7 +30,7 @@
       "summary": "Host Richard Parks III takes fellow podcaster David Weinberg on a Hollywood food tour for breakfast, lunch, and dinner alongside Chef Wolfgang Puck.",
       "mentions": [
         {
-          "sec": 0,
+          "sec": 529,
           "type": "place",
           "label": "Hollywood"
         },
@@ -378,7 +378,7 @@
       "type": "Landmark",
       "note": "Neighborhood featured as the setting for a breakfast, lunch, and dinner food tour.",
       "episodeId": "richar-5e45f6be78",
-      "timestampSec": 0,
+      "timestampSec": 529,
       "show": "Richard's Famous Food Podcast",
       "lat": 34.098,
       "lon": -118.32952,
@@ -460,8 +460,8 @@
       "episodeId": "richar-5e45f6be78",
       "timestampSec": 1647,
       "show": "Richard's Famous Food Podcast",
-      "lat": null,
-      "lon": null,
+      "lat": 34.10176,
+      "lon": -118.3353,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

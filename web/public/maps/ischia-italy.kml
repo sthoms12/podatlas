@@ -11,6 +11,27 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Lacco Ameno</name>
+      <description>[Landmark] Elegant area in Ischia known for independent boutiques, artisan jewelry, and thermal skincare products. (Untold Italy @ 22:50)</description>
+      <Point>
+        <coordinates>13.90955,40.72688,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sant'Angelo</name>
+      <description>[Landmark] Picturesque, boutique-style Mediterranean fishing village on Ischia. (Untold Italy @ 18:22)</description>
+      <Point>
+        <coordinates>13.90955,40.72688,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Forio</name>
+      <description>[Landmark] Relaxed commune on Ischia home to botanical gardens and beaches. (Untold Italy @ 18:02)</description>
+      <Point>
+        <coordinates>13.90955,40.72688,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Michelangelo</name>
       <description>[Food] Restaurant on Capri where guest Holly Starr met her husband. (Untold Italy @ 03:45)</description>
       <Point>

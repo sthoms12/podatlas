@@ -39,6 +39,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Cosquer Cave (Grotte Cosquer)</name>
+      <description>[Landmark] Must-see reproduction of an underwater prehistoric painted cave explored aboard a small boat. (Join Us in France @ 10:39)</description>
+      <Point>
+        <coordinates>5.44894,43.20277,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Cours Julien</name>
       <description>[Landmark] Lively artistic district not far from the city center. (Join Us in France @ 27:13)</description>
       <Point>
@@ -102,6 +109,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Notre-Dame de la Garde (La Bonne Mère)</name>
+      <description>[Landmark] Iconic hilltop basilica overlooking Marseille with 360-degree panoramic views. (Join Us in France @ 12:25)</description>
+      <Point>
+        <coordinates>5.37124,43.28395,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Old Port (Vieux-Port)</name>
+      <description>[Landmark] Central marina renovated by Norman Foster, featuring a daily morning fish market and boat shuttles. (Join Us in France @ 04:02)</description>
+      <Point>
+        <coordinates>5.36928,43.29458,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Palais Longchamp</name>
       <description>[Landmark] 1860s Belle Époque palace with a park, fountain, Natural History Museum, and Musée des Beaux-Arts featuring 1720 plague paintings. (Join Us in France @ 12:45)</description>
       <Point>
@@ -113,6 +134,13 @@
       <description>[Landmark] Home stadium of Olympique de Marseille where fans sing local rap anthems like 'Bande Organisée' during matches. (Unpacked by AFAR @ 14:46)</description>
       <Point>
         <coordinates>5.39591,43.26985,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unité d'Habitation (Maison du Fada)</name>
+      <description>[Landmark] Le Corbusier's UNESCO-listed brutalist residential building; free to visit the rooftop, cafe, and shops, with apartment tours via the tourist office. (Join Us in France @ 32:18)</description>
+      <Point>
+        <coordinates>5.39628,43.26146,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

@@ -39,6 +39,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Lyon Cathedral (Cathédrale Saint-Jean)</name>
+      <description>[Landmark] Beautiful cathedral in Vieux Lyon featuring an astronomical clock that chimes several times a day. (Join Us in France @ 24:54)</description>
+      <Point>
+        <coordinates>4.82742,45.76071,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Maison des Canuts</name>
       <description>[Landmark] Museum dedicated to Lyon's silk industry featuring antique looms and a Jacquard machine demonstration. (Join Us in France @ 39:29)</description>
       <Point>
@@ -57,6 +64,13 @@
       <description>[Landmark] Modern museum with engaging permanent and temporary exhibitions; recommended overall, though skip the cafeteria sandwiches. (Join Us in France @ 45:49)</description>
       <Point>
         <coordinates>4.81816,45.73268,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Praluline (Pralus)</name>
+      <description>[Food] Delicious pink praline brioche specialty; recommended to buy in a protective metal tin at the airport to bring home. (Join Us in France @ 50:22)</description>
+      <Point>
+        <coordinates>4.82784,45.76277,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
