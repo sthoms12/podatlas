@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Brisbane, Australia Podcast Playlist</title>
+    <link>https://podatlas.app/city/brisbane-australia</link>
+    <atom:link href="https://podatlas.app/feeds/brisbane-australia.xml" rel="self" type="application/rss+xml" />
+    <description>Historic Queensland capital home to King George Square</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Historic Queensland capital home to King George Square</itunes:summary>
+    <item>
+      <title>The Queensland Rail History Podcast — Ep 23 – Two Trains, One City Square: How Did It Happen?</title>
+      <guid isPermaLink="false">podatlas:brisbane-australia:queens-a3e5f7d354</guid>
+      <link>https://podatlas.app/city/brisbane-australia</link>
+      <pubDate>Fri, 14 Mar 2025 00:00:00 +0000</pubDate>
+      <description>The Queensland Rail History Podcast: Discover the 1914 history behind how Queensland Railways brought two steam locomotives into central Brisbane's King George Square to celebrate 50 years of railway construction.
+
+Mentioned:
+• [00:00] King George Square (formerly Market/Albert Square) (place)
+• [47:00] Queensland Museum Rail Workshops (place)</description>
+      <itunes:author>The Queensland Rail History Podcast</itunes:author>
+      <itunes:duration>4440</itunes:duration>
+      <itunes:summary>Discover the 1914 history behind how Queensland Railways brought two steam locomotives into central Brisbane's King George Square to celebrate 50 years of railway construction.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1823610/episodes/16789145-ep-23-two-trains-one-city-square-how-did-it-happen.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

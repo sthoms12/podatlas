@@ -36,6 +36,34 @@
       "summary": "Journalist Dylan Jones shares insider stories from the height of London's culinary revolution, exploring how the city became a global dining capital filled with eccentric restaurateurs, celebrity intrigue, and scandalous eateries.",
       "mentions": [],
       "source": "podcast"
+    },
+    {
+      "id": "out-of-85597829d4",
+      "show": "Out Of Office: A Travel Podcast",
+      "title": "London, with Mom!",
+      "category": "Travel",
+      "audioUrl": "https://traffic.libsyn.com/secure/outofofficepod/Out_of_Office_Episode_233.mp3?dest-id=782160",
+      "durationSec": 2692,
+      "publishedAt": "2026-08-25",
+      "summary": "Kiernan returns to London with his mother to revisit classic attractions alongside newer cultural openings and West End musicals. Highlights covered include the Churchill War Rooms, the V&A East Storehouse, Benjamin Pollock's Toy Shop in Covent Garden, and hit shows like Oliver, Six, and Operation Mincemeat.",
+      "mentions": [
+        {
+          "sec": 1103,
+          "type": "place",
+          "label": "Benjamin Pollock's Toy Shop"
+        },
+        {
+          "sec": 1621,
+          "type": "place",
+          "label": "Churchill War Rooms"
+        },
+        {
+          "sec": 1809,
+          "type": "place",
+          "label": "V&A East Storehouse"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -135,6 +163,66 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Gone Medieval"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Benjamin Pollock's Toy Shop",
+      "type": "Landmark",
+      "note": "Historic toy shop located in Covent Garden, London.",
+      "episodeId": "out-of-85597829d4",
+      "timestampSec": 1103,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 51.51197,
+      "lon": -0.12263,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Churchill War Rooms",
+      "type": "Landmark",
+      "note": "Historic WWII museum and underground bunker complex in London.",
+      "episodeId": "out-of-85597829d4",
+      "timestampSec": 1621,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 51.50221,
+      "lon": -0.12925,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "V&A East Storehouse",
+      "type": "Landmark",
+      "note": "V&A museum venue and collection space in East London.",
+      "episodeId": "out-of-85597829d4",
+      "timestampSec": 1809,
+      "show": "Out Of Office: A Travel Podcast",
+      "lat": 51.54644,
+      "lon": -0.02118,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,

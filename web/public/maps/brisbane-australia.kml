@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Brisbane, Australia</name>
+    <description>Historic Queensland capital home to King George Square</description>
+    <Placemark>
+      <name>Queensland Museum Rail Workshops</name>
+      <description>[Landmark] Rail museum represented by curator Rob Shiels, who shares insights on moving historic rail equipment. (The Queensland Rail History Podcast @ 47:00)</description>
+      <Point>
+        <coordinates>152.75918,-27.59752,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

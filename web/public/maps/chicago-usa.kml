@@ -4,10 +4,24 @@
     <name>PodAtlas Pins — Chicago, USA</name>
     <description>Winding political wards and hidden unincorporated enclaves on the Southwest Side</description>
     <Placemark>
+      <name>Giordano's</name>
+      <description>[Food] Recommended by 2 shows. Logan Square location on Milwaukee Avenue passed during a tumultuous family funeral procession. (Curious City (WBEZ) @ 20:47)</description>
+      <Point>
+        <coordinates>-87.77554,41.9528,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Obama Presidential Center</name>
       <description>[Landmark] Recommended by 2 shows. Located directly across the street from the Osaka Garden, expected to bring more visitors to the area. (Curious City (WBEZ) @ 01:35)</description>
       <Point>
         <coordinates>-87.58642,41.78641,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Logan Square</name>
+      <description>[Landmark] Neighborhood featuring a central monument and serving as the main hub for Joos's street art and murals. (Curious City (WBEZ) @ 05:06)</description>
+      <Point>
+        <coordinates>-87.70676,41.92837,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -22,13 +36,6 @@
       <description>[Landmark] The oldest continuously operating blues club in Chicago, located in Lincoln Park. (Curious City (WBEZ) @ 10:13)</description>
       <Point>
         <coordinates>-87.64921,41.92871,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Logan Square</name>
-      <description>[Landmark] Neighborhood featuring a central monument and serving as the main hub for Joos's street art and murals. (Curious City (WBEZ) @ 05:06)</description>
-      <Point>
-        <coordinates>-87.70676,41.92837,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -74,6 +81,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Humboldt Park</name>
+      <description>[Landmark] Chicago neighborhood where a storyteller visited a curandero (traditional healer) for a spiritual cleansing. (Curious City (WBEZ) @ 24:46)</description>
+      <Point>
+        <coordinates>-87.72091,41.90279,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lincoln Park</name>
+      <description>[Landmark] Former cemetery turned park and zoo where spirits allegedly float around the greenery. (Curious City (WBEZ) @ 01:11)</description>
+      <Point>
+        <coordinates>-87.64783,41.9217,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>111th Street</name>
       <description>[Landmark] Southwest Side corridor bordering Mount Greenwood Cemetery where Irish and German saloons once served all-day funeral train visitors. (Curious City (WBEZ) @ 06:58)</description>
       <Point>
@@ -85,6 +106,13 @@
       <description>[Landmark] Elevated park and trail featuring Bird Eyes public art. (Out Of Office: A Travel Podcast @ 33:14)</description>
       <Point>
         <coordinates>-87.68597,41.91396,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Athenaeum Theater</name>
+      <description>[Landmark] Lakeview theater run by neighboring St. Alfonso's Church, featured in a detailed story about backstage hauntings and the spirit of Sister Agnes. (Curious City (WBEZ) @ 02:49)</description>
+      <Point>
+        <coordinates>-87.664,41.93546,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -123,6 +151,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Chicago Theater</name>
+      <description>[Landmark] Historic Chicago theater allegedly haunted by a ghost usher who shows guests to their seats. (Curious City (WBEZ) @ 02:41)</description>
+      <Point>
+        <coordinates>-87.62719,41.8855,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>CTA Blue Line</name>
       <description>[Landmark] The original CTA line where rail workers launched the holiday train tradition in 1992 to deliver charity food boxes. (Curious City (WBEZ) @ 08:45)</description>
       <Point>
@@ -144,6 +179,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Empty Bottle</name>
+      <description>[Landmark] Chicago venue that hosted the live Halloween taping of Curious City. (Curious City (WBEZ) @ 01:24)</description>
+      <Point>
+        <coordinates>-87.68665,41.90048,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Field Museum</name>
       <description>[Landmark] Natural history museum noted for SUE the T. rex. (Out Of Office: A Travel Podcast @ 23:30)</description>
       <Point>
@@ -155,13 +197,6 @@
       <description>[Food] Chicago doughnut shop highlighted in the episode. (Out Of Office: A Travel Podcast @ 16:36)</description>
       <Point>
         <coordinates>-87.63067,41.89017,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Giordano's</name>
-      <description>[Food] Famous Chicago pizza chain featured in the food discussion. (Out Of Office: A Travel Podcast @ 15:30)</description>
-      <Point>
-        <coordinates>-87.77554,41.9528,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -179,13 +214,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Humboldt Park</name>
-      <description>[Landmark] Chicago neighborhood noted for its vibrant Puerto Rican community. (Curious City (WBEZ) @ 00:49)</description>
-      <Point>
-        <coordinates>-87.72091,41.90279,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Hyde Park</name>
       <description>[Landmark] Southside neighborhood noted for multi-generational White Sox fan loyalty. (Curious City (WBEZ) @ 13:34)</description>
       <Point>
@@ -197,13 +225,6 @@
       <description>[Landmark] Northside neighborhood located just blocks from Wrigley Field. (Curious City (WBEZ) @ 13:29)</description>
       <Point>
         <coordinates>-87.66804,41.93269,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Lincoln Park</name>
-      <description>[Landmark] Chicago neighborhood home to the long-running blues club Kingston Mines. (Curious City (WBEZ) @ 10:19)</description>
-      <Point>
-        <coordinates>-87.64783,41.9217,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -246,6 +267,13 @@
       <description>[Landmark] One of the historic cemeteries clustered along the Southwest Side's porous glacial sand ridges near Mount Greenwood. (Curious City (WBEZ) @ 05:47)</description>
       <Point>
         <coordinates>-87.69299,41.68789,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Nederlander</name>
+      <description>[Landmark] Haunted Chicago theater where hundreds of people lost their lives in a fire more than 100 years ago. (Curious City (WBEZ) @ 02:36)</description>
+      <Point>
+        <coordinates>-87.62887,41.88495,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

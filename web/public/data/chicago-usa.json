@@ -447,6 +447,69 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "curiou-50bce79daf",
+      "show": "Curious City (WBEZ)",
+      "title": "Tales from the Curious Crypt",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/64007f16-9037-4980-a49b-4641c4bceb99/CC_Halloween_Live_Show_Podcast_FINAL.mp3",
+      "durationSec": 1779,
+      "publishedAt": "2026-10-28",
+      "summary": "Recorded live at the Empty Bottle for Halloween, three Chicagoans share personal ghost stories alongside the city's haunted history. Listeners learn about local spooky legends tied to landmarks like the Jane Addams Hull House, Lincoln Park, and the Athenaeum Theater in Lakeview.",
+      "mentions": [
+        {
+          "sec": 58,
+          "type": "place",
+          "label": "Jane Addams Hull House"
+        },
+        {
+          "sec": 71,
+          "type": "place",
+          "label": "Lincoln Park"
+        },
+        {
+          "sec": 84,
+          "type": "place",
+          "label": "Empty Bottle"
+        },
+        {
+          "sec": 156,
+          "type": "place",
+          "label": "Nederlander"
+        },
+        {
+          "sec": 161,
+          "type": "place",
+          "label": "Chicago Theater"
+        },
+        {
+          "sec": 169,
+          "type": "place",
+          "label": "Athenaeum Theater"
+        },
+        {
+          "sec": 296,
+          "type": "place",
+          "label": "St. Alfonso's Church"
+        },
+        {
+          "sec": 1247,
+          "type": "place",
+          "label": "Giordano's"
+        },
+        {
+          "sec": 1247,
+          "type": "place",
+          "label": "Logan Square"
+        },
+        {
+          "sec": 1486,
+          "type": "place",
+          "label": "Humboldt Park"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -533,6 +596,27 @@
   ],
   "placesAndGear": [
     {
+      "name": "Giordano's",
+      "type": "Food",
+      "note": "Logan Square location on Milwaukee Avenue passed during a tumultuous family funeral procession.",
+      "episodeId": "curiou-50bce79daf",
+      "timestampSec": 1247,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.9528,
+      "lon": -87.77554,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast",
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Obama Presidential Center",
       "type": "Landmark",
       "note": "Located directly across the street from the Osaka Garden, expected to bring more visitors to the area.",
@@ -546,6 +630,26 @@
       "uniqueShowCount": 2,
       "mentionedByShows": [
         "Out Of Office: A Travel Podcast",
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Logan Square",
+      "type": "Landmark",
+      "note": "Neighborhood featuring a central monument and serving as the main hub for Joos's street art and murals.",
+      "episodeId": "curiou-6b65a72b8b",
+      "timestampSec": 306,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.92837,
+      "lon": -87.70676,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
         "Curious City (WBEZ)"
       ],
       "isUnesco": false,
@@ -694,26 +798,6 @@
       "source": "podcast"
     },
     {
-      "name": "Logan Square",
-      "type": "Landmark",
-      "note": "Neighborhood featuring a central monument and serving as the main hub for Joos's street art and murals.",
-      "episodeId": "curiou-6b65a72b8b",
-      "timestampSec": 306,
-      "show": "Curious City (WBEZ)",
-      "lat": 41.92837,
-      "lon": -87.70676,
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Curious City (WBEZ)"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Milwaukee Avenue",
       "type": "Landmark",
       "note": "Corridor and adjacent alleys functioning as an outdoor gallery showcasing bus-sized street murals by Joos and other artists.",
@@ -834,6 +918,46 @@
       "source": "podcast"
     },
     {
+      "name": "Humboldt Park",
+      "type": "Landmark",
+      "note": "Chicago neighborhood where a storyteller visited a curandero (traditional healer) for a spiritual cleansing.",
+      "episodeId": "curiou-50bce79daf",
+      "timestampSec": 1486,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.90279,
+      "lon": -87.72091,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Lincoln Park",
+      "type": "Landmark",
+      "note": "Former cemetery turned park and zoo where spirits allegedly float around the greenery.",
+      "episodeId": "curiou-50bce79daf",
+      "timestampSec": 71,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.9217,
+      "lon": -87.64783,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "111th Street",
       "type": "Landmark",
       "note": "Southwest Side corridor bordering Mount Greenwood Cemetery where Irish and German saloons once served all-day funeral train visitors.",
@@ -867,6 +991,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Athenaeum Theater",
+      "type": "Landmark",
+      "note": "Lakeview theater run by neighboring St. Alfonso's Church, featured in a detailed story about backstage hauntings and the spirit of Sister Agnes.",
+      "episodeId": "curiou-50bce79daf",
+      "timestampSec": 169,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.93546,
+      "lon": -87.664,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -962,6 +1106,26 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.91199,
       "lon": -87.63151,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chicago Theater",
+      "type": "Landmark",
+      "note": "Historic Chicago theater allegedly haunted by a ghost usher who shows guests to their seats.",
+      "episodeId": "curiou-50bce79daf",
+      "timestampSec": 161,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.8855,
+      "lon": -87.62719,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1074,6 +1238,26 @@
       "source": "podcast"
     },
     {
+      "name": "Empty Bottle",
+      "type": "Landmark",
+      "note": "Chicago venue that hosted the live Halloween taping of Curious City.",
+      "episodeId": "curiou-50bce79daf",
+      "timestampSec": 84,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.90048,
+      "lon": -87.68665,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Field Museum",
       "type": "Landmark",
       "note": "Natural history museum noted for SUE the T. rex.",
@@ -1102,26 +1286,6 @@
       "show": "Out Of Office: A Travel Podcast",
       "lat": 41.89017,
       "lon": -87.63067,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Out Of Office: A Travel Podcast"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
-      "name": "Giordano's",
-      "type": "Food",
-      "note": "Famous Chicago pizza chain featured in the food discussion.",
-      "episodeId": "out-of-3dee43102f",
-      "timestampSec": 930,
-      "show": "Out Of Office: A Travel Podcast",
-      "lat": 41.9528,
-      "lon": -87.77554,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1174,14 +1338,14 @@
       "source": "podcast"
     },
     {
-      "name": "Humboldt Park",
+      "name": "Hyde Park",
       "type": "Landmark",
-      "note": "Chicago neighborhood noted for its vibrant Puerto Rican community.",
-      "episodeId": "curiou-0be01e163e",
-      "timestampSec": 49,
+      "note": "Southside neighborhood noted for multi-generational White Sox fan loyalty.",
+      "episodeId": "curiou-ce4985bfee",
+      "timestampSec": 814,
       "show": "Curious City (WBEZ)",
-      "lat": 41.90279,
-      "lon": -87.72091,
+      "lat": 41.79445,
+      "lon": -87.59392,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1194,14 +1358,14 @@
       "source": "podcast"
     },
     {
-      "name": "Hyde Park",
+      "name": "Jane Addams Hull House",
       "type": "Landmark",
-      "note": "Southside neighborhood noted for multi-generational White Sox fan loyalty.",
-      "episodeId": "curiou-ce4985bfee",
-      "timestampSec": 814,
+      "note": "Well-known haunted Chicago spot where a lady in white has allegedly roamed the halls for over 100 years.",
+      "episodeId": "curiou-50bce79daf",
+      "timestampSec": 58,
       "show": "Curious City (WBEZ)",
-      "lat": 41.79445,
-      "lon": -87.59392,
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1242,26 +1406,6 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.93269,
       "lon": -87.66804,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Curious City (WBEZ)"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
-      "name": "Lincoln Park",
-      "type": "Landmark",
-      "note": "Chicago neighborhood home to the long-running blues club Kingston Mines.",
-      "episodeId": "curiou-e151636a6a",
-      "timestampSec": 619,
-      "show": "Curious City (WBEZ)",
-      "lat": 41.9217,
-      "lon": -87.64783,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1394,6 +1538,26 @@
       "source": "podcast"
     },
     {
+      "name": "Nederlander",
+      "type": "Landmark",
+      "note": "Haunted Chicago theater where hundreds of people lost their lives in a fire more than 100 years ago.",
+      "episodeId": "curiou-50bce79daf",
+      "timestampSec": 156,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.88495,
+      "lon": -87.62887,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "North Center",
       "type": "Landmark",
       "note": "Chicago neighborhood where the Kateri Center offers community space for Indigenous language circles.",
@@ -1499,6 +1663,26 @@
       "note": "Forest preserve where the American Indian Center regularly hosts community powwows.",
       "episodeId": "curiou-0be01e163e",
       "timestampSec": 1019,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St. Alfonso's Church",
+      "type": "Landmark",
+      "note": "Church next door to the Athenaeum Theater that operated the venue.",
+      "episodeId": "curiou-50bce79daf",
+      "timestampSec": 296,
       "show": "Curious City (WBEZ)",
       "lat": null,
       "lon": null,

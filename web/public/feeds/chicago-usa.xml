@@ -207,5 +207,28 @@ Mentioned:
       <itunes:summary>This episode explores Chicago's vibrant underground street art and graffiti scene through the life of prolific local artist Joos (Juice). Listeners get a walking tour of his abstract murals and painted utility boxes across neighborhoods like Logan Square, Milwaukee Avenue, and West Town.</itunes:summary>
       <enclosure url="https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/c9e70418-7284-4333-84e7-16906b14006a/Joos_PODCAST_Rerun_FINAL.mp3" length="0" type="audio/mpeg" />
     </item>
+    <item>
+      <title>Curious City (WBEZ) — Tales from the Curious Crypt</title>
+      <guid isPermaLink="false">podatlas:chicago-usa:curiou-50bce79daf</guid>
+      <link>https://podatlas.app/city/chicago-usa</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Curious City (WBEZ): Recorded live at the Empty Bottle for Halloween, three Chicagoans share personal ghost stories alongside the city's haunted history. Listeners learn about local spooky legends tied to landmarks like the Jane Addams Hull House, Lincoln Park, and the Athenaeum Theater in Lakeview.
+
+Mentioned:
+• [00:58] Jane Addams Hull House (place)
+• [01:11] Lincoln Park (place)
+• [01:24] Empty Bottle (place)
+• [02:36] Nederlander (place)
+• [02:41] Chicago Theater (place)
+• [02:49] Athenaeum Theater (place)
+• [04:56] St. Alfonso's Church (place)
+• [20:47] Giordano's (place)
+• [20:47] Logan Square (place)
+• [24:46] Humboldt Park (place)</description>
+      <itunes:author>Curious City (WBEZ)</itunes:author>
+      <itunes:duration>1779</itunes:duration>
+      <itunes:summary>Recorded live at the Empty Bottle for Halloween, three Chicagoans share personal ghost stories alongside the city's haunted history. Listeners learn about local spooky legends tied to landmarks like the Jane Addams Hull House, Lincoln Park, and the Athenaeum Theater in Lakeview.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/64007f16-9037-4980-a49b-4641c4bceb99/CC_Halloween_Live_Show_Podcast_FINAL.mp3" length="0" type="audio/mpeg" />
+    </item>
   </channel>
 </rss>

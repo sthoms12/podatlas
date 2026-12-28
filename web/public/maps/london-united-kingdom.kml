@@ -10,5 +10,26 @@
         <coordinates>-0.09584,51.51571,0</coordinates>
       </Point>
     </Placemark>
+    <Placemark>
+      <name>Benjamin Pollock's Toy Shop</name>
+      <description>[Landmark] Historic toy shop located in Covent Garden, London. (Out Of Office: A Travel Podcast @ 18:23)</description>
+      <Point>
+        <coordinates>-0.12263,51.51197,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Churchill War Rooms</name>
+      <description>[Landmark] Historic WWII museum and underground bunker complex in London. (Out Of Office: A Travel Podcast @ 27:01)</description>
+      <Point>
+        <coordinates>-0.12925,51.50221,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>V&amp;A East Storehouse</name>
+      <description>[Landmark] V&amp;A museum venue and collection space in East London. (Out Of Office: A Travel Podcast @ 30:09)</description>
+      <Point>
+        <coordinates>-0.02118,51.54644,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>

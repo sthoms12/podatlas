@@ -45,9 +45,9 @@
           "Food",
           "Culture"
         ],
-        "episodeCount": 23,
+        "episodeCount": 24,
         "bookCount": 5,
-        "placeCount": 104
+        "placeCount": 105
       }
     },
     {
@@ -68,9 +68,9 @@
           "Culture",
           "Travel"
         ],
-        "episodeCount": 11,
+        "episodeCount": 12,
         "bookCount": 5,
-        "placeCount": 59
+        "placeCount": 65
       }
     },
     {
@@ -281,6 +281,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.1257,
+          51.5085
+        ]
+      },
+      "properties": {
+        "id": "london-united-kingdom",
+        "name": "London",
+        "country": "United Kingdom",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Food",
+          "Travel"
+        ],
+        "episodeCount": 3,
+        "bookCount": 5,
+        "placeCount": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.2437,
           34.0522
         ]
@@ -433,29 +457,6 @@
         "episodeCount": 2,
         "bookCount": 2,
         "placeCount": 4
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.1257,
-          51.5085
-        ]
-      },
-      "properties": {
-        "id": "london-united-kingdom",
-        "name": "London",
-        "country": "United Kingdom",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Food"
-        ],
-        "episodeCount": 2,
-        "bookCount": 5,
-        "placeCount": 1
       }
     },
     {
@@ -920,6 +921,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.0281,
+          -27.4679
+        ]
+      },
+      "properties": {
+        "id": "brisbane-australia",
+        "name": "Brisbane",
+        "country": "Australia",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 2,
+        "placeCount": 2
       }
     },
     {

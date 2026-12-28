@@ -508,6 +508,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Polidor</name>
+      <description>[Food] Classic old Paris restaurant featured on the hosts' bucket list. (The Earful Tower: Paris @ 05:50)</description>
+      <Point>
+        <coordinates>2.34013,48.84982,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Rue du Commerce</name>
       <description>[Landmark] A major shopping street featuring boutiques and a Sunday flea market. (The Earful Tower: Paris @ 11:28)</description>
       <Point>

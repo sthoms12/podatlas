@@ -1408,7 +1408,7 @@
   {
     "kind": "City",
     "title": "Chicago, USA",
-    "subtitle": "11 episodes · 5 books · 59 places",
+    "subtitle": "12 episodes · 5 books · 65 places",
     "cityId": "chicago-usa",
     "tab": "episodes"
   },
@@ -1501,6 +1501,14 @@
     "episodeId": "curiou-6b65a72b8b"
   },
   {
+    "kind": "Episode",
+    "title": "Tales from the Curious Crypt",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-50bce79daf"
+  },
+  {
     "kind": "Book",
     "title": "Divergent",
     "subtitle": "Set in Chicago · Veronica Roth",
@@ -1536,6 +1544,15 @@
     "tab": "books"
   },
   {
+    "kind": "Food",
+    "title": "Giordano's",
+    "subtitle": "Chicago · Logan Square location on Milwaukee Avenue passed during a tumult",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-50bce79daf",
+    "timestampSec": 1247
+  },
+  {
     "kind": "Landmark",
     "title": "Obama Presidential Center",
     "subtitle": "Chicago · Located directly across the street from the Osaka Garden, expect",
@@ -1543,6 +1560,15 @@
     "tab": "places",
     "episodeId": "curiou-a948cf066a",
     "timestampSec": 95
+  },
+  {
+    "kind": "Landmark",
+    "title": "Logan Square",
+    "subtitle": "Chicago · Neighborhood featuring a central monument and serving as the mai",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-6b65a72b8b",
+    "timestampSec": 306
   },
   {
     "kind": "Landmark",
@@ -1609,15 +1635,6 @@
   },
   {
     "kind": "Landmark",
-    "title": "Logan Square",
-    "subtitle": "Chicago · Neighborhood featuring a central monument and serving as the mai",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "curiou-6b65a72b8b",
-    "timestampSec": 306
-  },
-  {
-    "kind": "Landmark",
     "title": "Milwaukee Avenue",
     "subtitle": "Chicago · Corridor and adjacent alleys functioning as an outdoor gallery s",
     "cityId": "chicago-usa",
@@ -1672,6 +1689,24 @@
   },
   {
     "kind": "Landmark",
+    "title": "Humboldt Park",
+    "subtitle": "Chicago · Chicago neighborhood where a storyteller visited a curandero (tr",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-50bce79daf",
+    "timestampSec": 1486
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lincoln Park",
+    "subtitle": "Chicago · Former cemetery turned park and zoo where spirits allegedly floa",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-50bce79daf",
+    "timestampSec": 71
+  },
+  {
+    "kind": "Landmark",
     "title": "111th Street",
     "subtitle": "Chicago · Southwest Side corridor bordering Mount Greenwood Cemetery where",
     "cityId": "chicago-usa",
@@ -1687,6 +1722,15 @@
     "tab": "places",
     "episodeId": "out-of-3dee43102f",
     "timestampSec": 1994
+  },
+  {
+    "kind": "Landmark",
+    "title": "Athenaeum Theater",
+    "subtitle": "Chicago · Lakeview theater run by neighboring St. Alfonso's Church, featur",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-50bce79daf",
+    "timestampSec": 169
   },
   {
     "kind": "Landmark",
@@ -1735,6 +1779,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Chicago Theater",
+    "subtitle": "Chicago · Historic Chicago theater allegedly haunted by a ghost usher who ",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-50bce79daf",
+    "timestampSec": 161
+  },
+  {
+    "kind": "Landmark",
     "title": "CTA Blue Line",
     "subtitle": "Chicago · The original CTA line where rail workers launched the holiday tr",
     "cityId": "chicago-usa",
@@ -1780,6 +1833,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Empty Bottle",
+    "subtitle": "Chicago · Chicago venue that hosted the live Halloween taping of Curious C",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-50bce79daf",
+    "timestampSec": 84
+  },
+  {
+    "kind": "Landmark",
     "title": "Field Museum",
     "subtitle": "Chicago · Natural history museum noted for SUE the T. rex.",
     "cityId": "chicago-usa",
@@ -1795,15 +1857,6 @@
     "tab": "places",
     "episodeId": "out-of-3dee43102f",
     "timestampSec": 996
-  },
-  {
-    "kind": "Food",
-    "title": "Giordano's",
-    "subtitle": "Chicago · Famous Chicago pizza chain featured in the food discussion.",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "out-of-3dee43102f",
-    "timestampSec": 930
   },
   {
     "kind": "Landmark",
@@ -1825,21 +1878,21 @@
   },
   {
     "kind": "Landmark",
-    "title": "Humboldt Park",
-    "subtitle": "Chicago · Chicago neighborhood noted for its vibrant Puerto Rican communit",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "curiou-0be01e163e",
-    "timestampSec": 49
-  },
-  {
-    "kind": "Landmark",
     "title": "Hyde Park",
     "subtitle": "Chicago · Southside neighborhood noted for multi-generational White Sox fa",
     "cityId": "chicago-usa",
     "tab": "places",
     "episodeId": "curiou-ce4985bfee",
     "timestampSec": 814
+  },
+  {
+    "kind": "Landmark",
+    "title": "Jane Addams Hull House",
+    "subtitle": "Chicago · Well-known haunted Chicago spot where a lady in white has allege",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-50bce79daf",
+    "timestampSec": 58
   },
   {
     "kind": "Landmark",
@@ -1858,15 +1911,6 @@
     "tab": "places",
     "episodeId": "curiou-ce4985bfee",
     "timestampSec": 809
-  },
-  {
-    "kind": "Landmark",
-    "title": "Lincoln Park",
-    "subtitle": "Chicago · Chicago neighborhood home to the long-running blues club Kingsto",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "curiou-e151636a6a",
-    "timestampSec": 619
   },
   {
     "kind": "Landmark",
@@ -1924,6 +1968,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Nederlander",
+    "subtitle": "Chicago · Haunted Chicago theater where hundreds of people lost their live",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-50bce79daf",
+    "timestampSec": 156
+  },
+  {
+    "kind": "Landmark",
     "title": "North Center",
     "subtitle": "Chicago · Chicago neighborhood where the Kateri Center offers community sp",
     "cityId": "chicago-usa",
@@ -1975,6 +2028,15 @@
     "tab": "places",
     "episodeId": "curiou-0be01e163e",
     "timestampSec": 1019
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Alfonso's Church",
+    "subtitle": "Chicago · Church next door to the Athenaeum Theater that operated the venu",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-50bce79daf",
+    "timestampSec": 296
   },
   {
     "kind": "Landmark",
@@ -4687,7 +4749,7 @@
   {
     "kind": "City",
     "title": "London, United Kingdom",
-    "subtitle": "2 episodes · 5 books · 1 places",
+    "subtitle": "3 episodes · 5 books · 4 places",
     "cityId": "london-united-kingdom",
     "tab": "episodes"
   },
@@ -4706,6 +4768,14 @@
     "cityId": "london-united-kingdom",
     "tab": "episodes",
     "episodeId": "milk-s-6247511f3a"
+  },
+  {
+    "kind": "Episode",
+    "title": "London, with Mom!",
+    "subtitle": "Out Of Office: A Travel Podcast · London",
+    "cityId": "london-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "out-of-85597829d4"
   },
   {
     "kind": "Book",
@@ -4750,6 +4820,33 @@
     "tab": "places",
     "episodeId": "gone-m-9494269023",
     "timestampSec": 221
+  },
+  {
+    "kind": "Landmark",
+    "title": "Benjamin Pollock's Toy Shop",
+    "subtitle": "London · Historic toy shop located in Covent Garden, London.",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "out-of-85597829d4",
+    "timestampSec": 1103
+  },
+  {
+    "kind": "Landmark",
+    "title": "Churchill War Rooms",
+    "subtitle": "London · Historic WWII museum and underground bunker complex in London.",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "out-of-85597829d4",
+    "timestampSec": 1621
+  },
+  {
+    "kind": "Landmark",
+    "title": "V&A East Storehouse",
+    "subtitle": "London · V&A museum venue and collection space in East London.",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "out-of-85597829d4",
+    "timestampSec": 1809
   },
   {
     "kind": "City",
@@ -9096,7 +9193,7 @@
   {
     "kind": "City",
     "title": "Paris, France",
-    "subtitle": "23 episodes · 5 books · 104 places",
+    "subtitle": "24 episodes · 5 books · 105 places",
     "cityId": "paris-france",
     "tab": "episodes"
   },
@@ -9283,6 +9380,14 @@
     "cityId": "paris-france",
     "tab": "episodes",
     "episodeId": "the-ea-ca1ed075e7"
+  },
+  {
+    "kind": "Episode",
+    "title": "Paris Bucket List: Things to do in 2027",
+    "subtitle": "The Earful Tower: Paris · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "the-ea-9144c4614c"
   },
   {
     "kind": "Book",
@@ -10111,6 +10216,15 @@
     "tab": "places",
     "episodeId": "the-ea-0591aa6c19",
     "timestampSec": 713
+  },
+  {
+    "kind": "Food",
+    "title": "Polidor",
+    "subtitle": "Paris · Classic old Paris restaurant featured on the hosts' bucket list.",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "the-ea-9144c4614c",
+    "timestampSec": 350
   },
   {
     "kind": "Landmark",
@@ -13904,5 +14018,52 @@
     "tab": "places",
     "episodeId": "the-tu-5197723271",
     "timestampSec": 5844
+  },
+  {
+    "kind": "City",
+    "title": "Brisbane, Australia",
+    "subtitle": "1 episodes · 2 books · 2 places",
+    "cityId": "brisbane-australia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Ep 23 – Two Trains, One City Square: How Did It Happen?",
+    "subtitle": "The Queensland Rail History Podcast · Brisbane",
+    "cityId": "brisbane-australia",
+    "tab": "episodes",
+    "episodeId": "queens-a3e5f7d354"
+  },
+  {
+    "kind": "Book",
+    "title": "Hunter in the Dark",
+    "subtitle": "Set in Brisbane · Estelle Thompson",
+    "cityId": "brisbane-australia",
+    "tab": "books"
+  },
+  {
+    "kind": "Book",
+    "title": "See How They Run",
+    "subtitle": "Set in Brisbane · David McRobbie",
+    "cityId": "brisbane-australia",
+    "tab": "books"
+  },
+  {
+    "kind": "Landmark",
+    "title": "King George Square (formerly Market/Albert Square)",
+    "subtitle": "Brisbane · Central Brisbane square where Queensland Railways exhibited the ",
+    "cityId": "brisbane-australia",
+    "tab": "places",
+    "episodeId": "queens-a3e5f7d354",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Queensland Museum Rail Workshops",
+    "subtitle": "Brisbane · Rail museum represented by curator Rob Shiels, who shares insigh",
+    "cityId": "brisbane-australia",
+    "tab": "places",
+    "episodeId": "queens-a3e5f7d354",
+    "timestampSec": 2820
   }
 ]

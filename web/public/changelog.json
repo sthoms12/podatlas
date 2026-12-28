@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-28",
+    "kind": "data",
+    "title": "Added Brisbane, Australia",
+    "summary": "Automated pipeline refresh added 1 new city, 4 new episodes, 2 books, 12 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Brisbane, Australia",
+        "href": "/city/brisbane-australia"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "kind": "data",
     "title": "Daily Podcast & Mention Refresh",
