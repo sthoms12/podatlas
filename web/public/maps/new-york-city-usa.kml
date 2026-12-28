@@ -137,6 +137,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Mamie Fish's Stanford White Mansion (Fifth Avenue)</name>
+      <description>[Landmark] Mamie Fish's Fifth Avenue mansion designed by Stanford White, featured on the Gilded Age Mansions of Fifth Avenue walking tour. (The Bowery Boys @ 46:24)</description>
+      <Point>
+        <coordinates>-73.94537,40.80216,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Passage</name>
       <description>[Food] Washington state restaurant named Esquire's restaurant of the year. (This Is TASTE @ 00:00)</description>
       <Point>
@@ -172,10 +179,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>The Brooklyn Seltzer Boys</name>
+      <description>[Food] Legacy seltzer business dating back to the 1950s that bottles New York drinking water in vintage soda siphons at its Cypress Hills factory. (The Bowery Boys @ 30:52)</description>
+      <Point>
+        <coordinates>-73.86981,40.67782,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Tweed Courthouse</name>
       <description>[Landmark] Originally called the New York County Courthouse; a historic structure behind City Hall famous as the center of Boss Tweed's Gilded Age corruption and preserved as a beloved landmark since the 1980s. (The Bowery Boys @ 06:00)</description>
       <Point>
         <coordinates>-74.00554,40.7134,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>World Trade Center (Twin Towers)</name>
+      <description>[Landmark] Designed by Minoru Yamasaki and opened in 1973, the complex redefined the New York skyline and became an architectural and cultural icon. (The Bowery Boys @ 31:49)</description>
+      <Point>
+        <coordinates>-74.01253,40.7119,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -207,10 +228,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Atlantic Street</name>
+      <description>[Landmark] Historic northern boundary of Old South Brooklyn. (The Bowery Boys @ 17:56)</description>
+      <Point>
+        <coordinates>-73.67944,40.71275,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Bay Ridge</name>
       <description>[Landmark] Southern Brooklyn neighborhood referenced as outside the bounds of the original City of Brooklyn. (The Bowery Boys @ 17:56)</description>
       <Point>
         <coordinates>-74.02321,40.63201,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Borough Hall (Brooklyn City Hall)</name>
+      <description>[Landmark] Former Brooklyn City Hall that served as the focal point of Brooklyn's Gilded Age society. (The Bowery Boys @ 16:01)</description>
+      <Point>
+        <coordinates>-73.99006,40.69241,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
