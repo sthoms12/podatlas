@@ -54,6 +54,7 @@ def test_system_prompt_specifies_mmss_to_seconds_conversion():
     assert "timestampSec" in SYSTEM_PROMPT
     assert "minutes * 60 + seconds" in SYSTEM_PROMPT
     assert "[MM:SS]" in SYSTEM_PROMPT
+    assert "without extracting any books or places" in SYSTEM_PROMPT
 
 
 def test_repair_place_timestamps_from_cached_transcripts(tmp_path):

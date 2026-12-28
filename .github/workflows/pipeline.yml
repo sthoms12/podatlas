@@ -19,7 +19,7 @@ on:
       llm_model:
         description: "Gemini model ID (OpenAI-compatible endpoint)"
         required: false
-        default: "gemini-4-hydrogen"
+        default: "gemini-helium"
         type: string
       transcribe_backend:
         description: "Audio transcription backend for episodes without RSS transcripts"
@@ -143,9 +143,14 @@ jobs:
           BACKFILL_PLACES_LIMIT: ${{ github.event_name == 'schedule' && '60' || (inputs.backfill_places_limit || '60') }}
           PODATLAS_LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/
           PODATLAS_LLM_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          PODATLAS_LLM_MODEL: ${{ inputs.llm_model || vars.PODATLAS_LLM_MODEL || 'gemini-4-hydrogen' }}
+          PODATLAS_LLM_MODEL: ${{ inputs.llm_model || vars.PODATLAS_LLM_MODEL || 'gemini-helium' }}
           PODATLAS_LLM_MAX_CHARS: "120000"
           PODATLAS_LLM_MAX_RETRIES: "4"
+          PODATLAS_LLM_REASONING_EFFORT: "low"
+          PODATLAS_LLM_TRIAGE_ENABLED: "true"
+          PODATLAS_LLM_TRIAGE_MODEL: "gemini-helium"
+          PODATLAS_LLM_TRIAGE_REASONING_EFFORT: "minimal"
+          PODATLAS_LLM_TRIAGE_INTRO_CHARS: "2000"
           PODATLAS_TRANSCRIBE_BACKEND: ${{ inputs.transcribe_backend || 'auto' }}
           PODATLAS_GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           PODATLAS_CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

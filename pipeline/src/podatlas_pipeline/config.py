@@ -17,6 +17,11 @@ class PipelineSettings(BaseSettings):
     llm_model: str = "Qwen/Qwen2.5-7B-Instruct"
     llm_max_chars: int = 36000
     llm_max_retries: int = 4
+    llm_reasoning_effort: str = ""
+    llm_triage_enabled: bool = False
+    llm_triage_model: str = ""
+    llm_triage_reasoning_effort: str = ""
+    llm_triage_intro_chars: int = 2000
 
     transcribe_backend: str = "auto"  # auto | local | groq | cloudflare | skip_audio
     whisper_model: str = "large-v3-turbo"

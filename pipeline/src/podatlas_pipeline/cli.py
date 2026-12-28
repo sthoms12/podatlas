@@ -786,6 +786,10 @@ def run_extract_pass(
         model=settings.llm_model,
         max_chars=settings.llm_max_chars,
         max_retries=settings.llm_max_retries,
+        reasoning_effort=settings.llm_reasoning_effort,
+        triage_model=settings.llm_triage_model,
+        triage_reasoning_effort=settings.llm_triage_reasoning_effort,
+        triage_intro_chars=settings.llm_triage_intro_chars,
     )
     book_verifier = (
         OpenLibraryVerifier(
@@ -809,11 +813,38 @@ def run_extract_pass(
 
     extracted_count = 0
     extract_errors = 0
+    triage_skipped = 0
     for cached_ep in cached_items:
         if not reprocess and cached_ep.guid in processed:
             continue
         if max_episodes is not None and extracted_count >= max_episodes:
             break
+
+        if settings.llm_triage_enabled:
+            try:
+                is_candidate = extractor.triage_episode(
+                    cached_ep.showTitle,
+                    cached_ep.title,
+                    description=cached_ep.description,
+                    subject_location=cached_ep.subjectLocation,
+                    segments=cached_ep.segments,
+                )
+            except Exception as exc:
+                print(
+                    f"[warn] Triage failed for {cached_ep.showTitle} | {cached_ep.title[:60]} "
+                    f"(falling through to full extract): {exc}"
+                )
+                is_candidate = True
+            if not is_candidate:
+                print(
+                    f"[triage] {cached_ep.showTitle} | {cached_ep.title[:60]} -> "
+                    "focused=False (skipped full transcript)"
+                )
+                triage_skipped += 1
+                processed.add(cached_ep.guid)
+                extracted_count += 1
+                _save_checkpoint(checkpoint_path, processed)
+                continue
 
         try:
             extraction = extractor.extract_episode(
@@ -846,6 +877,14 @@ def run_extract_pass(
         extracted_count += 1
         # Save checkpoint incrementally so disconnects never lose progress
         _save_checkpoint(checkpoint_path, processed)
+
+    if extractor.usage.requests > 0:
+        u = extractor.usage
+        print(
+            f"[usage] requests={u.requests} (triage={u.triage_requests}, extract={u.extract_requests}, "
+            f"triage_skipped={triage_skipped}) prompt={u.prompt_tokens} cached={u.cached_tokens} "
+            f"completion={u.completion_tokens} reasoning={u.reasoning_tokens} total={u.total_tokens}"
+        )
 
     isbn_enriched = enrich_podcast_book_isbns(
         cities_by_id,
@@ -884,7 +923,16 @@ def run_extract_pass(
         site_base_url=settings.site_base_url,
     )
     stats["episodesExtractedThisRun"] = extracted_count
+    stats["triageSkipped"] = triage_skipped
     stats["extractErrors"] = extract_errors
+    stats["llmRequests"] = extractor.usage.requests
+    stats["llmTriageRequests"] = extractor.usage.triage_requests
+    stats["llmExtractRequests"] = extractor.usage.extract_requests
+    stats["llmPromptTokens"] = extractor.usage.prompt_tokens
+    stats["llmCachedTokens"] = extractor.usage.cached_tokens
+    stats["llmCompletionTokens"] = extractor.usage.completion_tokens
+    stats["llmReasoningTokens"] = extractor.usage.reasoning_tokens
+    stats["llmTotalTokens"] = extractor.usage.total_tokens
     stats["coldStartBooksAdded"] = cold_start_added
     stats["podcastBookIsbnsEnriched"] = isbn_enriched
     stats["wikidataBooksPruned"] = wikidata_pruned

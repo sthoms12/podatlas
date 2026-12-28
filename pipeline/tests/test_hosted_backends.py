@@ -549,5 +549,203 @@ def test_download_audio_file_rejects_html_response(tmp_path: Path):
             download_audio_file("https://example.com/ep.mp3", tmp_path / "ep.mp3")
 
 
+def test_normalize_reasoning_effort_guards_gemini_4_minimal():
+    from podatlas_pipeline.extract import _normalize_reasoning_effort
+
+    assert _normalize_reasoning_effort("gemini-4-hydrogen", "minimal") == "low"
+    assert _normalize_reasoning_effort("gemini-4-hydrogen", "low") == "low"
+    assert _normalize_reasoning_effort("gemini-helium", "minimal") == "minimal"
+    assert _normalize_reasoning_effort("gemini-helium", "") == ""
+    assert _normalize_reasoning_effort("Qwen/Qwen2.5-7B-Instruct", "") == ""
 
 
+def test_llm_extractor_triage_and_usage_tracking():
+    payloads: list[dict] = []
+    responses = [
+        {
+            "choices": [{"message": {"content": '{"isDestinationFocused": false}'}}],
+            "usage": {
+                "prompt_tokens": 250,
+                "completion_tokens": 12,
+                "total_tokens": 262,
+                "prompt_tokens_details": {"cached_tokens": 100},
+                "completion_tokens_details": {"reasoning_tokens": 4},
+            },
+        },
+        {
+            "choices": [{"message": {"content": "not valid json"}}],
+            "usage": {"prompt_tokens": 200, "completion_tokens": 5, "total_tokens": 205},
+        },
+        {
+            "choices": [
+                {
+                    "message": {
+                        "content": (
+                            '{"isDestinationFocused": true, '
+                            '"primaryCities": [{"city": "Paris", "country": "France", "tagline": "City of Light"}], '
+                            '"summary": "Exploring Paris.", "books": [], "placesAndGear": []}'
+                        )
+                    }
+                }
+            ],
+            "usage": {
+                "prompt_tokens": 1000,
+                "completion_tokens": 80,
+                "total_tokens": 1080,
+                "completion_tokens_details": {"reasoning_tokens": 20},
+            },
+        },
+    ]
+
+    class _FakeResp:
+        def __init__(self, body: dict):
+            self.status_code = 200
+            self._body = body
+            self.headers = {}
+
+        def raise_for_status(self) -> None:
+            return None
+
+        def json(self) -> dict:
+            return self._body
+
+    class _FakeClient:
+        def __init__(self, *args, **kwargs):
+            pass
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+        def post(self, *args, **kwargs):
+            payloads.append(kwargs["json"])
+            return _FakeResp(responses.pop(0))
+
+    extractor = LLMExtractor(
+        base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
+        api_key="test-key",
+        model="gemini-4-hydrogen",
+        reasoning_effort="low",
+        triage_model="gemini-helium",
+        triage_reasoning_effort="minimal",
+        triage_intro_chars=100,
+    )
+
+    with patch("podatlas_pipeline.extract.httpx.Client", _FakeClient):
+        keep_first = extractor.triage_episode(
+            "Pop Culture Show",
+            "Movie Review",
+            description="We review a sci-fi film.",
+            segments=[TranscriptSegment(start=0.0, end=5.0, text="Welcome back movie fans!")],
+        )
+        # Malformed JSON must fail open so we never lose a real episode
+        keep_second = extractor.triage_episode("Travel Show", "Mystery City")
+        extracted = extractor.extract_episode(
+            "Travel Show",
+            "Paris Guide",
+            [TranscriptSegment(start=0.0, end=5.0, text="Welcome to Paris.")],
+        )
+
+    assert keep_first is False
+    assert keep_second is True
+    assert extracted.primaryCities[0].city == "Paris"
+
+    assert payloads[0]["model"] == "gemini-helium"
+    assert payloads[0]["reasoning_effort"] == "minimal"
+    assert payloads[2]["model"] == "gemini-4-hydrogen"
+    assert payloads[2]["reasoning_effort"] == "low"
+
+    assert extractor.usage.requests == 3
+    assert extractor.usage.triage_requests == 2
+    assert extractor.usage.extract_requests == 1
+    assert extractor.usage.triage_skipped == 1
+    assert extractor.usage.prompt_tokens == 1450
+    assert extractor.usage.cached_tokens == 100
+    assert extractor.usage.completion_tokens == 97
+    assert extractor.usage.reasoning_tokens == 24
+    assert extractor.usage.total_tokens == 1547
+
+
+def test_run_extract_pass_triage_skips_full_extract(tmp_path: Path, monkeypatch):
+    from podatlas_pipeline import cli
+    from podatlas_pipeline.models import CachedEpisodeTranscript, EpisodeExtraction
+
+    cache_dir = tmp_path / "cache"
+    output_dir = tmp_path / "public"
+    output_dir.mkdir(parents=True)
+    monkeypatch.setenv("PODATLAS_CACHE_DIR", str(cache_dir))
+    monkeypatch.setenv("PODATLAS_OUTPUT_DIR", str(output_dir))
+    monkeypatch.setenv("PODATLAS_LLM_TRIAGE_ENABLED", "true")
+
+    cli.save_cached_transcript(
+        cache_dir,
+        CachedEpisodeTranscript(
+            id="ep-skip",
+            guid="guid-skip",
+            showSlug="pop-culture",
+            showTitle="Pop Culture Show",
+            category="Culture",
+            title="Movie Recap",
+            audioUrl="https://example.com/skip.mp3",
+            durationSec=1800,
+            publishedAt="2026-12-28",
+            transcriptSource="rss_tag",
+            segments=[TranscriptSegment(start=0.0, end=5.0, text="Movie talk.")],
+        ),
+    )
+    cli.save_cached_transcript(
+        cache_dir,
+        CachedEpisodeTranscript(
+            id="ep-keep",
+            guid="guid-keep",
+            showSlug="travel-show",
+            showTitle="Travel Show",
+            category="Travel",
+            title="Kyoto Guide",
+            audioUrl="https://example.com/keep.mp3",
+            durationSec=1800,
+            publishedAt="2026-12-28",
+            transcriptSource="rss_tag",
+            segments=[TranscriptSegment(start=0.0, end=5.0, text="Welcome to Kyoto.")],
+        ),
+    )
+
+    class _FakeGeo:
+        pass
+
+    extract_calls: list[str] = []
+
+    def _fake_triage(self, show_title, episode_title, description="", subject_location=None, segments=None):
+        self.usage.record({"prompt_tokens": 100, "completion_tokens": 5, "total_tokens": 105}, kind="triage")
+        if "Kyoto" in episode_title:
+            return True
+        self.usage.triage_skipped += 1
+        return False
+
+    def _fake_extract(self, show_title, episode_title, segments, subject_location=None):
+        extract_calls.append(episode_title)
+        self.usage.record({"prompt_tokens": 500, "completion_tokens": 50, "total_tokens": 550}, kind="extract")
+        return EpisodeExtraction(isDestinationFocused=False, primaryCities=[], summary="", books=[], placesAndGear=[])
+
+    monkeypatch.setattr(cli.GeoNamesIndex, "download_and_load", classmethod(lambda cls, d: _FakeGeo()))
+    monkeypatch.setattr(cli.LLMExtractor, "triage_episode", _fake_triage)
+    monkeypatch.setattr(cli.LLMExtractor, "extract_episode", _fake_extract)
+
+    stats = cli.run_extract_pass(
+        max_episodes=10,
+        verify_books=False,
+        geocode_places=False,
+        use_unesco=False,
+        use_wikidata=False,
+    )
+
+    assert extract_calls == ["Kyoto Guide"]
+    assert stats["episodesExtractedThisRun"] == 2
+    assert stats["triageSkipped"] == 1
+    assert stats["llmTriageRequests"] == 2
+    assert stats["llmExtractRequests"] == 1
+    assert stats["llmTotalTokens"] == 760
+    processed = cli._load_checkpoint(cache_dir / "last_processed.json")
+    assert processed == {"guid-skip", "guid-keep"}
