@@ -68,9 +68,9 @@
           "Culture",
           "Travel"
         ],
-        "episodeCount": 12,
+        "episodeCount": 13,
         "bookCount": 0,
-        "placeCount": 65
+        "placeCount": 68
       }
     },
     {
@@ -122,6 +122,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          12.4964,
+          41.9028
+        ]
+      },
+      "properties": {
+        "id": "rome-italy",
+        "name": "Rome",
+        "country": "Italy",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Food",
+          "Travel"
+        ],
+        "episodeCount": 6,
+        "bookCount": 4,
+        "placeCount": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -79.9327,
           32.7763
         ]
@@ -144,22 +168,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          12.4964,
-          41.9028
+          -0.1257,
+          51.5085
         ]
       },
       "properties": {
-        "id": "rome-italy",
-        "name": "Rome",
-        "country": "Italy",
-        "primaryCategory": "History",
+        "id": "london-united-kingdom",
+        "name": "London",
+        "country": "United Kingdom",
+        "primaryCategory": "Travel",
         "categories": [
+          "Travel",
           "History",
           "Food"
         ],
-        "episodeCount": 5,
-        "bookCount": 4,
-        "placeCount": 13
+        "episodeCount": 4,
+        "bookCount": 1,
+        "placeCount": 12
       }
     },
     {
@@ -274,30 +299,6 @@
         "episodeCount": 3,
         "bookCount": 3,
         "placeCount": 5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.1257,
-          51.5085
-        ]
-      },
-      "properties": {
-        "id": "london-united-kingdom",
-        "name": "London",
-        "country": "United Kingdom",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Food",
-          "Travel"
-        ],
-        "episodeCount": 3,
-        "bookCount": 0,
-        "placeCount": 4
       }
     },
     {
@@ -730,6 +731,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          100.5014,
+          13.754
+        ]
+      },
+      "properties": {
+        "id": "bangkok-thailand",
+        "name": "Bangkok",
+        "country": "Thailand",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           47.7804,
           30.5085
         ]
@@ -899,6 +922,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0598,
+          42.3584
+        ]
+      },
+      "properties": {
+        "id": "boston-usa",
+        "name": "Boston",
+        "country": "USA",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 1,
+        "bookCount": 1,
+        "placeCount": 2
       }
     },
     {

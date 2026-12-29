@@ -382,6 +382,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Le Saut du Crapaud</name>
+      <description>[Food] Visited for lunch during the episode (The Earful Tower: Paris @ 08:01)</description>
+      <Point>
+        <coordinates>2.32424,48.83159,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Marais</name>
       <description>[Landmark] Paris neighborhood featured on The Earful Tower walking tours. (The Earful Tower: Paris @ 05:26)</description>
       <Point>
@@ -512,6 +519,13 @@
       <description>[Food] Classic old Paris restaurant featured on the hosts' bucket list. (The Earful Tower: Paris @ 05:50)</description>
       <Point>
         <coordinates>2.34013,48.84982,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rue de Belles Feuilles</name>
+      <description>[Landmark] Street mentioned in the neighborhoods and landmarks segment. (The Earful Tower: Paris @ 15:09)</description>
+      <Point>
+        <coordinates>2.28014,48.86857,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

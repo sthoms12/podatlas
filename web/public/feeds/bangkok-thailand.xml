@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Bangkok, Thailand Podcast Playlist</title>
+    <link>https://podatlas.app/city/bangkok-thailand</link>
+    <atom:link href="https://podatlas.app/feeds/bangkok-thailand.xml" rel="self" type="application/rss+xml" />
+    <description>Street food, secret bars, and local tips in Thailand's vibrant capital</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Street food, secret bars, and local tips in Thailand's vibrant capital</itunes:summary>
+    <item>
+      <title>Truly Expat Travel — Bangkok Like a Local: Street Food, Secret Bars &amp; Tips</title>
+      <guid isPermaLink="false">podatlas:bangkok-thailand:truly--04538735a3</guid>
+      <link>https://podatlas.app/city/bangkok-thailand</link>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Truly Expat Travel: Expat Bill shares how he moved to Bangkok and offers practical advice for navigating the city, from taking the Airport Rail Link and Grab bikes to understanding Thai culture and tipping etiquette. He also highlights local favorites like canal cafes, speakeasies, live jazz spots, and easy day trips to Kanchanaburi.
+
+Mentioned:
+• [12:57] Akira Bangkok Hotel (place)
+• [23:38] Hungjai Cafe (place)
+• [24:38] ICONSIAM (place)
+• [25:39] Erawan Falls (place)
+• [26:19] Sai Yok Noi Waterfall (place)
+• [32:43] Chinatown (Yaowarat Road) (place)
+• [33:50] Saxophone (place)
+• [34:41] Havana Social (place)</description>
+      <itunes:author>Truly Expat Travel</itunes:author>
+      <itunes:duration>2639</itunes:duration>
+      <itunes:summary>Expat Bill shares how he moved to Bangkok and offers practical advice for navigating the city, from taking the Airport Rail Link and Grab bikes to understanding Thai culture and tipping etiquette. He also highlights local favorites like canal cafes, speakeasies, live jazz spots, and easy day trips to Kanchanaburi.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/2469401/episodes/20021418-bangkok-like-a-local-street-food-secret-bars-tips.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

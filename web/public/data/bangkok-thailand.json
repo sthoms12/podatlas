@@ -1,0 +1,227 @@
+{
+  "id": "bangkok-thailand",
+  "name": "Bangkok",
+  "country": "Thailand",
+  "lat": 13.754,
+  "lon": 100.5014,
+  "primaryCategory": "Travel",
+  "tagline": "Street food, secret bars, and local tips in Thailand's vibrant capital",
+  "episodes": [
+    {
+      "id": "truly--04538735a3",
+      "show": "Truly Expat Travel",
+      "title": "Bangkok Like a Local: Street Food, Secret Bars & Tips",
+      "category": "Travel",
+      "audioUrl": "https://www.buzzsprout.com/2469401/episodes/20021418-bangkok-like-a-local-street-food-secret-bars-tips.mp3",
+      "durationSec": 2639,
+      "publishedAt": "2026-10-26",
+      "summary": "Expat Bill shares how he moved to Bangkok and offers practical advice for navigating the city, from taking the Airport Rail Link and Grab bikes to understanding Thai culture and tipping etiquette. He also highlights local favorites like canal cafes, speakeasies, live jazz spots, and easy day trips to Kanchanaburi.",
+      "mentions": [
+        {
+          "sec": 777,
+          "type": "place",
+          "label": "Akira Bangkok Hotel"
+        },
+        {
+          "sec": 1418,
+          "type": "place",
+          "label": "Hungjai Cafe"
+        },
+        {
+          "sec": 1478,
+          "type": "place",
+          "label": "ICONSIAM"
+        },
+        {
+          "sec": 1539,
+          "type": "place",
+          "label": "Erawan Falls"
+        },
+        {
+          "sec": 1579,
+          "type": "place",
+          "label": "Sai Yok Noi Waterfall"
+        },
+        {
+          "sec": 1963,
+          "type": "place",
+          "label": "Chinatown (Yaowarat Road)"
+        },
+        {
+          "sec": 2030,
+          "type": "place",
+          "label": "Saxophone"
+        },
+        {
+          "sec": 2081,
+          "type": "place",
+          "label": "Havana Social"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Akira Bangkok Hotel",
+      "type": "Landmark",
+      "note": "Bill's favorite hotel for the first and last night, located near the end of the Airport Rail Link.",
+      "episodeId": "truly--04538735a3",
+      "timestampSec": 777,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Erawan Falls",
+      "type": "Landmark",
+      "note": "A seven-tiered waterfall near Sai Yok in Kanchanaburi where visitors can hike and swim at each level.",
+      "episodeId": "truly--04538735a3",
+      "timestampSec": 1539,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Havana Social",
+      "type": "Food",
+      "note": "A three-story salsa speakeasy entered through a phone booth in a small soi by dialing 1949.",
+      "episodeId": "truly--04538735a3",
+      "timestampSec": 2081,
+      "show": "Truly Expat Travel",
+      "lat": 13.74553,
+      "lon": 100.55587,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hungjai Cafe",
+      "type": "Food",
+      "note": "A hidden cafe in Thonburi best reached by taking a boat through the khlong from the big golden Buddha temple.",
+      "episodeId": "truly--04538735a3",
+      "timestampSec": 1418,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sai Yok Noi Waterfall",
+      "type": "Landmark",
+      "note": "A free limestone sticky waterfall popular with Thai locals for climbing and swimming.",
+      "episodeId": "truly--04538735a3",
+      "timestampSec": 1579,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Saxophone",
+      "type": "Food",
+      "note": "Bill's favorite bar in the world, featuring great food and a six-man horn section band on Tuesday nights.",
+      "episodeId": "truly--04538735a3",
+      "timestampSec": 2030,
+      "show": "Truly Expat Travel",
+      "lat": 13.76363,
+      "lon": 100.53808,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chinatown (Yaowarat Road)",
+      "type": "Food",
+      "note": "Known for its street food and Michelin-rated food stalls, often explored via tuk-tuk tour.",
+      "episodeId": "truly--04538735a3",
+      "timestampSec": 1963,
+      "show": "Truly Expat Travel",
+      "lat": 13.73949,
+      "lon": 100.50921,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "ICONSIAM",
+      "type": "Landmark",
+      "note": "A massive riverside mall with air conditioning, best reached by shuttle boat on the river.",
+      "episodeId": "truly--04538735a3",
+      "timestampSec": 1478,
+      "show": "Truly Expat Travel",
+      "lat": 13.72682,
+      "lon": 100.51029,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

@@ -510,6 +510,39 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "curiou-48d86811f3",
+      "show": "Curious City (WBEZ)",
+      "title": "Data centers are stressing the electric grid. What does that mean for Illinois consumers?",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/0f0508fc-aa9a-4567-8f7b-1a45faedc204/CC_Power_Grid_Podcast_FINAL.mp3",
+      "durationSec": 1069,
+      "publishedAt": "2026-10-21",
+      "summary": "This episode explores the history of Chicago's electric grid—from Samuel Insull's rise and fall to the 1999 blackouts—and examines how modern AI data centers are driving up electricity bills across Illinois.",
+      "mentions": [
+        {
+          "sec": 170,
+          "type": "place",
+          "label": "Byron Nuclear Power Plant"
+        },
+        {
+          "sec": 315,
+          "type": "place",
+          "label": "Chicago History Museum"
+        },
+        {
+          "sec": 491,
+          "type": "place",
+          "label": "Civic Opera Building"
+        },
+        {
+          "sec": 511,
+          "type": "place",
+          "label": "University of Chicago"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [],
@@ -837,6 +870,26 @@
       "source": "podcast"
     },
     {
+      "name": "Chicago History Museum",
+      "type": "Landmark",
+      "note": "Museum where chief historian Peter Alter works, cited during the discussion of Charles Comiskey and Chicago's baseball history.",
+      "episodeId": "curiou-ce4985bfee",
+      "timestampSec": 345,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.91199,
+      "lon": -87.63151,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Humboldt Park",
       "type": "Landmark",
       "note": "Chicago neighborhood where a storyteller visited a curandero (traditional healer) for a spiritual cleansing.",
@@ -997,6 +1050,26 @@
       "source": "podcast"
     },
     {
+      "name": "Byron Nuclear Power Plant",
+      "type": "Landmark",
+      "note": "One of six nuclear power plants in Illinois, located near Rockford, currently undergoing a $355 million upgrade to increase output.",
+      "episodeId": "curiou-48d86811f3",
+      "timestampSec": 170,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Campus",
       "type": "Landmark",
       "note": "Mid-2010s Logan Square apparel shop that doubled as an underground spray-paint supplier, art space, and community hub for graffiti writers.",
@@ -1017,14 +1090,14 @@
       "source": "podcast"
     },
     {
-      "name": "Chicago History Museum",
+      "name": "Chicago Theater",
       "type": "Landmark",
-      "note": "Museum where chief historian Peter Alter works, cited during the discussion of Charles Comiskey and Chicago's baseball history.",
-      "episodeId": "curiou-ce4985bfee",
-      "timestampSec": 345,
+      "note": "Historic Chicago theater allegedly haunted by a ghost usher who shows guests to their seats.",
+      "episodeId": "curiou-50bce79daf",
+      "timestampSec": 161,
       "show": "Curious City (WBEZ)",
-      "lat": 41.91199,
-      "lon": -87.63151,
+      "lat": 41.8855,
+      "lon": -87.62719,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1037,14 +1110,14 @@
       "source": "podcast"
     },
     {
-      "name": "Chicago Theater",
+      "name": "Civic Opera Building",
       "type": "Landmark",
-      "note": "Historic Chicago theater allegedly haunted by a ghost usher who shows guests to their seats.",
-      "episodeId": "curiou-50bce79daf",
-      "timestampSec": 161,
+      "note": "Built by Samuel Insull; the side facing the Chicago River resembles a giant chair and is known as Insull's Throne.",
+      "episodeId": "curiou-48d86811f3",
+      "timestampSec": 491,
       "show": "Curious City (WBEZ)",
-      "lat": 41.8855,
-      "lon": -87.62719,
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1725,6 +1798,26 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.8787,
       "lon": -87.64041,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "University of Chicago",
+      "type": "Landmark",
+      "note": "Site where physicist Enrico Fermi achieved the first nuclear chain reaction in 1942.",
+      "episodeId": "curiou-48d86811f3",
+      "timestampSec": 511,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.78754,
+      "lon": -87.59039,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

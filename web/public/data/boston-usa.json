@@ -1,0 +1,101 @@
+{
+  "id": "boston-usa",
+  "name": "Boston",
+  "country": "USA",
+  "lat": 42.3584,
+  "lon": -71.0598,
+  "primaryCategory": "History",
+  "tagline": "Puritan roots and historic spiritual evolution",
+  "episodes": [
+    {
+      "id": "hub-hi-7bc197f124",
+      "show": "HUB History - Our Favorite Stories from Boston History",
+      "title": "Pope’s Night LIVE at Old North Church",
+      "category": "History",
+      "audioUrl": "https://cast.rocks/hosting/6062/Pope-s-Night-LIVE-at-Old-North-Church.mp3",
+      "durationSec": 3519,
+      "publishedAt": "2026-11-20",
+      "summary": "Recorded live at Old North Church, this episode explores Puritans, Pope's Night, and Boston's spiritual evolution over nearly 400 years with historians Lori Rogers-Stokes and Jonathan Chu.",
+      "mentions": [
+        {
+          "sec": 1864,
+          "type": "book",
+          "label": "Gathered into a Church"
+        },
+        {
+          "sec": 1228,
+          "type": "place",
+          "label": "Old North Church"
+        },
+        {
+          "sec": 1448,
+          "type": "place",
+          "label": "Shirley-Eustis House"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Gathered into a Church",
+      "author": "Lori Rogers-Stokes",
+      "isbn": "9781625349071",
+      "openLibraryKey": "/works/OL44551958W",
+      "episodeId": "hub-hi-7bc197f124",
+      "show": "HUB History - Our Favorite Stories from Boston History",
+      "timestampSec": 1864,
+      "quote": "Describes how the indigenous nations of Puritan New England observed and sometimes embraced the Congregational church.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "HUB History - Our Favorite Stories from Boston History"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Old North Church",
+      "type": "Landmark",
+      "note": "Historic Boston church hosting the live podcast recording and series wrap party.",
+      "episodeId": "hub-hi-7bc197f124",
+      "timestampSec": 1228,
+      "show": "HUB History - Our Favorite Stories from Boston History",
+      "lat": 42.36632,
+      "lon": -71.05445,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "HUB History - Our Favorite Stories from Boston History"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Shirley-Eustis House",
+      "type": "Landmark",
+      "note": "Historic site in Roxbury where host Jake Sconyers previously served as a volunteer docent.",
+      "episodeId": "hub-hi-7bc197f124",
+      "timestampSec": 1448,
+      "show": "HUB History - Our Favorite Stories from Boston History",
+      "lat": 42.32352,
+      "lon": -71.07178,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "HUB History - Our Favorite Stories from Boston History"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

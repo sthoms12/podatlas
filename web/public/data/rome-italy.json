@@ -165,6 +165,24 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "fromme-2f2f523cf0",
+      "show": "The Frommer's Travel Show",
+      "title": "Italy: Dining Etiquette & New Developments",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/7620bceb-eb07-4d91-9129-f6e1d95bf0f4.mp3",
+      "durationSec": 1948,
+      "publishedAt": "2026-12-27",
+      "summary": "Elizabeth Heath, co-author of Frommer’s Italy 2027, shares what not to do in Italian restaurants, warns about a ticket scalping scam, and highlights newly opened archaeological sites in Rome. She also discusses her new guesthouse and tours in Umbria.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Villaggio Tours Guesthouse (Umbria)"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -256,6 +274,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Emperors of Rome"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Villaggio Tours Guesthouse (Umbria)",
+      "type": "Landmark",
+      "note": "Gorgeous guesthouse recently opened by Elizabeth Heath in Umbria, included as a stop on her tours (Villaggiotours.com).",
+      "episodeId": "fromme-2f2f523cf0",
+      "timestampSec": 0,
+      "show": "The Frommer's Travel Show",
+      "lat": 41.906,
+      "lon": 12.49252,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Frommer's Travel Show"
       ],
       "isUnesco": false,
       "unescoId": null,

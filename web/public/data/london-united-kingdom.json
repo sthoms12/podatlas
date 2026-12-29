@@ -64,10 +64,167 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-tu-803bbbd450",
+      "show": "The Tudor History & Travel Show",
+      "title": "Within the Tower Walls: Commemorating Anne Boleyn",
+      "category": "Travel",
+      "audioUrl": "https://episodes.castos.com/644b7bd726c9a3-77746600/2465089/c1e-q07dxc7v7wna7g083-345971rjcqrv-wbxztc.mp3",
+      "durationSec": 5992,
+      "publishedAt": "2026-05-19",
+      "summary": "Host Sarah Morris joins assistant curator Alfred Hawkins for an exclusive after-hours tour of the Tower of London to explore how Tudor prisoners of different statuses were housed, treated, and commemorated, from Sir Thomas More in the Bell Tower and Anne Boleyn in the lost royal apartments to Sir Walter Raleigh in the Bloody Tower.",
+      "mentions": [
+        {
+          "sec": 5545,
+          "type": "book",
+          "label": "The history of the world"
+        },
+        {
+          "sec": 163,
+          "type": "place",
+          "label": "Tower of London"
+        },
+        {
+          "sec": 372,
+          "type": "place",
+          "label": "King's House (formerly Queen's House)"
+        },
+        {
+          "sec": 372,
+          "type": "place",
+          "label": "Bell Tower"
+        },
+        {
+          "sec": 1092,
+          "type": "place",
+          "label": "2 Tower Green"
+        },
+        {
+          "sec": 1600,
+          "type": "place",
+          "label": "Chapel of St Peter ad Vincula"
+        },
+        {
+          "sec": 2152,
+          "type": "place",
+          "label": "White Tower"
+        },
+        {
+          "sec": 4264,
+          "type": "place",
+          "label": "Beauchamp Tower"
+        },
+        {
+          "sec": 5470,
+          "type": "place",
+          "label": "Bloody Tower"
+        }
+      ],
+      "source": "podcast"
     }
   ],
-  "books": [],
+  "books": [
+    {
+      "title": "The history of the world",
+      "author": "Walter Raleigh",
+      "isbn": "9780877220114",
+      "openLibraryKey": "/works/OL498272W",
+      "episodeId": "the-tu-803bbbd450",
+      "show": "The Tudor History & Travel Show",
+      "timestampSec": 5545,
+      "quote": "Mentioned as the book Raleigh wrote while imprisoned in the Bloody Tower.",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    }
+  ],
   "placesAndGear": [
+    {
+      "name": "Beauchamp Tower",
+      "type": "Landmark",
+      "note": "13th-century defensive tower famous for intricate 16th- and 17th-century prisoner graffiti.",
+      "episodeId": "the-tu-803bbbd450",
+      "timestampSec": 4264,
+      "show": "The Tudor History & Travel Show",
+      "lat": 51.5083,
+      "lon": -0.07736,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bell Tower",
+      "type": "Landmark",
+      "note": "12th-century mural tower where high-status prisoners Sir Thomas More and John Fisher were believed to be held.",
+      "episodeId": "the-tu-803bbbd450",
+      "timestampSec": 372,
+      "show": "The Tudor History & Travel Show",
+      "lat": 51.5078,
+      "lon": -0.07759,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bloody Tower",
+      "type": "Landmark",
+      "note": "Tower where Sir Walter Raleigh was imprisoned from 1603 to 1617 with a recreated herb garden outside.",
+      "episodeId": "the-tu-803bbbd450",
+      "timestampSec": 5470,
+      "show": "The Tudor History & Travel Show",
+      "lat": 51.50766,
+      "lon": -0.07683,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chapel of St Peter ad Vincula",
+      "type": "Landmark",
+      "note": "Tudor parish church of the Tower and burial place of executed prisoners including Anne Boleyn and Lady Jane Grey.",
+      "episodeId": "the-tu-803bbbd450",
+      "timestampSec": 1600,
+      "show": "The Tudor History & Travel Show",
+      "lat": 51.50854,
+      "lon": -0.0769,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
     {
       "name": "Goldsmiths' Hall",
       "type": "Landmark",
@@ -82,6 +239,86 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Gone Medieval"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "King's House (formerly Queen's House)",
+      "type": "Landmark",
+      "note": "Built in 1540, serves as the private residence of the Constable of the Tower and backs onto the Bell Tower.",
+      "episodeId": "the-tu-803bbbd450",
+      "timestampSec": 372,
+      "show": "The Tudor History & Travel Show",
+      "lat": 51.58043,
+      "lon": -0.33807,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tower of London",
+      "type": "Landmark",
+      "note": "Historic fortress and royal palace explored throughout the episode for its Tudor imprisonment history.",
+      "episodeId": "the-tu-803bbbd450",
+      "timestampSec": 163,
+      "show": "The Tudor History & Travel Show",
+      "lat": 51.50806,
+      "lon": -0.07611,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": true,
+      "unescoId": "488",
+      "unescoName": "Tower of London",
+      "source": "podcast"
+    },
+    {
+      "name": "White Tower",
+      "type": "Landmark",
+      "note": "William the Conqueror's keep, housing the armory, the Chapel of St. John the Evangelist, and a basement room linked to torture.",
+      "episodeId": "the-tu-803bbbd450",
+      "timestampSec": 2152,
+      "show": "The Tudor History & Travel Show",
+      "lat": 51.5081,
+      "lon": -0.07609,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "2 Tower Green",
+      "type": "Landmark",
+      "note": "18th-century house containing a bleak 19th-century low-status cell in its basement.",
+      "episodeId": "the-tu-803bbbd450",
+      "timestampSec": 1092,
+      "show": "The Tudor History & Travel Show",
+      "lat": 51.5273,
+      "lon": -0.05462,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
       ],
       "isUnesco": false,
       "unescoId": null,

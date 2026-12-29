@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-29",
+    "kind": "data",
+    "title": "Added Boston, USA, Bangkok, Thailand",
+    "summary": "Automated pipeline refresh added 2 new cities, 5 new episodes, 2 books, 22 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Boston, USA",
+        "href": "/city/boston-usa"
+      },
+      {
+        "label": "Bangkok, Thailand",
+        "href": "/city/bangkok-thailand"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "kind": "data",
     "title": "Added Brisbane, Australia",

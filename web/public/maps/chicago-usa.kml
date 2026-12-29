@@ -88,6 +88,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Chicago History Museum</name>
+      <description>[Landmark] Museum where chief historian Peter Alter works, cited during the discussion of Charles Comiskey and Chicago's baseball history. (Curious City (WBEZ) @ 05:45)</description>
+      <Point>
+        <coordinates>-87.63151,41.91199,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Humboldt Park</name>
       <description>[Landmark] Chicago neighborhood where a storyteller visited a curandero (traditional healer) for a spiritual cleansing. (Curious City (WBEZ) @ 24:46)</description>
       <Point>
@@ -148,13 +155,6 @@
       <description>[Landmark] Mid-2010s Logan Square apparel shop that doubled as an underground spray-paint supplier, art space, and community hub for graffiti writers. (Curious City (WBEZ) @ 11:30)</description>
       <Point>
         <coordinates>-87.61824,41.89544,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Chicago History Museum</name>
-      <description>[Landmark] Museum where chief historian Peter Alter works, cited during the discussion of Charles Comiskey and Chicago's baseball history. (Curious City (WBEZ) @ 05:45)</description>
-      <Point>
-        <coordinates>-87.63151,41.91199,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -323,6 +323,13 @@
       <description>[Landmark] Historic Chicago rail hub where Native Americans arriving via federal relocation buses first entered the city. (Curious City (WBEZ) @ 06:02)</description>
       <Point>
         <coordinates>-87.64041,41.8787,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>University of Chicago</name>
+      <description>[Landmark] Site where physicist Enrico Fermi achieved the first nuclear chain reaction in 1942. (Curious City (WBEZ) @ 08:31)</description>
+      <Point>
+        <coordinates>-87.59039,41.78754,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Rome, Italy</name>
     <description>Three millennia of emperors, Renaissance rivalries, and four sacred Roman pasta recipes.</description>
     <Placemark>
+      <name>Villaggio Tours Guesthouse (Umbria)</name>
+      <description>[Landmark] Gorgeous guesthouse recently opened by Elizabeth Heath in Umbria, included as a stop on her tours (Villaggiotours.com). (The Frommer's Travel Show @ 00:00)</description>
+      <Point>
+        <coordinates>12.49252,41.906,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Capitoline Hill</name>
       <description>[Landmark] Hilltop in Rome where Tiberius Gracchus convened the assembly and where 300 of his supporters were killed. (The History of Rome @ 31:46)</description>
       <Point>

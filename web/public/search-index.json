@@ -394,6 +394,93 @@
   },
   {
     "kind": "City",
+    "title": "Bangkok, Thailand",
+    "subtitle": "1 episodes · 0 books · 8 places",
+    "cityId": "bangkok-thailand",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Bangkok Like a Local: Street Food, Secret Bars & Tips",
+    "subtitle": "Truly Expat Travel · Bangkok",
+    "cityId": "bangkok-thailand",
+    "tab": "episodes",
+    "episodeId": "truly--04538735a3"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Akira Bangkok Hotel",
+    "subtitle": "Bangkok · Bill's favorite hotel for the first and last night, located near",
+    "cityId": "bangkok-thailand",
+    "tab": "places",
+    "episodeId": "truly--04538735a3",
+    "timestampSec": 777
+  },
+  {
+    "kind": "Landmark",
+    "title": "Erawan Falls",
+    "subtitle": "Bangkok · A seven-tiered waterfall near Sai Yok in Kanchanaburi where visi",
+    "cityId": "bangkok-thailand",
+    "tab": "places",
+    "episodeId": "truly--04538735a3",
+    "timestampSec": 1539
+  },
+  {
+    "kind": "Food",
+    "title": "Havana Social",
+    "subtitle": "Bangkok · A three-story salsa speakeasy entered through a phone booth in a",
+    "cityId": "bangkok-thailand",
+    "tab": "places",
+    "episodeId": "truly--04538735a3",
+    "timestampSec": 2081
+  },
+  {
+    "kind": "Food",
+    "title": "Hungjai Cafe",
+    "subtitle": "Bangkok · A hidden cafe in Thonburi best reached by taking a boat through ",
+    "cityId": "bangkok-thailand",
+    "tab": "places",
+    "episodeId": "truly--04538735a3",
+    "timestampSec": 1418
+  },
+  {
+    "kind": "Landmark",
+    "title": "Sai Yok Noi Waterfall",
+    "subtitle": "Bangkok · A free limestone sticky waterfall popular with Thai locals for c",
+    "cityId": "bangkok-thailand",
+    "tab": "places",
+    "episodeId": "truly--04538735a3",
+    "timestampSec": 1579
+  },
+  {
+    "kind": "Food",
+    "title": "Saxophone",
+    "subtitle": "Bangkok · Bill's favorite bar in the world, featuring great food and a six",
+    "cityId": "bangkok-thailand",
+    "tab": "places",
+    "episodeId": "truly--04538735a3",
+    "timestampSec": 2030
+  },
+  {
+    "kind": "Food",
+    "title": "Chinatown (Yaowarat Road)",
+    "subtitle": "Bangkok · Known for its street food and Michelin-rated food stalls, often ",
+    "cityId": "bangkok-thailand",
+    "tab": "places",
+    "episodeId": "truly--04538735a3",
+    "timestampSec": 1963
+  },
+  {
+    "kind": "Landmark",
+    "title": "ICONSIAM",
+    "subtitle": "Bangkok · A massive riverside mall with air conditioning, best reached by ",
+    "cityId": "bangkok-thailand",
+    "tab": "places",
+    "episodeId": "truly--04538735a3",
+    "timestampSec": 1478
+  },
+  {
+    "kind": "City",
     "title": "Basrah, Iraq",
     "subtitle": "1 episodes · 0 books · 0 places",
     "cityId": "basrah-iraq",
@@ -727,6 +814,48 @@
     "cityId": "bordeaux-france",
     "tab": "episodes",
     "episodeId": "amateu-79d610d0df"
+  },
+  {
+    "kind": "City",
+    "title": "Boston, USA",
+    "subtitle": "1 episodes · 1 books · 2 places",
+    "cityId": "boston-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Pope’s Night LIVE at Old North Church",
+    "subtitle": "HUB History - Our Favorite Stories from Boston History · Boston",
+    "cityId": "boston-usa",
+    "tab": "episodes",
+    "episodeId": "hub-hi-7bc197f124"
+  },
+  {
+    "kind": "Book",
+    "title": "Gathered into a Church",
+    "subtitle": "Lori Rogers-Stokes · Boston",
+    "cityId": "boston-usa",
+    "tab": "books",
+    "episodeId": "hub-hi-7bc197f124",
+    "timestampSec": 1864
+  },
+  {
+    "kind": "Landmark",
+    "title": "Old North Church",
+    "subtitle": "Boston · Historic Boston church hosting the live podcast recording and se",
+    "cityId": "boston-usa",
+    "tab": "places",
+    "episodeId": "hub-hi-7bc197f124",
+    "timestampSec": 1228
+  },
+  {
+    "kind": "Landmark",
+    "title": "Shirley-Eustis House",
+    "subtitle": "Boston · Historic site in Roxbury where host Jake Sconyers previously ser",
+    "cityId": "boston-usa",
+    "tab": "places",
+    "episodeId": "hub-hi-7bc197f124",
+    "timestampSec": 1448
   },
   {
     "kind": "City",
@@ -1280,7 +1409,7 @@
   {
     "kind": "City",
     "title": "Chicago, USA",
-    "subtitle": "12 episodes · 0 books · 65 places",
+    "subtitle": "13 episodes · 0 books · 68 places",
     "cityId": "chicago-usa",
     "tab": "episodes"
   },
@@ -1379,6 +1508,14 @@
     "cityId": "chicago-usa",
     "tab": "episodes",
     "episodeId": "curiou-50bce79daf"
+  },
+  {
+    "kind": "Episode",
+    "title": "Data centers are stressing the electric grid. What does that mean for Illinois consumers?",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-48d86811f3"
   },
   {
     "kind": "Food",
@@ -1526,6 +1663,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Chicago History Museum",
+    "subtitle": "Chicago · Museum where chief historian Peter Alter works, cited during the",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-ce4985bfee",
+    "timestampSec": 345
+  },
+  {
+    "kind": "Landmark",
     "title": "Humboldt Park",
     "subtitle": "Chicago · Chicago neighborhood where a storyteller visited a curandero (tr",
     "cityId": "chicago-usa",
@@ -1598,6 +1744,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Byron Nuclear Power Plant",
+    "subtitle": "Chicago · One of six nuclear power plants in Illinois, located near Rockfo",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-48d86811f3",
+    "timestampSec": 170
+  },
+  {
+    "kind": "Landmark",
     "title": "Campus",
     "subtitle": "Chicago · Mid-2010s Logan Square apparel shop that doubled as an undergrou",
     "cityId": "chicago-usa",
@@ -1607,21 +1762,21 @@
   },
   {
     "kind": "Landmark",
-    "title": "Chicago History Museum",
-    "subtitle": "Chicago · Museum where chief historian Peter Alter works, cited during the",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "curiou-ce4985bfee",
-    "timestampSec": 345
-  },
-  {
-    "kind": "Landmark",
     "title": "Chicago Theater",
     "subtitle": "Chicago · Historic Chicago theater allegedly haunted by a ghost usher who ",
     "cityId": "chicago-usa",
     "tab": "places",
     "episodeId": "curiou-50bce79daf",
     "timestampSec": 161
+  },
+  {
+    "kind": "Landmark",
+    "title": "Civic Opera Building",
+    "subtitle": "Chicago · Built by Samuel Insull; the side facing the Chicago River resemb",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-48d86811f3",
+    "timestampSec": 491
   },
   {
     "kind": "Landmark",
@@ -1928,6 +2083,15 @@
     "tab": "places",
     "episodeId": "curiou-0be01e163e",
     "timestampSec": 362
+  },
+  {
+    "kind": "Landmark",
+    "title": "University of Chicago",
+    "subtitle": "Chicago · Site where physicist Enrico Fermi achieved the first nuclear cha",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-48d86811f3",
+    "timestampSec": 511
   },
   {
     "kind": "Landmark",
@@ -4495,7 +4659,7 @@
   {
     "kind": "City",
     "title": "London, United Kingdom",
-    "subtitle": "3 episodes · 0 books · 4 places",
+    "subtitle": "4 episodes · 1 books · 12 places",
     "cityId": "london-united-kingdom",
     "tab": "episodes"
   },
@@ -4524,6 +4688,59 @@
     "episodeId": "out-of-85597829d4"
   },
   {
+    "kind": "Episode",
+    "title": "Within the Tower Walls: Commemorating Anne Boleyn",
+    "subtitle": "The Tudor History & Travel Show · London",
+    "cityId": "london-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "the-tu-803bbbd450"
+  },
+  {
+    "kind": "Book",
+    "title": "The history of the world",
+    "subtitle": "Walter Raleigh · London",
+    "cityId": "london-united-kingdom",
+    "tab": "books",
+    "episodeId": "the-tu-803bbbd450",
+    "timestampSec": 5545
+  },
+  {
+    "kind": "Landmark",
+    "title": "Beauchamp Tower",
+    "subtitle": "London · 13th-century defensive tower famous for intricate 16th- and 17th",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-803bbbd450",
+    "timestampSec": 4264
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bell Tower",
+    "subtitle": "London · 12th-century mural tower where high-status prisoners Sir Thomas ",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-803bbbd450",
+    "timestampSec": 372
+  },
+  {
+    "kind": "Landmark",
+    "title": "Bloody Tower",
+    "subtitle": "London · Tower where Sir Walter Raleigh was imprisoned from 1603 to 1617 ",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-803bbbd450",
+    "timestampSec": 5470
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chapel of St Peter ad Vincula",
+    "subtitle": "London · Tudor parish church of the Tower and burial place of executed pr",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-803bbbd450",
+    "timestampSec": 1600
+  },
+  {
     "kind": "Landmark",
     "title": "Goldsmiths' Hall",
     "subtitle": "London · Historic London hall housing the Goldsmiths' Company library and",
@@ -4531,6 +4748,42 @@
     "tab": "places",
     "episodeId": "gone-m-9494269023",
     "timestampSec": 221
+  },
+  {
+    "kind": "Landmark",
+    "title": "King's House (formerly Queen's House)",
+    "subtitle": "London · Built in 1540, serves as the private residence of the Constable ",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-803bbbd450",
+    "timestampSec": 372
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tower of London",
+    "subtitle": "London · Historic fortress and royal palace explored throughout the episo",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-803bbbd450",
+    "timestampSec": 163
+  },
+  {
+    "kind": "Landmark",
+    "title": "White Tower",
+    "subtitle": "London · William the Conqueror's keep, housing the armory, the Chapel of ",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-803bbbd450",
+    "timestampSec": 2152
+  },
+  {
+    "kind": "Landmark",
+    "title": "2 Tower Green",
+    "subtitle": "London · 18th-century house containing a bleak 19th-century low-status ce",
+    "cityId": "london-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-803bbbd450",
+    "timestampSec": 1092
   },
   {
     "kind": "Landmark",
@@ -10613,7 +10866,7 @@
   {
     "kind": "City",
     "title": "Rome, Italy",
-    "subtitle": "5 episodes · 4 books · 13 places",
+    "subtitle": "6 episodes · 4 books · 14 places",
     "cityId": "rome-italy",
     "tab": "episodes"
   },
@@ -10656,6 +10909,14 @@
     "cityId": "rome-italy",
     "tab": "episodes",
     "episodeId": "histor-a5ce0c131d"
+  },
+  {
+    "kind": "Episode",
+    "title": "Italy: Dining Etiquette & New Developments",
+    "subtitle": "The Frommer's Travel Show · Rome",
+    "cityId": "rome-italy",
+    "tab": "episodes",
+    "episodeId": "fromme-2f2f523cf0"
   },
   {
     "kind": "Book",
@@ -10701,6 +10962,15 @@
     "tab": "places",
     "episodeId": "empero-e326d60383",
     "timestampSec": 338
+  },
+  {
+    "kind": "Landmark",
+    "title": "Villaggio Tours Guesthouse (Umbria)",
+    "subtitle": "Rome · Gorgeous guesthouse recently opened by Elizabeth Heath in Umbria",
+    "cityId": "rome-italy",
+    "tab": "places",
+    "episodeId": "fromme-2f2f523cf0",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",

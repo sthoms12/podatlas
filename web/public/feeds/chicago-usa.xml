@@ -230,5 +230,22 @@ Mentioned:
       <itunes:summary>Recorded live at the Empty Bottle for Halloween, three Chicagoans share personal ghost stories alongside the city's haunted history. Listeners learn about local spooky legends tied to landmarks like the Jane Addams Hull House, Lincoln Park, and the Athenaeum Theater in Lakeview.</itunes:summary>
       <enclosure url="https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/64007f16-9037-4980-a49b-4641c4bceb99/CC_Halloween_Live_Show_Podcast_FINAL.mp3" length="0" type="audio/mpeg" />
     </item>
+    <item>
+      <title>Curious City (WBEZ) — Data centers are stressing the electric grid. What does that mean for Illinois consumers?</title>
+      <guid isPermaLink="false">podatlas:chicago-usa:curiou-48d86811f3</guid>
+      <link>https://podatlas.app/city/chicago-usa</link>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Curious City (WBEZ): This episode explores the history of Chicago's electric grid—from Samuel Insull's rise and fall to the 1999 blackouts—and examines how modern AI data centers are driving up electricity bills across Illinois.
+
+Mentioned:
+• [02:50] Byron Nuclear Power Plant (place)
+• [05:15] Chicago History Museum (place)
+• [08:11] Civic Opera Building (place)
+• [08:31] University of Chicago (place)</description>
+      <itunes:author>Curious City (WBEZ)</itunes:author>
+      <itunes:duration>1069</itunes:duration>
+      <itunes:summary>This episode explores the history of Chicago's electric grid—from Samuel Insull's rise and fall to the 1999 blackouts—and examines how modern AI data centers are driving up electricity bills across Illinois.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/0f0508fc-aa9a-4567-8f7b-1a45faedc204/CC_Power_Grid_Podcast_FINAL.mp3" length="0" type="audio/mpeg" />
+    </item>
   </channel>
 </rss>

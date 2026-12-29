@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Boston, USA</name>
+    <description>Puritan roots and historic spiritual evolution</description>
+    <Placemark>
+      <name>Old North Church</name>
+      <description>[Landmark] Historic Boston church hosting the live podcast recording and series wrap party. (HUB History - Our Favorite Stories from Boston History @ 20:28)</description>
+      <Point>
+        <coordinates>-71.05445,42.36632,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Shirley-Eustis House</name>
+      <description>[Landmark] Historic site in Roxbury where host Jake Sconyers previously served as a volunteer docent. (HUB History - Our Favorite Stories from Boston History @ 24:08)</description>
+      <Point>
+        <coordinates>-71.07178,42.32352,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

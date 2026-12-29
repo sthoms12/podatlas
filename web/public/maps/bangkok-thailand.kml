@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Bangkok, Thailand</name>
+    <description>Street food, secret bars, and local tips in Thailand's vibrant capital</description>
+    <Placemark>
+      <name>Havana Social</name>
+      <description>[Food] A three-story salsa speakeasy entered through a phone booth in a small soi by dialing 1949. (Truly Expat Travel @ 34:41)</description>
+      <Point>
+        <coordinates>100.55587,13.74553,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Saxophone</name>
+      <description>[Food] Bill's favorite bar in the world, featuring great food and a six-man horn section band on Tuesday nights. (Truly Expat Travel @ 33:50)</description>
+      <Point>
+        <coordinates>100.53808,13.76363,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chinatown (Yaowarat Road)</name>
+      <description>[Food] Known for its street food and Michelin-rated food stalls, often explored via tuk-tuk tour. (Truly Expat Travel @ 32:43)</description>
+      <Point>
+        <coordinates>100.50921,13.73949,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ICONSIAM</name>
+      <description>[Landmark] A massive riverside mall with air conditioning, best reached by shuttle boat on the river. (Truly Expat Travel @ 24:38)</description>
+      <Point>
+        <coordinates>100.51029,13.72682,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

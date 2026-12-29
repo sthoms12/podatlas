@@ -81,6 +81,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Riverside Walk (River Wensum)</name>
+      <description>[Landmark] Scenic walking path along the River Wensum featuring medieval flint watergates. (Winging It Travel Podcast @ 08:00)</description>
+      <Point>
+        <coordinates>1.3042,52.62349,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Assembly House</name>
+      <description>[Food] Recommended historic venue for afternoon tea and drinks. (Winging It Travel Podcast @ 11:32)</description>
+      <Point>
+        <coordinates>1.29059,52.62676,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>The Edith Cavell</name>
       <description>[Food] Recommended pub in the Cathedral and Tombland area. (Winging It Travel Podcast @ 08:47)</description>
       <Point>
@@ -88,10 +102,38 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>The Golden Triangle</name>
+      <description>[Landmark] Local favorite neighborhood stretching from Unthank Road to Dereham Road, outside the main walking loop. (Winging It Travel Podcast @ 12:35)</description>
+      <Point>
+        <coordinates>1.27684,52.62364,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>The Grosvenor</name>
       <description>[Food] Recommended spot for fish and chips in the Norwich Lanes area. (Winging It Travel Podcast @ 10:10)</description>
       <Point>
         <coordinates>1.29158,52.62998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Halls (St Andrew's Hall)</name>
+      <description>[Landmark] Historic venue known for hosting the October Beer Festival. (Winging It Travel Podcast @ 10:10)</description>
+      <Point>
+        <coordinates>1.30834,52.64743,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Lamb Inn</name>
+      <description>[Food] Recommended local pub near the shopping area. (Winging It Travel Podcast @ 11:32)</description>
+      <Point>
+        <coordinates>1.29401,52.62718,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Lanes (Norwich Lanes)</name>
+      <description>[Landmark] Independent shopping and dining district described as the creative heart of Norwich. (Winging It Travel Podcast @ 19:19)</description>
+      <Point>
+        <coordinates>1.29506,52.62996,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

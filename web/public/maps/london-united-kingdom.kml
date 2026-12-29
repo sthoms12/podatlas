@@ -4,10 +4,66 @@
     <name>PodAtlas Pins — London, United Kingdom</name>
     <description>Historic home of England's medieval guilds</description>
     <Placemark>
+      <name>Beauchamp Tower</name>
+      <description>[Landmark] 13th-century defensive tower famous for intricate 16th- and 17th-century prisoner graffiti. (The Tudor History &amp; Travel Show @ 71:04)</description>
+      <Point>
+        <coordinates>-0.07736,51.5083,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bell Tower</name>
+      <description>[Landmark] 12th-century mural tower where high-status prisoners Sir Thomas More and John Fisher were believed to be held. (The Tudor History &amp; Travel Show @ 06:12)</description>
+      <Point>
+        <coordinates>-0.07759,51.5078,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bloody Tower</name>
+      <description>[Landmark] Tower where Sir Walter Raleigh was imprisoned from 1603 to 1617 with a recreated herb garden outside. (The Tudor History &amp; Travel Show @ 91:10)</description>
+      <Point>
+        <coordinates>-0.07683,51.50766,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chapel of St Peter ad Vincula</name>
+      <description>[Landmark] Tudor parish church of the Tower and burial place of executed prisoners including Anne Boleyn and Lady Jane Grey. (The Tudor History &amp; Travel Show @ 26:40)</description>
+      <Point>
+        <coordinates>-0.0769,51.50854,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Goldsmiths' Hall</name>
       <description>[Landmark] Historic London hall housing the Goldsmiths' Company library and vault of 14th-century manuscripts documenting 700 years of guild history. (Gone Medieval @ 03:41)</description>
       <Point>
         <coordinates>-0.09584,51.51571,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>King's House (formerly Queen's House)</name>
+      <description>[Landmark] Built in 1540, serves as the private residence of the Constable of the Tower and backs onto the Bell Tower. (The Tudor History &amp; Travel Show @ 06:12)</description>
+      <Point>
+        <coordinates>-0.33807,51.58043,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tower of London</name>
+      <description>[Landmark] [UNESCO World Heritage] Historic fortress and royal palace explored throughout the episode for its Tudor imprisonment history. (The Tudor History &amp; Travel Show @ 02:43)</description>
+      <Point>
+        <coordinates>-0.07611,51.50806,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>White Tower</name>
+      <description>[Landmark] William the Conqueror's keep, housing the armory, the Chapel of St. John the Evangelist, and a basement room linked to torture. (The Tudor History &amp; Travel Show @ 35:52)</description>
+      <Point>
+        <coordinates>-0.07609,51.5081,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>2 Tower Green</name>
+      <description>[Landmark] 18th-century house containing a bleak 19th-century low-status cell in its basement. (The Tudor History &amp; Travel Show @ 18:12)</description>
+      <Point>
+        <coordinates>-0.05462,51.5273,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

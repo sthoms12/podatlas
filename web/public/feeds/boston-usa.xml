@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Boston, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/boston-usa</link>
+    <atom:link href="https://podatlas.app/feeds/boston-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Puritan roots and historic spiritual evolution</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Puritan roots and historic spiritual evolution</itunes:summary>
+    <item>
+      <title>HUB History - Our Favorite Stories from Boston History — Pope’s Night LIVE at Old North Church</title>
+      <guid isPermaLink="false">podatlas:boston-usa:hub-hi-7bc197f124</guid>
+      <link>https://podatlas.app/city/boston-usa</link>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <description>HUB History - Our Favorite Stories from Boston History: Recorded live at Old North Church, this episode explores Puritans, Pope's Night, and Boston's spiritual evolution over nearly 400 years with historians Lori Rogers-Stokes and Jonathan Chu.
+
+Mentioned:
+• [31:04] Gathered into a Church (book)
+• [20:28] Old North Church (place)
+• [24:08] Shirley-Eustis House (place)</description>
+      <itunes:author>HUB History - Our Favorite Stories from Boston History</itunes:author>
+      <itunes:duration>3519</itunes:duration>
+      <itunes:summary>Recorded live at Old North Church, this episode explores Puritans, Pope's Night, and Boston's spiritual evolution over nearly 400 years with historians Lori Rogers-Stokes and Jonathan Chu.</itunes:summary>
+      <enclosure url="https://cast.rocks/hosting/6062/Pope-s-Night-LIVE-at-Old-North-Church.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
