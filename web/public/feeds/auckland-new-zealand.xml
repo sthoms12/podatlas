@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Auckland, New Zealand Podcast Playlist</title>
+    <link>https://podatlas.app/city/auckland-new-zealand</link>
+    <atom:link href="https://podatlas.app/feeds/auckland-new-zealand.xml" rel="self" type="application/rss+xml" />
+    <description>Surprising urban gateway to the North Island</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Surprising urban gateway to the North Island</itunes:summary>
+    <item>
+      <title>The Frommer's Travel Show — New Zealand: The Ins &amp; Outs of Planning the Perfect Trip</title>
+      <guid isPermaLink="false">podatlas:auckland-new-zealand:fromme-968187be39</guid>
+      <link>https://podatlas.app/city/auckland-new-zealand</link>
+      <pubDate>Sun, 04 Oct 2026 00:00:00 +0000</pubDate>
+      <description>The Frommer's Travel Show: Travel writers Naomi Arnold and Kate Evans share candid advice on planning a trip to New Zealand, contrasting the North and South Islands and highlighting Maori cultural sights, the Victorian town of Oamaru, and Auckland's surprising appeal.
+
+Mentioned:
+• [00:00] Oamaru (place)
+• [00:00] Auckland (place)</description>
+      <itunes:author>The Frommer's Travel Show</itunes:author>
+      <itunes:duration>2120</itunes:duration>
+      <itunes:summary>Travel writers Naomi Arnold and Kate Evans share candid advice on planning a trip to New Zealand, contrasting the North and South Islands and highlighting Maori cultural sights, the Victorian town of Oamaru, and Auckland's surprising appeal.</itunes:summary>
+      <enclosure url="https://episodes.captivate.fm/episode/dd6551ae-db9f-448d-a73e-f388ca00d79b.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

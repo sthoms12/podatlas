@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Auckland, New Zealand</name>
+    <description>Surprising urban gateway to the North Island</description>
+    <Placemark>
+      <name>Auckland</name>
+      <description>[Landmark] Highlighted for the surprising reasons it appeals to many travelers. (The Frommer's Travel Show @ 00:00)</description>
+      <Point>
+        <coordinates>174.76318,-36.85209,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

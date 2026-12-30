@@ -1,0 +1,327 @@
+{
+  "id": "ubud-indonesia",
+  "name": "Ubud",
+  "country": "Indonesia",
+  "lat": -8.5098,
+  "lon": 115.2654,
+  "primaryCategory": "Travel",
+  "tagline": "Bali's spiritual and cultural heart",
+  "episodes": [
+    {
+      "id": "truly--cf5bb4d5bd",
+      "show": "Truly Expat Travel",
+      "title": "Bali Travel Tips: Where to Stay, Eat and Escape the Crowds",
+      "category": "Travel",
+      "audioUrl": "https://www.buzzsprout.com/2469401/episodes/20341195-bali-travel-tips-where-to-stay-eat-and-escape-the-crowds.mp3",
+      "durationSec": 3061,
+      "publishedAt": "2026-12-30",
+      "summary": "An eight-year Bali expat shares insider tips on navigating traffic, choosing quieter areas like Ubud's Penestanan and Sanur over congested Canggu, and diving near Amed and Menjangan Island. Travelers also learn about local warungs, must-try Babi Guling, early-morning Ubud markets, and temple etiquette.",
+      "mentions": [
+        {
+          "sec": 601,
+          "type": "place",
+          "label": "Ubud Monkey Forest"
+        },
+        {
+          "sec": 735,
+          "type": "place",
+          "label": "Sanur"
+        },
+        {
+          "sec": 795,
+          "type": "place",
+          "label": "Amed"
+        },
+        {
+          "sec": 817,
+          "type": "place",
+          "label": "Menjangan Island"
+        },
+        {
+          "sec": 899,
+          "type": "place",
+          "label": "Echo Beach"
+        },
+        {
+          "sec": 957,
+          "type": "place",
+          "label": "Ritz-Carlton Nusa Dua"
+        },
+        {
+          "sec": 1493,
+          "type": "place",
+          "label": "Ubud Morning Market"
+        },
+        {
+          "sec": 1541,
+          "type": "place",
+          "label": "Bintang Supermarket"
+        },
+        {
+          "sec": 1931,
+          "type": "place",
+          "label": "Babi Guling"
+        },
+        {
+          "sec": 2063,
+          "type": "place",
+          "label": "Ubud Royal Palace"
+        },
+        {
+          "sec": 2193,
+          "type": "place",
+          "label": "Penestanan"
+        },
+        {
+          "sec": 2264,
+          "type": "gear",
+          "label": "Sarong, sash, and shoulder-covering top"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Amed",
+      "type": "Landmark",
+      "note": "Clear-water coastal area on the opposite side of Bali known for snorkeling, diving, and two shipwrecks.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 795,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Babi Guling",
+      "type": "Food",
+      "note": "Julie's must-try Balinese dish of spit-roasted pig served with rice, crispy skin, soup, and vegetables.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 1931,
+      "show": "Truly Expat Travel",
+      "lat": -8.5471,
+      "lon": 115.22204,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Menjangan Island",
+      "type": "Landmark",
+      "note": "Northern island preserve reached by a 45-minute boat ride from Pemuteran; Julie's favorite spot for clear water, coral, and fewer tourists.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 817,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Penestanan",
+      "type": "Landmark",
+      "note": "Artists' and expat neighborhood on the outskirts of Ubud with rice field walks and easier access around town traffic.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 2193,
+      "show": "Truly Expat Travel",
+      "lat": -8.50616,
+      "lon": 115.24707,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ritz-Carlton Nusa Dua",
+      "type": "Landmark",
+      "note": "High-end villa resort on the wide, swimmable beaches of Nusa Dua close to the airport.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 957,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sanur",
+      "type": "Landmark",
+      "note": "Quieter, family-oriented beach area protected by a reef with fewer high-rises and easier access than Canggu or Seminyak.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 735,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Sarong, sash, and shoulder-covering top",
+      "type": "Gear",
+      "note": "Required attire to enter Balinese temples and participate in water purification ceremonies.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 2264,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ubud Morning Market",
+      "type": "Food",
+      "note": "From 5 to 8 a.m. before the tourist artist market opens, local women shop here for daily fresh produce and local ingredients.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 1493,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ubud Royal Palace",
+      "type": "Landmark",
+      "note": "Hosts traditional Balinese dance performances in elaborate costumes, including the lion-like Barong.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 2063,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Bintang Supermarket",
+      "type": "Food",
+      "note": "Main Indonesian supermarket chain in Bali where travelers can find Western staples.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 1541,
+      "show": "Truly Expat Travel",
+      "lat": -8.49978,
+      "lon": 115.25233,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Echo Beach",
+      "type": "Landmark",
+      "note": "Surf beach in Canggu where Julie used to watch surfers from a coffee shop overhead, though traffic has worsened significantly.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 899,
+      "show": "Truly Expat Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Ubud Monkey Forest",
+      "type": "Landmark",
+      "note": "Famous sanctuary with beautiful old temples, though the monkeys are cheeky and can steal items or bite.",
+      "episodeId": "truly--cf5bb4d5bd",
+      "timestampSec": 601,
+      "show": "Truly Expat Travel",
+      "lat": -8.51873,
+      "lon": 115.25832,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

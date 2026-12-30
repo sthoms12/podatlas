@@ -168,6 +168,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          144.9633,
+          -37.814
+        ]
+      },
+      "properties": {
+        "id": "melbourne-australia",
+        "name": "Melbourne",
+        "country": "Australia",
+        "primaryCategory": "History",
+        "categories": [
+          "History",
+          "Travel"
+        ],
+        "episodeCount": 5,
+        "bookCount": 0,
+        "placeCount": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.1257,
           51.5085
         ]
@@ -185,29 +208,6 @@
         "episodeCount": 4,
         "bookCount": 1,
         "placeCount": 12
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.9633,
-          -37.814
-        ]
-      },
-      "properties": {
-        "id": "melbourne-australia",
-        "name": "Melbourne",
-        "country": "Australia",
-        "primaryCategory": "History",
-        "categories": [
-          "History",
-          "Travel"
-        ],
-        "episodeCount": 4,
-        "bookCount": 0,
-        "placeCount": 14
       }
     },
     {
@@ -702,6 +702,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.7635,
+          -36.8485
+        ]
+      },
+      "properties": {
+        "id": "auckland-new-zealand",
+        "name": "Auckland",
+        "country": "New Zealand",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 2
       }
     },
     {
@@ -2029,6 +2051,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -89.5568,
+          13.9883
+        ]
+      },
+      "properties": {
+        "id": "santa-ana-el-salvador",
+        "name": "Santa Ana",
+        "country": "El Salvador",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           103.8501,
           1.2897
         ]
@@ -2242,6 +2286,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2654,
+          -8.5098
+        ]
+      },
+      "properties": {
+        "id": "ubud-indonesia",
+        "name": "Ubud",
+        "country": "Indonesia",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 12
       }
     },
     {

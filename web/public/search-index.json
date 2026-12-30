@@ -244,6 +244,39 @@
   },
   {
     "kind": "City",
+    "title": "Auckland, New Zealand",
+    "subtitle": "1 episodes · 0 books · 2 places",
+    "cityId": "auckland-new-zealand",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "New Zealand: The Ins & Outs of Planning the Perfect Trip",
+    "subtitle": "The Frommer's Travel Show · Auckland",
+    "cityId": "auckland-new-zealand",
+    "tab": "episodes",
+    "episodeId": "fromme-968187be39"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Auckland",
+    "subtitle": "Auckland · Highlighted for the surprising reasons it appeals to many travel",
+    "cityId": "auckland-new-zealand",
+    "tab": "places",
+    "episodeId": "fromme-968187be39",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Oamaru",
+    "subtitle": "Auckland · Described as a Victorian gem.",
+    "cityId": "auckland-new-zealand",
+    "tab": "places",
+    "episodeId": "fromme-968187be39",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
     "title": "Avignon, France",
     "subtitle": "1 episodes · 1 books · 14 places",
     "cityId": "avignon-france",
@@ -5832,7 +5865,7 @@
   {
     "kind": "City",
     "title": "Melbourne, Australia",
-    "subtitle": "4 episodes · 0 books · 14 places",
+    "subtitle": "5 episodes · 0 books · 15 places",
     "cityId": "melbourne-australia",
     "tab": "episodes"
   },
@@ -5869,6 +5902,14 @@
     "episodeId": "look-h-fc1025be73"
   },
   {
+    "kind": "Episode",
+    "title": "Queer stories from the archives",
+    "subtitle": "Look History in the Eye, Melbourne · Melbourne",
+    "cityId": "melbourne-australia",
+    "tab": "episodes",
+    "episodeId": "look-h-525c4bea4f"
+  },
+  {
     "kind": "Landmark",
     "title": "Maison Marnay Brandy sign",
     "subtitle": "Melbourne · Highlighted as an enchanting historic ghost sign spot in Melbour",
@@ -5876,6 +5917,15 @@
     "tab": "places",
     "episodeId": "look-h-f07c9090d9",
     "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Public Record Office Victoria",
+    "subtitle": "Melbourne · Victoria's state archive preserving 100 kilometres of historical",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-9d6f055dcf",
+    "timestampSec": 117
   },
   {
     "kind": "Landmark",
@@ -5960,21 +6010,21 @@
   },
   {
     "kind": "Landmark",
-    "title": "Public Record Office Victoria",
-    "subtitle": "Melbourne · Victoria's state archive preserving 100 kilometres of historical",
-    "cityId": "melbourne-australia",
-    "tab": "places",
-    "episodeId": "look-h-9d6f055dcf",
-    "timestampSec": 117
-  },
-  {
-    "kind": "Landmark",
     "title": "Richmond",
     "subtitle": "Melbourne · Melbourne neighborhood where a 16-year-old Freda Kuno was found ",
     "cityId": "melbourne-australia",
     "tab": "places",
     "episodeId": "look-h-9d6f055dcf",
     "timestampSec": 857
+  },
+  {
+    "kind": "Landmark",
+    "title": "Victorian Archives Centre",
+    "subtitle": "Melbourne · Venue where this International Archives Day 2022 talk was origin",
+    "cityId": "melbourne-australia",
+    "tab": "places",
+    "episodeId": "look-h-525c4bea4f",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -11304,6 +11354,57 @@
   },
   {
     "kind": "City",
+    "title": "Santa Ana, El Salvador",
+    "subtitle": "1 episodes · 0 books · 4 places",
+    "cityId": "santa-ana-el-salvador",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "AT#1014 - Travel to El Salvador",
+    "subtitle": "Amateur Traveler · Santa Ana",
+    "cityId": "santa-ana-el-salvador",
+    "tab": "episodes",
+    "episodeId": "amateu-537837ca86"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lake Coatepeque",
+    "subtitle": "Santa Ana · Recommended stop in western El Salvador for a one-week itinerary",
+    "cityId": "santa-ana-el-salvador",
+    "tab": "places",
+    "episodeId": "amateu-537837ca86",
+    "timestampSec": 1492
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ruta de las Flores",
+    "subtitle": "Santa Ana · Scenic route in western El Salvador recommended as part of a one",
+    "cityId": "santa-ana-el-salvador",
+    "tab": "places",
+    "episodeId": "amateu-537837ca86",
+    "timestampSec": 1492
+  },
+  {
+    "kind": "Landmark",
+    "title": "Santa Ana Volcano",
+    "subtitle": "Santa Ana · One of El Salvador's 23 volcanoes, recommended for travelers vis",
+    "cityId": "santa-ana-el-salvador",
+    "tab": "places",
+    "episodeId": "amateu-537837ca86",
+    "timestampSec": 1492
+  },
+  {
+    "kind": "Landmark",
+    "title": "El Tunco",
+    "subtitle": "Santa Ana · Beach destination option for travelers who want to substitute a ",
+    "cityId": "santa-ana-el-salvador",
+    "tab": "places",
+    "episodeId": "amateu-537837ca86",
+    "timestampSec": 1492
+  },
+  {
+    "kind": "City",
     "title": "São Paulo, Brazil",
     "subtitle": "2 episodes · 0 books · 30 places",
     "cityId": "sao-paulo-brazil",
@@ -12958,6 +13059,129 @@
     "tab": "places",
     "episodeId": "untold-e88fc1ef45",
     "timestampSec": 1365
+  },
+  {
+    "kind": "City",
+    "title": "Ubud, Indonesia",
+    "subtitle": "1 episodes · 0 books · 12 places",
+    "cityId": "ubud-indonesia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Bali Travel Tips: Where to Stay, Eat and Escape the Crowds",
+    "subtitle": "Truly Expat Travel · Ubud",
+    "cityId": "ubud-indonesia",
+    "tab": "episodes",
+    "episodeId": "truly--cf5bb4d5bd"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Amed",
+    "subtitle": "Ubud · Clear-water coastal area on the opposite side of Bali known for ",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 795
+  },
+  {
+    "kind": "Food",
+    "title": "Babi Guling",
+    "subtitle": "Ubud · Julie's must-try Balinese dish of spit-roasted pig served with r",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 1931
+  },
+  {
+    "kind": "Landmark",
+    "title": "Menjangan Island",
+    "subtitle": "Ubud · Northern island preserve reached by a 45-minute boat ride from P",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 817
+  },
+  {
+    "kind": "Landmark",
+    "title": "Penestanan",
+    "subtitle": "Ubud · Artists' and expat neighborhood on the outskirts of Ubud with ri",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 2193
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ritz-Carlton Nusa Dua",
+    "subtitle": "Ubud · High-end villa resort on the wide, swimmable beaches of Nusa Dua",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 957
+  },
+  {
+    "kind": "Landmark",
+    "title": "Sanur",
+    "subtitle": "Ubud · Quieter, family-oriented beach area protected by a reef with few",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 735
+  },
+  {
+    "kind": "Gear",
+    "title": "Sarong, sash, and shoulder-covering top",
+    "subtitle": "Ubud · Required attire to enter Balinese temples and participate in wat",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 2264
+  },
+  {
+    "kind": "Food",
+    "title": "Ubud Morning Market",
+    "subtitle": "Ubud · From 5 to 8 a.m. before the tourist artist market opens, local w",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 1493
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ubud Royal Palace",
+    "subtitle": "Ubud · Hosts traditional Balinese dance performances in elaborate costu",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 2063
+  },
+  {
+    "kind": "Food",
+    "title": "Bintang Supermarket",
+    "subtitle": "Ubud · Main Indonesian supermarket chain in Bali where travelers can fi",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 1541
+  },
+  {
+    "kind": "Landmark",
+    "title": "Echo Beach",
+    "subtitle": "Ubud · Surf beach in Canggu where Julie used to watch surfers from a co",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 899
+  },
+  {
+    "kind": "Landmark",
+    "title": "Ubud Monkey Forest",
+    "subtitle": "Ubud · Famous sanctuary with beautiful old temples, though the monkeys ",
+    "cityId": "ubud-indonesia",
+    "tab": "places",
+    "episodeId": "truly--cf5bb4d5bd",
+    "timestampSec": 601
   },
   {
     "kind": "City",

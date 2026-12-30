@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Santa Ana, El Salvador</name>
+    <description>Gateway to western El Salvador's volcanoes, lakes, and coffee country</description>
+    <Placemark>
+      <name>Lake Coatepeque</name>
+      <description>[Landmark] Recommended stop in western El Salvador for a one-week itinerary. (Amateur Traveler @ 24:52)</description>
+      <Point>
+        <coordinates>-89.564,13.87922,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Santa Ana Volcano</name>
+      <description>[Landmark] One of El Salvador's 23 volcanoes, recommended for travelers visiting the western region. (Amateur Traveler @ 24:52)</description>
+      <Point>
+        <coordinates>-89.62902,13.85142,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

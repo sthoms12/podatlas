@@ -4,10 +4,52 @@
     <name>PodAtlas Pins — Saint-Tropez, France</name>
     <description>Glamorous Riviera town experienced in peaceful off-season solitude</description>
     <Placemark>
+      <name>Fairy Bridge Hike (Grimaud)</name>
+      <description>[Landmark] Easy 1-to-2-mile valley trail starting by the Grimaud windmill with river views and the chateau above. (Join Us in France @ 21:20)</description>
+      <Point>
+        <coordinates>6.55701,43.26634,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Grimaud</name>
+      <description>[Landmark] Hilltop village between La Garde-Freinet and the sea featuring chateau ruins and great restaurants. (Join Us in France @ 19:46)</description>
+      <Point>
+        <coordinates>6.55701,43.26634,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Musée des Beaux-Arts (Draguignan)</name>
+      <description>[Landmark] Intimate small-town museum housing works by Rodin, Camille Claudel, and Cézanne. (Join Us in France @ 28:10)</description>
+      <Point>
+        <coordinates>6.64052,43.27272,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sainte-Maxime</name>
+      <description>[Landmark] Lively year-round town across the Bay of Saint-Tropez with a pedestrian center, beaches, and winter dining. (Join Us in France @ 16:40)</description>
+      <Point>
+        <coordinates>6.63974,43.3085,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Sentier du Littoral (Saint-Tropez)</name>
       <description>[Landmark] Scenic coastal trail along the Mediterranean that passes Brigitte Bardot's seaside grave and former residence. (Join Us in France @ 13:11)</description>
       <Point>
         <coordinates>6.68686,43.27313,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Notre-Dame Cathedral (Paris)</name>
+      <description>[Landmark] Home to six newly unveiled Pentecost-themed stained glass windows by Claire Tabouret in the south aisle. (Join Us in France @ 52:43)</description>
+      <Point>
+        <coordinates>6.63595,43.26967,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Plage du Débarquement (Cavalaire-sur-Mer)</name>
+      <description>[Landmark] Historic Mediterranean WWII landing beach with monuments and nearby hillside bunkers. (Join Us in France @ 36:17)</description>
+      <Point>
+        <coordinates>6.53286,43.17211,0</coordinates>
       </Point>
     </Placemark>
   </Document>

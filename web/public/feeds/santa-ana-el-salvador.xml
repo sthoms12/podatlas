@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Santa Ana, El Salvador Podcast Playlist</title>
+    <link>https://podatlas.app/city/santa-ana-el-salvador</link>
+    <atom:link href="https://podatlas.app/feeds/santa-ana-el-salvador.xml" rel="self" type="application/rss+xml" />
+    <description>Gateway to western El Salvador's volcanoes, lakes, and coffee country</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Gateway to western El Salvador's volcanoes, lakes, and coffee country</itunes:summary>
+    <item>
+      <title>Amateur Traveler — AT#1014 - Travel to El Salvador</title>
+      <guid isPermaLink="false">podatlas:santa-ana-el-salvador:amateu-537837ca86</guid>
+      <link>https://podatlas.app/city/santa-ana-el-salvador</link>
+      <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Amateur Traveler: Traveler and author Jayne Dear shares a guide to El Salvador, highlighting its 23 volcanoes, forested highlands, coffee plantations, and colorful towns as one of Central America's best-value destinations. For a one-week trip, she recommends focusing on the western region, including Santa Ana, Lake Coatepeque, the Ruta de las Flores, and San Salvador, with an optional beach detour to El Tunco.
+
+Mentioned:
+• [24:52] Lake Coatepeque (place)
+• [24:52] Santa Ana Volcano (place)
+• [24:52] Ruta de las Flores (place)
+• [24:52] El Tunco (place)</description>
+      <itunes:author>Amateur Traveler</itunes:author>
+      <itunes:duration>3089</itunes:duration>
+      <itunes:summary>Traveler and author Jayne Dear shares a guide to El Salvador, highlighting its 23 volcanoes, forested highlands, coffee plantations, and colorful towns as one of Central America's best-value destinations. For a one-week trip, she recommends focusing on the western region, including Santa Ana, Lake Coatepeque, the Ruta de las Flores, and San Salvador, with an optional beach detour to El Tunco.</itunes:summary>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/pscrb.fm/rss/p/mgln.ai/e/485/traffic.megaphone.fm/GLSS6101195182.mp3?updated=1733860625" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

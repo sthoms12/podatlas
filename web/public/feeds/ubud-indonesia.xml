@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Ubud, Indonesia Podcast Playlist</title>
+    <link>https://podatlas.app/city/ubud-indonesia</link>
+    <atom:link href="https://podatlas.app/feeds/ubud-indonesia.xml" rel="self" type="application/rss+xml" />
+    <description>Bali's spiritual and cultural heart</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Bali's spiritual and cultural heart</itunes:summary>
+    <item>
+      <title>Truly Expat Travel — Bali Travel Tips: Where to Stay, Eat and Escape the Crowds</title>
+      <guid isPermaLink="false">podatlas:ubud-indonesia:truly--cf5bb4d5bd</guid>
+      <link>https://podatlas.app/city/ubud-indonesia</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Truly Expat Travel: An eight-year Bali expat shares insider tips on navigating traffic, choosing quieter areas like Ubud's Penestanan and Sanur over congested Canggu, and diving near Amed and Menjangan Island. Travelers also learn about local warungs, must-try Babi Guling, early-morning Ubud markets, and temple etiquette.
+
+Mentioned:
+• [10:01] Ubud Monkey Forest (place)
+• [12:15] Sanur (place)
+• [13:15] Amed (place)
+• [13:37] Menjangan Island (place)
+• [14:59] Echo Beach (place)
+• [15:57] Ritz-Carlton Nusa Dua (place)
+• [24:53] Ubud Morning Market (place)
+• [25:41] Bintang Supermarket (place)
+• [32:11] Babi Guling (place)
+• [34:23] Ubud Royal Palace (place)
+• [36:33] Penestanan (place)
+• [37:44] Sarong, sash, and shoulder-covering top (gear)</description>
+      <itunes:author>Truly Expat Travel</itunes:author>
+      <itunes:duration>3061</itunes:duration>
+      <itunes:summary>An eight-year Bali expat shares insider tips on navigating traffic, choosing quieter areas like Ubud's Penestanan and Sanur over congested Canggu, and diving near Amed and Menjangan Island. Travelers also learn about local warungs, must-try Babi Guling, early-morning Ubud markets, and temple etiquette.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/2469401/episodes/20341195-bali-travel-tips-where-to-stay-eat-and-escape-the-crowds.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

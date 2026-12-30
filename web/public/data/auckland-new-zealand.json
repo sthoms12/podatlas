@@ -1,0 +1,77 @@
+{
+  "id": "auckland-new-zealand",
+  "name": "Auckland",
+  "country": "New Zealand",
+  "lat": -36.8485,
+  "lon": 174.7635,
+  "primaryCategory": "Travel",
+  "tagline": "Surprising urban gateway to the North Island",
+  "episodes": [
+    {
+      "id": "fromme-968187be39",
+      "show": "The Frommer's Travel Show",
+      "title": "New Zealand: The Ins & Outs of Planning the Perfect Trip",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/dd6551ae-db9f-448d-a73e-f388ca00d79b.mp3",
+      "durationSec": 2120,
+      "publishedAt": "2026-10-04",
+      "summary": "Travel writers Naomi Arnold and Kate Evans share candid advice on planning a trip to New Zealand, contrasting the North and South Islands and highlighting Maori cultural sights, the Victorian town of Oamaru, and Auckland's surprising appeal.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Oamaru"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Auckland"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Auckland",
+      "type": "Landmark",
+      "note": "Highlighted for the surprising reasons it appeals to many travelers.",
+      "episodeId": "fromme-968187be39",
+      "timestampSec": 0,
+      "show": "The Frommer's Travel Show",
+      "lat": -36.85209,
+      "lon": 174.76318,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Frommer's Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Oamaru",
+      "type": "Landmark",
+      "note": "Described as a Victorian gem.",
+      "episodeId": "fromme-968187be39",
+      "timestampSec": 0,
+      "show": "The Frommer's Travel Show",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Frommer's Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

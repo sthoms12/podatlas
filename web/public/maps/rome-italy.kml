@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Rome, Italy</name>
     <description>Three millennia of emperors, Renaissance rivalries, and four sacred Roman pasta recipes.</description>
     <Placemark>
+      <name>Museo Nazionale Romano (Baths of Diocletian)</name>
+      <description>[Landmark] Museum housed in the ancient Baths of Diocletian in Rome where the surviving fragments of the Laudatio Turiae are displayed; described as well worth a visit. (Emperors of Rome @ 05:38)</description>
+      <Point>
+        <coordinates>12.47284,41.9012,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Villaggio Tours Guesthouse (Umbria)</name>
       <description>[Landmark] Gorgeous guesthouse recently opened by Elizabeth Heath in Umbria, included as a stop on her tours (Villaggiotours.com). (The Frommer's Travel Show @ 00:00)</description>
       <Point>

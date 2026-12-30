@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Ubud, Indonesia</name>
+    <description>Bali's spiritual and cultural heart</description>
+    <Placemark>
+      <name>Babi Guling</name>
+      <description>[Food] Julie's must-try Balinese dish of spit-roasted pig served with rice, crispy skin, soup, and vegetables. (Truly Expat Travel @ 32:11)</description>
+      <Point>
+        <coordinates>115.22204,-8.5471,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Penestanan</name>
+      <description>[Landmark] Artists' and expat neighborhood on the outskirts of Ubud with rice field walks and easier access around town traffic. (Truly Expat Travel @ 36:33)</description>
+      <Point>
+        <coordinates>115.24707,-8.50616,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bintang Supermarket</name>
+      <description>[Food] Main Indonesian supermarket chain in Bali where travelers can find Western staples. (Truly Expat Travel @ 25:41)</description>
+      <Point>
+        <coordinates>115.25233,-8.49978,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ubud Monkey Forest</name>
+      <description>[Landmark] Famous sanctuary with beautiful old temples, though the monkeys are cheeky and can steal items or bite. (Truly Expat Travel @ 10:01)</description>
+      <Point>
+        <coordinates>115.25832,-8.51873,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

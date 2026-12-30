@@ -127,6 +127,29 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "look-h-525c4bea4f",
+      "show": "Look History in the Eye, Melbourne",
+      "title": "Queer stories from the archives",
+      "category": "History",
+      "audioUrl": "https://www.buzzsprout.com/1930879/episodes/11164298-queer-stories-from-the-archives.mp3",
+      "durationSec": 1550,
+      "publishedAt": "2023-05-16",
+      "summary": "Angela Bailey of the Australian Queer Archives explores archival records of queer life in colonial Melbourne, from love letters to police records.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Victorian Archives Centre"
+        },
+        {
+          "sec": 890,
+          "type": "place",
+          "label": "Public Record Office Victoria"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [],
@@ -142,6 +165,26 @@
       "lon": null,
       "endorsement": "strong_rec",
       "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Look History in the Eye, Melbourne"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Public Record Office Victoria",
+      "type": "Landmark",
+      "note": "Victoria's state archive preserving 100 kilometres of historical public records, including the court and police files featured in the talk.",
+      "episodeId": "look-h-9d6f055dcf",
+      "timestampSec": 117,
+      "show": "Look History in the Eye, Melbourne",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Look History in the Eye, Melbourne"
@@ -332,14 +375,14 @@
       "source": "podcast"
     },
     {
-      "name": "Public Record Office Victoria",
+      "name": "Richmond",
       "type": "Landmark",
-      "note": "Victoria's state archive preserving 100 kilometres of historical public records, including the court and police files featured in the talk.",
+      "note": "Melbourne neighborhood where a 16-year-old Freda Kuno was found wandering as a missing person in 1927.",
       "episodeId": "look-h-9d6f055dcf",
-      "timestampSec": 117,
+      "timestampSec": 857,
       "show": "Look History in the Eye, Melbourne",
-      "lat": null,
-      "lon": null,
+      "lat": -37.80745,
+      "lon": 144.99072,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -352,14 +395,14 @@
       "source": "podcast"
     },
     {
-      "name": "Richmond",
+      "name": "Victorian Archives Centre",
       "type": "Landmark",
-      "note": "Melbourne neighborhood where a 16-year-old Freda Kuno was found wandering as a missing person in 1927.",
-      "episodeId": "look-h-9d6f055dcf",
-      "timestampSec": 857,
+      "note": "Venue where this International Archives Day 2022 talk was originally given.",
+      "episodeId": "look-h-525c4bea4f",
+      "timestampSec": 0,
       "show": "Look History in the Eye, Melbourne",
-      "lat": -37.80745,
-      "lon": 144.99072,
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
