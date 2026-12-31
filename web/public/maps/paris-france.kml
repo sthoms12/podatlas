@@ -298,6 +298,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Bánh mì</name>
+      <description>[Food] Vietnamese sandwich (Deviate with Rolf Potts @ 39:18)</description>
+      <Point>
+        <coordinates>2.34906,48.84552,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Café du Commerce</name>
       <description>[Food] Located at 51 Rue du Commerce in the 15th arrondissement. (The Earful Tower: Paris @ 07:39)</description>
       <Point>
@@ -554,6 +561,13 @@
       <description>[Food] Visited for coffee during the episode (The Earful Tower: Paris @ 07:26)</description>
       <Point>
         <coordinates>2.32912,48.83394,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Square Louvois</name>
+      <description>[Landmark] Public park in Paris (Deviate with Rolf Potts @ 26:15)</description>
+      <Point>
+        <coordinates>2.33756,48.86795,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

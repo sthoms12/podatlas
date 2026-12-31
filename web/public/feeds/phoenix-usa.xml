@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Phoenix, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/phoenix-usa</link>
+    <atom:link href="https://podatlas.app/feeds/phoenix-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Home to Papago Park and ancient Hohokam sites</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Home to Papago Park and ancient Hohokam sites</itunes:summary>
+    <item>
+      <title>Armchair Explorer — IMMERSION: Wonders of Arizona Road Trip (Part 6): Basket Weavers, Hoop Dancers and Pow Wow Drums</title>
+      <guid isPermaLink="false">podatlas:phoenix-usa:armcha-8f20ba7990</guid>
+      <link>https://podatlas.app/city/phoenix-usa</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Armchair Explorer: This episode explores the rich Native American artistic traditions of Arizona, featuring a world champion hoop dancer and powwow drummer beneath Hole-in-the-Rock in Phoenix's Papago Park. It then journeys north to Second Mesa on the Hopi Reservation to meet basket weaver Iva Honyestewa at her gallery, Iskaskopu, and learn how travelers can explore the Hopi Arts Trail.
+
+Mentioned:
+• [01:57] Hole-in-the-Rock (place)
+• [01:57] Papago Park (place)
+• [01:57] Hopi Mesas (place)
+• [07:38] Iskaskopu Gallery (place)
+• [10:39] Hopi Arts Trail (place)</description>
+      <itunes:author>Armchair Explorer</itunes:author>
+      <itunes:duration>1302</itunes:duration>
+      <itunes:summary>This episode explores the rich Native American artistic traditions of Arizona, featuring a world champion hoop dancer and powwow drummer beneath Hole-in-the-Rock in Phoenix's Papago Park. It then journeys north to Second Mesa on the Hopi Reservation to meet basket weaver Iva Honyestewa at her gallery, Iskaskopu, and learn how travelers can explore the Hopi Arts Trail.</itunes:summary>
+      <enclosure url="https://episodes.captivate.fm/episode/adece351-87ed-4204-a93d-d88fbc5ec3e1.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

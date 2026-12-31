@@ -18,10 +18,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Montville</name>
+      <description>[Landmark] Hinterland retreat destination in the Sunshine Coast connected by rail history (The Queensland Rail History Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>152.84913,-26.67918,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Mooloolaba</name>
       <description>[Landmark] Iconic Sunshine Coast beachside holiday destination (The Queensland Rail History Podcast @ 00:00)</description>
       <Point>
         <coordinates>153.11318,-26.68526,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Palmwoods</name>
+      <description>[Landmark] Iconic Sunshine Coast destination opened up to holidaymakers by Queensland railways (The Queensland Rail History Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>152.97163,-26.66599,0</coordinates>
       </Point>
     </Placemark>
   </Document>

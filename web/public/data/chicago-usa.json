@@ -543,6 +543,54 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "curiou-0a7b118627",
+      "show": "Curious City (WBEZ)",
+      "title": "Chicago, Milwaukee or Detroit: Which city has the best encased meats?",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/8dc1dba1-d60d-4af1-baa1-9857534cae27/CC_Encased_Meats_Podcast_FINAL.mp3",
+      "durationSec": 1171,
+      "publishedAt": "2026-09-23",
+      "summary": "This episode compares the iconic encased meats of Chicago, Milwaukee, and Detroit—the Chicago dog, the bratwurst, and the Coney dog—tracing their shared German immigrant origins and local evolutions.",
+      "mentions": [
+        {
+          "sec": 229,
+          "type": "place",
+          "label": "Usinger's Famous Sausage"
+        },
+        {
+          "sec": 344,
+          "type": "place",
+          "label": "The Wiener's Circle"
+        },
+        {
+          "sec": 431,
+          "type": "place",
+          "label": "Maxwell Street and Roosevelt Road"
+        },
+        {
+          "sec": 528,
+          "type": "place",
+          "label": "Leo's Coney Island"
+        },
+        {
+          "sec": 600,
+          "type": "place",
+          "label": "American Coney Island"
+        },
+        {
+          "sec": 611,
+          "type": "place",
+          "label": "Lafayette Coney Island"
+        },
+        {
+          "sec": 1064,
+          "type": "place",
+          "label": "Lincoln Square Oktoberfest"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [],
@@ -830,6 +878,26 @@
       "source": "podcast"
     },
     {
+      "name": "The Wiener's Circle",
+      "type": "Food",
+      "note": "One of Chicago's premier hot dog spots, featured for its classic Chicago dog.",
+      "episodeId": "curiou-0a7b118627",
+      "timestampSec": 344,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.93015,
+      "lon": -87.64387,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Uptown",
       "type": "Landmark",
       "note": "North Side Chicago neighborhood that served as the central hub for Native American families migrating to the city during the mid-20th century.",
@@ -838,6 +906,26 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.96663,
       "lon": -87.65555,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Usinger's Famous Sausage",
+      "type": "Food",
+      "note": "One of Milwaukee's oldest brat makers, founded by German immigrant Frederick Usinger in the late 1870s.",
+      "episodeId": "curiou-0a7b118627",
+      "timestampSec": 229,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -963,6 +1051,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "American Coney Island",
+      "type": "Food",
+      "note": "Historic downtown Detroit hot dog joint started by Gus Keros in 1917.",
+      "episodeId": "curiou-0a7b118627",
+      "timestampSec": 600,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -1390,6 +1498,26 @@
       "source": "podcast"
     },
     {
+      "name": "Lafayette Coney Island",
+      "type": "Food",
+      "note": "Downtown Detroit rival right next door to American Coney Island, originally opened by Gus Keros' brother William.",
+      "episodeId": "curiou-0a7b118627",
+      "timestampSec": 611,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Lakeview",
       "type": "Landmark",
       "note": "Northside neighborhood located just blocks from Wrigley Field.",
@@ -1398,6 +1526,26 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.93269,
       "lon": -87.66804,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Leo's Coney Island",
+      "type": "Food",
+      "note": "Detroit Coney Island restaurant where author Joe Grimm discusses the regional delicacy.",
+      "episodeId": "curiou-0a7b118627",
+      "timestampSec": 528,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1430,6 +1578,26 @@
       "source": "podcast"
     },
     {
+      "name": "Lincoln Square Oktoberfest",
+      "type": "Landmark",
+      "note": "Annual Chicago celebration of German heritage, beer, and sausage.",
+      "episodeId": "curiou-0a7b118627",
+      "timestampSec": 1064,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Maggie Daley Park",
       "type": "Landmark",
       "note": "Downtown park known for its expansive Play Garden for kids.",
@@ -1443,6 +1611,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Maxwell Street and Roosevelt Road",
+      "type": "Landmark",
+      "note": "Historic epicenter of Chicago hot doggery where Jewish immigrants popularized the all-beef hot dog.",
+      "episodeId": "curiou-0a7b118627",
+      "timestampSec": 431,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
       ],
       "isUnesco": false,
       "unescoId": null,

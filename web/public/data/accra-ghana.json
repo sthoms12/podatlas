@@ -1,0 +1,52 @@
+{
+  "id": "accra-ghana",
+  "name": "Accra",
+  "country": "Ghana",
+  "lat": 5.556,
+  "lon": -0.1969,
+  "primaryCategory": "Culture",
+  "tagline": "West African coastal capital shaped by rapid growth and national politics",
+  "episodes": [
+    {
+      "id": "africa-25bbcc4e71",
+      "show": "African Cities",
+      "title": "Politics and progress in Accra with Abdul-Gafaru Abdulai",
+      "category": "Culture",
+      "audioUrl": "https://www.buzzsprout.com/1949126/episodes/15767168-politics-and-progress-in-accra-with-abdul-gafaru-abdulai.mp3",
+      "durationSec": 2495,
+      "publishedAt": "2024-10-09",
+      "summary": "This episode explores Accra's urban development over the past 25 years, focusing on its informal settlements, housing deficit, and access to basic services. Listeners also learn how the city's political dynamics and swing-voter status influence efforts to improve neighborhoods like Old Fadama.",
+      "mentions": [
+        {
+          "sec": 1030,
+          "type": "place",
+          "label": "Old Fadama"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Old Fadama",
+      "type": "Landmark",
+      "note": "An informal settlement in Accra where national and city elites are making some efforts to enhance basic services.",
+      "episodeId": "africa-25bbcc4e71",
+      "timestampSec": 1030,
+      "show": "African Cities",
+      "lat": 5.54549,
+      "lon": -0.22338,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "African Cities"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

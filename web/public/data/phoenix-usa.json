@@ -1,0 +1,152 @@
+{
+  "id": "phoenix-usa",
+  "name": "Phoenix",
+  "country": "USA",
+  "lat": 33.4484,
+  "lon": -112.074,
+  "primaryCategory": "Travel",
+  "tagline": "Home to Papago Park and ancient Hohokam sites",
+  "episodes": [
+    {
+      "id": "armcha-8f20ba7990",
+      "show": "Armchair Explorer",
+      "title": "IMMERSION: Wonders of Arizona Road Trip (Part 6): Basket Weavers, Hoop Dancers and Pow Wow Drums",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/adece351-87ed-4204-a93d-d88fbc5ec3e1.mp3",
+      "durationSec": 1302,
+      "publishedAt": "2026-12-29",
+      "summary": "This episode explores the rich Native American artistic traditions of Arizona, featuring a world champion hoop dancer and powwow drummer beneath Hole-in-the-Rock in Phoenix's Papago Park. It then journeys north to Second Mesa on the Hopi Reservation to meet basket weaver Iva Honyestewa at her gallery, Iskaskopu, and learn how travelers can explore the Hopi Arts Trail.",
+      "mentions": [
+        {
+          "sec": 117,
+          "type": "place",
+          "label": "Hole-in-the-Rock"
+        },
+        {
+          "sec": 117,
+          "type": "place",
+          "label": "Papago Park"
+        },
+        {
+          "sec": 117,
+          "type": "place",
+          "label": "Hopi Mesas"
+        },
+        {
+          "sec": 458,
+          "type": "place",
+          "label": "Iskaskopu Gallery"
+        },
+        {
+          "sec": 639,
+          "type": "place",
+          "label": "Hopi Arts Trail"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Hole-in-the-Rock",
+      "type": "Landmark",
+      "note": "Sandstone butte in Phoenix's Papago Park where the ancestral Hohokam tracked the seasons by the sun.",
+      "episodeId": "armcha-8f20ba7990",
+      "timestampSec": 117,
+      "show": "Armchair Explorer",
+      "lat": 33.45623,
+      "lon": -111.94516,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hopi Arts Trail",
+      "type": "Landmark",
+      "note": "Trail allowing visitors to meet Hopi artists in their homes and studios.",
+      "episodeId": "armcha-8f20ba7990",
+      "timestampSec": 639,
+      "show": "Armchair Explorer",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hopi Mesas",
+      "type": "Landmark",
+      "note": "Northern Arizona region home to the Hopi Reservation and traditional artists.",
+      "episodeId": "armcha-8f20ba7990",
+      "timestampSec": 117,
+      "show": "Armchair Explorer",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Iskaskopu Gallery",
+      "type": "Landmark",
+      "note": "Gallery on Second Mesa belonging to Hopi basket weaver Iva Honyestewa; the name means 'the spring where the coyote burps.'",
+      "episodeId": "armcha-8f20ba7990",
+      "timestampSec": 458,
+      "show": "Armchair Explorer",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Papago Park",
+      "type": "Landmark",
+      "note": "Phoenix park setting for the hoop dance and powwow drum performance.",
+      "episodeId": "armcha-8f20ba7990",
+      "timestampSec": 117,
+      "show": "Armchair Explorer",
+      "lat": 33.4565,
+      "lon": -111.95369,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

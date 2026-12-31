@@ -74,6 +74,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>The Wiener's Circle</name>
+      <description>[Food] One of Chicago's premier hot dog spots, featured for its classic Chicago dog. (Curious City (WBEZ) @ 05:44)</description>
+      <Point>
+        <coordinates>-87.64387,41.93015,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Uptown</name>
       <description>[Landmark] North Side Chicago neighborhood that served as the central hub for Native American families migrating to the city during the mid-20th century. (Curious City (WBEZ) @ 01:14)</description>
       <Point>

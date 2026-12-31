@@ -1,6 +1,30 @@
 [
   {
     "kind": "City",
+    "title": "Accra, Ghana",
+    "subtitle": "1 episodes · 0 books · 1 places",
+    "cityId": "accra-ghana",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Politics and progress in Accra with Abdul-Gafaru Abdulai",
+    "subtitle": "African Cities · Accra",
+    "cityId": "accra-ghana",
+    "tab": "episodes",
+    "episodeId": "africa-25bbcc4e71"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Old Fadama",
+    "subtitle": "Accra · An informal settlement in Accra where national and city elites a",
+    "cityId": "accra-ghana",
+    "tab": "places",
+    "episodeId": "africa-25bbcc4e71",
+    "timestampSec": 1030
+  },
+  {
+    "kind": "City",
     "title": "Alba, Italy",
     "subtitle": "1 episodes · 0 books · 2 places",
     "cityId": "alba-italy",
@@ -1442,7 +1466,7 @@
   {
     "kind": "City",
     "title": "Chicago, USA",
-    "subtitle": "13 episodes · 0 books · 68 places",
+    "subtitle": "14 episodes · 0 books · 75 places",
     "cityId": "chicago-usa",
     "tab": "episodes"
   },
@@ -1549,6 +1573,14 @@
     "cityId": "chicago-usa",
     "tab": "episodes",
     "episodeId": "curiou-48d86811f3"
+  },
+  {
+    "kind": "Episode",
+    "title": "Chicago, Milwaukee or Detroit: Which city has the best encased meats?",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-0a7b118627"
   },
   {
     "kind": "Food",
@@ -1677,6 +1709,15 @@
     "timestampSec": 793
   },
   {
+    "kind": "Food",
+    "title": "The Wiener's Circle",
+    "subtitle": "Chicago · One of Chicago's premier hot dog spots, featured for its classic",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 344
+  },
+  {
     "kind": "Landmark",
     "title": "Uptown",
     "subtitle": "Chicago · North Side Chicago neighborhood that served as the central hub f",
@@ -1684,6 +1725,15 @@
     "tab": "places",
     "episodeId": "curiou-0be01e163e",
     "timestampSec": 74
+  },
+  {
+    "kind": "Food",
+    "title": "Usinger's Famous Sausage",
+    "subtitle": "Chicago · One of Milwaukee's oldest brat makers, founded by German immigra",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 229
   },
   {
     "kind": "Landmark",
@@ -1738,6 +1788,15 @@
     "tab": "places",
     "episodeId": "out-of-3dee43102f",
     "timestampSec": 1994
+  },
+  {
+    "kind": "Food",
+    "title": "American Coney Island",
+    "subtitle": "Chicago · Historic downtown Detroit hot dog joint started by Gus Keros in ",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 600
   },
   {
     "kind": "Landmark",
@@ -1929,6 +1988,15 @@
     "timestampSec": 995
   },
   {
+    "kind": "Food",
+    "title": "Lafayette Coney Island",
+    "subtitle": "Chicago · Downtown Detroit rival right next door to American Coney Island,",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 611
+  },
+  {
     "kind": "Landmark",
     "title": "Lakeview",
     "subtitle": "Chicago · Northside neighborhood located just blocks from Wrigley Field.",
@@ -1936,6 +2004,15 @@
     "tab": "places",
     "episodeId": "curiou-ce4985bfee",
     "timestampSec": 809
+  },
+  {
+    "kind": "Food",
+    "title": "Leo's Coney Island",
+    "subtitle": "Chicago · Detroit Coney Island restaurant where author Joe Grimm discusses",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 528
   },
   {
     "kind": "Landmark",
@@ -1948,12 +2025,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Lincoln Square Oktoberfest",
+    "subtitle": "Chicago · Annual Chicago celebration of German heritage, beer, and sausage",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 1064
+  },
+  {
+    "kind": "Landmark",
     "title": "Maggie Daley Park",
     "subtitle": "Chicago · Downtown park known for its expansive Play Garden for kids.",
     "cityId": "chicago-usa",
     "tab": "places",
     "episodeId": "out-of-3dee43102f",
     "timestampSec": 1175
+  },
+  {
+    "kind": "Landmark",
+    "title": "Maxwell Street and Roosevelt Road",
+    "subtitle": "Chicago · Historic epicenter of Chicago hot doggery where Jewish immigrant",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 431
   },
   {
     "kind": "Landmark",
@@ -6431,7 +6526,7 @@
   {
     "kind": "City",
     "title": "Milwaukee, USA",
-    "subtitle": "1 episodes · 0 books · 9 places",
+    "subtitle": "2 episodes · 0 books · 16 places",
     "cityId": "milwaukee-usa",
     "tab": "episodes"
   },
@@ -6442,6 +6537,41 @@
     "cityId": "milwaukee-usa",
     "tab": "episodes",
     "episodeId": "out-of-ab8bef1758"
+  },
+  {
+    "kind": "Episode",
+    "title": "Chicago, Milwaukee or Detroit: Which city has the best encased meats?",
+    "subtitle": "Curious City (WBEZ) · Milwaukee",
+    "cityId": "milwaukee-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-0a7b118627"
+  },
+  {
+    "kind": "Food",
+    "title": "The Wiener's Circle",
+    "subtitle": "Milwaukee · One of Chicago's premier hot dog spots, featured for its classic",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 344
+  },
+  {
+    "kind": "Food",
+    "title": "Usinger's Famous Sausage",
+    "subtitle": "Milwaukee · One of Milwaukee's oldest brat makers, founded by German immigra",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 229
+  },
+  {
+    "kind": "Food",
+    "title": "American Coney Island",
+    "subtitle": "Milwaukee · Historic downtown Detroit hot dog joint started by Gus Keros in ",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 600
   },
   {
     "kind": "Landmark",
@@ -6478,6 +6608,42 @@
     "tab": "places",
     "episodeId": "out-of-ab8bef1758",
     "timestampSec": 1212
+  },
+  {
+    "kind": "Food",
+    "title": "Lafayette Coney Island",
+    "subtitle": "Milwaukee · Downtown Detroit rival right next door to American Coney Island,",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 611
+  },
+  {
+    "kind": "Food",
+    "title": "Leo's Coney Island",
+    "subtitle": "Milwaukee · Detroit Coney Island restaurant where author Joe Grimm discusses",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 528
+  },
+  {
+    "kind": "Landmark",
+    "title": "Lincoln Square Oktoberfest",
+    "subtitle": "Milwaukee · Annual Chicago celebration of German heritage, beer, and sausage",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 1064
+  },
+  {
+    "kind": "Landmark",
+    "title": "Maxwell Street and Roosevelt Road",
+    "subtitle": "Milwaukee · Historic epicenter of Chicago hot doggery where Jewish immigrant",
+    "cityId": "milwaukee-usa",
+    "tab": "places",
+    "episodeId": "curiou-0a7b118627",
+    "timestampSec": 431
   },
   {
     "kind": "Landmark",
@@ -8976,7 +9142,7 @@
   {
     "kind": "City",
     "title": "Paris, France",
-    "subtitle": "24 episodes · 5 books · 105 places",
+    "subtitle": "25 episodes · 8 books · 111 places",
     "cityId": "paris-france",
     "tab": "episodes"
   },
@@ -9173,6 +9339,14 @@
     "episodeId": "the-ea-9144c4614c"
   },
   {
+    "kind": "Episode",
+    "title": "Vagabonding Audio Companion: All places contain multitudes for travelers",
+    "subtitle": "Deviate with Rolf Potts · Paris",
+    "cityId": "paris-france",
+    "tab": "episodes",
+    "episodeId": "deviat-286c26997a"
+  },
+  {
     "kind": "Book",
     "title": "Desert of the New",
     "subtitle": "Jay Swanson · Paris",
@@ -9180,6 +9354,15 @@
     "tab": "books",
     "episodeId": "the-ea-0591aa6c19",
     "timestampSec": 988
+  },
+  {
+    "kind": "Book",
+    "title": "Geto Boys' the Geto Boys",
+    "subtitle": "Rolf Potts · Paris",
+    "cityId": "paris-france",
+    "tab": "books",
+    "episodeId": "deviat-286c26997a",
+    "timestampSec": 2661
   },
   {
     "kind": "Book",
@@ -9198,6 +9381,24 @@
     "tab": "books",
     "episodeId": "the-ea-0591aa6c19",
     "timestampSec": 988
+  },
+  {
+    "kind": "Book",
+    "title": "Simulacra and Simulation",
+    "subtitle": "Jean Baudrillard · Paris",
+    "cityId": "paris-france",
+    "tab": "books",
+    "episodeId": "deviat-286c26997a",
+    "timestampSec": 1716
+  },
+  {
+    "kind": "Book",
+    "title": "Souvenir",
+    "subtitle": "Rolf Potts · Paris",
+    "cityId": "paris-france",
+    "tab": "books",
+    "episodeId": "deviat-286c26997a",
+    "timestampSec": 1860
   },
   {
     "kind": "Book",
@@ -9579,6 +9780,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "5th arrondissement of Paris",
+    "subtitle": "Paris · Urban neighborhood in Paris",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "deviat-286c26997a",
+    "timestampSec": 1902
+  },
+  {
+    "kind": "Landmark",
     "title": "ABC Music Hall",
     "subtitle": "Paris · Now-defunct 1,200-seat Paris music hall in the Grands Boulevards",
     "cityId": "paris-france",
@@ -9660,6 +9870,15 @@
   },
   {
     "kind": "Food",
+    "title": "Bánh mì",
+    "subtitle": "Paris · Vietnamese sandwich",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "deviat-286c26997a",
+    "timestampSec": 2358
+  },
+  {
+    "kind": "Food",
     "title": "Café du Commerce",
     "subtitle": "Paris · Located at 51 Rue du Commerce in the 15th arrondissement.",
     "cityId": "paris-france",
@@ -9702,6 +9921,15 @@
     "tab": "places",
     "episodeId": "gravy-e9fa92632a",
     "timestampSec": 600
+  },
+  {
+    "kind": "Landmark",
+    "title": "Fifth Ward",
+    "subtitle": "Paris · District in Houston",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "deviat-286c26997a",
+    "timestampSec": 2710
   },
   {
     "kind": "Landmark",
@@ -9794,6 +10022,15 @@
     "timestampSec": 2716
   },
   {
+    "kind": "Food",
+    "title": "Kava",
+    "subtitle": "Paris · Psychoactive plant in the South Pacific",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "deviat-286c26997a",
+    "timestampSec": 2481
+  },
+  {
     "kind": "Landmark",
     "title": "La Java",
     "subtitle": "Paris · Belleville cabaret and café near where Piaf grew up and sang ear",
@@ -9819,6 +10056,15 @@
     "tab": "places",
     "episodeId": "the-ea-22d190c825",
     "timestampSec": 481
+  },
+  {
+    "kind": "Landmark",
+    "title": "Love locks on bridges",
+    "subtitle": "Paris · Recent tourist tradition in Paris",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "deviat-286c26997a",
+    "timestampSec": 2004
   },
   {
     "kind": "Landmark",
@@ -10082,6 +10328,15 @@
     "timestampSec": 1394
   },
   {
+    "kind": "Landmark",
+    "title": "Square Louvois",
+    "subtitle": "Paris · Public park in Paris",
+    "cityId": "paris-france",
+    "tab": "places",
+    "episodeId": "deviat-286c26997a",
+    "timestampSec": 1575
+  },
+  {
     "kind": "Food",
     "title": "Table",
     "subtitle": "Paris · Chef Bruno Verjus's two-Michelin-starred restaurant on rue de Pr",
@@ -10161,6 +10416,66 @@
     "tab": "places",
     "episodeId": "the-ea-0c39060f1e",
     "timestampSec": 0
+  },
+  {
+    "kind": "City",
+    "title": "Phoenix, USA",
+    "subtitle": "1 episodes · 0 books · 5 places",
+    "cityId": "phoenix-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "IMMERSION: Wonders of Arizona Road Trip (Part 6): Basket Weavers, Hoop Dancers and Pow Wow Drums",
+    "subtitle": "Armchair Explorer · Phoenix",
+    "cityId": "phoenix-usa",
+    "tab": "episodes",
+    "episodeId": "armcha-8f20ba7990"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hole-in-the-Rock",
+    "subtitle": "Phoenix · Sandstone butte in Phoenix's Papago Park where the ancestral Hoh",
+    "cityId": "phoenix-usa",
+    "tab": "places",
+    "episodeId": "armcha-8f20ba7990",
+    "timestampSec": 117
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hopi Arts Trail",
+    "subtitle": "Phoenix · Trail allowing visitors to meet Hopi artists in their homes and ",
+    "cityId": "phoenix-usa",
+    "tab": "places",
+    "episodeId": "armcha-8f20ba7990",
+    "timestampSec": 639
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hopi Mesas",
+    "subtitle": "Phoenix · Northern Arizona region home to the Hopi Reservation and traditi",
+    "cityId": "phoenix-usa",
+    "tab": "places",
+    "episodeId": "armcha-8f20ba7990",
+    "timestampSec": 117
+  },
+  {
+    "kind": "Landmark",
+    "title": "Iskaskopu Gallery",
+    "subtitle": "Phoenix · Gallery on Second Mesa belonging to Hopi basket weaver Iva Honye",
+    "cityId": "phoenix-usa",
+    "tab": "places",
+    "episodeId": "armcha-8f20ba7990",
+    "timestampSec": 458
+  },
+  {
+    "kind": "Landmark",
+    "title": "Papago Park",
+    "subtitle": "Phoenix · Phoenix park setting for the hoop dance and powwow drum performa",
+    "cityId": "phoenix-usa",
+    "tab": "places",
+    "episodeId": "armcha-8f20ba7990",
+    "timestampSec": 117
   },
   {
     "kind": "City",

@@ -4,10 +4,24 @@
     <name>PodAtlas Pins — Turin, Italy</name>
     <description>Piedmont's historic Savoy capital, home to the Shroud of Turin and Italy's finest chocolate</description>
     <Placemark>
+      <name>Church of St. Lawrence (Piazza Castello)</name>
+      <description>[Landmark] Located on Turin's main square; its sacristy displays a real-size replica of the Shroud for visitors wanting to see what the image looks like. (Untold Italy @ 22:27)</description>
+      <Point>
+        <coordinates>7.68591,45.07095,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Gianduiotto</name>
       <description>[Food] Turin's signature hazelnut chocolate; praised by the host as the best chocolate in Italy. (Untold Italy @ 31:19)</description>
       <Point>
         <coordinates>7.69181,45.06695,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Shroud Museum (Museo della Sindone)</name>
+      <description>[Landmark] Located a few blocks from the cathedral; showcases scientific studies, historic facts, old reliquary boxes, and connects to a church with a full-size Shroud replica. (Untold Italy @ 21:16)</description>
+      <Point>
+        <coordinates>7.67658,45.07614,0</coordinates>
       </Point>
     </Placemark>
   </Document>

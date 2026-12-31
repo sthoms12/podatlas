@@ -45,9 +45,9 @@
           "Food",
           "Culture"
         ],
-        "episodeCount": 24,
-        "bookCount": 5,
-        "placeCount": 105
+        "episodeCount": 25,
+        "bookCount": 8,
+        "placeCount": 111
       }
     },
     {
@@ -68,9 +68,9 @@
           "Culture",
           "Travel"
         ],
-        "episodeCount": 13,
+        "episodeCount": 14,
         "bookCount": 0,
-        "placeCount": 68
+        "placeCount": 75
       }
     },
     {
@@ -509,6 +509,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -87.9065,
+          43.0389
+        ]
+      },
+      "properties": {
+        "id": "milwaukee-usa",
+        "name": "Milwaukee",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel",
+          "Culture"
+        ],
+        "episodeCount": 2,
+        "bookCount": 0,
+        "placeCount": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           14.2681,
           40.8522
         ]
@@ -636,6 +659,28 @@
         "episodeCount": 2,
         "bookCount": 0,
         "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1969,
+          5.556
+        ]
+      },
+      "properties": {
+        "id": "accra-ghana",
+        "name": "Accra",
+        "country": "Ghana",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 1
       }
     },
     {
@@ -1787,28 +1832,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.9065,
-          43.0389
-        ]
-      },
-      "properties": {
-        "id": "milwaukee-usa",
-        "name": "Milwaukee",
-        "country": "USA",
-        "primaryCategory": "Travel",
-        "categories": [
-          "Travel"
-        ],
-        "episodeCount": 1,
-        "bookCount": 0,
-        "placeCount": 9
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -73.5878,
           45.5088
         ]
@@ -1912,6 +1935,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.074,
+          33.4484
+        ]
+      },
+      "properties": {
+        "id": "phoenix-usa",
+        "name": "Phoenix",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 5
       }
     },
     {

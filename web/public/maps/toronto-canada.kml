@@ -11,6 +11,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>1 Hotel</name>
+      <description>[Landmark] Toronto hotel highlighted in the destination recap. (The Travel Diaries @ 33:57)</description>
+      <Point>
+        <coordinates>-79.59074,43.68986,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>360 Restaurant</name>
       <description>[Food] Toronto restaurant at the CN Tower highlighted in the destination recap. (The Travel Diaries @ 28:12)</description>
       <Point>

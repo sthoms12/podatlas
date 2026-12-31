@@ -32,6 +32,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Okutama (Tokyo Adventure Line)</name>
+      <description>[Landmark] Outdoor destination area in western Tokyo reached via the Tokyo Adventure Line. (Japan Station @ 06:12)</description>
+      <Point>
+        <coordinates>139.09546,35.81008,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Roppongi</name>
       <description>[Landmark] Central Tokyo nightlife district noted for lively Halloween parties and party buses. (Abroad in Japan @ 07:23)</description>
       <Point>

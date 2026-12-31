@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Phoenix, USA</name>
+    <description>Home to Papago Park and ancient Hohokam sites</description>
+    <Placemark>
+      <name>Hole-in-the-Rock</name>
+      <description>[Landmark] Sandstone butte in Phoenix's Papago Park where the ancestral Hohokam tracked the seasons by the sun. (Armchair Explorer @ 01:57)</description>
+      <Point>
+        <coordinates>-111.94516,33.45623,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Papago Park</name>
+      <description>[Landmark] Phoenix park setting for the hoop dance and powwow drum performance. (Armchair Explorer @ 01:57)</description>
+      <Point>
+        <coordinates>-111.95369,33.4565,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Milwaukee, USA</name>
     <description>Midwestern enclave known as Cream City, featuring beer heritage, art, and historic architecture</description>
     <Placemark>
+      <name>Usinger's Famous Sausage</name>
+      <description>[Food] One of Milwaukee's oldest brat makers, founded by German immigrant Frederick Usinger in the late 1870s. (Curious City (WBEZ) @ 03:49)</description>
+      <Point>
+        <coordinates>-87.91404,43.04368,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Bavarian Bierhaus</name>
       <description>[Food] Bavarian restaurant and beer hall visited or discussed. (Out Of Office: A Travel Podcast @ 11:43)</description>
       <Point>

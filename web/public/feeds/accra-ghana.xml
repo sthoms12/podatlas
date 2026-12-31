@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Accra, Ghana Podcast Playlist</title>
+    <link>https://podatlas.app/city/accra-ghana</link>
+    <atom:link href="https://podatlas.app/feeds/accra-ghana.xml" rel="self" type="application/rss+xml" />
+    <description>West African coastal capital shaped by rapid growth and national politics</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>West African coastal capital shaped by rapid growth and national politics</itunes:summary>
+    <item>
+      <title>African Cities — Politics and progress in Accra with Abdul-Gafaru Abdulai</title>
+      <guid isPermaLink="false">podatlas:accra-ghana:africa-25bbcc4e71</guid>
+      <link>https://podatlas.app/city/accra-ghana</link>
+      <pubDate>Wed, 09 Oct 2024 00:00:00 +0000</pubDate>
+      <description>African Cities: This episode explores Accra's urban development over the past 25 years, focusing on its informal settlements, housing deficit, and access to basic services. Listeners also learn how the city's political dynamics and swing-voter status influence efforts to improve neighborhoods like Old Fadama.
+
+Mentioned:
+• [17:10] Old Fadama (place)</description>
+      <itunes:author>African Cities</itunes:author>
+      <itunes:duration>2495</itunes:duration>
+      <itunes:summary>This episode explores Accra's urban development over the past 25 years, focusing on its informal settlements, housing deficit, and access to basic services. Listeners also learn how the city's political dynamics and swing-voter status influence efforts to improve neighborhoods like Old Fadama.</itunes:summary>
+      <enclosure url="https://www.buzzsprout.com/1949126/episodes/15767168-politics-and-progress-in-accra-with-abdul-gafaru-abdulai.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

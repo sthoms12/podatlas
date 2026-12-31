@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-31",
+    "kind": "data",
+    "title": "Added Accra, Ghana, Phoenix, USA",
+    "summary": "Automated pipeline refresh added 2 new cities, 5 new episodes, 3 books, 26 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Accra, Ghana",
+        "href": "/city/accra-ghana"
+      },
+      {
+        "label": "Phoenix, USA",
+        "href": "/city/phoenix-usa"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "kind": "data",
     "title": "Added Santa Ana, El Salvador, Auckland, New Zealand, Ubud, Indonesia",

@@ -967,6 +967,64 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "deviat-286c26997a",
+      "show": "Deviate with Rolf Potts",
+      "title": "Vagabonding Audio Companion: All places contain multitudes for travelers",
+      "category": "Travel",
+      "audioUrl": "https://episodes.castos.com/deviate/2723941/c1e-z0ps9m221sqv7r7-7zz7k5pku490-951vtx.mp3",
+      "durationSec": 3290,
+      "publishedAt": "2026-12-30",
+      "summary": "Rolf Potts and Conner McBee explore psychogeography, the tension between indigenous and global culture in Paris, and the city's Asian subcultures alongside reflections on revisiting places versus seeking new ones.",
+      "mentions": [
+        {
+          "sec": 1716,
+          "type": "book",
+          "label": "Simulacra and Simulation"
+        },
+        {
+          "sec": 1860,
+          "type": "book",
+          "label": "Souvenir"
+        },
+        {
+          "sec": 2661,
+          "type": "book",
+          "label": "Geto Boys' the Geto Boys"
+        },
+        {
+          "sec": 1575,
+          "type": "place",
+          "label": "Square Louvois"
+        },
+        {
+          "sec": 1902,
+          "type": "place",
+          "label": "5th arrondissement of Paris"
+        },
+        {
+          "sec": 2004,
+          "type": "place",
+          "label": "Love locks on bridges"
+        },
+        {
+          "sec": 2358,
+          "type": "place",
+          "label": "Bánh mì"
+        },
+        {
+          "sec": 2481,
+          "type": "place",
+          "label": "Kava"
+        },
+        {
+          "sec": 2710,
+          "type": "place",
+          "label": "Fifth Ward"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -984,6 +1042,24 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Earful Tower: Paris"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Geto Boys' the Geto Boys",
+      "author": "Rolf Potts",
+      "isbn": "9781628929485",
+      "openLibraryKey": "/works/OL37824229W",
+      "episodeId": "deviat-286c26997a",
+      "show": "Deviate with Rolf Potts",
+      "timestampSec": 2661,
+      "quote": "Book by Rolf Potts listed in notable links",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
       ],
       "wikidataId": null,
       "source": "podcast"
@@ -1020,6 +1096,42 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Earful Tower: Paris"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Simulacra and Simulation",
+      "author": "Jean Baudrillard",
+      "isbn": "9780472095216",
+      "openLibraryKey": "/works/OL790308W",
+      "episodeId": "deviat-286c26997a",
+      "show": "Deviate with Rolf Potts",
+      "timestampSec": 1716,
+      "quote": "Philosophical essay referenced in notable links",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    },
+    {
+      "title": "Souvenir",
+      "author": "Rolf Potts",
+      "isbn": "9781501329449",
+      "openLibraryKey": "/works/OL20366183W",
+      "episodeId": "deviat-286c26997a",
+      "show": "Deviate with Rolf Potts",
+      "timestampSec": 1860,
+      "quote": "Book by Rolf Potts listed in notable links",
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
       ],
       "wikidataId": null,
       "source": "podcast"
@@ -1869,6 +1981,26 @@
       "source": "podcast"
     },
     {
+      "name": "5th arrondissement of Paris",
+      "type": "Landmark",
+      "note": "Urban neighborhood in Paris",
+      "episodeId": "deviat-286c26997a",
+      "timestampSec": 1902,
+      "show": "Deviate with Rolf Potts",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "ABC Music Hall",
       "type": "Landmark",
       "note": "Now-defunct 1,200-seat Paris music hall in the Grands Boulevards district where Piaf's 1937 performances marked her major breakthrough.",
@@ -2049,6 +2181,26 @@
       "source": "podcast"
     },
     {
+      "name": "Bánh mì",
+      "type": "Food",
+      "note": "Vietnamese sandwich",
+      "episodeId": "deviat-286c26997a",
+      "timestampSec": 2358,
+      "show": "Deviate with Rolf Potts",
+      "lat": 48.84552,
+      "lon": 2.34906,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Café du Commerce",
       "type": "Food",
       "note": "Located at 51 Rue du Commerce in the 15th arrondissement.",
@@ -2142,6 +2294,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Gravy"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fifth Ward",
+      "type": "Landmark",
+      "note": "District in Houston",
+      "episodeId": "deviat-286c26997a",
+      "timestampSec": 2710,
+      "show": "Deviate with Rolf Potts",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -2349,6 +2521,26 @@
       "source": "podcast"
     },
     {
+      "name": "Kava",
+      "type": "Food",
+      "note": "Psychoactive plant in the South Pacific",
+      "episodeId": "deviat-286c26997a",
+      "timestampSec": 2481,
+      "show": "Deviate with Rolf Potts",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "La Java",
       "type": "Landmark",
       "note": "Belleville cabaret and café near where Piaf grew up and sang early in her career.",
@@ -2402,6 +2594,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The Earful Tower: Paris"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Love locks on bridges",
+      "type": "Landmark",
+      "note": "Recent tourist tradition in Paris",
+      "episodeId": "deviat-286c26997a",
+      "timestampSec": 2004,
+      "show": "Deviate with Rolf Potts",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -2982,6 +3194,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "The French Culture Podcast (by Paris Unlocked)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Square Louvois",
+      "type": "Landmark",
+      "note": "Public park in Paris",
+      "episodeId": "deviat-286c26997a",
+      "timestampSec": 1575,
+      "show": "Deviate with Rolf Potts",
+      "lat": 48.86795,
+      "lon": 2.33756,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Deviate with Rolf Potts"
       ],
       "isUnesco": false,
       "unescoId": null,

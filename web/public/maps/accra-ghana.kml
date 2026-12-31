@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Accra, Ghana</name>
+    <description>West African coastal capital shaped by rapid growth and national politics</description>
+    <Placemark>
+      <name>Old Fadama</name>
+      <description>[Landmark] An informal settlement in Accra where national and city elites are making some efforts to enhance basic services. (African Cities @ 17:10)</description>
+      <Point>
+        <coordinates>-0.22338,5.54549,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
