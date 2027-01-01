@@ -267,5 +267,23 @@ Mentioned:
       <itunes:summary>This episode compares the iconic encased meats of Chicago, Milwaukee, and Detroit—the Chicago dog, the bratwurst, and the Coney dog—tracing their shared German immigrant origins and local evolutions.</itunes:summary>
       <enclosure url="https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/8dc1dba1-d60d-4af1-baa1-9857534cae27/CC_Encased_Meats_Podcast_FINAL.mp3" length="0" type="audio/mpeg" />
     </item>
+    <item>
+      <title>Curious City (WBEZ) — How did a native Chicago plant disappear forever?</title>
+      <guid isPermaLink="false">podatlas:chicago-usa:curiou-6f9235cf99</guid>
+      <link>https://podatlas.app/city/chicago-usa</link>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Curious City (WBEZ): This episode explores the mystery of Thysmia americana, a rare native plant discovered on Chicago's far south side in 1912 that vanished four years later. Listeners learn about Chicago's lost wetland ecosystems, the specimens preserved at the Field Museum, and ongoing restoration and search efforts at Indian Ridge Marsh Park.
+
+Mentioned:
+• [00:36] Calumet River (place)
+• [02:51] Field Museum (place)
+• [07:35] Indian Ridge Marsh Park (place)
+• [08:08] Chicago Botanic Garden (place)
+• [17:39] Athenaeum (place)</description>
+      <itunes:author>Curious City (WBEZ)</itunes:author>
+      <itunes:duration>1095</itunes:duration>
+      <itunes:summary>This episode explores the mystery of Thysmia americana, a rare native plant discovered on Chicago's far south side in 1912 that vanished four years later. Listeners learn about Chicago's lost wetland ecosystems, the specimens preserved at the Field Museum, and ongoing restoration and search efforts at Indian Ridge Marsh Park.</itunes:summary>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/bb996daa-1cd3-4dc6-abb9-4056d9bdeb77/CC_Thismia_Podcast_FINAL.mp3" length="0" type="audio/mpeg" />
+    </item>
   </channel>
 </rss>

@@ -591,10 +591,69 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "curiou-6f9235cf99",
+      "show": "Curious City (WBEZ)",
+      "title": "How did a native Chicago plant disappear forever?",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/bb996daa-1cd3-4dc6-abb9-4056d9bdeb77/CC_Thismia_Podcast_FINAL.mp3",
+      "durationSec": 1095,
+      "publishedAt": "2026-09-02",
+      "summary": "This episode explores the mystery of Thysmia americana, a rare native plant discovered on Chicago's far south side in 1912 that vanished four years later. Listeners learn about Chicago's lost wetland ecosystems, the specimens preserved at the Field Museum, and ongoing restoration and search efforts at Indian Ridge Marsh Park.",
+      "mentions": [
+        {
+          "sec": 36,
+          "type": "place",
+          "label": "Calumet River"
+        },
+        {
+          "sec": 171,
+          "type": "place",
+          "label": "Field Museum"
+        },
+        {
+          "sec": 455,
+          "type": "place",
+          "label": "Indian Ridge Marsh Park"
+        },
+        {
+          "sec": 488,
+          "type": "place",
+          "label": "Chicago Botanic Garden"
+        },
+        {
+          "sec": 1059,
+          "type": "place",
+          "label": "Athenaeum"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [],
   "placesAndGear": [
+    {
+      "name": "Field Museum",
+      "type": "Landmark",
+      "note": "Houses the rare preserved samples of Thysmia americana in its third-floor herbarium.",
+      "episodeId": "curiou-6f9235cf99",
+      "timestampSec": 171,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.86622,
+      "lon": -87.61689,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast",
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
     {
       "name": "Giordano's",
       "type": "Food",
@@ -726,6 +785,26 @@
       "show": "Curious City (WBEZ)",
       "lat": null,
       "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Indian Ridge Marsh Park",
+      "type": "Landmark",
+      "note": "Restored wetland park and the original site where Thysmia americana was discovered, still searched by botanists today.",
+      "episodeId": "curiou-6f9235cf99",
+      "timestampSec": 455,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.67557,
+      "lon": -87.56175,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1078,6 +1157,26 @@
       "source": "podcast"
     },
     {
+      "name": "Athenaeum",
+      "type": "Landmark",
+      "note": "Venue hosting the Chicago Story Fest live storytelling event.",
+      "episodeId": "curiou-6f9235cf99",
+      "timestampSec": 1059,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.93546,
+      "lon": -87.664,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Athenaeum Theater",
       "type": "Landmark",
       "note": "Lakeview theater run by neighboring St. Alfonso's Church, featured in a detailed story about backstage hauntings and the spirit of Sister Agnes.",
@@ -1178,6 +1277,26 @@
       "source": "podcast"
     },
     {
+      "name": "Calumet River",
+      "type": "Landmark",
+      "note": "Far south side area near 119th and Torrance where Norma Pfeiffer discovered Thysmia americana in 1912.",
+      "episodeId": "curiou-6f9235cf99",
+      "timestampSec": 36,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.66192,
+      "lon": -87.57148,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Campus",
       "type": "Landmark",
       "note": "Mid-2010s Logan Square apparel shop that doubled as an underground spray-paint supplier, art space, and community hub for graffiti writers.",
@@ -1186,6 +1305,26 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.89544,
       "lon": -87.61824,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chicago Botanic Garden",
+      "type": "Landmark",
+      "note": "Home to Plants of Concern, a group of staff and volunteers searching for rare plant species in the Chicago area.",
+      "episodeId": "curiou-6f9235cf99",
+      "timestampSec": 488,
+      "show": "Curious City (WBEZ)",
+      "lat": null,
+      "lon": null,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1351,26 +1490,6 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Curious City (WBEZ)"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
-      "name": "Field Museum",
-      "type": "Landmark",
-      "note": "Natural history museum noted for SUE the T. rex.",
-      "episodeId": "out-of-3dee43102f",
-      "timestampSec": 1410,
-      "show": "Out Of Office: A Travel Podcast",
-      "lat": 41.86622,
-      "lon": -87.61689,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Out Of Office: A Travel Podcast"
       ],
       "isUnesco": false,
       "unescoId": null,

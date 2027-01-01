@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Chicago, USA</name>
     <description>Winding political wards and hidden unincorporated enclaves on the Southwest Side</description>
     <Placemark>
+      <name>Field Museum</name>
+      <description>[Landmark] Recommended by 2 shows. Houses the rare preserved samples of Thysmia americana in its third-floor herbarium. (Curious City (WBEZ) @ 02:51)</description>
+      <Point>
+        <coordinates>-87.61689,41.86622,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Giordano's</name>
       <description>[Food] Recommended by 2 shows. Logan Square location on Milwaukee Avenue passed during a tumultuous family funeral procession. (Curious City (WBEZ) @ 20:47)</description>
       <Point>
@@ -29,6 +36,13 @@
       <description>[Landmark] Founded in 1953 near Wilson Avenue to help Native families transition to urban life; continues to serve as a cultural focal point hosting elder luncheons and powwows. (Curious City (WBEZ) @ 07:42)</description>
       <Point>
         <coordinates>-87.71377,41.96998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Indian Ridge Marsh Park</name>
+      <description>[Landmark] Restored wetland park and the original site where Thysmia americana was discovered, still searched by botanists today. (Curious City (WBEZ) @ 07:35)</description>
+      <Point>
+        <coordinates>-87.56175,41.67557,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -130,6 +144,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Athenaeum</name>
+      <description>[Landmark] Venue hosting the Chicago Story Fest live storytelling event. (Curious City (WBEZ) @ 17:39)</description>
+      <Point>
+        <coordinates>-87.664,41.93546,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Athenaeum Theater</name>
       <description>[Landmark] Lakeview theater run by neighboring St. Alfonso's Church, featured in a detailed story about backstage hauntings and the spirit of Sister Agnes. (Curious City (WBEZ) @ 02:49)</description>
       <Point>
@@ -155,6 +176,13 @@
       <description>[Landmark] Active Chicago blues club cited as proof of the city's enduring appetite for live blues. (Curious City (WBEZ) @ 18:27)</description>
       <Point>
         <coordinates>-87.62646,41.87296,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Calumet River</name>
+      <description>[Landmark] Far south side area near 119th and Torrance where Norma Pfeiffer discovered Thysmia americana in 1912. (Curious City (WBEZ) @ 00:36)</description>
+      <Point>
+        <coordinates>-87.57148,41.66192,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -197,13 +225,6 @@
       <description>[Landmark] Chicago venue that hosted the live Halloween taping of Curious City. (Curious City (WBEZ) @ 01:24)</description>
       <Point>
         <coordinates>-87.68665,41.90048,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Field Museum</name>
-      <description>[Landmark] Natural history museum noted for SUE the T. rex. (Out Of Office: A Travel Podcast @ 23:30)</description>
-      <Point>
-        <coordinates>-87.61689,41.86622,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

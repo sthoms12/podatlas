@@ -18,6 +18,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Boba Guys</name>
+      <description>[Food] Boba shop represented by guest Andrew Chau. (Richard's Famous Food Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>-118.6048,34.18454,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Echo Park</name>
       <description>[Landmark] Los Angeles neighborhood where Quarter Sheets opened its restaurant on Portia Street. (This Is TASTE @ 00:00)</description>
       <Point>
@@ -32,10 +39,45 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Guelaguetza</name>
+      <description>[Food] Koreatown restaurant whose owners Bricia and Paulina Lopez are featured and which hosted recording. (Richard's Famous Food Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>-118.30073,34.05242,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Silverlake Wine</name>
+      <description>[Food] Wine shop represented by guest Andrea Onofre. (Richard's Famous Food Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>-118.25938,34.09998,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tacos 1986</name>
+      <description>[Food] Taco stand represented by Jorge 'Joy' Alvarez-Tostado. (Richard's Famous Food Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>-118.52756,34.23495,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>The Musso &amp; Frank Grill</name>
       <description>[Food] Restaurant given special thanks in the episode credits. (Richard's Famous Food Podcast @ 27:27)</description>
       <Point>
         <coordinates>-118.3353,34.10176,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Trejo's Tacos</name>
+      <description>[Food] Taco spot represented by Danny Trejo. (Richard's Famous Food Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>-118.34493,34.05651,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tropical Juice</name>
+      <description>[Food] Juice shop in Highland Park that hosted recording for the episode. (Richard's Famous Food Podcast @ 00:00)</description>
+      <Point>
+        <coordinates>-118.19208,34.11012,0</coordinates>
       </Point>
     </Placemark>
   </Document>

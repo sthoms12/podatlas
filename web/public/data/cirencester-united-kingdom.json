@@ -1,0 +1,101 @@
+{
+  "id": "cirencester-united-kingdom",
+  "name": "Cirencester",
+  "country": "United Kingdom",
+  "lat": 51.7193,
+  "lon": -1.9714,
+  "primaryCategory": "Travel",
+  "tagline": "Cotswolds wool-trading town and the 'Cathedral of the Cotswolds'",
+  "episodes": [
+    {
+      "id": "the-tu-1cbaf9f146",
+      "show": "The Tudor History & Travel Show",
+      "title": "Henry VII & the Glorious Wool Churches of the Cotswolds",
+      "category": "Travel",
+      "audioUrl": "https://episodes.castos.com/644b7bd726c9a3-77746600/2427813/c1e-8gndmtvvwj1fx61og-gpj3j1pzhnnq-nnksde.mp3",
+      "durationSec": 3872,
+      "publishedAt": "2026-04-21",
+      "summary": "Host Sarah Morris joins Tudor historian Dr. Samantha Harper in the Cotswolds to explore the wool churches of Cirencester and Fairford, tracing how wealthy wool merchants financed these architectural gems and maintained vital ties with Henry VII during his royal progresses. Listeners learn about the stunning fan vaulting, the Boleyn Cup, merchant tombs, and Fairford's remarkably complete set of Flemish-style medieval stained glass.",
+      "mentions": [
+        {
+          "sec": 3611,
+          "type": "book",
+          "label": "England's thousand best churches"
+        },
+        {
+          "sec": 546,
+          "type": "place",
+          "label": "Cirencester Parish Church (St. John the Baptist)"
+        },
+        {
+          "sec": 2205,
+          "type": "place",
+          "label": "St. Mary's Church, Fairford"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "England's thousand best churches",
+      "author": "Simon Jenkins",
+      "isbn": "9780713992816",
+      "openLibraryKey": "/works/OL2839868W",
+      "episodeId": "the-tu-1cbaf9f146",
+      "show": "The Tudor History & Travel Show",
+      "timestampSec": 3611,
+      "quote": "The go to is always Simon Jenkins's 1000 best churches... it is definitely a book to keep in the car.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "wikidataId": null,
+      "source": "podcast"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Cirencester Parish Church (St. John the Baptist)",
+      "type": "Landmark",
+      "note": "Frequently referred to as the 'Cathedral of the Cotswolds,' featuring a 15th-century porch, fan vaulting in St. Catherine's Chapel, the Boleyn Cup, medieval brasses, a wine-glass pulpit, and a Lego model of the abbey.",
+      "episodeId": "the-tu-1cbaf9f146",
+      "timestampSec": 546,
+      "show": "The Tudor History & Travel Show",
+      "lat": 51.71751,
+      "lon": -1.9679,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "St. Mary's Church, Fairford",
+      "type": "Landmark",
+      "note": "Rebuilt by wool merchant John Tame, famous for having the most complete set of medieval Flemish-style stained glass windows in England, plus Purbeck marble tombs and misericords from Cirencester Abbey.",
+      "episodeId": "the-tu-1cbaf9f146",
+      "timestampSec": 2205,
+      "show": "The Tudor History & Travel Show",
+      "lat": 51.66703,
+      "lon": -1.76809,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Tudor History & Travel Show"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

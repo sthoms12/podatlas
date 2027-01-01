@@ -907,6 +907,29 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "the-bo-d4d841a88e",
+      "show": "The Bowery Boys",
+      "title": "#499 Peppermint Lounge: Music and the Mob in Old Times Square",
+      "category": "History",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/840d9dc1-6305-46a7-8563-67c7d85fe6cf/episodes/bf393150-a0be-4aaa-922d-714ff7d4c23c/audio/128/default.mp3?aid=rss_feed&awCollectionId=840d9dc1-6305-46a7-8563-67c7d85fe6cf&awEpisodeId=bf393150-a0be-4aaa-922d-714ff7d4c23c&feed=mkeh0Frc",
+      "durationSec": 3059,
+      "publishedAt": "2027-01-01",
+      "summary": "This episode explores the rise and fall of the Peppermint Lounge, a tiny Times Square dive bar that became America's hottest dance club in 1961 during the Twist craze. Listeners learn how celebrity sightings propelled it to fame and how the criminal organizations running New York's nightlife ultimately made its instant popularity a curse.",
+      "mentions": [
+        {
+          "sec": 1214,
+          "type": "place",
+          "label": "Times Square"
+        },
+        {
+          "sec": 260,
+          "type": "place",
+          "label": "Peppermint Lounge"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -1450,6 +1473,26 @@
       "source": "podcast"
     },
     {
+      "name": "Peppermint Lounge",
+      "type": "Landmark",
+      "note": "A former hustler's dive bar turned hottest dance club in America, famous for Joey Dee and the Starliters and celebrity guests like Marilyn Monroe and the Beatles",
+      "episodeId": "the-bo-d4d841a88e",
+      "timestampSec": 260,
+      "show": "The Bowery Boys",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Sawa",
       "type": "Landmark",
       "note": "A 50-meter-high residential block in Rotterdam built entirely of mass timber with expansive terraces, praised as an innovative low-carbon building.",
@@ -1578,6 +1621,26 @@
       "show": "The Bowery Boys",
       "lat": null,
       "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "The Bowery Boys"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Times Square",
+      "type": "Landmark",
+      "note": "The Manhattan neighborhood where the Peppermint Lounge sparked a nationwide dance craze in the early 1960s",
+      "episodeId": "the-bo-d4d841a88e",
+      "timestampSec": 1214,
+      "show": "The Bowery Boys",
+      "lat": 40.75701,
+      "lon": -73.98597,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,

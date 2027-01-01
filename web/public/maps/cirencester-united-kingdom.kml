@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Cirencester, United Kingdom</name>
+    <description>Cotswolds wool-trading town and the 'Cathedral of the Cotswolds'</description>
+    <Placemark>
+      <name>Cirencester Parish Church (St. John the Baptist)</name>
+      <description>[Landmark] Frequently referred to as the 'Cathedral of the Cotswolds,' featuring a 15th-century porch, fan vaulting in St. Catherine's Chapel, the Boleyn Cup, medieval brasses, a wine-glass pulpit, and a Lego model of the abbey. (The Tudor History &amp; Travel Show @ 09:06)</description>
+      <Point>
+        <coordinates>-1.9679,51.71751,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>St. Mary's Church, Fairford</name>
+      <description>[Landmark] Rebuilt by wool merchant John Tame, famous for having the most complete set of medieval Flemish-style stained glass windows in England, plus Purbeck marble tombs and misericords from Cirencester Abbey. (The Tudor History &amp; Travel Show @ 36:45)</description>
+      <Point>
+        <coordinates>-1.76809,51.66703,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

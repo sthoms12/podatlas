@@ -186,6 +186,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Times Square</name>
+      <description>[Landmark] The Manhattan neighborhood where the Peppermint Lounge sparked a nationwide dance craze in the early 1960s (The Bowery Boys @ 20:14)</description>
+      <Point>
+        <coordinates>-73.98597,40.75701,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Tweed Courthouse</name>
       <description>[Landmark] Originally called the New York County Courthouse; a historic structure behind City Hall famous as the center of Boss Tweed's Gilded Age corruption and preserved as a beloved landmark since the 1980s. (The Bowery Boys @ 06:00)</description>
       <Point>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Salt Lake City, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/salt-lake-city-usa</link>
+    <atom:link href="https://podatlas.app/feeds/salt-lake-city-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Gateway to Northern Utah's mountains, lakes, and history</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Gateway to Northern Utah's mountains, lakes, and history</itunes:summary>
+    <item>
+      <title>Amateur Traveler — AT#1013 - Travel to Salt Lake City and Northern Utah</title>
+      <guid isPermaLink="false">podatlas:salt-lake-city-usa:amateu-60bcc7896b</guid>
+      <link>https://podatlas.app/city/salt-lake-city-usa</link>
+      <pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Amateur Traveler: A week-long summer road trip itinerary starting and ending in Salt Lake City that explores Northern Utah's history, mountain scenery, Olympic venues, hiking, lakes, and local food. The route covers the Great Salt Lake, Park City, the Heber Valley, Provo Canyon, Utah Valley, and the Cottonwood Canyons.
+
+Mentioned:
+• [17:23] Great Salt Lake (place)
+• [17:23] Wasatch Mountains (place)
+• [17:23] Heber Valley (place)
+• [17:23] Provo Canyon (place)
+• [17:23] Utah Valley (place)
+• [17:23] Cottonwood Canyons (place)</description>
+      <itunes:author>Amateur Traveler</itunes:author>
+      <itunes:duration>3297</itunes:duration>
+      <itunes:summary>A week-long summer road trip itinerary starting and ending in Salt Lake City that explores Northern Utah's history, mountain scenery, Olympic venues, hiking, lakes, and local food. The route covers the Great Salt Lake, Park City, the Heber Valley, Provo Canyon, Utah Valley, and the Cottonwood Canyons.</itunes:summary>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/pscrb.fm/rss/p/mgln.ai/e/485/traffic.megaphone.fm/GLSS5892626334.mp3?updated=1733860625" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Rabat, Morocco</name>
+    <description>Coastal capital blending historic medinas with modern landmarks and museums</description>
+    <Placemark>
+      <name>Grand Theatre of Rabat</name>
+      <description>[Landmark] Royal theater designed by Zaha Hadid overlooking the Bouregreg River between Rabat and Salé. (Destination Morocco Podcast @ 19:52)</description>
+      <Point>
+        <coordinates>-6.81495,34.02533,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hassan Tower</name>
+      <description>[Landmark] Historic landmark in Rabat adjacent to the Mausoleum of Mohammed V. (Destination Morocco Podcast @ 17:44)</description>
+      <Point>
+        <coordinates>-6.8228,34.02415,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kasbah of the Udayas</name>
+      <description>[Landmark] Historic fortress in Rabat overlooking the ocean and river, featured in Mission Impossible. (Destination Morocco Podcast @ 19:29)</description>
+      <Point>
+        <coordinates>-6.83585,34.03166,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mausoleum of Mohammed V</name>
+      <description>[Landmark] Major Rabat monument located right next to the Hassan Tower. (Destination Morocco Podcast @ 17:44)</description>
+      <Point>
+        <coordinates>-6.82142,34.02266,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

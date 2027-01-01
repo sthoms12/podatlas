@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Rabat, Morocco Podcast Playlist</title>
+    <link>https://podatlas.app/city/rabat-morocco</link>
+    <atom:link href="https://podatlas.app/feeds/rabat-morocco.xml" rel="self" type="application/rss+xml" />
+    <description>Coastal capital blending historic medinas with modern landmarks and museums</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Coastal capital blending historic medinas with modern landmarks and museums</itunes:summary>
+    <item>
+      <title>Destination Morocco Podcast — Morocco Travel Guide 2027: Where to Go and When to Book</title>
+      <guid isPermaLink="false">podatlas:rabat-morocco:destin-d8676542b3</guid>
+      <link>https://podatlas.app/city/rabat-morocco</link>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Destination Morocco Podcast: This episode previews 2027 travel trends in Morocco, covering major airport expansions in Marrakesh and Casablanca, new direct US flights, the elimination of daylight saving time, and key Ramadan and Eid holiday dates for planning. It also highlights standout attractions in Rabat and the newly opened Museum of Moroccan Jewish Culture in Fes, alongside new luxury hotel openings in Essaouira and Marrakesh.
+
+Mentioned:
+• [14:19] The Chedi Essaouira (place)
+• [15:23] Kasbah Tamadot (place)
+• [17:44] Mausoleum of Mohammed V (place)
+• [17:44] Hassan Tower (place)
+• [19:29] Kasbah of the Udayas (place)
+• [19:52] Grand Theatre of Rabat (place)
+• [22:57] Museum of Moroccan Jewish Culture (place)</description>
+      <itunes:author>Destination Morocco Podcast</itunes:author>
+      <itunes:duration>2221</itunes:duration>
+      <itunes:summary>This episode previews 2027 travel trends in Morocco, covering major airport expansions in Marrakesh and Casablanca, new direct US flights, the elimination of daylight saving time, and key Ramadan and Eid holiday dates for planning. It also highlights standout attractions in Rabat and the newly opened Museum of Moroccan Jewish Culture in Fes, alongside new luxury hotel openings in Essaouira and Marrakesh.</itunes:summary>
+      <enclosure url="https://op3.dev/e/www.buzzsprout.com/1741170/episodes/20307859-morocco-travel-guide-2027-where-to-go-and-when-to-book.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

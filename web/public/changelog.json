@@ -1,5 +1,25 @@
 [
   {
+    "date": "2027-01-01",
+    "kind": "data",
+    "title": "Added Salt Lake City, USA, Rabat, Morocco, Cirencester, United Kingdom",
+    "summary": "Automated pipeline refresh added 3 new cities, 6 new episodes, 1 book, 31 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Salt Lake City, USA",
+        "href": "/city/salt-lake-city-usa"
+      },
+      {
+        "label": "Rabat, Morocco",
+        "href": "/city/rabat-morocco"
+      },
+      {
+        "label": "Cirencester, United Kingdom",
+        "href": "/city/cirencester-united-kingdom"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "kind": "data",
     "title": "Added Accra, Ghana, Phoenix, USA",

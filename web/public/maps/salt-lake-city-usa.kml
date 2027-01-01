@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Salt Lake City, USA</name>
+    <description>Gateway to Northern Utah's mountains, lakes, and history</description>
+    <Placemark>
+      <name>Great Salt Lake</name>
+      <description>[Landmark] Featured stop north of Salt Lake City on the summer road trip itinerary. (Amateur Traveler @ 17:23)</description>
+      <Point>
+        <coordinates>-111.89306,40.77267,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Utah Valley</name>
+      <description>[Landmark] Valley traversed on the return loop toward Salt Lake City. (Amateur Traveler @ 17:23)</description>
+      <Point>
+        <coordinates>-112.00629,40.69584,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -38,5 +38,12 @@
         <coordinates>35.44769,30.32398,0</coordinates>
       </Point>
     </Placemark>
+    <Placemark>
+      <name>The Monastery (Ad Deir)</name>
+      <description>[Landmark] Hilltop monument in Petra recommended for visitors staying overnight who have extra time to trek. (Pure Life Podcast: Japan Travel &amp; Immersive Escapes @ 29:31)</description>
+      <Point>
+        <coordinates>35.43098,30.33821,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>

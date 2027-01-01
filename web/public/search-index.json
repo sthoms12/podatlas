@@ -1466,7 +1466,7 @@
   {
     "kind": "City",
     "title": "Chicago, USA",
-    "subtitle": "14 episodes · 0 books · 75 places",
+    "subtitle": "15 episodes · 0 books · 79 places",
     "cityId": "chicago-usa",
     "tab": "episodes"
   },
@@ -1583,6 +1583,23 @@
     "episodeId": "curiou-0a7b118627"
   },
   {
+    "kind": "Episode",
+    "title": "How did a native Chicago plant disappear forever?",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-6f9235cf99"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Field Museum",
+    "subtitle": "Chicago · Houses the rare preserved samples of Thysmia americana in its th",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-6f9235cf99",
+    "timestampSec": 171
+  },
+  {
     "kind": "Food",
     "title": "Giordano's",
     "subtitle": "Chicago · Logan Square location on Milwaukee Avenue passed during a tumult",
@@ -1644,6 +1661,15 @@
     "tab": "places",
     "episodeId": "curiou-0be01e163e",
     "timestampSec": 798
+  },
+  {
+    "kind": "Landmark",
+    "title": "Indian Ridge Marsh Park",
+    "subtitle": "Chicago · Restored wetland park and the original site where Thysmia americ",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-6f9235cf99",
+    "timestampSec": 455
   },
   {
     "kind": "Landmark",
@@ -1800,6 +1826,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Athenaeum",
+    "subtitle": "Chicago · Venue hosting the Chicago Story Fest live storytelling event.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-6f9235cf99",
+    "timestampSec": 1059
+  },
+  {
+    "kind": "Landmark",
     "title": "Athenaeum Theater",
     "subtitle": "Chicago · Lakeview theater run by neighboring St. Alfonso's Church, featur",
     "cityId": "chicago-usa",
@@ -1845,12 +1880,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Calumet River",
+    "subtitle": "Chicago · Far south side area near 119th and Torrance where Norma Pfeiffer",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-6f9235cf99",
+    "timestampSec": 36
+  },
+  {
+    "kind": "Landmark",
     "title": "Campus",
     "subtitle": "Chicago · Mid-2010s Logan Square apparel shop that doubled as an undergrou",
     "cityId": "chicago-usa",
     "tab": "places",
     "episodeId": "curiou-6b65a72b8b",
     "timestampSec": 690
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chicago Botanic Garden",
+    "subtitle": "Chicago · Home to Plants of Concern, a group of staff and volunteers searc",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-6f9235cf99",
+    "timestampSec": 488
   },
   {
     "kind": "Landmark",
@@ -1923,15 +1976,6 @@
     "tab": "places",
     "episodeId": "curiou-50bce79daf",
     "timestampSec": 84
-  },
-  {
-    "kind": "Landmark",
-    "title": "Field Museum",
-    "subtitle": "Chicago · Natural history museum noted for SUE the T. rex.",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "out-of-3dee43102f",
-    "timestampSec": 1410
   },
   {
     "kind": "Food",
@@ -2357,6 +2401,48 @@
     "tab": "places",
     "episodeId": "mexica-228ddd8b57",
     "timestampSec": 620
+  },
+  {
+    "kind": "City",
+    "title": "Cirencester, United Kingdom",
+    "subtitle": "1 episodes · 1 books · 2 places",
+    "cityId": "cirencester-united-kingdom",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Henry VII & the Glorious Wool Churches of the Cotswolds",
+    "subtitle": "The Tudor History & Travel Show · Cirencester",
+    "cityId": "cirencester-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "the-tu-1cbaf9f146"
+  },
+  {
+    "kind": "Book",
+    "title": "England's thousand best churches",
+    "subtitle": "Simon Jenkins · Cirencester",
+    "cityId": "cirencester-united-kingdom",
+    "tab": "books",
+    "episodeId": "the-tu-1cbaf9f146",
+    "timestampSec": 3611
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cirencester Parish Church (St. John the Baptist)",
+    "subtitle": "Cirencester · Frequently referred to as the 'Cathedral of the Cotswolds,' feat",
+    "cityId": "cirencester-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-1cbaf9f146",
+    "timestampSec": 546
+  },
+  {
+    "kind": "Landmark",
+    "title": "St. Mary's Church, Fairford",
+    "subtitle": "Cirencester · Rebuilt by wool merchant John Tame, famous for having the most c",
+    "cityId": "cirencester-united-kingdom",
+    "tab": "places",
+    "episodeId": "the-tu-1cbaf9f146",
+    "timestampSec": 2205
   },
   {
     "kind": "City",
@@ -4943,7 +5029,7 @@
   {
     "kind": "City",
     "title": "Los Angeles, USA",
-    "subtitle": "3 episodes · 13 books · 5 places",
+    "subtitle": "4 episodes · 13 books · 15 places",
     "cityId": "los-angeles-usa",
     "tab": "episodes"
   },
@@ -4970,6 +5056,14 @@
     "cityId": "los-angeles-usa",
     "tab": "episodes",
     "episodeId": "this-i-6f2f3bc207"
+  },
+  {
+    "kind": "Episode",
+    "title": "#10: Chamoy",
+    "subtitle": "Richard's Famous Food Podcast · Los Angeles",
+    "cityId": "los-angeles-usa",
+    "tab": "episodes",
+    "episodeId": "richar-f287019608"
   },
   {
     "kind": "Book",
@@ -5107,6 +5201,24 @@
     "timestampSec": 0
   },
   {
+    "kind": "Food",
+    "title": "Boba Guys",
+    "subtitle": "Los Angeles · Boba shop represented by guest Andrew Chau.",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-f287019608",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Dulceria Candy Spot",
+    "subtitle": "Los Angeles · Candy shop in Long Beach that welcomed the show to record.",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-f287019608",
+    "timestampSec": 0
+  },
+  {
     "kind": "Landmark",
     "title": "Echo Park",
     "subtitle": "Los Angeles · Los Angeles neighborhood where Quarter Sheets opened its restaur",
@@ -5126,12 +5238,84 @@
   },
   {
     "kind": "Food",
+    "title": "Guelaguetza",
+    "subtitle": "Los Angeles · Koreatown restaurant whose owners Bricia and Paulina Lopez are f",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-f287019608",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Guerrilla Tacos",
+    "subtitle": "Los Angeles · Arts District taco restaurant visited for the episode.",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-f287019608",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mercado",
+    "subtitle": "Los Angeles · Market in Boyle Heights featured in the episode.",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-f287019608",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Norma Cervantes' fruit cart",
+    "subtitle": "Los Angeles · Fruit cart on 7th Street and Lucas near the 110 freeway in downt",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-f287019608",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Silverlake Wine",
+    "subtitle": "Los Angeles · Wine shop represented by guest Andrea Onofre.",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-f287019608",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Tacos 1986",
+    "subtitle": "Los Angeles · Taco stand represented by Jorge 'Joy' Alvarez-Tostado.",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-f287019608",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
     "title": "The Musso & Frank Grill",
     "subtitle": "Los Angeles · Restaurant given special thanks in the episode credits.",
     "cityId": "los-angeles-usa",
     "tab": "places",
     "episodeId": "richar-5e45f6be78",
     "timestampSec": 1647
+  },
+  {
+    "kind": "Food",
+    "title": "Trejo's Tacos",
+    "subtitle": "Los Angeles · Taco spot represented by Danny Trejo.",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-f287019608",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Tropical Juice",
+    "subtitle": "Los Angeles · Juice shop in Highland Park that hosted recording for the episod",
+    "cityId": "los-angeles-usa",
+    "tab": "places",
+    "episodeId": "richar-f287019608",
+    "timestampSec": 0
   },
   {
     "kind": "City",
@@ -7391,7 +7575,7 @@
   {
     "kind": "City",
     "title": "New York City, USA",
-    "subtitle": "26 episodes · 3 books · 101 places",
+    "subtitle": "27 episodes · 3 books · 103 places",
     "cityId": "new-york-city-usa",
     "tab": "episodes"
   },
@@ -7602,6 +7786,14 @@
     "cityId": "new-york-city-usa",
     "tab": "episodes",
     "episodeId": "99-per-ecf4aad96a"
+  },
+  {
+    "kind": "Episode",
+    "title": "#499 Peppermint Lounge: Music and the Mob in Old Times Square",
+    "subtitle": "The Bowery Boys · New York City",
+    "cityId": "new-york-city-usa",
+    "tab": "episodes",
+    "episodeId": "the-bo-d4d841a88e"
   },
   {
     "kind": "Book",
@@ -7848,6 +8040,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Peppermint Lounge",
+    "subtitle": "New York City · A former hustler's dive bar turned hottest dance club in America",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-d4d841a88e",
+    "timestampSec": 260
+  },
+  {
+    "kind": "Landmark",
     "title": "Sawa",
     "subtitle": "New York City · A 50-meter-high residential block in Rotterdam built entirely of",
     "cityId": "new-york-city-usa",
@@ -7908,6 +8109,15 @@
     "tab": "places",
     "episodeId": "the-bo-cd777918df",
     "timestampSec": 2617
+  },
+  {
+    "kind": "Landmark",
+    "title": "Times Square",
+    "subtitle": "New York City · The Manhattan neighborhood where the Peppermint Lounge sparked a",
+    "cityId": "new-york-city-usa",
+    "tab": "places",
+    "episodeId": "the-bo-d4d841a88e",
+    "timestampSec": 1214
   },
   {
     "kind": "Landmark",
@@ -10713,6 +10923,84 @@
   },
   {
     "kind": "City",
+    "title": "Rabat, Morocco",
+    "subtitle": "1 episodes · 0 books · 7 places",
+    "cityId": "rabat-morocco",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Morocco Travel Guide 2027: Where to Go and When to Book",
+    "subtitle": "Destination Morocco Podcast · Rabat",
+    "cityId": "rabat-morocco",
+    "tab": "episodes",
+    "episodeId": "destin-d8676542b3"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Grand Theatre of Rabat",
+    "subtitle": "Rabat · Royal theater designed by Zaha Hadid overlooking the Bouregreg R",
+    "cityId": "rabat-morocco",
+    "tab": "places",
+    "episodeId": "destin-d8676542b3",
+    "timestampSec": 1192
+  },
+  {
+    "kind": "Landmark",
+    "title": "Hassan Tower",
+    "subtitle": "Rabat · Historic landmark in Rabat adjacent to the Mausoleum of Mohammed",
+    "cityId": "rabat-morocco",
+    "tab": "places",
+    "episodeId": "destin-d8676542b3",
+    "timestampSec": 1064
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kasbah of the Udayas",
+    "subtitle": "Rabat · Historic fortress in Rabat overlooking the ocean and river, feat",
+    "cityId": "rabat-morocco",
+    "tab": "places",
+    "episodeId": "destin-d8676542b3",
+    "timestampSec": 1169
+  },
+  {
+    "kind": "Landmark",
+    "title": "Kasbah Tamadot",
+    "subtitle": "Rabat · Five-star Virgin property near Imlil in the outskirts of Marrake",
+    "cityId": "rabat-morocco",
+    "tab": "places",
+    "episodeId": "destin-d8676542b3",
+    "timestampSec": 923
+  },
+  {
+    "kind": "Landmark",
+    "title": "Mausoleum of Mohammed V",
+    "subtitle": "Rabat · Major Rabat monument located right next to the Hassan Tower.",
+    "cityId": "rabat-morocco",
+    "tab": "places",
+    "episodeId": "destin-d8676542b3",
+    "timestampSec": 1064
+  },
+  {
+    "kind": "Landmark",
+    "title": "Museum of Moroccan Jewish Culture",
+    "subtitle": "Rabat · Brand-new free museum in Fes's Jewish neighborhood covering thou",
+    "cityId": "rabat-morocco",
+    "tab": "places",
+    "episodeId": "destin-d8676542b3",
+    "timestampSec": 1377
+  },
+  {
+    "kind": "Landmark",
+    "title": "The Chedi Essaouira",
+    "subtitle": "Rabat · Two new luxury hotels opening in downtown Essaouira near the oce",
+    "cityId": "rabat-morocco",
+    "tab": "places",
+    "episodeId": "destin-d8676542b3",
+    "timestampSec": 859
+  },
+  {
+    "kind": "City",
     "title": "Recife, Brazil",
     "subtitle": "1 episodes · 0 books · 6 places",
     "cityId": "recife-brazil",
@@ -11666,6 +11954,75 @@
     "tab": "places",
     "episodeId": "join-u-81ad1be098",
     "timestampSec": 2177
+  },
+  {
+    "kind": "City",
+    "title": "Salt Lake City, USA",
+    "subtitle": "1 episodes · 0 books · 6 places",
+    "cityId": "salt-lake-city-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "AT#1013 - Travel to Salt Lake City and Northern Utah",
+    "subtitle": "Amateur Traveler · Salt Lake City",
+    "cityId": "salt-lake-city-usa",
+    "tab": "episodes",
+    "episodeId": "amateu-60bcc7896b"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cottonwood Canyons",
+    "subtitle": "Salt Lake City · Canyons visited on the loop back to Salt Lake City.",
+    "cityId": "salt-lake-city-usa",
+    "tab": "places",
+    "episodeId": "amateu-60bcc7896b",
+    "timestampSec": 1043
+  },
+  {
+    "kind": "Landmark",
+    "title": "Great Salt Lake",
+    "subtitle": "Salt Lake City · Featured stop north of Salt Lake City on the summer road trip it",
+    "cityId": "salt-lake-city-usa",
+    "tab": "places",
+    "episodeId": "amateu-60bcc7896b",
+    "timestampSec": 1043
+  },
+  {
+    "kind": "Landmark",
+    "title": "Heber Valley",
+    "subtitle": "Salt Lake City · Scenic valley included on the loop south from Park City.",
+    "cityId": "salt-lake-city-usa",
+    "tab": "places",
+    "episodeId": "amateu-60bcc7896b",
+    "timestampSec": 1043
+  },
+  {
+    "kind": "Landmark",
+    "title": "Provo Canyon",
+    "subtitle": "Salt Lake City · Canyon drive south through the Wasatch Mountains.",
+    "cityId": "salt-lake-city-usa",
+    "tab": "places",
+    "episodeId": "amateu-60bcc7896b",
+    "timestampSec": 1043
+  },
+  {
+    "kind": "Landmark",
+    "title": "Utah Valley",
+    "subtitle": "Salt Lake City · Valley traversed on the return loop toward Salt Lake City.",
+    "cityId": "salt-lake-city-usa",
+    "tab": "places",
+    "episodeId": "amateu-60bcc7896b",
+    "timestampSec": 1043
+  },
+  {
+    "kind": "Landmark",
+    "title": "Wasatch Mountains",
+    "subtitle": "Salt Lake City · Mountain range east of Salt Lake City explored on the route.",
+    "cityId": "salt-lake-city-usa",
+    "tab": "places",
+    "episodeId": "amateu-60bcc7896b",
+    "timestampSec": 1043
   },
   {
     "kind": "City",

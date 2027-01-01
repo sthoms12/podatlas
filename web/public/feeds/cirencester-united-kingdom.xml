@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Cirencester, United Kingdom Podcast Playlist</title>
+    <link>https://podatlas.app/city/cirencester-united-kingdom</link>
+    <atom:link href="https://podatlas.app/feeds/cirencester-united-kingdom.xml" rel="self" type="application/rss+xml" />
+    <description>Cotswolds wool-trading town and the 'Cathedral of the Cotswolds'</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Cotswolds wool-trading town and the 'Cathedral of the Cotswolds'</itunes:summary>
+    <item>
+      <title>The Tudor History &amp; Travel Show — Henry VII &amp; the Glorious Wool Churches of the Cotswolds</title>
+      <guid isPermaLink="false">podatlas:cirencester-united-kingdom:the-tu-1cbaf9f146</guid>
+      <link>https://podatlas.app/city/cirencester-united-kingdom</link>
+      <pubDate>Tue, 21 Apr 2026 00:00:00 +0000</pubDate>
+      <description>The Tudor History &amp; Travel Show: Host Sarah Morris joins Tudor historian Dr. Samantha Harper in the Cotswolds to explore the wool churches of Cirencester and Fairford, tracing how wealthy wool merchants financed these architectural gems and maintained vital ties with Henry VII during his royal progresses. Listeners learn about the stunning fan vaulting, the Boleyn Cup, merchant tombs, and Fairford's remarkably complete set of Flemish-style medieval stained glass.
+
+Mentioned:
+• [60:11] England's thousand best churches (book)
+• [09:06] Cirencester Parish Church (St. John the Baptist) (place)
+• [36:45] St. Mary's Church, Fairford (place)</description>
+      <itunes:author>The Tudor History &amp; Travel Show</itunes:author>
+      <itunes:duration>3872</itunes:duration>
+      <itunes:summary>Host Sarah Morris joins Tudor historian Dr. Samantha Harper in the Cotswolds to explore the wool churches of Cirencester and Fairford, tracing how wealthy wool merchants financed these architectural gems and maintained vital ties with Henry VII during his royal progresses. Listeners learn about the stunning fan vaulting, the Boleyn Cup, merchant tombs, and Fairford's remarkably complete set of Flemish-style medieval stained glass.</itunes:summary>
+      <enclosure url="https://episodes.castos.com/644b7bd726c9a3-77746600/2427813/c1e-8gndmtvvwj1fx61og-gpj3j1pzhnnq-nnksde.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,202 @@
+{
+  "id": "rabat-morocco",
+  "name": "Rabat",
+  "country": "Morocco",
+  "lat": 34.0132,
+  "lon": -6.8326,
+  "primaryCategory": "Travel",
+  "tagline": "Coastal capital blending historic medinas with modern landmarks and museums",
+  "episodes": [
+    {
+      "id": "destin-d8676542b3",
+      "show": "Destination Morocco Podcast",
+      "title": "Morocco Travel Guide 2027: Where to Go and When to Book",
+      "category": "Travel",
+      "audioUrl": "https://op3.dev/e/www.buzzsprout.com/1741170/episodes/20307859-morocco-travel-guide-2027-where-to-go-and-when-to-book.mp3",
+      "durationSec": 2221,
+      "publishedAt": "2027-01-01",
+      "summary": "This episode previews 2027 travel trends in Morocco, covering major airport expansions in Marrakesh and Casablanca, new direct US flights, the elimination of daylight saving time, and key Ramadan and Eid holiday dates for planning. It also highlights standout attractions in Rabat and the newly opened Museum of Moroccan Jewish Culture in Fes, alongside new luxury hotel openings in Essaouira and Marrakesh.",
+      "mentions": [
+        {
+          "sec": 859,
+          "type": "place",
+          "label": "The Chedi Essaouira"
+        },
+        {
+          "sec": 923,
+          "type": "place",
+          "label": "Kasbah Tamadot"
+        },
+        {
+          "sec": 1064,
+          "type": "place",
+          "label": "Mausoleum of Mohammed V"
+        },
+        {
+          "sec": 1064,
+          "type": "place",
+          "label": "Hassan Tower"
+        },
+        {
+          "sec": 1169,
+          "type": "place",
+          "label": "Kasbah of the Udayas"
+        },
+        {
+          "sec": 1192,
+          "type": "place",
+          "label": "Grand Theatre of Rabat"
+        },
+        {
+          "sec": 1377,
+          "type": "place",
+          "label": "Museum of Moroccan Jewish Culture"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Grand Theatre of Rabat",
+      "type": "Landmark",
+      "note": "Royal theater designed by Zaha Hadid overlooking the Bouregreg River between Rabat and Salé.",
+      "episodeId": "destin-d8676542b3",
+      "timestampSec": 1192,
+      "show": "Destination Morocco Podcast",
+      "lat": 34.02533,
+      "lon": -6.81495,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hassan Tower",
+      "type": "Landmark",
+      "note": "Historic landmark in Rabat adjacent to the Mausoleum of Mohammed V.",
+      "episodeId": "destin-d8676542b3",
+      "timestampSec": 1064,
+      "show": "Destination Morocco Podcast",
+      "lat": 34.02415,
+      "lon": -6.8228,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kasbah of the Udayas",
+      "type": "Landmark",
+      "note": "Historic fortress in Rabat overlooking the ocean and river, featured in Mission Impossible.",
+      "episodeId": "destin-d8676542b3",
+      "timestampSec": 1169,
+      "show": "Destination Morocco Podcast",
+      "lat": 34.03166,
+      "lon": -6.83585,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kasbah Tamadot",
+      "type": "Landmark",
+      "note": "Five-star Virgin property near Imlil in the outskirts of Marrakesh.",
+      "episodeId": "destin-d8676542b3",
+      "timestampSec": 923,
+      "show": "Destination Morocco Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mausoleum of Mohammed V",
+      "type": "Landmark",
+      "note": "Major Rabat monument located right next to the Hassan Tower.",
+      "episodeId": "destin-d8676542b3",
+      "timestampSec": 1064,
+      "show": "Destination Morocco Podcast",
+      "lat": 34.02266,
+      "lon": -6.82142,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Museum of Moroccan Jewish Culture",
+      "type": "Landmark",
+      "note": "Brand-new free museum in Fes's Jewish neighborhood covering thousands of years of Moroccan, Jewish, and Amazigh history.",
+      "episodeId": "destin-d8676542b3",
+      "timestampSec": 1377,
+      "show": "Destination Morocco Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "The Chedi Essaouira",
+      "type": "Landmark",
+      "note": "Two new luxury hotels opening in downtown Essaouira near the ocean.",
+      "episodeId": "destin-d8676542b3",
+      "timestampSec": 859,
+      "show": "Destination Morocco Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Destination Morocco Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

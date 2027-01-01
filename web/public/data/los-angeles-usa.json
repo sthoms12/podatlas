@@ -134,6 +134,69 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "richar-f287019608",
+      "show": "Richard's Famous Food Podcast",
+      "title": "#10: Chamoy",
+      "category": "Food",
+      "audioUrl": "https://traffic.libsyn.com/secure/richardsfamousfoodpodcast/700560199-richardsfamous-10-chamoy.mp3?dest-id=1672454",
+      "durationSec": 1680,
+      "publishedAt": "2019-10-24",
+      "summary": "This episode explores the origins, flavor profile, and future of chamoy by traveling all over Los Angeles. Guests from local restaurants, juice shops, candy stores, and fruit carts share their perspectives on Mexico's iconic sweet, sour, salty, and spicy condiment.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Guelaguetza"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Guerrilla Tacos"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Boba Guys"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Trejo's Tacos"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Silverlake Wine"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Tacos 1986"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Norma Cervantes' fruit cart"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Mercado"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Dulceria Candy Spot"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Tropical Juice"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -414,6 +477,46 @@
       "source": "podcast"
     },
     {
+      "name": "Boba Guys",
+      "type": "Food",
+      "note": "Boba shop represented by guest Andrew Chau.",
+      "episodeId": "richar-f287019608",
+      "timestampSec": 0,
+      "show": "Richard's Famous Food Podcast",
+      "lat": 34.18454,
+      "lon": -118.6048,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Richard's Famous Food Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Dulceria Candy Spot",
+      "type": "Food",
+      "note": "Candy shop in Long Beach that welcomed the show to record.",
+      "episodeId": "richar-f287019608",
+      "timestampSec": 0,
+      "show": "Richard's Famous Food Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Richard's Famous Food Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Echo Park",
       "type": "Landmark",
       "note": "Los Angeles neighborhood where Quarter Sheets opened its restaurant on Portia Street.",
@@ -454,6 +557,126 @@
       "source": "podcast"
     },
     {
+      "name": "Guelaguetza",
+      "type": "Food",
+      "note": "Koreatown restaurant whose owners Bricia and Paulina Lopez are featured and which hosted recording.",
+      "episodeId": "richar-f287019608",
+      "timestampSec": 0,
+      "show": "Richard's Famous Food Podcast",
+      "lat": 34.05242,
+      "lon": -118.30073,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Richard's Famous Food Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Guerrilla Tacos",
+      "type": "Food",
+      "note": "Arts District taco restaurant visited for the episode.",
+      "episodeId": "richar-f287019608",
+      "timestampSec": 0,
+      "show": "Richard's Famous Food Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Richard's Famous Food Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mercado",
+      "type": "Landmark",
+      "note": "Market in Boyle Heights featured in the episode.",
+      "episodeId": "richar-f287019608",
+      "timestampSec": 0,
+      "show": "Richard's Famous Food Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Richard's Famous Food Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Norma Cervantes' fruit cart",
+      "type": "Food",
+      "note": "Fruit cart on 7th Street and Lucas near the 110 freeway in downtown LA.",
+      "episodeId": "richar-f287019608",
+      "timestampSec": 0,
+      "show": "Richard's Famous Food Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Richard's Famous Food Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Silverlake Wine",
+      "type": "Food",
+      "note": "Wine shop represented by guest Andrea Onofre.",
+      "episodeId": "richar-f287019608",
+      "timestampSec": 0,
+      "show": "Richard's Famous Food Podcast",
+      "lat": 34.09998,
+      "lon": -118.25938,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Richard's Famous Food Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tacos 1986",
+      "type": "Food",
+      "note": "Taco stand represented by Jorge 'Joy' Alvarez-Tostado.",
+      "episodeId": "richar-f287019608",
+      "timestampSec": 0,
+      "show": "Richard's Famous Food Podcast",
+      "lat": 34.23495,
+      "lon": -118.52756,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Richard's Famous Food Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "The Musso & Frank Grill",
       "type": "Food",
       "note": "Restaurant given special thanks in the episode credits.",
@@ -462,6 +685,46 @@
       "show": "Richard's Famous Food Podcast",
       "lat": 34.10176,
       "lon": -118.3353,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Richard's Famous Food Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Trejo's Tacos",
+      "type": "Food",
+      "note": "Taco spot represented by Danny Trejo.",
+      "episodeId": "richar-f287019608",
+      "timestampSec": 0,
+      "show": "Richard's Famous Food Podcast",
+      "lat": 34.05651,
+      "lon": -118.34493,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Richard's Famous Food Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tropical Juice",
+      "type": "Food",
+      "note": "Juice shop in Highland Park that hosted recording for the episode.",
+      "episodeId": "richar-f287019608",
+      "timestampSec": 0,
+      "show": "Richard's Famous Food Podcast",
+      "lat": 34.11012,
+      "lon": -118.19208,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

@@ -21,9 +21,9 @@
           "Culture",
           "Travel"
         ],
-        "episodeCount": 26,
+        "episodeCount": 27,
         "bookCount": 3,
-        "placeCount": 101
+        "placeCount": 103
       }
     },
     {
@@ -68,9 +68,9 @@
           "Culture",
           "Travel"
         ],
-        "episodeCount": 14,
+        "episodeCount": 15,
         "bookCount": 0,
-        "placeCount": 75
+        "placeCount": 79
       }
     },
     {
@@ -215,6 +215,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.2437,
+          34.0522
+        ]
+      },
+      "properties": {
+        "id": "los-angeles-usa",
+        "name": "Los Angeles",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food",
+          "Travel"
+        ],
+        "episodeCount": 4,
+        "bookCount": 13,
+        "placeCount": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -90.0715,
           29.9511
         ]
@@ -298,29 +321,6 @@
         ],
         "episodeCount": 3,
         "bookCount": 3,
-        "placeCount": 5
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.2437,
-          34.0522
-        ]
-      },
-      "properties": {
-        "id": "los-angeles-usa",
-        "name": "Los Angeles",
-        "country": "USA",
-        "primaryCategory": "Food",
-        "categories": [
-          "Food",
-          "Travel"
-        ],
-        "episodeCount": 3,
-        "bookCount": 13,
         "placeCount": 5
       }
     },
@@ -1120,6 +1120,28 @@
         ],
         "episodeCount": 1,
         "bookCount": 0,
+        "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9714,
+          51.7193
+        ]
+      },
+      "properties": {
+        "id": "cirencester-united-kingdom",
+        "name": "Cirencester",
+        "country": "United Kingdom",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 1,
         "placeCount": 2
       }
     },
@@ -2030,6 +2052,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -6.8326,
+          34.0132
+        ]
+      },
+      "properties": {
+        "id": "rabat-morocco",
+        "name": "Rabat",
+        "country": "Morocco",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -34.8811,
           -8.0539
         ]
@@ -2089,6 +2133,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8911,
+          40.7608
+        ]
+      },
+      "properties": {
+        "id": "salt-lake-city-usa",
+        "name": "Salt Lake City",
+        "country": "USA",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 6
       }
     },
     {
