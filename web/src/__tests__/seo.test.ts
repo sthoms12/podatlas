@@ -216,5 +216,27 @@ describe('SEO data integrity', () => {
     expect(missingSponsored, `Affiliate links missing rel="sponsored":\n${missingSponsored.slice(0, 5).join('\n')}`).toEqual([]);
     expect(badBreadcrumbRoot, `BreadcrumbList root missing trailing slash:\n${badBreadcrumbRoot.slice(0, 5).join('\n')}`).toEqual([]);
     expect(thinShowPages, `Thin show pages (<180 words):\n${thinShowPages.join('\n')}`).toEqual([]);
+
+    const zeroCountMetas: string[] = [];
+    for (const file of htmlFiles) {
+      const html = fs.readFileSync(file, 'utf-8');
+      const rel = path.relative(distDir, file);
+      const metaMatch = html.match(/<meta name="description" content="([^"]*)"/i);
+      if (metaMatch && /\b0 (?:books?|landmarks?|places?)\b/i.test(metaMatch[1])) {
+        zeroCountMetas.push(`${rel}: ${metaMatch[1]}`);
+      }
+    }
+    expect(zeroCountMetas, `Pages with zero-count meta descriptions:\n${zeroCountMetas.slice(0, 5).join('\n')}`).toEqual([]);
+
+    const egyptPath = path.join(distDir, 'country', 'egypt.html');
+    if (fs.existsSync(egyptPath)) {
+      const egyptHtml = fs.readFileSync(egyptPath, 'utf-8');
+      expect(egyptHtml).toContain('Ancient Egypt');
+    }
+    const byzPath = path.join(distDir, 'show', 'the-history-of-byzantium.html');
+    if (fs.existsSync(byzPath)) {
+      const byzHtml = fs.readFileSync(byzPath, 'utf-8');
+      expect(byzHtml).toContain('Podcast Map');
+    }
   });
 });

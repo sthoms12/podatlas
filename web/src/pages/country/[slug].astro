@@ -6,8 +6,9 @@ import {
   buildGoogleMapsUrl,
   buildViatorUrl,
 } from '../../config/monetization';
-import { CATEGORY_COLORS, fitMetaDescription, fitTitle, formatTime } from '../../lib/format';
+import { CATEGORY_COLORS, formatTime } from '../../lib/format';
 import { buildCountryFaqs } from '../../lib/faq';
+import { buildCountrySeoCopy } from '../../lib/seoCopy';
 import { loadAllCountriesSync, slugify, type CountrySummary } from '../../lib/staticData';
 
 export function getStaticPaths() {
@@ -27,13 +28,13 @@ const siteOrigin = Astro.site?.toString().replace(/\/+$/, '') || 'https://podatl
 const canonicalPath = `/country/${encodeURIComponent(country.slug)}`;
 const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
 
-const plural = (n: number, singular: string, pluralForm = `${singular}s`) =>
-  `${n} ${n === 1 ? singular : pluralForm}`;
-const title = fitTitle(`Best Podcasts & Books About ${country.name}`, ' | PodAtlas', 60);
-const description = fitMetaDescription(
-  `Explore ${plural(country.episodes.length, 'curated podcast')} about ${country.name}, ${plural(country.books.length, 'book')} to read before visiting, and ${plural(country.placesAndGear.length, 'landmark')} across ${country.cities.map((c) => c.name).join(', ')}.`,
-  155
-);
+const { title, description, answerSummary } = buildCountrySeoCopy(country);
+const h1Heading =
+  country.slug === 'egypt'
+    ? 'Best Podcasts About Egypt & Ancient Egypt'
+    : country.books.length > 0
+      ? `Best Podcasts & Books About ${country.name}`
+      : `Best Podcasts About ${country.name}`;
 
 const countryFaqs = buildCountryFaqs(country);
 
@@ -114,10 +115,10 @@ const jsonLd: Record<string, unknown>[] = [
           Country Audio &amp; Reading Guide
         </div>
         <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-900 tracking-tight mt-2">
-          Best Podcasts &amp; Books About {country.name}
+          {h1Heading}
         </h1>
-        <p class="text-stone-600 mt-3 max-w-2xl leading-relaxed text-[15px]">
-          {description}
+        <p class="mt-3 max-w-2xl rounded-2xl bg-sky-50/70 border border-sky-200/70 px-4 py-3 text-stone-700 leading-relaxed text-[14.5px]">
+          <strong class="font-semibold text-stone-900">At a glance:</strong> {answerSummary}
         </p>
 
         <div class="flex flex-wrap items-center gap-2 mt-5 text-xs">

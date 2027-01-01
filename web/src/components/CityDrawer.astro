@@ -8,6 +8,7 @@ import {
 } from '../config/monetization';
 import { CATEGORY_COLORS, formatTime } from '../lib/format';
 import { buildCityFaqs } from '../lib/faq';
+import { buildCitySeoCopy } from '../lib/seoCopy';
 import { canonicalShowName, loadAllCitiesSync, slugify } from '../lib/staticData';
 
 interface Props {
@@ -16,6 +17,10 @@ interface Props {
 
 const { city } = Astro.props;
 const leadEpisode = city.episodes[0];
+const leadGeocodedPlace = city.placesAndGear.find(
+  (item) => item.type !== 'Gear' && item.lat != null && item.lon != null
+);
+const { answerSummary } = buildCitySeoCopy(city);
 const cityFaqs = buildCityFaqs(city);
 
 const relatedCities = loadAllCitiesSync()
@@ -89,6 +94,7 @@ function getBookCoverUrl(isbn?: string | null): string | null {
         <button
           id="podatlas-open-trip-modal"
           type="button"
+          data-glass-event="open_trip_pack"
           title="Export playable RSS feed & Google Maps KML"
           class="inline-flex items-center gap-1 px-3 py-2 rounded-full bg-stone-100 text-stone-800 hover:bg-stone-200 text-xs font-semibold transition cursor-pointer"
         >
@@ -114,6 +120,7 @@ function getBookCoverUrl(isbn?: string | null): string | null {
               type="button"
               data-play-ep={leadEpisode.id}
               data-start-sec="0"
+              data-glass-event="play_top_episode"
               title={`Play ${leadEpisode.title}`}
               class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-stone-900 text-white hover:bg-sky-700 text-xs font-semibold shadow-xs transition cursor-pointer"
             >
@@ -130,6 +137,28 @@ function getBookCoverUrl(isbn?: string | null): string | null {
     <p class="relative text-[13.5px] text-stone-600 mt-2 leading-relaxed">
       {city.tagline}
     </p>
+    <p class="relative text-[12px] text-stone-600 mt-1.5 leading-snug bg-stone-50/90 border border-stone-200/70 rounded-xl px-3 py-2">
+      <strong class="font-semibold text-stone-800">At a glance:</strong> {answerSummary}
+    </p>
+
+    {
+      leadGeocodedPlace && (
+        <div class="relative mt-2.5 flex items-center gap-2">
+          <button
+            type="button"
+            data-focus-place-lat={String(leadGeocodedPlace.lat)}
+            data-focus-place-lon={String(leadGeocodedPlace.lon)}
+            data-focus-place-name={leadGeocodedPlace.name}
+            data-focus-place-ep={leadGeocodedPlace.episodeId || leadEpisode?.id || ''}
+            data-glass-event="open_story_map"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-sky-50 text-sky-900 border border-sky-200/80 hover:bg-sky-100 text-[11.5px] font-semibold transition cursor-pointer"
+          >
+            <span aria-hidden="true">📍</span>
+            <span>Launch Story Map ({leadGeocodedPlace.name})</span>
+          </button>
+        </div>
+      )
+    }
 
     <!-- Drawer Tabs -->
     <div

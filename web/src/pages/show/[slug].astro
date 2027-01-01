@@ -5,8 +5,9 @@ import {
   buildBookshopUrl,
   buildGoogleMapsUrl,
 } from '../../config/monetization';
-import { fitMetaDescription, fitTitle, formatTime } from '../../lib/format';
+import { formatTime } from '../../lib/format';
 import { buildShowFaqs } from '../../lib/faq';
+import { buildShowSeoCopy } from '../../lib/seoCopy';
 import { loadAllShowsSync, slugify, type ShowSummary } from '../../lib/staticData';
 
 export function getStaticPaths() {
@@ -39,20 +40,7 @@ const relatedShows = loadAllShowsSync()
   .slice(0, 4)
   .map((entry) => entry.other);
 
-const plural = (n: number, singular: string, pluralForm = `${singular}s`) =>
-  `${n} ${n === 1 ? singular : pluralForm}`;
-const hasPodcastWord = /\bpodcast\b/i.test(show.name);
-const title = fitTitle(
-  hasPodcastWord
-    ? `${show.name} — Episodes & Cities`
-    : `${show.name} Podcast — Episodes & Cities`,
-  ' | PodAtlas',
-  60
-);
-const description = fitMetaDescription(
-  `Explore ${show.name}: ${plural(show.episodes.length, 'mapped episode')} across ${show.cities.map((c) => c.name).join(', ')}, plus ${plural(show.books.length, 'book')} and ${plural(show.placesAndGear.length, 'landmark')}.`,
-  155
-);
+const { title, description, answerSummary } = buildShowSeoCopy(show);
 
 const showFaqs = buildShowFaqs(show);
 
@@ -130,11 +118,10 @@ const jsonLd: Record<string, unknown>[] = [
           Podcast Show Index
         </div>
         <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-900 tracking-tight mt-2">
-          {show.name}
+          {show.slug === 'the-history-of-byzantium' ? `${show.name} — Episode Map` : show.name}
         </h1>
-        <p class="text-stone-600 mt-3 max-w-2xl leading-relaxed text-[15px]">
-          Every destination, book, restaurant, and landmark extracted from <strong>{show.name}</strong>—mapped
-          to the PodAtlas 3D globe with exact audio timestamps.
+        <p class="mt-3 max-w-2xl rounded-2xl bg-sky-50/70 border border-sky-200/70 px-4 py-3 text-stone-700 leading-relaxed text-[14.5px]">
+          <strong class="font-semibold text-stone-900">Episode map at a glance:</strong> {answerSummary}
         </p>
 
         <div class="flex flex-wrap items-center gap-2 mt-5 text-xs">
@@ -146,12 +133,20 @@ const jsonLd: Record<string, unknown>[] = [
           <span class="px-3 py-1 rounded-full bg-sky-50 text-sky-800 font-medium">
             {show.cities.length} {show.cities.length === 1 ? 'City' : 'Cities'} Mapped
           </span>
-          <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-900 font-medium">
-            {show.books.length} Books
-          </span>
-          <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-900 font-medium">
-            {show.placesAndGear.length} Places &amp; Gear
-          </span>
+          {
+            show.books.length > 0 && (
+              <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-900 font-medium">
+                {show.books.length} {show.books.length === 1 ? 'Book' : 'Books'}
+              </span>
+            )
+          }
+          {
+            show.placesAndGear.length > 0 && (
+              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-900 font-medium">
+                {show.placesAndGear.length} Places &amp; Gear
+              </span>
+            )
+          }
         </div>
       </section>
 

@@ -1181,6 +1181,13 @@ function togglePlayPause(): void {
   }
 }
 
+function trackEvent(eventName: string, props?: Record<string, string | number>): void {
+  const win = window as Window & {
+    glass?: { capture?: (event: string, properties?: Record<string, string | number>) => void };
+  };
+  win.glass?.capture?.(eventName, props);
+}
+
 function playEpisode(episode: EpisodeRecord, city: CityData, startSec = 0): void {
   runtime.currentEpisode = episode;
   runtime.playingCity = city;
@@ -1189,6 +1196,11 @@ function playEpisode(episode: EpisodeRecord, city: CityData, startSec = 0): void
   runtime.lastActiveMentionKey = null;
   setPlayerVisible(true);
   activateStoryMap(episode, city);
+  trackEvent('play_episode', {
+    city: city.id,
+    show: episode.show || 'unknown',
+    start_sec: Math.round(startSec),
+  });
 
   const titleEl = document.getElementById('podatlas-player-title');
   const showEl = document.getElementById('podatlas-player-show');
@@ -1596,6 +1608,7 @@ function bindCurrentPageElements(): void {
         setMobileView('map');
         activateStoryMap(ep, city, { lat, lon, name });
         showFlightToast(`Zooming to ${name}`);
+        trackEvent('open_story_map', { city: city.id, place: name });
       }
       return;
     }
@@ -1639,6 +1652,7 @@ function bindCurrentPageElements(): void {
   copyRssBtn?.addEventListener('click', async () => {
     if (!rssInput) return;
     const url = rssInput.value;
+    if (city) trackEvent('export_rss', { city: city.id });
     try {
       await navigator.clipboard.writeText(url);
       copyRssBtn.textContent = 'Copied!';
@@ -1657,6 +1671,7 @@ function bindCurrentPageElements(): void {
 
   downloadKmlBtn?.addEventListener('click', () => {
     if (!city) return;
+    trackEvent('export_kml', { city: city.id });
     const kml = buildCityKml(city);
     triggerFileDownload(
       `${city.id}-pins.kml`,
@@ -1667,6 +1682,7 @@ function bindCurrentPageElements(): void {
 
   downloadTxtBtn?.addEventListener('click', () => {
     if (!city) return;
+    trackEvent('export_itinerary', { city: city.id });
     const txt = buildTripItineraryText(city);
     triggerFileDownload(`${city.id}-trip-pack.txt`, txt, 'text/plain;charset=utf-8');
   });

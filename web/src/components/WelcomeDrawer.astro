@@ -64,6 +64,7 @@ const demoMention = demoEpisode?.mentions[0];
         <button
           type="button"
           data-surprise-trigger
+          data-glass-event="surprise_city"
           class="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-stone-900 text-white hover:bg-sky-700 text-xs font-semibold shadow-xs transition cursor-pointer"
         >
           <svg
@@ -90,11 +91,12 @@ const demoMention = demoEpisode?.mentions[0];
               type="button"
               data-play-ep={demoEpisode.id}
               data-start-sec={String(demoMention.sec)}
+              data-glass-event="try_mention_jump"
               title={`Jump to ${demoMention.label} in ${demoCity.name}`}
               class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-amber-50 text-amber-900 border border-amber-200/90 hover:bg-amber-100 text-xs font-semibold transition cursor-pointer shrink-0"
             >
               <span class="text-amber-600 text-[10px]" aria-hidden="true">▶</span>
-              <span>Try a mention jump</span>
+              <span>Play {demoCity.name} clip</span>
             </button>
           )
         }

@@ -6,7 +6,8 @@ import CityDrawer from './CityDrawer.astro';
 import WelcomeDrawer from './WelcomeDrawer.astro';
 import AudioPlayer from './AudioPlayer.astro';
 import TripPackModal from './TripPackModal.astro';
-import { fitMetaDescription, fitTitle } from '../lib/format';
+import { fitMetaDescription } from '../lib/format';
+import { buildCitySeoCopy } from '../lib/seoCopy';
 import { slugify } from '../lib/staticData';
 import type { CitiesGeoJSON, CityData } from '../types/podatlas';
 
@@ -24,23 +25,17 @@ const canonicalPath = isWelcome ? '/' : `/city/${encodeURIComponent(city.id)}`;
 const pageUrl = new URL(canonicalPath, `${siteOrigin}/`).toString();
 const countrySlug = slugify(city.country);
 const countryUrl = new URL(`/country/${encodeURIComponent(countrySlug)}`, `${siteOrigin}/`).toString();
-const plural = (n: number, singular: string, pluralForm = `${singular}s`) =>
-  `${n} ${n === 1 ? singular : pluralForm}`;
+const citySeo = buildCitySeoCopy(city);
 
 const title =
   pageTitle ??
-  (isWelcome
-    ? 'PodAtlas — Interactive 3D Podcast World Map'
-    : fitTitle(`Best ${city.name} Podcasts — Audio Guide & Books`, ' | PodAtlas', 60));
+  (isWelcome ? 'PodAtlas — Interactive 3D Podcast World Map' : citySeo.title);
 const description = isWelcome
   ? fitMetaDescription(
       'Interactive 3D Podcast World Map: stream travel, history, food & culture podcasts with every book, restaurant, and landmark linked to its timestamp.',
       155
     )
-  : fitMetaDescription(
-      `Listen to ${plural(city.episodes.length, 'curated podcast')} about ${city.name}, ${city.country}, plus ${plural(city.books.length, 'book')}, ${plural(city.placesAndGear.length, 'landmark')} & free RSS/KML maps.`,
-      155
-    );
+  : citySeo.description;
 
 const jsonLd: Record<string, unknown>[] = isWelcome
   ? [
