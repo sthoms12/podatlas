@@ -11,6 +11,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>MIT</name>
+      <description>[Landmark] Where the Morris Worm was executed on a single computer terminal in 1988, disabling thousands of computers nationwide. (HUB History - Our Favorite Stories from Boston History @ 00:00)</description>
+      <Point>
+        <coordinates>-71.09837,42.35039,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Shirley-Eustis House</name>
       <description>[Landmark] Historic site in Roxbury where host Jake Sconyers previously served as a volunteer docent. (HUB History - Our Favorite Stories from Boston History @ 24:08)</description>
       <Point>

@@ -1,0 +1,77 @@
+{
+  "id": "yakutsk-russia",
+  "name": "Yakutsk",
+  "country": "Russia",
+  "lat": 62.0311,
+  "lon": 129.7229,
+  "primaryCategory": "Travel",
+  "tagline": "Sub-zero Siberian gateway to remote frozen winter roads",
+  "episodes": [
+    {
+      "id": "armcha-ce8db835c7",
+      "show": "Armchair Explorer",
+      "title": "ADVENTURE: On Thin Ice - Hiking Siberia During the Invasion of Ukraine with Explorer Charlie Walker",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/fd6cce41-2940-4876-a57c-5d2a19b7120d.mp3",
+      "durationSec": 2574,
+      "publishedAt": "2026-10-20",
+      "summary": "Explorer Charlie Walker recounts being stranded in Yakutsk at minus 38 degrees when Russia invaded Ukraine, then trekking 600 miles along Siberia's frozen Zimnik roads. Along the way he experiences Sakha hospitality, traditional horse blood sausage, state surveillance, and nearly four weeks in an Arctic prison cell.",
+      "mentions": [
+        {
+          "sec": 902,
+          "type": "place",
+          "label": "Zimnik"
+        },
+        {
+          "sec": 1057,
+          "type": "place",
+          "label": "Horse blood sausage"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Horse blood sausage",
+      "type": "Food",
+      "note": "Traditional dish fed to Charlie by Sakha women during his trek.",
+      "episodeId": "armcha-ce8db835c7",
+      "timestampSec": 1057,
+      "show": "Armchair Explorer",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Zimnik",
+      "type": "Landmark",
+      "note": "One of Siberia’s frozen winter roads through forests, tundra, and remote villages.",
+      "episodeId": "armcha-ce8db835c7",
+      "timestampSec": 902,
+      "show": "Armchair Explorer",
+      "lat": 62.06732,
+      "lon": 129.81551,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Armchair Explorer"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

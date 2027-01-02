@@ -18,10 +18,24 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Lincoln Park Zoo</name>
+      <description>[Landmark] Recommended by 2 shows. Where Washington Park's six alligators were donated in the early 1890s. (Curious City (WBEZ) @ 04:27)</description>
+      <Point>
+        <coordinates>-87.63377,41.92126,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Obama Presidential Center</name>
       <description>[Landmark] Recommended by 2 shows. Located directly across the street from the Osaka Garden, expected to bring more visitors to the area. (Curious City (WBEZ) @ 01:35)</description>
       <Point>
         <coordinates>-87.58642,41.78641,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Jackson Park</name>
+      <description>[Landmark] South Side Chicago park featuring the Jackson Park Lagoon, 120 cherry trees planted in 2013, and the Osaka Garden. (Curious City (WBEZ) @ 01:40)</description>
+      <Point>
+        <coordinates>-87.58035,41.7747,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -43,13 +57,6 @@
       <description>[Landmark] Restored wetland park and the original site where Thysmia americana was discovered, still searched by botanists today. (Curious City (WBEZ) @ 07:35)</description>
       <Point>
         <coordinates>-87.56175,41.67557,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Jackson Park</name>
-      <description>[Landmark] South Side Chicago park featuring the Jackson Park Lagoon, 120 cherry trees planted in 2013, and the Osaka Garden. (Curious City (WBEZ) @ 01:40)</description>
-      <Point>
-        <coordinates>-87.58035,41.7747,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -99,6 +106,20 @@
       <description>[Landmark] North Side Chicago neighborhood that served as the central hub for Native American families migrating to the city during the mid-20th century. (Curious City (WBEZ) @ 01:14)</description>
       <Point>
         <coordinates>-87.65555,41.96663,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Washington Park</name>
+      <description>[Landmark] Historic South Side Chicago park designed by Frederick Law Olmsted and Calvert Vaux, featuring a lagoon, natural area, and sports fields. (Curious City (WBEZ) @ 00:35)</description>
+      <Point>
+        <coordinates>-87.61811,41.79253,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Wooded Island</name>
+      <description>[Landmark] Popular walking destination inside nearby Jackson Park. (Curious City (WBEZ) @ 14:09)</description>
+      <Point>
+        <coordinates>-87.58256,41.78472,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -179,6 +200,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Bynum Island</name>
+      <description>[Landmark] A nine-acre fenced-off island in the Washington Park lagoon, formerly home to the Marshall F. Bynum Adventure Playland and now known to local birders. (Curious City (WBEZ) @ 01:06)</description>
+      <Point>
+        <coordinates>-87.61151,41.78858,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Calumet River</name>
       <description>[Landmark] Far south side area near 119th and Torrance where Norma Pfeiffer discovered Thysmia americana in 1912. (Curious City (WBEZ) @ 00:36)</description>
       <Point>
@@ -221,6 +249,13 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>DuSable Black History Museum</name>
+      <description>[Landmark] Located on the grounds of Washington Park. (Curious City (WBEZ) @ 00:42)</description>
+      <Point>
+        <coordinates>-87.60696,41.79187,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Empty Bottle</name>
       <description>[Landmark] Chicago venue that hosted the live Halloween taping of Curious City. (Curious City (WBEZ) @ 01:24)</description>
       <Point>
@@ -232,6 +267,13 @@
       <description>[Food] Chicago doughnut shop highlighted in the episode. (Out Of Office: A Travel Podcast @ 16:36)</description>
       <Point>
         <coordinates>-87.63067,41.89017,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Fountain of Time</name>
+      <description>[Landmark] Giant sculpture by Lorado Taft anchoring the southeast corner of Washington Park. (Curious City (WBEZ) @ 07:59)</description>
+      <Point>
+        <coordinates>-87.60764,41.78675,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>
@@ -263,17 +305,17 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Lincoln Park Zoo</name>
-      <description>[Landmark] Family-friendly zoo in Chicago's Lincoln Park. (Out Of Office: A Travel Podcast @ 22:12)</description>
-      <Point>
-        <coordinates>-87.63377,41.92126,0</coordinates>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Maggie Daley Park</name>
       <description>[Landmark] Downtown park known for its expansive Play Garden for kids. (Out Of Office: A Travel Podcast @ 19:35)</description>
       <Point>
         <coordinates>-87.61873,41.88273,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Midway Plaisance</name>
+      <description>[Landmark] Green corridor connecting Jackson Park and Washington Park. (Curious City (WBEZ) @ 03:44)</description>
+      <Point>
+        <coordinates>-87.59394,41.78757,0</coordinates>
       </Point>
     </Placemark>
     <Placemark>

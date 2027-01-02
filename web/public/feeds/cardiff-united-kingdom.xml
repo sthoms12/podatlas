@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Cardiff, United Kingdom Podcast Playlist</title>
+    <link>https://podatlas.app/city/cardiff-united-kingdom</link>
+    <atom:link href="https://podatlas.app/feeds/cardiff-united-kingdom.xml" rel="self" type="application/rss+xml" />
+    <description>Coal-built capital packed with Victorian arcades, hidden parks, and layered history</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Coal-built capital packed with Victorian arcades, hidden parks, and layered history</itunes:summary>
+    <item>
+      <title>Zero To Travel — Top 10 Hidden Gems in Cardiff, Wales with Eugene Fogarty</title>
+      <guid isPermaLink="false">podatlas:cardiff-united-kingdom:zero-t-898d6fd247</guid>
+      <link>https://podatlas.app/city/cardiff-united-kingdom</link>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Zero To Travel: Tour guide Eugene Fogarty reveals Cardiff's overlooked hidden gems, from its 19th-century rain-sheltered shopping arcades and Viking-rooted side streets to live Welsh music venues and an 840-year-old church. Travelers also learn how Cardiff's coal-boom past shaped the city and which castle add-on and seaside day trip are worth the time.
+
+Mentioned:
+• [02:46] Fogo’s Free Tours (place)
+• [61:13] Cardiff Castle (place)
+• [61:43] Clwb Ifor Bach (place)</description>
+      <itunes:author>Zero To Travel</itunes:author>
+      <itunes:duration>4444</itunes:duration>
+      <itunes:summary>Tour guide Eugene Fogarty reveals Cardiff's overlooked hidden gems, from its 19th-century rain-sheltered shopping arcades and Viking-rooted side streets to live Welsh music venues and an 840-year-old church. Travelers also learn how Cardiff's coal-boom past shaped the city and which castle add-on and seaside day trip are worth the time.</itunes:summary>
+      <enclosure url="https://pscrb.fm/rss/p/pdrl.fm/b120b7/s.gum.fm/s-62fab3319d806dd07cc642ab/mgln.ai/e/1672/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML1248147554.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

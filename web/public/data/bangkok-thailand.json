@@ -59,6 +59,34 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "this-i-52d8355883",
+      "show": "This Is TASTE",
+      "title": "891: Pim Techamuanvivit Never Cooked Thai Food for Beginners",
+      "category": "Food",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b32f181112fc83e7f9475d2/media.mp3",
+      "durationSec": 1861,
+      "publishedAt": "2026-12-30",
+      "summary": "Chef Pim Techamuanvivit discusses her journey from Silicon Valley to running Michelin-starred Thai kitchens on two continents, including her restaurants' place in the San Francisco dining scene.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Kin Khao"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Nari"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Nahm"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [],
@@ -137,6 +165,66 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Truly Expat Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kin Khao",
+      "type": "Food",
+      "note": "Michelin-starred Thai restaurant in San Francisco run by Pim Techamuanvivit.",
+      "episodeId": "this-i-52d8355883",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Nahm",
+      "type": "Food",
+      "note": "Michelin-starred Thai restaurant in Bangkok run by Pim Techamuanvivit.",
+      "episodeId": "this-i-52d8355883",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 13.72357,
+      "lon": 100.53897,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Nari",
+      "type": "Food",
+      "note": "Michelin-starred Thai restaurant in San Francisco run by Pim Techamuanvivit.",
+      "episodeId": "this-i-52d8355883",
+      "timestampSec": 0,
+      "show": "This Is TASTE",
+      "lat": 13.84159,
+      "lon": 100.5575,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "This Is TASTE"
       ],
       "isUnesco": false,
       "unescoId": null,

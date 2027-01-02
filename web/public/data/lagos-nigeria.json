@@ -36,6 +36,24 @@
       "summary": "This episode explores the complexities of Lagos's food supply, where roughly 80% of consumed food is brought in from outside the city amidst transportation bottlenecks, market politics, and organic waste challenges. Urban researchers discuss strategies to boost local food production and reform food waste management to make Lagos healthier and more liveable.",
       "mentions": [],
       "source": "podcast"
+    },
+    {
+      "id": "africa-d13256ecfe",
+      "show": "African Cities",
+      "title": "Advancing inclusive housing in Lagos",
+      "category": "Culture",
+      "audioUrl": "https://www.buzzsprout.com/1949126/episodes/15518992-advancing-inclusive-housing-in-lagos.mp3",
+      "durationSec": 3305,
+      "publishedAt": "2024-08-14",
+      "summary": "This episode examines the housing crisis in Lagos, where two-thirds of residents live in informal settlements amid extreme population density and climate-vulnerability risks. Urban researchers and advocates discuss inclusive, affordable, and climate-resilient housing solutions, including social housing approaches and cooperative financing.",
+      "mentions": [
+        {
+          "sec": 1940,
+          "type": "place",
+          "label": "University of Lagos"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [],
@@ -49,6 +67,26 @@
       "show": "African Cities",
       "lat": 6.52842,
       "lon": 3.23879,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "African Cities"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "University of Lagos",
+      "type": "Landmark",
+      "note": "Major university in Lagos where several of the episode's speakers and housing researchers are affiliated.",
+      "episodeId": "africa-d13256ecfe",
+      "timestampSec": 1940,
+      "show": "African Cities",
+      "lat": 6.51203,
+      "lon": 3.39353,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

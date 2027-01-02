@@ -24,5 +24,19 @@ Mentioned:
       <itunes:summary>Recorded live at Old North Church, this episode explores Puritans, Pope's Night, and Boston's spiritual evolution over nearly 400 years with historians Lori Rogers-Stokes and Jonathan Chu.</itunes:summary>
       <enclosure url="https://cast.rocks/hosting/6062/Pope-s-Night-LIVE-at-Old-North-Church.mp3" length="0" type="audio/mpeg" />
     </item>
+    <item>
+      <title>HUB History - Our Favorite Stories from Boston History — The Morris Worm, First Computer Virus</title>
+      <guid isPermaLink="false">podatlas:boston-usa:hub-hi-df67fb368b</guid>
+      <link>https://podatlas.app/city/boston-usa</link>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+      <description>HUB History - Our Favorite Stories from Boston History: This episode explores the 1988 release of the Morris Worm from a computer terminal at MIT in the Boston area, detailing how the world's first computer worm crippled the early internet and launched the modern cybersecurity field.
+
+Mentioned:
+• [00:00] MIT (place)</description>
+      <itunes:author>HUB History - Our Favorite Stories from Boston History</itunes:author>
+      <itunes:duration>1867</itunes:duration>
+      <itunes:summary>This episode explores the 1988 release of the Morris Worm from a computer terminal at MIT in the Boston area, detailing how the world's first computer worm crippled the early internet and launched the modern cybersecurity field.</itunes:summary>
+      <enclosure url="https://cast.rocks/hosting/6062/ep365-the-morris-worm.mp3" length="0" type="audio/mpeg" />
+    </item>
   </channel>
 </rss>

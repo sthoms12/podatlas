@@ -1,0 +1,76 @@
+{
+  "id": "pittsburgh-usa",
+  "name": "Pittsburgh",
+  "country": "USA",
+  "lat": 40.4406,
+  "lon": -79.9959,
+  "primaryCategory": "Food",
+  "tagline": "Home to the historic Chinatown Inn",
+  "episodes": [
+    {
+      "id": "food-w-beb6d2d7cb",
+      "show": "Food with Mark Bittman",
+      "title": "Ming-Na Wen: Empress, Princess, Goddess, Restaurant Kid",
+      "category": "Food",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/6216896fd584d100134d4d24/e/6acfc156e65da00825c19064/media.mp3",
+      "durationSec": 2195,
+      "publishedAt": "2026-10-14",
+      "summary": "Ming-Na Wen reflects on growing up in her family's Pittsburgh Chinese restaurant, the Chinatown Inn, open since 1943, and the contrast between the chop suey served to patrons and the five-course dinners cooked at home.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "book",
+          "label": "Have You Eaten Yet? The Reader in A Modest Proposal"
+        },
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "Chinatown Inn"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [
+    {
+      "title": "Have You Eaten Yet? The Reader in A Modest Proposal",
+      "author": "Robert Phiddian",
+      "isbn": null,
+      "openLibraryKey": null,
+      "episodeId": "food-w-beb6d2d7cb",
+      "show": "Food with Mark Bittman",
+      "timestampSec": 0,
+      "quote": "Her debut cookbook, Have You Eaten Yet?, started as a recipe collection and turned into a memoir she didn’t know she was writing.",
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Food with Mark Bittman"
+      ],
+      "wikidataId": "Q56037798",
+      "source": "podcast"
+    }
+  ],
+  "placesAndGear": [
+    {
+      "name": "Chinatown Inn",
+      "type": "Food",
+      "note": "Her family’s Chinese restaurant in Pittsburgh, open since 1943 and still run by her brother today.",
+      "episodeId": "food-w-beb6d2d7cb",
+      "timestampSec": 0,
+      "show": "Food with Mark Bittman",
+      "lat": 40.43709,
+      "lon": -79.99733,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Food with Mark Bittman"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

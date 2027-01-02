@@ -54,5 +54,16 @@ Mentioned:
       <itunes:summary>Traces the thousand-year survival of the Byzantine Empire centered in Constantinople, modern-day Istanbul, exploring how the city bridged two continents and preserved Rome's legacy before its famous walls fell.</itunes:summary>
       <enclosure url="https://traffic.megaphone.fm/APO9925196791.mp3" length="0" type="audio/mpeg" />
     </item>
+    <item>
+      <title>Ottoman History Podcast — The Ottoman World of Sports</title>
+      <guid isPermaLink="false">podatlas:istanbul-turkey:ottoma-6ffb87fae9</guid>
+      <link>https://podatlas.app/city/istanbul-turkey</link>
+      <pubDate>Sun, 02 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Ottoman History Podcast: This episode explores how sports in late Ottoman Istanbul became an arena for political contestation and multiethnic civic collaboration following the 1908 constitutional revolution, connecting physical fitness with morality and community.</description>
+      <itunes:author>Ottoman History Podcast</itunes:author>
+      <itunes:duration>0</itunes:duration>
+      <itunes:summary>This episode explores how sports in late Ottoman Istanbul became an arena for political contestation and multiethnic civic collaboration following the 1908 constitutional revolution, connecting physical fitness with morality and community.</itunes:summary>
+      <enclosure url="https://feeds.soundcloud.com/stream/2373881147-ottoman-history-podcast-murat-yildiz.mp3" length="0" type="audio/mpeg" />
+    </item>
   </channel>
 </rss>

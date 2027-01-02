@@ -1,0 +1,277 @@
+{
+  "id": "makati-city-philippines",
+  "name": "Makati City",
+  "country": "Philippines",
+  "lat": 14.5503,
+  "lon": 121.0327,
+  "primaryCategory": "Travel",
+  "tagline": "Manila's vibrant food and nightlife hub where young chefs are reinventing Filipino cuisine",
+  "episodes": [
+    {
+      "id": "unpack-f8e5d2f2d2",
+      "show": "Unpacked by AFAR",
+      "title": "Where to Go in 2027: Makati, Philippines, and the Young Chefs Reinventing Filipino Food",
+      "category": "Travel",
+      "audioUrl": "https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML3833267839.mp3",
+      "durationSec": 896,
+      "publishedAt": "2026-12-17",
+      "summary": "Chef Stephan Duhesme of Metiz shares how Makati evolved from a financial district into one of Manila's best dining and nightlife destinations. Listeners get recommendations for modern Filipino restaurants, speakeasy bars, and revitalized neighborhoods like Poblacion and Chino Roces Avenue.",
+      "mentions": [
+        {
+          "sec": 272,
+          "type": "place",
+          "label": "Metiz"
+        },
+        {
+          "sec": 326,
+          "type": "place",
+          "label": "Inatô"
+        },
+        {
+          "sec": 351,
+          "type": "place",
+          "label": "Hapag"
+        },
+        {
+          "sec": 393,
+          "type": "place",
+          "label": "Toyo Eatery"
+        },
+        {
+          "sec": 422,
+          "type": "place",
+          "label": "Aida's Chicken"
+        },
+        {
+          "sec": 448,
+          "type": "place",
+          "label": "Big Fuzz"
+        },
+        {
+          "sec": 472,
+          "type": "place",
+          "label": "Poblacion"
+        },
+        {
+          "sec": 519,
+          "type": "place",
+          "label": "Makati Central Square"
+        },
+        {
+          "sec": 559,
+          "type": "place",
+          "label": "Karrivin Plaza"
+        },
+        {
+          "sec": 559,
+          "type": "place",
+          "label": "Chino Roces Avenue"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Aida's Chicken",
+      "type": "Food",
+      "note": "A casual, Michelin-selected spot for chargrilled chicken.",
+      "episodeId": "unpack-f8e5d2f2d2",
+      "timestampSec": 422,
+      "show": "Unpacked by AFAR",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Big Fuzz",
+      "type": "Food",
+      "note": "A speakeasy-style bar and one of Stephan Duhesme's favorites.",
+      "episodeId": "unpack-f8e5d2f2d2",
+      "timestampSec": 448,
+      "show": "Unpacked by AFAR",
+      "lat": 14.55455,
+      "lon": 121.01469,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Chino Roces Avenue",
+      "type": "Landmark",
+      "note": "A great area to pair with Karrivin Plaza for a day of eating and drinking.",
+      "episodeId": "unpack-f8e5d2f2d2",
+      "timestampSec": 559,
+      "show": "Unpacked by AFAR",
+      "lat": 14.5485,
+      "lon": 121.01435,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Hapag",
+      "type": "Food",
+      "note": "Led by Kevin Navoa and Thirdy Dolatre, highlighting regional and heritage Filipino cooking.",
+      "episodeId": "unpack-f8e5d2f2d2",
+      "timestampSec": 351,
+      "show": "Unpacked by AFAR",
+      "lat": 14.56474,
+      "lon": 121.03696,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Inatô",
+      "type": "Food",
+      "note": "Chef Jepe Cruz's Filipino restaurant located right across from Metiz.",
+      "episodeId": "unpack-f8e5d2f2d2",
+      "timestampSec": 326,
+      "show": "Unpacked by AFAR",
+      "lat": 14.53119,
+      "lon": 121.02269,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Karrivin Plaza",
+      "type": "Landmark",
+      "note": "Home to Metiz and other great dining; pair with Chino Roces Avenue for a day of eating and drinking.",
+      "episodeId": "unpack-f8e5d2f2d2",
+      "timestampSec": 559,
+      "show": "Unpacked by AFAR",
+      "lat": 14.53151,
+      "lon": 121.02242,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Makati Central Square",
+      "type": "Landmark",
+      "note": "An old mall (formerly Makati Cinema Square) picking up new bars and concepts.",
+      "episodeId": "unpack-f8e5d2f2d2",
+      "timestampSec": 519,
+      "show": "Unpacked by AFAR",
+      "lat": 14.55274,
+      "lon": 121.01434,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Metiz",
+      "type": "Food",
+      "note": "Stephan Duhesme's restaurant in Karrivin Plaza serving modern Filipino food built on local ingredients.",
+      "episodeId": "unpack-f8e5d2f2d2",
+      "timestampSec": 272,
+      "show": "Unpacked by AFAR",
+      "lat": 14.53186,
+      "lon": 121.02287,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Poblacion",
+      "type": "Landmark",
+      "note": "A former red-light district reshaped by artists and independent shops since about 2015, great for an evening out.",
+      "episodeId": "unpack-f8e5d2f2d2",
+      "timestampSec": 472,
+      "show": "Unpacked by AFAR",
+      "lat": 14.56622,
+      "lon": 121.03138,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Toyo Eatery",
+      "type": "Food",
+      "note": "Jordy Navarra's pioneering restaurant for modern Filipino cooking.",
+      "episodeId": "unpack-f8e5d2f2d2",
+      "timestampSec": 393,
+      "show": "Unpacked by AFAR",
+      "lat": 14.53125,
+      "lon": 121.02266,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Unpacked by AFAR"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

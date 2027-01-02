@@ -4,6 +4,13 @@
     <name>PodAtlas Pins — Papeete, French Polynesia</name>
     <description>Sun-drenched island capital blending bustling markets, black sand beaches, and coastal cafés</description>
     <Placemark>
+      <name>Kon Tiki Cafe</name>
+      <description>[Food] Trendy downtown café located right opposite the ferry terminal. (Winging It Travel Podcast @ 03:23)</description>
+      <Point>
+        <coordinates>-149.56844,-17.53422,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Jardins De Paofai</name>
       <description>[Landmark] Peaceful oceanfront park in Papeete known for sea views and ocean breezes. (Winging It Travel Podcast @ 01:05)</description>
       <Point>
@@ -11,10 +18,10 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Kon Tiki Cafe</name>
-      <description>[Food] Trendy downtown café located right opposite the ferry terminal. (Winging It Travel Podcast @ 03:23)</description>
+      <name>Les Jardins de Pa'ofa'i</name>
+      <description>[Landmark] Oceanfront park ideal for relaxing by the water and enjoying the breeze. (Winging It Travel Podcast @ 09:14)</description>
       <Point>
-        <coordinates>-149.56844,-17.53422,0</coordinates>
+        <coordinates>-149.57356,-17.5422,0</coordinates>
       </Point>
     </Placemark>
   </Document>

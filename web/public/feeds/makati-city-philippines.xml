@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Makati City, Philippines Podcast Playlist</title>
+    <link>https://podatlas.app/city/makati-city-philippines</link>
+    <atom:link href="https://podatlas.app/feeds/makati-city-philippines.xml" rel="self" type="application/rss+xml" />
+    <description>Manila's vibrant food and nightlife hub where young chefs are reinventing Filipino cuisine</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Manila's vibrant food and nightlife hub where young chefs are reinventing Filipino cuisine</itunes:summary>
+    <item>
+      <title>Unpacked by AFAR — Where to Go in 2027: Makati, Philippines, and the Young Chefs Reinventing Filipino Food</title>
+      <guid isPermaLink="false">podatlas:makati-city-philippines:unpack-f8e5d2f2d2</guid>
+      <link>https://podatlas.app/city/makati-city-philippines</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Unpacked by AFAR: Chef Stephan Duhesme of Metiz shares how Makati evolved from a financial district into one of Manila's best dining and nightlife destinations. Listeners get recommendations for modern Filipino restaurants, speakeasy bars, and revitalized neighborhoods like Poblacion and Chino Roces Avenue.
+
+Mentioned:
+• [04:32] Metiz (place)
+• [05:26] Inatô (place)
+• [05:51] Hapag (place)
+• [06:33] Toyo Eatery (place)
+• [07:02] Aida's Chicken (place)
+• [07:28] Big Fuzz (place)
+• [07:52] Poblacion (place)
+• [08:39] Makati Central Square (place)
+• [09:19] Karrivin Plaza (place)
+• [09:19] Chino Roces Avenue (place)</description>
+      <itunes:author>Unpacked by AFAR</itunes:author>
+      <itunes:duration>896</itunes:duration>
+      <itunes:summary>Chef Stephan Duhesme of Metiz shares how Makati evolved from a financial district into one of Manila's best dining and nightlife destinations. Listeners get recommendations for modern Filipino restaurants, speakeasy bars, and revitalized neighborhoods like Poblacion and Chino Roces Avenue.</itunes:summary>
+      <enclosure url="https://pdst.fm/e/p.podderapp.com/9063871245/mgln.ai/e/211/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML3833267839.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

@@ -11,6 +11,20 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>Nahm</name>
+      <description>[Food] Michelin-starred Thai restaurant in Bangkok run by Pim Techamuanvivit. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>100.53897,13.72357,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Nari</name>
+      <description>[Food] Michelin-starred Thai restaurant in San Francisco run by Pim Techamuanvivit. (This Is TASTE @ 00:00)</description>
+      <Point>
+        <coordinates>100.5575,13.84159,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>Saxophone</name>
       <description>[Food] Bill's favorite bar in the world, featuring great food and a six-man horn section band on Tuesday nights. (Truly Expat Travel @ 33:50)</description>
       <Point>

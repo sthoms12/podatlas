@@ -1,0 +1,102 @@
+{
+  "id": "cardiff-united-kingdom",
+  "name": "Cardiff",
+  "country": "United Kingdom",
+  "lat": 51.48,
+  "lon": -3.18,
+  "primaryCategory": "Travel",
+  "tagline": "Coal-built capital packed with Victorian arcades, hidden parks, and layered history",
+  "episodes": [
+    {
+      "id": "zero-t-898d6fd247",
+      "show": "Zero To Travel",
+      "title": "Top 10 Hidden Gems in Cardiff, Wales with Eugene Fogarty",
+      "category": "Travel",
+      "audioUrl": "https://pscrb.fm/rss/p/pdrl.fm/b120b7/s.gum.fm/s-62fab3319d806dd07cc642ab/mgln.ai/e/1672/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/traffic.megaphone.fm/ARML1248147554.mp3",
+      "durationSec": 4444,
+      "publishedAt": "2026-10-20",
+      "summary": "Tour guide Eugene Fogarty reveals Cardiff's overlooked hidden gems, from its 19th-century rain-sheltered shopping arcades and Viking-rooted side streets to live Welsh music venues and an 840-year-old church. Travelers also learn how Cardiff's coal-boom past shaped the city and which castle add-on and seaside day trip are worth the time.",
+      "mentions": [
+        {
+          "sec": 166,
+          "type": "place",
+          "label": "Fogo’s Free Tours"
+        },
+        {
+          "sec": 3673,
+          "type": "place",
+          "label": "Cardiff Castle"
+        },
+        {
+          "sec": 3703,
+          "type": "place",
+          "label": "Clwb Ifor Bach"
+        }
+      ],
+      "source": "podcast"
+    }
+  ],
+  "books": [],
+  "placesAndGear": [
+    {
+      "name": "Cardiff Castle",
+      "type": "Landmark",
+      "note": "Major Cardiff landmark with a recommended castle tour add-on that most visitors skip.",
+      "episodeId": "zero-t-898d6fd247",
+      "timestampSec": 3673,
+      "show": "Zero To Travel",
+      "lat": 51.48233,
+      "lon": -3.18117,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Zero To Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Clwb Ifor Bach",
+      "type": "Landmark",
+      "note": "Cardiff venue highlighted in the episode's resources alongside the city's live music, male voice choir tradition, and native Welsh language.",
+      "episodeId": "zero-t-898d6fd247",
+      "timestampSec": 3703,
+      "show": "Zero To Travel",
+      "lat": 51.48052,
+      "lon": -3.18152,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Zero To Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fogo’s Free Tours",
+      "type": "Landmark",
+      "note": "Walking tour company launched in 2018 offering free city walks, Doctor Who filming locations, and darker history tours of Cardiff and South Wales.",
+      "episodeId": "zero-t-898d6fd247",
+      "timestampSec": 166,
+      "show": "Zero To Travel",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Zero To Travel"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    }
+  ]
+}

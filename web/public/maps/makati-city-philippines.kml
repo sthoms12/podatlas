@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Makati City, Philippines</name>
+    <description>Manila's vibrant food and nightlife hub where young chefs are reinventing Filipino cuisine</description>
+    <Placemark>
+      <name>Big Fuzz</name>
+      <description>[Food] A speakeasy-style bar and one of Stephan Duhesme's favorites. (Unpacked by AFAR @ 07:28)</description>
+      <Point>
+        <coordinates>121.01469,14.55455,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chino Roces Avenue</name>
+      <description>[Landmark] A great area to pair with Karrivin Plaza for a day of eating and drinking. (Unpacked by AFAR @ 09:19)</description>
+      <Point>
+        <coordinates>121.01435,14.5485,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hapag</name>
+      <description>[Food] Led by Kevin Navoa and Thirdy Dolatre, highlighting regional and heritage Filipino cooking. (Unpacked by AFAR @ 05:51)</description>
+      <Point>
+        <coordinates>121.03696,14.56474,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Inatô</name>
+      <description>[Food] Chef Jepe Cruz's Filipino restaurant located right across from Metiz. (Unpacked by AFAR @ 05:26)</description>
+      <Point>
+        <coordinates>121.02269,14.53119,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Karrivin Plaza</name>
+      <description>[Landmark] Home to Metiz and other great dining; pair with Chino Roces Avenue for a day of eating and drinking. (Unpacked by AFAR @ 09:19)</description>
+      <Point>
+        <coordinates>121.02242,14.53151,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Makati Central Square</name>
+      <description>[Landmark] An old mall (formerly Makati Cinema Square) picking up new bars and concepts. (Unpacked by AFAR @ 08:39)</description>
+      <Point>
+        <coordinates>121.01434,14.55274,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Metiz</name>
+      <description>[Food] Stephan Duhesme's restaurant in Karrivin Plaza serving modern Filipino food built on local ingredients. (Unpacked by AFAR @ 04:32)</description>
+      <Point>
+        <coordinates>121.02287,14.53186,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Poblacion</name>
+      <description>[Landmark] A former red-light district reshaped by artists and independent shops since about 2015, great for an evening out. (Unpacked by AFAR @ 07:52)</description>
+      <Point>
+        <coordinates>121.03138,14.56622,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Toyo Eatery</name>
+      <description>[Food] Jordy Navarra's pioneering restaurant for modern Filipino cooking. (Unpacked by AFAR @ 06:33)</description>
+      <Point>
+        <coordinates>121.02266,14.53125,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,5 +1,29 @@
 [
   {
+    "date": "2027-01-02",
+    "kind": "data",
+    "title": "Added Yakutsk, Russia, Pittsburgh, USA, Makati City, Philippines +1 more",
+    "summary": "Automated pipeline refresh added 4 new cities, 11 new episodes, 1 book, 40 places & gear to PodAtlas.",
+    "links": [
+      {
+        "label": "Yakutsk, Russia",
+        "href": "/city/yakutsk-russia"
+      },
+      {
+        "label": "Pittsburgh, USA",
+        "href": "/city/pittsburgh-usa"
+      },
+      {
+        "label": "Makati City, Philippines",
+        "href": "/city/makati-city-philippines"
+      },
+      {
+        "label": "Cardiff, United Kingdom",
+        "href": "/city/cardiff-united-kingdom"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "kind": "data",
     "title": "Added Salt Lake City, USA, Rabat, Morocco, Cirencester, United Kingdom",

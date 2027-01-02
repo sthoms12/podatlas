@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Cardiff, United Kingdom</name>
+    <description>Coal-built capital packed with Victorian arcades, hidden parks, and layered history</description>
+    <Placemark>
+      <name>Cardiff Castle</name>
+      <description>[Landmark] Major Cardiff landmark with a recommended castle tour add-on that most visitors skip. (Zero To Travel @ 61:13)</description>
+      <Point>
+        <coordinates>-3.18117,51.48233,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Clwb Ifor Bach</name>
+      <description>[Landmark] Cardiff venue highlighted in the episode's resources alongside the city's live music, male voice choir tradition, and native Welsh language. (Zero To Travel @ 61:43)</description>
+      <Point>
+        <coordinates>-3.18152,51.48052,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

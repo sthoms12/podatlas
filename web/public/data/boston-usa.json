@@ -34,6 +34,24 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "hub-hi-df67fb368b",
+      "show": "HUB History - Our Favorite Stories from Boston History",
+      "title": "The Morris Worm, First Computer Virus",
+      "category": "History",
+      "audioUrl": "https://cast.rocks/hosting/6062/ep365-the-morris-worm.mp3",
+      "durationSec": 1867,
+      "publishedAt": "2026-11-02",
+      "summary": "This episode explores the 1988 release of the Morris Worm from a computer terminal at MIT in the Boston area, detailing how the world's first computer worm crippled the early internet and launched the modern cybersecurity field.",
+      "mentions": [
+        {
+          "sec": 0,
+          "type": "place",
+          "label": "MIT"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [
@@ -67,6 +85,26 @@
       "lat": 42.36632,
       "lon": -71.05445,
       "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "HUB History - Our Favorite Stories from Boston History"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "MIT",
+      "type": "Landmark",
+      "note": "Where the Morris Worm was executed on a single computer terminal in 1988, disabling thousands of computers nationwide.",
+      "episodeId": "hub-hi-df67fb368b",
+      "timestampSec": 0,
+      "show": "HUB History - Our Favorite Stories from Boston History",
+      "lat": 42.35039,
+      "lon": -71.09837,
+      "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [

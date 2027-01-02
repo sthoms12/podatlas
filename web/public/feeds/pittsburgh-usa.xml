@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Pittsburgh, USA Podcast Playlist</title>
+    <link>https://podatlas.app/city/pittsburgh-usa</link>
+    <atom:link href="https://podatlas.app/feeds/pittsburgh-usa.xml" rel="self" type="application/rss+xml" />
+    <description>Home to the historic Chinatown Inn</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Home to the historic Chinatown Inn</itunes:summary>
+    <item>
+      <title>Food with Mark Bittman — Ming-Na Wen: Empress, Princess, Goddess, Restaurant Kid</title>
+      <guid isPermaLink="false">podatlas:pittsburgh-usa:food-w-beb6d2d7cb</guid>
+      <link>https://podatlas.app/city/pittsburgh-usa</link>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Food with Mark Bittman: Ming-Na Wen reflects on growing up in her family's Pittsburgh Chinese restaurant, the Chinatown Inn, open since 1943, and the contrast between the chop suey served to patrons and the five-course dinners cooked at home.
+
+Mentioned:
+• [00:00] Have You Eaten Yet? The Reader in A Modest Proposal (book)
+• [00:00] Chinatown Inn (place)</description>
+      <itunes:author>Food with Mark Bittman</itunes:author>
+      <itunes:duration>2195</itunes:duration>
+      <itunes:summary>Ming-Na Wen reflects on growing up in her family's Pittsburgh Chinese restaurant, the Chinatown Inn, open since 1943, and the contrast between the chop suey served to patrons and the five-course dinners cooked at home.</itunes:summary>
+      <enclosure url="https://sphinx.acast.com/p/open/s/6216896fd584d100134d4d24/e/6acfc156e65da00825c19064/media.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

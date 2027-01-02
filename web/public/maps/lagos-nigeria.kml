@@ -10,5 +10,12 @@
         <coordinates>3.23879,6.52842,0</coordinates>
       </Point>
     </Placemark>
+    <Placemark>
+      <name>University of Lagos</name>
+      <description>[Landmark] Major university in Lagos where several of the episode's speakers and housing researchers are affiliated. (African Cities @ 32:20)</description>
+      <Point>
+        <coordinates>3.39353,6.51203,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>

@@ -629,6 +629,59 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "curiou-9a27b036ef",
+      "show": "Curious City (WBEZ)",
+      "title": "Why is the island in Washington Park behind a locked gate?",
+      "category": "Culture",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/dovetail.prxu.org/18012/483ddc50-c88b-4b29-88c6-a132a6377605/CC_Bynum_Island_Podcast_FINAL.mp3",
+      "durationSec": 952,
+      "publishedAt": "2026-08-26",
+      "summary": "This episode explores the history of Bynum Island inside Chicago's Washington Park, from its 19th-century origins as a deer paddock designed by Olmsted and Vaux to its 1970s Adventure Playland and current status behind locked gates as an overgrown birding spot.",
+      "mentions": [
+        {
+          "sec": 35,
+          "type": "place",
+          "label": "Washington Park"
+        },
+        {
+          "sec": 42,
+          "type": "place",
+          "label": "DuSable Black History Museum"
+        },
+        {
+          "sec": 66,
+          "type": "place",
+          "label": "Bynum Island"
+        },
+        {
+          "sec": 224,
+          "type": "place",
+          "label": "Jackson Park"
+        },
+        {
+          "sec": 224,
+          "type": "place",
+          "label": "Midway Plaisance"
+        },
+        {
+          "sec": 267,
+          "type": "place",
+          "label": "Lincoln Park Zoo"
+        },
+        {
+          "sec": 479,
+          "type": "place",
+          "label": "Fountain of Time"
+        },
+        {
+          "sec": 849,
+          "type": "place",
+          "label": "Wooded Island"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [],
@@ -676,6 +729,27 @@
       "source": "podcast"
     },
     {
+      "name": "Lincoln Park Zoo",
+      "type": "Landmark",
+      "note": "Where Washington Park's six alligators were donated in the early 1890s.",
+      "episodeId": "curiou-9a27b036ef",
+      "timestampSec": 267,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.92126,
+      "lon": -87.63377,
+      "endorsement": "casual_mention",
+      "mentionCount": 2,
+      "uniqueShowCount": 2,
+      "mentionedByShows": [
+        "Out Of Office: A Travel Podcast",
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Obama Presidential Center",
       "type": "Landmark",
       "note": "Located directly across the street from the Osaka Garden, expected to bring more visitors to the area.",
@@ -689,6 +763,26 @@
       "uniqueShowCount": 2,
       "mentionedByShows": [
         "Out Of Office: A Travel Podcast",
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Jackson Park",
+      "type": "Landmark",
+      "note": "South Side Chicago park featuring the Jackson Park Lagoon, 120 cherry trees planted in 2013, and the Osaka Garden.",
+      "episodeId": "curiou-a948cf066a",
+      "timestampSec": 100,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.7747,
+      "lon": -87.58035,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
         "Curious City (WBEZ)"
       ],
       "isUnesco": false,
@@ -805,26 +899,6 @@
       "show": "Curious City (WBEZ)",
       "lat": 41.67557,
       "lon": -87.56175,
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Curious City (WBEZ)"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
-      "name": "Jackson Park",
-      "type": "Landmark",
-      "note": "South Side Chicago park featuring the Jackson Park Lagoon, 120 cherry trees planted in 2013, and the Osaka Garden.",
-      "episodeId": "curiou-a948cf066a",
-      "timestampSec": 100,
-      "show": "Curious City (WBEZ)",
-      "lat": 41.7747,
-      "lon": -87.58035,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1005,6 +1079,46 @@
       "show": "Curious City (WBEZ)",
       "lat": null,
       "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Washington Park",
+      "type": "Landmark",
+      "note": "Historic South Side Chicago park designed by Frederick Law Olmsted and Calvert Vaux, featuring a lagoon, natural area, and sports fields.",
+      "episodeId": "curiou-9a27b036ef",
+      "timestampSec": 35,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.79253,
+      "lon": -87.61811,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Wooded Island",
+      "type": "Landmark",
+      "note": "Popular walking destination inside nearby Jackson Park.",
+      "episodeId": "curiou-9a27b036ef",
+      "timestampSec": 849,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.78472,
+      "lon": -87.58256,
       "endorsement": "strong_rec",
       "mentionCount": 1,
       "uniqueShowCount": 1,
@@ -1257,6 +1371,26 @@
       "source": "podcast"
     },
     {
+      "name": "Bynum Island",
+      "type": "Landmark",
+      "note": "A nine-acre fenced-off island in the Washington Park lagoon, formerly home to the Marshall F. Bynum Adventure Playland and now known to local birders.",
+      "episodeId": "curiou-9a27b036ef",
+      "timestampSec": 66,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.78858,
+      "lon": -87.61151,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Byron Nuclear Power Plant",
       "type": "Landmark",
       "note": "One of six nuclear power plants in Illinois, located near Rockford, currently undergoing a $355 million upgrade to increase output.",
@@ -1477,6 +1611,26 @@
       "source": "podcast"
     },
     {
+      "name": "DuSable Black History Museum",
+      "type": "Landmark",
+      "note": "Located on the grounds of Washington Park.",
+      "episodeId": "curiou-9a27b036ef",
+      "timestampSec": 42,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.79187,
+      "lon": -87.60696,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Empty Bottle",
       "type": "Landmark",
       "note": "Chicago venue that hosted the live Halloween taping of Curious City.",
@@ -1510,6 +1664,26 @@
       "uniqueShowCount": 1,
       "mentionedByShows": [
         "Out Of Office: A Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Fountain of Time",
+      "type": "Landmark",
+      "note": "Giant sculpture by Lorado Taft anchoring the southeast corner of Washington Park.",
+      "episodeId": "curiou-9a27b036ef",
+      "timestampSec": 479,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.78675,
+      "lon": -87.60764,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
       ],
       "isUnesco": false,
       "unescoId": null,
@@ -1677,26 +1851,6 @@
       "source": "podcast"
     },
     {
-      "name": "Lincoln Park Zoo",
-      "type": "Landmark",
-      "note": "Family-friendly zoo in Chicago's Lincoln Park.",
-      "episodeId": "out-of-3dee43102f",
-      "timestampSec": 1332,
-      "show": "Out Of Office: A Travel Podcast",
-      "lat": 41.92126,
-      "lon": -87.63377,
-      "endorsement": "casual_mention",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Out Of Office: A Travel Podcast"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
       "name": "Lincoln Square Oktoberfest",
       "type": "Landmark",
       "note": "Annual Chicago celebration of German heritage, beer, and sausage.",
@@ -1745,6 +1899,26 @@
       "show": "Curious City (WBEZ)",
       "lat": null,
       "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Curious City (WBEZ)"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Midway Plaisance",
+      "type": "Landmark",
+      "note": "Green corridor connecting Jackson Park and Washington Park.",
+      "episodeId": "curiou-9a27b036ef",
+      "timestampSec": 224,
+      "show": "Curious City (WBEZ)",
+      "lat": 41.78757,
+      "lon": -87.59394,
       "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,

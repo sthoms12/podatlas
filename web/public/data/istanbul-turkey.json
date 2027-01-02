@@ -80,6 +80,18 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "ottoma-6ffb87fae9",
+      "show": "Ottoman History Podcast",
+      "title": "The Ottoman World of Sports",
+      "category": "History",
+      "audioUrl": "https://feeds.soundcloud.com/stream/2373881147-ottoman-history-podcast-murat-yildiz.mp3",
+      "durationSec": 0,
+      "publishedAt": "2026-08-02",
+      "summary": "This episode explores how sports in late Ottoman Istanbul became an arena for political contestation and multiethnic civic collaboration following the 1908 constitutional revolution, connecting physical fitness with morality and community.",
+      "mentions": [],
+      "source": "podcast"
     }
   ],
   "books": [],

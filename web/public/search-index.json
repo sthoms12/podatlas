@@ -452,7 +452,7 @@
   {
     "kind": "City",
     "title": "Bangkok, Thailand",
-    "subtitle": "1 episodes · 0 books · 8 places",
+    "subtitle": "2 episodes · 0 books · 11 places",
     "cityId": "bangkok-thailand",
     "tab": "episodes"
   },
@@ -463,6 +463,14 @@
     "cityId": "bangkok-thailand",
     "tab": "episodes",
     "episodeId": "truly--04538735a3"
+  },
+  {
+    "kind": "Episode",
+    "title": "891: Pim Techamuanvivit Never Cooked Thai Food for Beginners",
+    "subtitle": "This Is TASTE · Bangkok",
+    "cityId": "bangkok-thailand",
+    "tab": "episodes",
+    "episodeId": "this-i-52d8355883"
   },
   {
     "kind": "Landmark",
@@ -499,6 +507,33 @@
     "tab": "places",
     "episodeId": "truly--04538735a3",
     "timestampSec": 1418
+  },
+  {
+    "kind": "Food",
+    "title": "Kin Khao",
+    "subtitle": "Bangkok · Michelin-starred Thai restaurant in San Francisco run by Pim Tec",
+    "cityId": "bangkok-thailand",
+    "tab": "places",
+    "episodeId": "this-i-52d8355883",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Nahm",
+    "subtitle": "Bangkok · Michelin-starred Thai restaurant in Bangkok run by Pim Techamuan",
+    "cityId": "bangkok-thailand",
+    "tab": "places",
+    "episodeId": "this-i-52d8355883",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Nari",
+    "subtitle": "Bangkok · Michelin-starred Thai restaurant in San Francisco run by Pim Tec",
+    "cityId": "bangkok-thailand",
+    "tab": "places",
+    "episodeId": "this-i-52d8355883",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -875,7 +910,7 @@
   {
     "kind": "City",
     "title": "Boston, USA",
-    "subtitle": "1 episodes · 1 books · 2 places",
+    "subtitle": "2 episodes · 1 books · 3 places",
     "cityId": "boston-usa",
     "tab": "episodes"
   },
@@ -886,6 +921,14 @@
     "cityId": "boston-usa",
     "tab": "episodes",
     "episodeId": "hub-hi-7bc197f124"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Morris Worm, First Computer Virus",
+    "subtitle": "HUB History - Our Favorite Stories from Boston History · Boston",
+    "cityId": "boston-usa",
+    "tab": "episodes",
+    "episodeId": "hub-hi-df67fb368b"
   },
   {
     "kind": "Book",
@@ -904,6 +947,15 @@
     "tab": "places",
     "episodeId": "hub-hi-7bc197f124",
     "timestampSec": 1228
+  },
+  {
+    "kind": "Landmark",
+    "title": "MIT",
+    "subtitle": "Boston · Where the Morris Worm was executed on a single computer terminal",
+    "cityId": "boston-usa",
+    "tab": "places",
+    "episodeId": "hub-hi-df67fb368b",
+    "timestampSec": 0
   },
   {
     "kind": "Landmark",
@@ -1466,7 +1518,7 @@
   {
     "kind": "City",
     "title": "Chicago, USA",
-    "subtitle": "15 episodes · 0 books · 79 places",
+    "subtitle": "16 episodes · 0 books · 85 places",
     "cityId": "chicago-usa",
     "tab": "episodes"
   },
@@ -1591,6 +1643,14 @@
     "episodeId": "curiou-6f9235cf99"
   },
   {
+    "kind": "Episode",
+    "title": "Why is the island in Washington Park behind a locked gate?",
+    "subtitle": "Curious City (WBEZ) · Chicago",
+    "cityId": "chicago-usa",
+    "tab": "episodes",
+    "episodeId": "curiou-9a27b036ef"
+  },
+  {
     "kind": "Landmark",
     "title": "Field Museum",
     "subtitle": "Chicago · Houses the rare preserved samples of Thysmia americana in its th",
@@ -1610,12 +1670,30 @@
   },
   {
     "kind": "Landmark",
+    "title": "Lincoln Park Zoo",
+    "subtitle": "Chicago · Where Washington Park's six alligators were donated in the early",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-9a27b036ef",
+    "timestampSec": 267
+  },
+  {
+    "kind": "Landmark",
     "title": "Obama Presidential Center",
     "subtitle": "Chicago · Located directly across the street from the Osaka Garden, expect",
     "cityId": "chicago-usa",
     "tab": "places",
     "episodeId": "curiou-a948cf066a",
     "timestampSec": 95
+  },
+  {
+    "kind": "Landmark",
+    "title": "Jackson Park",
+    "subtitle": "Chicago · South Side Chicago park featuring the Jackson Park Lagoon, 120 c",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-a948cf066a",
+    "timestampSec": 100
   },
   {
     "kind": "Landmark",
@@ -1670,15 +1748,6 @@
     "tab": "places",
     "episodeId": "curiou-6f9235cf99",
     "timestampSec": 455
-  },
-  {
-    "kind": "Landmark",
-    "title": "Jackson Park",
-    "subtitle": "Chicago · South Side Chicago park featuring the Jackson Park Lagoon, 120 c",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "curiou-a948cf066a",
-    "timestampSec": 100
   },
   {
     "kind": "Landmark",
@@ -1760,6 +1829,24 @@
     "tab": "places",
     "episodeId": "curiou-0a7b118627",
     "timestampSec": 229
+  },
+  {
+    "kind": "Landmark",
+    "title": "Washington Park",
+    "subtitle": "Chicago · Historic South Side Chicago park designed by Frederick Law Olmst",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-9a27b036ef",
+    "timestampSec": 35
+  },
+  {
+    "kind": "Landmark",
+    "title": "Wooded Island",
+    "subtitle": "Chicago · Popular walking destination inside nearby Jackson Park.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-9a27b036ef",
+    "timestampSec": 849
   },
   {
     "kind": "Landmark",
@@ -1871,6 +1958,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "Bynum Island",
+    "subtitle": "Chicago · A nine-acre fenced-off island in the Washington Park lagoon, for",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-9a27b036ef",
+    "timestampSec": 66
+  },
+  {
+    "kind": "Landmark",
     "title": "Byron Nuclear Power Plant",
     "subtitle": "Chicago · One of six nuclear power plants in Illinois, located near Rockfo",
     "cityId": "chicago-usa",
@@ -1970,6 +2066,15 @@
   },
   {
     "kind": "Landmark",
+    "title": "DuSable Black History Museum",
+    "subtitle": "Chicago · Located on the grounds of Washington Park.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-9a27b036ef",
+    "timestampSec": 42
+  },
+  {
+    "kind": "Landmark",
     "title": "Empty Bottle",
     "subtitle": "Chicago · Chicago venue that hosted the live Halloween taping of Curious C",
     "cityId": "chicago-usa",
@@ -1985,6 +2090,15 @@
     "tab": "places",
     "episodeId": "out-of-3dee43102f",
     "timestampSec": 996
+  },
+  {
+    "kind": "Landmark",
+    "title": "Fountain of Time",
+    "subtitle": "Chicago · Giant sculpture by Lorado Taft anchoring the southeast corner of",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-9a27b036ef",
+    "timestampSec": 479
   },
   {
     "kind": "Landmark",
@@ -2060,15 +2174,6 @@
   },
   {
     "kind": "Landmark",
-    "title": "Lincoln Park Zoo",
-    "subtitle": "Chicago · Family-friendly zoo in Chicago's Lincoln Park.",
-    "cityId": "chicago-usa",
-    "tab": "places",
-    "episodeId": "out-of-3dee43102f",
-    "timestampSec": 1332
-  },
-  {
-    "kind": "Landmark",
     "title": "Lincoln Square Oktoberfest",
     "subtitle": "Chicago · Annual Chicago celebration of German heritage, beer, and sausage",
     "cityId": "chicago-usa",
@@ -2093,6 +2198,15 @@
     "tab": "places",
     "episodeId": "curiou-0a7b118627",
     "timestampSec": 431
+  },
+  {
+    "kind": "Landmark",
+    "title": "Midway Plaisance",
+    "subtitle": "Chicago · Green corridor connecting Jackson Park and Washington Park.",
+    "cityId": "chicago-usa",
+    "tab": "places",
+    "episodeId": "curiou-9a27b036ef",
+    "timestampSec": 224
   },
   {
     "kind": "Landmark",
@@ -2540,7 +2654,7 @@
   {
     "kind": "City",
     "title": "Córdoba, Spain",
-    "subtitle": "1 episodes · 0 books · 0 places",
+    "subtitle": "2 episodes · 0 books · 0 places",
     "cityId": "cordoba-spain",
     "tab": "episodes"
   },
@@ -2551,6 +2665,14 @@
     "cityId": "cordoba-spain",
     "tab": "episodes",
     "episodeId": "new-hi-17ebdc5d04"
+  },
+  {
+    "kind": "Episode",
+    "title": "41. How Abd al-Rahman III of Córdoba Saved the Umayyad Dynasty",
+    "subtitle": "New History of Spain · Córdoba",
+    "cityId": "cordoba-spain",
+    "tab": "episodes",
+    "episodeId": "new-hi-16d8e2a24c"
   },
   {
     "kind": "City",
@@ -3688,7 +3810,7 @@
   {
     "kind": "City",
     "title": "Istanbul, Turkey",
-    "subtitle": "3 episodes · 0 books · 7 places",
+    "subtitle": "4 episodes · 0 books · 7 places",
     "cityId": "istanbul-turkey",
     "tab": "episodes"
   },
@@ -3715,6 +3837,14 @@
     "cityId": "istanbul-turkey",
     "tab": "episodes",
     "episodeId": "fall-o-2ec6d4bb38"
+  },
+  {
+    "kind": "Episode",
+    "title": "The Ottoman World of Sports",
+    "subtitle": "Ottoman History Podcast · Istanbul",
+    "cityId": "istanbul-turkey",
+    "tab": "episodes",
+    "episodeId": "ottoma-6ffb87fae9"
   },
   {
     "kind": "Landmark",
@@ -4194,7 +4324,7 @@
   {
     "kind": "City",
     "title": "Lagos, Nigeria",
-    "subtitle": "2 episodes · 0 books · 1 places",
+    "subtitle": "3 episodes · 0 books · 2 places",
     "cityId": "lagos-nigeria",
     "tab": "episodes"
   },
@@ -4215,6 +4345,14 @@
     "episodeId": "africa-beafa04179"
   },
   {
+    "kind": "Episode",
+    "title": "Advancing inclusive housing in Lagos",
+    "subtitle": "African Cities · Lagos",
+    "cityId": "lagos-nigeria",
+    "tab": "episodes",
+    "episodeId": "africa-d13256ecfe"
+  },
+  {
     "kind": "Landmark",
     "title": "Okerube",
     "subtitle": "Lagos · An informal settlement in Lagos highlighted for its community-dr",
@@ -4222,6 +4360,15 @@
     "tab": "places",
     "episodeId": "africa-e55b08c638",
     "timestampSec": 92
+  },
+  {
+    "kind": "Landmark",
+    "title": "University of Lagos",
+    "subtitle": "Lagos · Major university in Lagos where several of the episode's speaker",
+    "cityId": "lagos-nigeria",
+    "tab": "places",
+    "episodeId": "africa-d13256ecfe",
+    "timestampSec": 1940
   },
   {
     "kind": "City",
@@ -9265,7 +9412,7 @@
   {
     "kind": "City",
     "title": "Papeete, French Polynesia",
-    "subtitle": "1 episodes · 0 books · 8 places",
+    "subtitle": "2 episodes · 0 books · 21 places",
     "cityId": "papeete-french-polynesia",
     "tab": "episodes"
   },
@@ -9278,22 +9425,12 @@
     "episodeId": "wingin-8332a3a834"
   },
   {
-    "kind": "Landmark",
-    "title": "Cascades de Faarumai",
-    "subtitle": "Papeete · Roaring waterfall located on the eastern side of the island.",
+    "kind": "Episode",
+    "title": "French Polynesia - Tahiti, The Ultimate 3-Day Travel Guide: Essential Stops, Black Sand Beaches & Driving Around The Island",
+    "subtitle": "Winging It Travel Podcast · Papeete",
     "cityId": "papeete-french-polynesia",
-    "tab": "places",
-    "episodeId": "wingin-8332a3a834",
-    "timestampSec": 246
-  },
-  {
-    "kind": "Landmark",
-    "title": "Jardins De Paofai",
-    "subtitle": "Papeete · Peaceful oceanfront park in Papeete known for sea views and ocea",
-    "cityId": "papeete-french-polynesia",
-    "tab": "places",
-    "episodeId": "wingin-8332a3a834",
-    "timestampSec": 65
+    "tab": "episodes",
+    "episodeId": "wingin-ac26b400e0"
   },
   {
     "kind": "Food",
@@ -9325,11 +9462,92 @@
   {
     "kind": "Landmark",
     "title": "Papeete Market",
-    "subtitle": "Papeete · Bustling, vibrant daily local market in the heart of the capital",
+    "subtitle": "Papeete · Bustling local market in Papeete great for strolling and explori",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 554
+  },
+  {
+    "kind": "Food",
+    "title": "Carrefour",
+    "subtitle": "Papeete · Supermarket praised for budget-friendly lunch hacks like massive",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 818
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cascades de Faarumai",
+    "subtitle": "Papeete · Roaring waterfall located on the eastern side of the island.",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-8332a3a834",
+    "timestampSec": 246
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cascades de Faramai",
+    "subtitle": "Papeete · Easily accessible interior waterfalls reached via a walk through",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 659
+  },
+  {
+    "kind": "Landmark",
+    "title": "Grottes de Mara'a",
+    "subtitle": "Papeete · Crystal-clear, water-filled limestone caverns to explore along t",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 731
+  },
+  {
+    "kind": "Landmark",
+    "title": "Jardins De Paofai",
+    "subtitle": "Papeete · Peaceful oceanfront park in Papeete known for sea views and ocea",
     "cityId": "papeete-french-polynesia",
     "tab": "places",
     "episodeId": "wingin-8332a3a834",
     "timestampSec": 65
+  },
+  {
+    "kind": "Landmark",
+    "title": "Les Jardins de Pa'ofa'i",
+    "subtitle": "Papeete · Oceanfront park ideal for relaxing by the water and enjoying the",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 554
+  },
+  {
+    "kind": "Landmark",
+    "title": "Museum of Tahiti and the Islands",
+    "subtitle": "Papeete · Museum showcasing local history, marine wildlife, and Polynesian",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 778
+  },
+  {
+    "kind": "Landmark",
+    "title": "Parc Vaipoopoo",
+    "subtitle": "Papeete · Great park for taking in sunset views.",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 761
+  },
+  {
+    "kind": "Landmark",
+    "title": "Plage de Haapoponi a Tiarei",
+    "subtitle": "Papeete · Local black sand beach along Tahiti's coast.",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 633
   },
   {
     "kind": "Landmark",
@@ -9342,12 +9560,66 @@
   },
   {
     "kind": "Landmark",
+    "title": "Point Venus",
+    "subtitle": "Papeete · Historic black sand coastline featuring a lighthouse and the Cap",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 594
+  },
+  {
+    "kind": "Landmark",
     "title": "Taharu'u Black Sand Beach",
     "subtitle": "Papeete · Dramatic volcanic black sand beach where locals surf massive wav",
     "cityId": "papeete-french-polynesia",
     "tab": "places",
     "episodeId": "wingin-8332a3a834",
     "timestampSec": 158
+  },
+  {
+    "kind": "Landmark",
+    "title": "Taharuu Beach",
+    "subtitle": "Papeete · Beach known for massive waves where local surfers and bodyboarde",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 701
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tamanu Lodge",
+    "subtitle": "Papeete · Local guesthouse in Punaʻauia's 'Gold Coast' area offering sunse",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 907
+  },
+  {
+    "kind": "Landmark",
+    "title": "Belvedere de Taraveo Viewpoint",
+    "subtitle": "Papeete · Scenic viewpoint visited during the Day 3 coastal road trip.",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 1389
+  },
+  {
+    "kind": "Landmark",
+    "title": "Tahiti Lagoon Resort",
+    "subtitle": "Papeete · Resort reviewed as a backup stay during a flight cancellation.",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 981
+  },
+  {
+    "kind": "Food",
+    "title": "Tahiti Pearl Beach Resort",
+    "subtitle": "Papeete · Mentioned as a lunch stop on Day 2.",
+    "cityId": "papeete-french-polynesia",
+    "tab": "places",
+    "episodeId": "wingin-ac26b400e0",
+    "timestampSec": 1326
   },
   {
     "kind": "City",
@@ -14510,5 +14782,218 @@
     "tab": "places",
     "episodeId": "the-tu-5197723271",
     "timestampSec": 5844
+  },
+  {
+    "kind": "City",
+    "title": "Yakutsk, Russia",
+    "subtitle": "1 episodes · 0 books · 2 places",
+    "cityId": "yakutsk-russia",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "ADVENTURE: On Thin Ice - Hiking Siberia During the Invasion of Ukraine with Explorer Charlie Walker",
+    "subtitle": "Armchair Explorer · Yakutsk",
+    "cityId": "yakutsk-russia",
+    "tab": "episodes",
+    "episodeId": "armcha-ce8db835c7"
+  },
+  {
+    "kind": "Food",
+    "title": "Horse blood sausage",
+    "subtitle": "Yakutsk · Traditional dish fed to Charlie by Sakha women during his trek.",
+    "cityId": "yakutsk-russia",
+    "tab": "places",
+    "episodeId": "armcha-ce8db835c7",
+    "timestampSec": 1057
+  },
+  {
+    "kind": "Landmark",
+    "title": "Zimnik",
+    "subtitle": "Yakutsk · One of Siberia’s frozen winter roads through forests, tundra, an",
+    "cityId": "yakutsk-russia",
+    "tab": "places",
+    "episodeId": "armcha-ce8db835c7",
+    "timestampSec": 902
+  },
+  {
+    "kind": "City",
+    "title": "Pittsburgh, USA",
+    "subtitle": "1 episodes · 1 books · 1 places",
+    "cityId": "pittsburgh-usa",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Ming-Na Wen: Empress, Princess, Goddess, Restaurant Kid",
+    "subtitle": "Food with Mark Bittman · Pittsburgh",
+    "cityId": "pittsburgh-usa",
+    "tab": "episodes",
+    "episodeId": "food-w-beb6d2d7cb"
+  },
+  {
+    "kind": "Book",
+    "title": "Have You Eaten Yet? The Reader in A Modest Proposal",
+    "subtitle": "Robert Phiddian · Pittsburgh",
+    "cityId": "pittsburgh-usa",
+    "tab": "books",
+    "episodeId": "food-w-beb6d2d7cb",
+    "timestampSec": 0
+  },
+  {
+    "kind": "Food",
+    "title": "Chinatown Inn",
+    "subtitle": "Pittsburgh · Her family’s Chinese restaurant in Pittsburgh, open since 1943 a",
+    "cityId": "pittsburgh-usa",
+    "tab": "places",
+    "episodeId": "food-w-beb6d2d7cb",
+    "timestampSec": 0
+  },
+  {
+    "kind": "City",
+    "title": "Makati City, Philippines",
+    "subtitle": "1 episodes · 0 books · 10 places",
+    "cityId": "makati-city-philippines",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Where to Go in 2027: Makati, Philippines, and the Young Chefs Reinventing Filipino Food",
+    "subtitle": "Unpacked by AFAR · Makati City",
+    "cityId": "makati-city-philippines",
+    "tab": "episodes",
+    "episodeId": "unpack-f8e5d2f2d2"
+  },
+  {
+    "kind": "Food",
+    "title": "Aida's Chicken",
+    "subtitle": "Makati City · A casual, Michelin-selected spot for chargrilled chicken.",
+    "cityId": "makati-city-philippines",
+    "tab": "places",
+    "episodeId": "unpack-f8e5d2f2d2",
+    "timestampSec": 422
+  },
+  {
+    "kind": "Food",
+    "title": "Big Fuzz",
+    "subtitle": "Makati City · A speakeasy-style bar and one of Stephan Duhesme's favorites.",
+    "cityId": "makati-city-philippines",
+    "tab": "places",
+    "episodeId": "unpack-f8e5d2f2d2",
+    "timestampSec": 448
+  },
+  {
+    "kind": "Landmark",
+    "title": "Chino Roces Avenue",
+    "subtitle": "Makati City · A great area to pair with Karrivin Plaza for a day of eating and",
+    "cityId": "makati-city-philippines",
+    "tab": "places",
+    "episodeId": "unpack-f8e5d2f2d2",
+    "timestampSec": 559
+  },
+  {
+    "kind": "Food",
+    "title": "Hapag",
+    "subtitle": "Makati City · Led by Kevin Navoa and Thirdy Dolatre, highlighting regional and",
+    "cityId": "makati-city-philippines",
+    "tab": "places",
+    "episodeId": "unpack-f8e5d2f2d2",
+    "timestampSec": 351
+  },
+  {
+    "kind": "Food",
+    "title": "Inatô",
+    "subtitle": "Makati City · Chef Jepe Cruz's Filipino restaurant located right across from M",
+    "cityId": "makati-city-philippines",
+    "tab": "places",
+    "episodeId": "unpack-f8e5d2f2d2",
+    "timestampSec": 326
+  },
+  {
+    "kind": "Landmark",
+    "title": "Karrivin Plaza",
+    "subtitle": "Makati City · Home to Metiz and other great dining; pair with Chino Roces Aven",
+    "cityId": "makati-city-philippines",
+    "tab": "places",
+    "episodeId": "unpack-f8e5d2f2d2",
+    "timestampSec": 559
+  },
+  {
+    "kind": "Landmark",
+    "title": "Makati Central Square",
+    "subtitle": "Makati City · An old mall (formerly Makati Cinema Square) picking up new bars ",
+    "cityId": "makati-city-philippines",
+    "tab": "places",
+    "episodeId": "unpack-f8e5d2f2d2",
+    "timestampSec": 519
+  },
+  {
+    "kind": "Food",
+    "title": "Metiz",
+    "subtitle": "Makati City · Stephan Duhesme's restaurant in Karrivin Plaza serving modern Fi",
+    "cityId": "makati-city-philippines",
+    "tab": "places",
+    "episodeId": "unpack-f8e5d2f2d2",
+    "timestampSec": 272
+  },
+  {
+    "kind": "Landmark",
+    "title": "Poblacion",
+    "subtitle": "Makati City · A former red-light district reshaped by artists and independent ",
+    "cityId": "makati-city-philippines",
+    "tab": "places",
+    "episodeId": "unpack-f8e5d2f2d2",
+    "timestampSec": 472
+  },
+  {
+    "kind": "Food",
+    "title": "Toyo Eatery",
+    "subtitle": "Makati City · Jordy Navarra's pioneering restaurant for modern Filipino cookin",
+    "cityId": "makati-city-philippines",
+    "tab": "places",
+    "episodeId": "unpack-f8e5d2f2d2",
+    "timestampSec": 393
+  },
+  {
+    "kind": "City",
+    "title": "Cardiff, United Kingdom",
+    "subtitle": "1 episodes · 0 books · 3 places",
+    "cityId": "cardiff-united-kingdom",
+    "tab": "episodes"
+  },
+  {
+    "kind": "Episode",
+    "title": "Top 10 Hidden Gems in Cardiff, Wales with Eugene Fogarty",
+    "subtitle": "Zero To Travel · Cardiff",
+    "cityId": "cardiff-united-kingdom",
+    "tab": "episodes",
+    "episodeId": "zero-t-898d6fd247"
+  },
+  {
+    "kind": "Landmark",
+    "title": "Cardiff Castle",
+    "subtitle": "Cardiff · Major Cardiff landmark with a recommended castle tour add-on tha",
+    "cityId": "cardiff-united-kingdom",
+    "tab": "places",
+    "episodeId": "zero-t-898d6fd247",
+    "timestampSec": 3673
+  },
+  {
+    "kind": "Landmark",
+    "title": "Clwb Ifor Bach",
+    "subtitle": "Cardiff · Cardiff venue highlighted in the episode's resources alongside t",
+    "cityId": "cardiff-united-kingdom",
+    "tab": "places",
+    "episodeId": "zero-t-898d6fd247",
+    "timestampSec": 3703
+  },
+  {
+    "kind": "Landmark",
+    "title": "Fogo’s Free Tours",
+    "subtitle": "Cardiff · Walking tour company launched in 2018 offering free city walks, ",
+    "cityId": "cardiff-united-kingdom",
+    "tab": "places",
+    "episodeId": "zero-t-898d6fd247",
+    "timestampSec": 166
   }
 ]

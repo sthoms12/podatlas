@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Yakutsk, Russia</name>
+    <description>Sub-zero Siberian gateway to remote frozen winter roads</description>
+    <Placemark>
+      <name>Zimnik</name>
+      <description>[Landmark] One of Siberia’s frozen winter roads through forests, tundra, and remote villages. (Armchair Explorer @ 15:02)</description>
+      <Point>
+        <coordinates>129.81551,62.06732,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

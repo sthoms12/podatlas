@@ -59,16 +59,254 @@
         }
       ],
       "source": "podcast"
+    },
+    {
+      "id": "wingin-ac26b400e0",
+      "show": "Winging It Travel Podcast",
+      "title": "French Polynesia - Tahiti, The Ultimate 3-Day Travel Guide: Essential Stops, Black Sand Beaches & Driving Around The Island",
+      "category": "Travel",
+      "audioUrl": "https://episodes.captivate.fm/episode/248f1133-155f-475f-85d2-fc16a78866d6.mp3",
+      "durationSec": 2053,
+      "publishedAt": "2026-10-19",
+      "summary": "Host James Hammond shares a 3-day travel guide to Tahiti, covering logistics like car rentals and local currency alongside top sights such as Papeete Market, Point Venus, black sand beaches, Cascades de Faramai waterfalls, and the Museum of Tahiti and the Islands. He also highlights local coffee shops, budget-friendly Carrefour lunches, and guesthouse stays in Punaʻauia.",
+      "mentions": [
+        {
+          "sec": 554,
+          "type": "place",
+          "label": "Papeete Market"
+        },
+        {
+          "sec": 554,
+          "type": "place",
+          "label": "Les Jardins de Pa'ofa'i"
+        },
+        {
+          "sec": 594,
+          "type": "place",
+          "label": "Point Venus"
+        },
+        {
+          "sec": 633,
+          "type": "place",
+          "label": "Plage de Haapoponi a Tiarei"
+        },
+        {
+          "sec": 659,
+          "type": "place",
+          "label": "Cascades de Faramai"
+        },
+        {
+          "sec": 701,
+          "type": "place",
+          "label": "Taharuu Beach"
+        },
+        {
+          "sec": 731,
+          "type": "place",
+          "label": "Grottes de Mara'a"
+        },
+        {
+          "sec": 761,
+          "type": "place",
+          "label": "Mahana Park"
+        },
+        {
+          "sec": 761,
+          "type": "place",
+          "label": "Parc Vaipoopoo"
+        },
+        {
+          "sec": 778,
+          "type": "place",
+          "label": "Museum of Tahiti and the Islands"
+        },
+        {
+          "sec": 818,
+          "type": "place",
+          "label": "Kofi"
+        },
+        {
+          "sec": 818,
+          "type": "place",
+          "label": "Kon Tiki Café"
+        },
+        {
+          "sec": 818,
+          "type": "place",
+          "label": "Carrefour"
+        },
+        {
+          "sec": 907,
+          "type": "place",
+          "label": "Tamanu Lodge"
+        },
+        {
+          "sec": 981,
+          "type": "place",
+          "label": "Tahiti Lagoon Resort"
+        },
+        {
+          "sec": 1326,
+          "type": "place",
+          "label": "Tahiti Pearl Beach Resort"
+        },
+        {
+          "sec": 1389,
+          "type": "place",
+          "label": "Belvedere de Taraveo Viewpoint"
+        }
+      ],
+      "source": "podcast"
     }
   ],
   "books": [],
   "placesAndGear": [
+    {
+      "name": "Kofi",
+      "type": "Food",
+      "note": "Favorite sunset coast café serving coffee brewed from local Rapa beans.",
+      "episodeId": "wingin-8332a3a834",
+      "timestampSec": 203,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Kon Tiki Cafe",
+      "type": "Food",
+      "note": "Trendy downtown café located right opposite the ferry terminal.",
+      "episodeId": "wingin-8332a3a834",
+      "timestampSec": 203,
+      "show": "Winging It Travel Podcast",
+      "lat": -17.53422,
+      "lon": -149.56844,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Mahana Park",
+      "type": "Landmark",
+      "note": "Scenic park ideal for watching South Pacific sunsets.",
+      "episodeId": "wingin-8332a3a834",
+      "timestampSec": 246,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Papeete Market",
+      "type": "Landmark",
+      "note": "Bustling local market in Papeete great for strolling and exploring local culture.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 554,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 2,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Carrefour",
+      "type": "Food",
+      "note": "Supermarket praised for budget-friendly lunch hacks like massive tuna baguettes.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 818,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
     {
       "name": "Cascades de Faarumai",
       "type": "Landmark",
       "note": "Roaring waterfall located on the eastern side of the island.",
       "episodeId": "wingin-8332a3a834",
       "timestampSec": 246,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Cascades de Faramai",
+      "type": "Landmark",
+      "note": "Easily accessible interior waterfalls reached via a walk through dense tropical jungle.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 659,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Grottes de Mara'a",
+      "type": "Landmark",
+      "note": "Crystal-clear, water-filled limestone caverns to explore along the coast.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 731,
       "show": "Winging It Travel Podcast",
       "lat": null,
       "lon": null,
@@ -104,11 +342,31 @@
       "source": "podcast"
     },
     {
-      "name": "Kofi",
-      "type": "Food",
-      "note": "Favorite sunset coast café serving coffee brewed from local Rapa beans.",
-      "episodeId": "wingin-8332a3a834",
-      "timestampSec": 203,
+      "name": "Les Jardins de Pa'ofa'i",
+      "type": "Landmark",
+      "note": "Oceanfront park ideal for relaxing by the water and enjoying the breeze.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 554,
+      "show": "Winging It Travel Podcast",
+      "lat": -17.5422,
+      "lon": -149.57356,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Museum of Tahiti and the Islands",
+      "type": "Landmark",
+      "note": "Museum showcasing local history, marine wildlife, and Polynesian traditions.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 778,
       "show": "Winging It Travel Podcast",
       "lat": null,
       "lon": null,
@@ -124,31 +382,11 @@
       "source": "podcast"
     },
     {
-      "name": "Kon Tiki Cafe",
-      "type": "Food",
-      "note": "Trendy downtown café located right opposite the ferry terminal.",
-      "episodeId": "wingin-8332a3a834",
-      "timestampSec": 203,
-      "show": "Winging It Travel Podcast",
-      "lat": -17.53422,
-      "lon": -149.56844,
-      "endorsement": "strong_rec",
-      "mentionCount": 1,
-      "uniqueShowCount": 1,
-      "mentionedByShows": [
-        "Winging It Travel Podcast"
-      ],
-      "isUnesco": false,
-      "unescoId": null,
-      "unescoName": null,
-      "source": "podcast"
-    },
-    {
-      "name": "Mahana Park",
+      "name": "Parc Vaipoopoo",
       "type": "Landmark",
-      "note": "Scenic park ideal for watching South Pacific sunsets.",
-      "episodeId": "wingin-8332a3a834",
-      "timestampSec": 246,
+      "note": "Great park for taking in sunset views.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 761,
       "show": "Winging It Travel Podcast",
       "lat": null,
       "lon": null,
@@ -164,11 +402,11 @@
       "source": "podcast"
     },
     {
-      "name": "Papeete Market",
+      "name": "Plage de Haapoponi a Tiarei",
       "type": "Landmark",
-      "note": "Bustling, vibrant daily local market in the heart of the capital.",
-      "episodeId": "wingin-8332a3a834",
-      "timestampSec": 65,
+      "note": "Local black sand beach along Tahiti's coast.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 633,
       "show": "Winging It Travel Podcast",
       "lat": null,
       "lon": null,
@@ -204,6 +442,26 @@
       "source": "podcast"
     },
     {
+      "name": "Point Venus",
+      "type": "Landmark",
+      "note": "Historic black sand coastline featuring a lighthouse and the Captain Cook landing site.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 594,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
       "name": "Taharu'u Black Sand Beach",
       "type": "Landmark",
       "note": "Dramatic volcanic black sand beach where locals surf massive waves.",
@@ -213,6 +471,106 @@
       "lat": null,
       "lon": null,
       "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Taharuu Beach",
+      "type": "Landmark",
+      "note": "Beach known for massive waves where local surfers and bodyboarders ride.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 701,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tamanu Lodge",
+      "type": "Landmark",
+      "note": "Local guesthouse in Punaʻauia's 'Gold Coast' area offering sunset views and distant views of Moorea.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 907,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "strong_rec",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Belvedere de Taraveo Viewpoint",
+      "type": "Landmark",
+      "note": "Scenic viewpoint visited during the Day 3 coastal road trip.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 1389,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tahiti Lagoon Resort",
+      "type": "Landmark",
+      "note": "Resort reviewed as a backup stay during a flight cancellation.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 981,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
+      "mentionCount": 1,
+      "uniqueShowCount": 1,
+      "mentionedByShows": [
+        "Winging It Travel Podcast"
+      ],
+      "isUnesco": false,
+      "unescoId": null,
+      "unescoName": null,
+      "source": "podcast"
+    },
+    {
+      "name": "Tahiti Pearl Beach Resort",
+      "type": "Food",
+      "note": "Mentioned as a lunch stop on Day 2.",
+      "episodeId": "wingin-ac26b400e0",
+      "timestampSec": 1326,
+      "show": "Winging It Travel Podcast",
+      "lat": null,
+      "lon": null,
+      "endorsement": "casual_mention",
       "mentionCount": 1,
       "uniqueShowCount": 1,
       "mentionedByShows": [

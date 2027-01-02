@@ -68,9 +68,9 @@
           "Culture",
           "Travel"
         ],
-        "episodeCount": 15,
+        "episodeCount": 16,
         "bookCount": 0,
-        "placeCount": 79
+        "placeCount": 85
       }
     },
     {
@@ -191,6 +191,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          28.9784,
+          41.0082
+        ]
+      },
+      "properties": {
+        "id": "istanbul-turkey",
+        "name": "Istanbul",
+        "country": "Turkey",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 4,
+        "bookCount": 0,
+        "placeCount": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.1257,
           51.5085
         ]
@@ -283,28 +305,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.9784,
-          41.0082
-        ]
-      },
-      "properties": {
-        "id": "istanbul-turkey",
-        "name": "Istanbul",
-        "country": "Turkey",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 3,
-        "bookCount": 0,
-        "placeCount": 7
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           135.7681,
           35.0116
         ]
@@ -322,6 +322,73 @@
         "episodeCount": 3,
         "bookCount": 3,
         "placeCount": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3947,
+          6.4541
+        ]
+      },
+      "properties": {
+        "id": "lagos-nigeria",
+        "name": "Lagos",
+        "country": "Nigeria",
+        "primaryCategory": "Culture",
+        "categories": [
+          "Culture"
+        ],
+        "episodeCount": 3,
+        "bookCount": 0,
+        "placeCount": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5014,
+          13.754
+        ]
+      },
+      "properties": {
+        "id": "bangkok-thailand",
+        "name": "Bangkok",
+        "country": "Thailand",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel",
+          "Food"
+        ],
+        "episodeCount": 2,
+        "bookCount": 0,
+        "placeCount": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0598,
+          42.3584
+        ]
+      },
+      "properties": {
+        "id": "boston-usa",
+        "name": "Boston",
+        "country": "USA",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 2,
+        "bookCount": 1,
+        "placeCount": 3
       }
     },
     {
@@ -397,6 +464,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.7728,
+          37.8916
+        ]
+      },
+      "properties": {
+        "id": "cordoba-spain",
+        "name": "Córdoba",
+        "country": "Spain",
+        "primaryCategory": "History",
+        "categories": [
+          "History"
+        ],
+        "episodeCount": 2,
+        "bookCount": 0,
+        "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.1883,
           55.9533
         ]
@@ -413,28 +502,6 @@
         "episodeCount": 2,
         "bookCount": 2,
         "placeCount": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.3947,
-          6.4541
-        ]
-      },
-      "properties": {
-        "id": "lagos-nigeria",
-        "name": "Lagos",
-        "country": "Nigeria",
-        "primaryCategory": "Culture",
-        "categories": [
-          "Culture"
-        ],
-        "episodeCount": 2,
-        "bookCount": 0,
-        "placeCount": 1
       }
     },
     {
@@ -547,6 +614,28 @@
         "episodeCount": 2,
         "bookCount": 1,
         "placeCount": 43
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.5684,
+          -17.5347
+        ]
+      },
+      "properties": {
+        "id": "papeete-french-polynesia",
+        "name": "Papeete",
+        "country": "French Polynesia",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 2,
+        "bookCount": 0,
+        "placeCount": 21
       }
     },
     {
@@ -798,28 +887,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.5014,
-          13.754
-        ]
-      },
-      "properties": {
-        "id": "bangkok-thailand",
-        "name": "Bangkok",
-        "country": "Thailand",
-        "primaryCategory": "Travel",
-        "categories": [
-          "Travel"
-        ],
-        "episodeCount": 1,
-        "bookCount": 0,
-        "placeCount": 8
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           47.7804,
           30.5085
         ]
@@ -996,28 +1063,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.0598,
-          42.3584
-        ]
-      },
-      "properties": {
-        "id": "boston-usa",
-        "name": "Boston",
-        "country": "USA",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 1,
-        "bookCount": 1,
-        "placeCount": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -8.4231,
           41.5514
         ]
@@ -1077,6 +1122,28 @@
         "episodeCount": 1,
         "bookCount": 1,
         "placeCount": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.18,
+          51.48
+        ]
+      },
+      "properties": {
+        "id": "cardiff-united-kingdom",
+        "name": "Cardiff",
+        "country": "United Kingdom",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 3
       }
     },
     {
@@ -1209,28 +1276,6 @@
         "episodeCount": 1,
         "bookCount": 2,
         "placeCount": 2
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.7728,
-          37.8916
-        ]
-      },
-      "properties": {
-        "id": "cordoba-spain",
-        "name": "Córdoba",
-        "country": "Spain",
-        "primaryCategory": "History",
-        "categories": [
-          "History"
-        ],
-        "episodeCount": 1,
-        "bookCount": 0,
-        "placeCount": 0
       }
     },
     {
@@ -1766,6 +1811,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          121.0327,
+          14.5503
+        ]
+      },
+      "properties": {
+        "id": "makati-city-philippines",
+        "name": "Makati City",
+        "country": "Philippines",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.2374,
           53.4809
         ]
@@ -1942,28 +2009,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -149.5684,
-          -17.5347
-        ]
-      },
-      "properties": {
-        "id": "papeete-french-polynesia",
-        "name": "Papeete",
-        "country": "French Polynesia",
-        "primaryCategory": "Travel",
-        "categories": [
-          "Travel"
-        ],
-        "episodeCount": 1,
-        "bookCount": 0,
-        "placeCount": 8
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -112.074,
           33.4484
         ]
@@ -1979,6 +2024,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9959,
+          40.4406
+        ]
+      },
+      "properties": {
+        "id": "pittsburgh-usa",
+        "name": "Pittsburgh",
+        "country": "USA",
+        "primaryCategory": "Food",
+        "categories": [
+          "Food"
+        ],
+        "episodeCount": 1,
+        "bookCount": 1,
+        "placeCount": 1
       }
     },
     {
@@ -2529,6 +2596,28 @@
         "episodeCount": 1,
         "bookCount": 0,
         "placeCount": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.7229,
+          62.0311
+        ]
+      },
+      "properties": {
+        "id": "yakutsk-russia",
+        "name": "Yakutsk",
+        "country": "Russia",
+        "primaryCategory": "Travel",
+        "categories": [
+          "Travel"
+        ],
+        "episodeCount": 1,
+        "bookCount": 0,
+        "placeCount": 2
       }
     }
   ]

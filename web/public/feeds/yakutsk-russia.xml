@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PodAtlas: Yakutsk, Russia Podcast Playlist</title>
+    <link>https://podatlas.app/city/yakutsk-russia</link>
+    <atom:link href="https://podatlas.app/feeds/yakutsk-russia.xml" rel="self" type="application/rss+xml" />
+    <description>Sub-zero Siberian gateway to remote frozen winter roads</description>
+    <language>en-us</language>
+    <itunes:author>PodAtlas</itunes:author>
+    <itunes:summary>Sub-zero Siberian gateway to remote frozen winter roads</itunes:summary>
+    <item>
+      <title>Armchair Explorer — ADVENTURE: On Thin Ice - Hiking Siberia During the Invasion of Ukraine with Explorer Charlie Walker</title>
+      <guid isPermaLink="false">podatlas:yakutsk-russia:armcha-ce8db835c7</guid>
+      <link>https://podatlas.app/city/yakutsk-russia</link>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Armchair Explorer: Explorer Charlie Walker recounts being stranded in Yakutsk at minus 38 degrees when Russia invaded Ukraine, then trekking 600 miles along Siberia's frozen Zimnik roads. Along the way he experiences Sakha hospitality, traditional horse blood sausage, state surveillance, and nearly four weeks in an Arctic prison cell.
+
+Mentioned:
+• [15:02] Zimnik (place)
+• [17:37] Horse blood sausage (place)</description>
+      <itunes:author>Armchair Explorer</itunes:author>
+      <itunes:duration>2574</itunes:duration>
+      <itunes:summary>Explorer Charlie Walker recounts being stranded in Yakutsk at minus 38 degrees when Russia invaded Ukraine, then trekking 600 miles along Siberia's frozen Zimnik roads. Along the way he experiences Sakha hospitality, traditional horse blood sausage, state surveillance, and nearly four weeks in an Arctic prison cell.</itunes:summary>
+      <enclosure url="https://episodes.captivate.fm/episode/fd6cce41-2940-4876-a57c-5d2a19b7120d.mp3" length="0" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

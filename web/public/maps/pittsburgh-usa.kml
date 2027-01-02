@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>PodAtlas Pins — Pittsburgh, USA</name>
+    <description>Home to the historic Chinatown Inn</description>
+    <Placemark>
+      <name>Chinatown Inn</name>
+      <description>[Food] Her family’s Chinese restaurant in Pittsburgh, open since 1943 and still run by her brother today. (Food with Mark Bittman @ 00:00)</description>
+      <Point>
+        <coordinates>-79.99733,40.43709,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
